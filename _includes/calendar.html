@@ -1,0 +1,49 @@
+{%- comment -%}
+  日历页：每月一张日历，日报点日期进入，周报 / 实测单独标出。数据来自 _plugins/post-index.rb。
+  桌面端格子里显示当天日报的第一个专题，悬停可看全部专题。
+{%- endcomment -%}
+<div id="calendar">
+  <nav class="cal-jump">
+    {%- for m in site.data.calendar -%}
+      <a href="#m-{{ m.id }}">{{ m.id | split: '-' | last | plus: 0 }} 月</a>
+    {%- endfor -%}
+  </nav>
+  <p class="cal-legend text-muted">
+    点日期进入当天日报，悬停可看当天专题。
+    <span class="kind-badge kind-weekly">周报</span>
+    <span class="kind-badge kind-review">实测</span>
+    单独标出。
+  </p>
+
+  {%- for m in site.data.calendar %}
+  <section class="cal-month" id="m-{{ m.id }}">
+    <h2>{{ m.label }}<small>{{ m.daily_count }} 篇日报{% if m.extra_count > 0 %} · {{ m.extra_count }} 篇周报 / 实测{% endif %}</small></h2>
+    <div class="cal-grid">
+      {%- for wd in (1..7) -%}
+        <div class="cal-wd">{{ '一二三四五六日' | slice: forloop.index0, 1 }}</div>
+      {%- endfor -%}
+      {%- for week in m.weeks -%}{%- for c in week -%}
+        {%- if c -%}
+          {%- assign topics = '' | split: '' -%}
+          {%- if c.daily -%}
+            {%- for s in c.daily.sections -%}{%- if s.level == 2 -%}{%- assign t = s.title | escape -%}{%- assign topics = topics | push: t -%}{%- endif -%}{%- endfor -%}
+          {%- endif -%}
+          <div class="cal-cell{% if c.daily %} has-daily{% endif %}">
+            {%- if c.daily -%}
+              <a class="cal-day" href="{{ c.daily.url | relative_url }}" title="{{ c.date }} {{ c.daily.weekday }}&#10;{{ topics | join: '&#10;' }}">{{ c.day }}</a>
+              {%- if topics.size > 0 %}<span class="cal-topic">{{ topics.first }}</span>{% endif -%}
+            {%- else -%}
+              <span class="cal-day">{{ c.day }}</span>
+            {%- endif -%}
+            {%- for e in c.extras -%}
+              <a class="cal-extra kind-badge kind-{{ e.kind }}" href="{{ e.url | relative_url }}" title="{{ e.title | escape }}">{{ e.kind_label }}</a>
+            {%- endfor -%}
+          </div>
+        {%- else -%}
+          <div class="cal-cell cal-pad"></div>
+        {%- endif -%}
+      {%- endfor -%}{%- endfor -%}
+    </div>
+  </section>
+  {%- endfor %}
+</div>

@@ -169,6 +169,20 @@ a.post-tag,
   color: var(--tech-blue) !important;
 }
 
+/* ── 文章类型徽章：搜索结果、标签详情、日历、周报与实测共用 ─────────────── */
+.kind-badge {
+  display: inline-block;
+  padding: 0 0.45rem;
+  border-radius: 4px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1.6;
+  white-space: nowrap;
+}
+.kind-daily { background: var(--tech-blue-soft); color: var(--tech-blue); }
+.kind-weekly { background: rgba(16, 185, 129, 0.14); color: #047857; }
+.kind-review { background: rgba(245, 158, 11, 0.16); color: #b45309; }
+
 /* ── Pagefind 搜索结果（见 _includes/search-loader.html）─────────────────── */
 // 单列卡片；同时抵消主题按奇偶排两列的位移和 #search-results a 的大号标题字体
 #search-results {
@@ -249,18 +263,6 @@ a.post-tag,
     color: var(--text-muted-color);
   }
 
-  .pf-badge {
-    padding: 0 0.45rem;
-    border-radius: 4px;
-    font-size: 0.72rem;
-    font-weight: 600;
-    line-height: 1.6;
-  }
-
-  .pf-type-daily { background: var(--tech-blue-soft); color: var(--tech-blue); }
-  .pf-type-weekly { background: rgba(16, 185, 129, 0.14); color: #047857; }
-  .pf-type-review { background: rgba(245, 158, 11, 0.16); color: #b45309; }
-
   .pf-title {
     margin: 0.3rem 0 0;
     font-size: 1.1rem;
@@ -340,10 +342,8 @@ a.post-tag,
 }
 
 @mixin dark-search {
-  #search-results {
-    .pf-type-weekly { background: rgba(16, 185, 129, 0.18); color: #34d399; }
-    .pf-type-review { background: rgba(245, 158, 11, 0.18); color: #fbbf24; }
-  }
+  .kind-weekly { background: rgba(16, 185, 129, 0.18); color: #34d399; }
+  .kind-review { background: rgba(245, 158, 11, 0.18); color: #fbbf24; }
 
   #search-results mark,
   mark.pagefind-highlight {
@@ -482,5 +482,311 @@ html[data-bs-theme="dark"] { @include dark-search; }
   .tag-count {
     font-size: 0.75rem;
     color: var(--text-muted-color);
+  }
+}
+
+/* ── 正文图片限高：竖长截图不再占满一屏，点击仍可看大图（主题自带 lightbox）── */
+article .content {
+  // 居中由主题负责（p > a.popup 用 left: 50% + translateX(-50%)），这里只限高
+  img:not(.emoji) {
+    max-height: min(560px, 70vh);
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+  }
+}
+
+/* ── 标签详情页（_layouts/tag.html）──────────────────────────────────────── */
+#page-tag {
+  .tag-related {
+    margin: 0.75rem 0 0;
+    padding-left: 0.5rem;
+    font-size: 0.88rem;
+
+    a {
+      display: inline-block;
+      margin: 0.15rem 0.6rem 0.15rem 0;
+      color: var(--tech-blue);
+      border-bottom: none;
+      &:hover { text-decoration: underline; }
+    }
+  }
+
+  .tag-month {
+    margin: 2rem 0 0.75rem;
+    padding-left: 0.5rem;
+    font-size: 1rem;
+    color: var(--text-muted-color);
+  }
+
+  .tag-post {
+    padding: 0.7rem 0.9rem;
+    margin-bottom: 0.6rem;
+    border: 1px solid var(--btn-border-color);
+    border-radius: 0.6rem;
+    background: var(--card-bg);
+  }
+
+  .tag-post-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.25rem 0.6rem;
+  }
+
+  .tag-post-date {
+    font-size: 0.8rem;
+    color: var(--text-muted-color);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tag-post-title {
+    font-weight: 600;
+    color: var(--heading-color);
+    border-bottom: none;
+    &:hover { color: var(--tech-blue); }
+  }
+
+  .tag-post-hits {
+    list-style: none;
+    margin: 0.35rem 0 0;
+    padding: 0;
+    font-size: 0.88rem;
+
+    // 抵消主题 #page-tag ul > li 的圆点和行距
+    > li {
+      position: relative;
+      padding: 0 0 0 0.9rem;
+      line-height: 1.7;
+
+      &::before {
+        content: "›";
+        position: absolute;
+        top: 0;
+        left: 0.1rem;
+        width: auto;
+        height: auto;
+        margin: 0;
+        border-radius: 0;
+        background: none;
+        color: var(--text-muted-color);
+      }
+    }
+
+    a {
+      color: var(--text-color);
+      border-bottom: none;
+      &:hover { color: var(--tech-blue); }
+    }
+
+    li.in-title a { font-weight: 600; }
+
+    > li.more {
+      font-size: 0.78rem;
+      color: var(--text-muted-color);
+      &::before { content: none; }
+    }
+  }
+
+  .tag-post-lead {
+    margin: 0.35rem 0 0;
+    font-size: 0.85rem;
+    color: var(--text-muted-color);
+  }
+}
+
+/* ── 日历（_includes/calendar.html）──────────────────────────────────────── */
+#calendar {
+  .cal-jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+
+    a {
+      padding: 0.1rem 0.65rem;
+      border: 1px solid var(--btn-border-color);
+      border-radius: 999px;
+      font-size: 0.82rem;
+      color: var(--text-color);
+      &:hover { color: var(--tech-blue); border-color: var(--tech-blue); }
+    }
+  }
+
+  .cal-legend {
+    margin: 0.75rem 0 0;
+    font-size: 0.82rem;
+  }
+
+  .cal-month {
+    margin-top: 1.75rem;
+    scroll-margin-top: 4rem;
+
+    h2 {
+      margin: 0 0 0.6rem;
+      font-size: 1.1rem;
+
+      small {
+        margin-left: 0.6rem;
+        font-size: 0.78rem;
+        font-weight: normal;
+        color: var(--text-muted-color);
+      }
+    }
+  }
+
+  .cal-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 4px;
+  }
+
+  .cal-wd {
+    padding: 0.2rem 0;
+    text-align: center;
+    font-size: 0.75rem;
+    color: var(--text-muted-color);
+  }
+
+  .cal-cell {
+    position: relative;
+    min-height: 4.6rem;
+    padding: 0.3rem 0.4rem;
+    border: 1px solid var(--btn-border-color);
+    border-radius: 0.45rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.15rem;
+    overflow: hidden;
+    color: var(--text-muted-color);
+
+    &.cal-pad { border: none; }
+
+    &.has-daily {
+      background: var(--card-bg);
+      &:hover { border-color: var(--tech-blue); background: var(--tech-blue-soft); }
+    }
+  }
+
+  .cal-day {
+    font-size: 0.9rem;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.3;
+  }
+
+  // 整格可点：日期链接撑满格子，周报 / 实测徽章叠在上面
+  a.cal-day {
+    color: var(--heading-color);
+    border-bottom: none;
+    &::after { content: ""; position: absolute; inset: 0; }
+  }
+
+  .cal-topic {
+    width: 100%;
+    font-size: 0.72rem;
+    line-height: 1.35;
+    color: var(--text-muted-color);
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+  }
+
+  .cal-extra {
+    position: relative;
+    z-index: 1;
+    border-bottom: none;
+  }
+
+  @media (max-width: 767.98px) {
+    .cal-cell {
+      min-height: 3rem;
+      padding: 0.2rem;
+      align-items: center;
+    }
+    .cal-topic { display: none; }
+    .cal-extra { padding: 0 0.2rem; font-size: 0.65rem; }
+  }
+}
+
+/* ── 周报与实测（_includes/highlights.html）─────────────────────────────── */
+#highlights {
+  .hl-group {
+    margin-top: 1.5rem;
+
+    &:first-child { margin-top: 0.5rem; }
+
+    h2 {
+      margin: 0 0 0.75rem;
+      font-size: 1.15rem;
+
+      small {
+        margin-left: 0.5rem;
+        font-size: 0.8rem;
+        font-weight: normal;
+        color: var(--text-muted-color);
+      }
+    }
+  }
+
+  .hl-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1rem;
+  }
+
+  a.hl-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid var(--btn-border-color);
+    border-radius: 0.75rem;
+    background: var(--card-bg);
+    color: var(--text-color);
+    border-bottom: 1px solid var(--btn-border-color);
+    transition: border-color 0.15s, transform 0.15s;
+
+    &:hover {
+      border-color: var(--tech-blue);
+      transform: translateY(-2px);
+      .hl-title { color: var(--tech-blue); }
+    }
+  }
+
+  // 用背景图而不是 <img>：主题会把页面里的 <img> 包进放大链接，嵌在卡片链接里会把卡片拆散
+  .hl-cover {
+    aspect-ratio: 16 / 9;
+    background: center / cover no-repeat;
+    border-bottom: 1px solid var(--btn-border-color);
+  }
+
+  .hl-body { padding: 0.8rem 1rem 1rem; }
+
+  .hl-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.78rem;
+    color: var(--text-muted-color);
+  }
+
+  .hl-title {
+    margin: 0.4rem 0 0.35rem;
+    font-size: 1.02rem;
+    font-weight: 600;
+    line-height: 1.45;
+    color: var(--heading-color);
+  }
+
+  p {
+    margin: 0;
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: var(--text-muted-color);
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
   }
 }

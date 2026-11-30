@@ -1,0 +1,57 @@
+---
+layout: page
+# 覆盖 Chirpy 7.6 的标签详情页：按月分组，每篇列出提到这个标签的小节（数据见 _plugins/post-index.rb）
+---
+
+{%- assign tag = page.title -%}
+{%- assign related = site.data.tag_related[tag] -%}
+
+<div id="page-tag">
+  <h1 class="ps-lg-2">
+    <i class="fa fa-tag fa-fw text-muted"></i>
+    {{ tag }}
+    <span class="lead text-muted ps-2">{{ page.posts | size }} 篇</span>
+  </h1>
+
+  {%- if related and related.size > 0 %}
+  <p class="tag-related">
+    <span class="text-muted">常一起出现：</span>
+    {%- for r in related -%}
+      <a href="{{ r[0] | slugify | url_encode | prepend: '/tags/' | append: '/' | relative_url }}" title="一起出现 {{ r[1] }} 次">{{ r[0] }}</a>
+    {%- endfor -%}
+  </p>
+  {%- endif %}
+
+  {%- assign sorted = page.posts | sort: 'day' | reverse -%}
+  {%- assign cur_month = '' -%}
+  {%- for post in sorted -%}
+    {%- assign month = post.day | slice: 0, 7 -%}
+    {%- if month != cur_month -%}
+      {%- unless forloop.first %}</div>{% endunless -%}
+      {%- assign parts = month | split: '-' -%}
+      <h2 class="tag-month">{{ parts[0] }} 年 {{ parts[1] | plus: 0 }} 月</h2>
+      <div class="tag-posts">
+      {%- assign cur_month = month -%}
+    {%- endif -%}
+
+    {%- assign hit = post.tag_hits[tag] -%}
+    <article class="tag-post">
+      <div class="tag-post-head">
+        <span class="kind-badge kind-{{ post.kind }}">{{ post.kind_label }}</span>
+        <span class="tag-post-date">{{ post.day | slice: 5, 5 }} {{ post.weekday }}</span>
+        <a class="tag-post-title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      </div>
+      {%- if hit and hit.hits.size > 0 %}
+      <ul class="tag-post-hits">
+        {%- for s in hit.hits %}
+        <li{% if s.in_title %} class="in-title"{% endif %}><a href="{{ post.url | relative_url }}#{{ s.id }}">{{ s.title | escape }}</a></li>
+        {%- endfor %}
+        {%- if hit.more > 0 %}<li class="more">另有 {{ hit.more }} 节提到</li>{% endif %}
+      </ul>
+      {%- elsif post.lead != '' %}
+      <p class="tag-post-lead">{{ post.lead | escape }}</p>
+      {%- endif %}
+    </article>
+    {%- if forloop.last %}</div>{% endif -%}
+  {%- endfor %}
+</div>

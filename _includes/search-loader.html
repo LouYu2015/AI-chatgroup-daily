@@ -108,7 +108,7 @@
 
     /* 日报标题里已经有日期，只补星期 */
     const when = date ? fmtDate(date, type !== '日报') : '';
-    const badge = type ? `<span class="pf-badge pf-type-${TYPES[type] || 'other'}">${esc(type)}</span>` : '';
+    const badge = type ? `<span class="kind-badge kind-${TYPES[type] || 'other'}">${esc(type)}</span>` : '';
     return `
       <article class="pf-result">
         <div class="pf-meta">${badge}<span>${when}</span></div>
