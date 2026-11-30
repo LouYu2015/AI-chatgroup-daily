@@ -1,0 +1,128 @@
+<!--
+  覆盖 Chirpy 7.6 的 search-loader.html：搜索引擎由 Simple-Jekyll-Search 换成 Pagefind。
+  - 索引在 CI 里 `jekyll build` 之后由 `npx pagefind` 生成到 /pagefind/（配置见 pagefind.yml）
+  - 结果仍渲染进主题的 #search-results，显示/隐藏仍由主题的 search-display.js 负责
+  - 每篇文章最多列出 3 个命中小节（按命中次数），摘要带 <mark> 高亮，点进去跳到对应小节并高亮关键词
+-->
+
+<script type="module">
+  const BASE = '{{ "/pagefind/" | relative_url }}';
+  const PAGE_SIZE = 10;
+  const MAX_SUBS = 3;
+
+  const input = document.getElementById('search-input');
+  const results = document.getElementById('search-results');
+
+  /* 从搜索结果点进文章时（URL 带 ?highlight=），在正文里高亮关键词 */
+  if (new URLSearchParams(location.search).has('highlight')) {
+    import(BASE + 'pagefind-highlight.js')
+      .then(() => {
+        new PagefindHighlight({ highlightParam: 'highlight', markContext: 'article .content', addStyles: false });
+        /* 没有小节锚点时（如导读），滚到第一处高亮 */
+        if (!location.hash) {
+          document.querySelector('mark.pagefind-highlight')?.scrollIntoView({ block: 'center' });
+        }
+      })
+      .catch(() => {});
+  }
+
+  let pagefind = null;
+  async function getPagefind() {
+    if (!pagefind) {
+      pagefind = await import(BASE + 'pagefind.js');
+      await pagefind.options({ highlightParam: 'highlight', excerptLength: 40 });
+      pagefind.init();
+    }
+    return pagefind;
+  }
+
+  const esc = (s) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+
+  /* Pagefind 的小节摘要以「小节标题. 」开头，和上面的链接重复，去掉 */
+  function dropHeading(excerpt, heading) {
+    const idx = excerpt.indexOf('. ');
+    if (idx < 0 || !heading) return excerpt;
+    const head = excerpt.slice(0, idx).replace(/<[^>]+>/g, '');
+    return head && heading.endsWith(head) ? excerpt.slice(idx + 2) : excerpt;
+  }
+
+  function renderResult(data) {
+    const title = data.meta.title || data.url;
+    /* 小节按命中次数取前几个，再按原文顺序展示；没有锚点的那段是导读 */
+    const subs = (data.sub_results || [])
+      .map((s, i) => ({ ...s, i }))
+      .sort((a, b) => b.locations.length - a.locations.length)
+      .slice(0, MAX_SUBS)
+      .sort((a, b) => a.i - b.i);
+    const hits = data.locations.length;
+    const hidden = (data.sub_results || []).length - subs.length;
+
+    const items = subs.length
+      ? subs.map((s) => {
+          const subTitle = s.title && s.title !== title ? s.title : '导读';
+          return `<li><a href="${s.url}">${esc(subTitle)}</a><p>…${dropHeading(s.excerpt, s.title)}…</p></li>`;
+        }).join('')
+      : `<li><p>…${data.excerpt}…</p></li>`;
+
+    return `
+      <article class="pf-result px-1 px-sm-2 px-lg-4 px-xl-0">
+        <header>
+          <h2><a href="${data.url}">${esc(title)}</a></h2>
+          <div class="post-meta text-muted mt-1 mb-1">${hits} 处命中${hidden > 0 ? `，另有 ${hidden} 个小节` : ''}</div>
+        </header>
+        <ul class="pf-subs">${items}</ul>
+      </article>`;
+  }
+
+  let token = 0;
+  let pending = [];
+
+  async function showMore(myToken) {
+    const batch = pending.splice(0, PAGE_SIZE);
+    const datas = await Promise.all(batch.map((r) => r.data()));
+    if (myToken !== token) return;
+    results.querySelector('.pf-more')?.remove();
+    results.insertAdjacentHTML('beforeend', datas.map(renderResult).join(''));
+    if (pending.length) {
+      results.insertAdjacentHTML(
+        'beforeend',
+        `<div class="pf-more w-100 text-center my-3"><button type="button" class="btn btn-outline-secondary btn-sm">显示更多（还有 ${pending.length} 篇）</button></div>`
+      );
+      results.querySelector('.pf-more button').addEventListener('click', () => showMore(myToken));
+    }
+  }
+
+  async function runSearch() {
+    const myToken = ++token;
+    const query = input.value.trim();
+    if (!query) {
+      results.innerHTML = '';
+      return;
+    }
+    let pf;
+    try {
+      pf = await getPagefind();
+    } catch (e) {
+      results.innerHTML = '<p class="mt-5">搜索索引未生成。本地预览请在构建后运行 <code>npx pagefind --site _site</code>。</p>';
+      return;
+    }
+    const search = await pf.search(query);
+    if (myToken !== token) return;
+    results.innerHTML = '';
+    pending = search.results;
+    if (!pending.length) {
+      results.innerHTML = '<p class="mt-5">{{ site.data.locales[include.lang].search.no_results }}</p>';
+      return;
+    }
+    results.insertAdjacentHTML('beforeend', `<div class="pf-summary w-100 mb-2">共 ${pending.length} 篇，按相关度排序</div>`);
+    await showMore(myToken);
+  }
+
+  let timer;
+  input.addEventListener('input', () => {
+    clearTimeout(timer);
+    timer = setTimeout(runSearch, 250);
+  });
+  /* 首次聚焦时预加载索引入口，减少第一次搜索的等待 */
+  input.addEventListener('focus', () => getPagefind().catch(() => {}), { once: true });
+</script>

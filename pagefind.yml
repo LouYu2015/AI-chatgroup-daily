@@ -1,0 +1,9 @@
+# Pagefind 搜索索引配置（CI 在 jekyll build 之后运行 `npx pagefind --site <输出目录>`）
+# 只索引文章页（日报 / 周报 / 测评），只取标题 + 正文。
+glob: "{daily,weekly,review}/**/*.html"
+root_selector: "article[data-toc]"
+exclude_selectors:
+  - ".post-meta"
+  - ".post-tail-wrapper"
+  - "#toc-bar"
+  - "#toc-popup"

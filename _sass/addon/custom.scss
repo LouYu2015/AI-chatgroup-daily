@@ -168,3 +168,65 @@ a.post-tag,
 .panel-heading {
   color: var(--tech-blue) !important;
 }
+
+/* ── Pagefind 搜索结果（见 _includes/search-loader.html）─────────────────── */
+// 带摘要的结果单列更好读；同时抵消主题按奇偶排两列的位移
+#search-results {
+  > .pf-summary {
+    max-width: none;
+    font-size: 0.9rem;
+  }
+
+  > article.pf-result {
+    width: 100%;
+    margin: 0 0 1.5rem !important;
+    right: auto !important;
+
+    h2 { margin-bottom: 0; }
+    .post-meta { font-size: 0.85rem; }
+  }
+
+  .pf-subs {
+    list-style: none;
+    padding-left: 0;
+    margin: 0.5rem 0 0;
+
+    li {
+      padding-left: 0.9rem;
+      border-left: 2px solid var(--tech-blue-border);
+      margin-bottom: 0.6rem;
+    }
+
+    a {
+      font-size: 1rem;
+      line-height: 1.5;
+      font-weight: 600;
+    }
+
+    p {
+      margin: 0.15rem 0 0;
+      color: var(--text-color);
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+  }
+
+  > .pf-more { max-width: none; }
+}
+
+// 关键词高亮：搜索结果摘要 + 从结果点进文章后的正文
+#search-results mark,
+mark.pagefind-highlight {
+  padding: 0 0.1em;
+  border-radius: 3px;
+  color: inherit;
+  background: #fde68a;
+}
+@mixin dark-mark {
+  #search-results mark,
+  mark.pagefind-highlight { background: rgba(250, 204, 21, 0.3); }
+}
+@media (prefers-color-scheme: dark) {
+  html:not([data-bs-theme]) { @include dark-mark; }
+}
+html[data-bs-theme="dark"] { @include dark-mark; }
