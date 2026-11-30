@@ -16,6 +16,8 @@ social:
 
 theme: jekyll-theme-chirpy
 
+avatar: /assets/img/avatar.svg
+
 analytics:
   google:
     id: G-XQKH667NJ5
