@@ -1,0 +1,28 @@
+<!--
+  覆盖 Chirpy 7.6 的 search-results.html：空状态把「热门标签」（全部时间）换成最近 30 天热门，
+  并加上键盘操作提示。结果由 _includes/search-loader.html 渲染进 #search-results。
+-->
+{%- include recent-tags.html -%}
+<div id="search-result-wrapper" class="d-flex justify-content-center d-none">
+  <div class="col-11 content">
+    <div id="search-hints">
+      {%- if recent_tags.size > 0 %}
+      <section>
+        <h2 class="panel-heading">最近 30 天热门</h2>
+        <div class="tag-chips tag-chips-recent mt-3 mb-1">
+          {%- for item in recent_tags limit: 16 -%}
+            {%- assign parts = item | split: '|' -%}
+            {%- assign c = parts[0] | plus: 0 -%}
+            {%- assign nm = parts[1] -%}
+            {% include tag-chip.html name=nm count=c %}
+          {%- endfor -%}
+        </div>
+      </section>
+      {%- endif %}
+      <p class="pf-tips text-muted d-none d-md-block">
+        <kbd>/</kbd> 聚焦搜索　<kbd>↑</kbd><kbd>↓</kbd> 选择结果　<kbd>Enter</kbd> 打开　<kbd>Esc</kbd> 关闭
+      </p>
+    </div>
+    <div id="search-results" class="d-flex flex-wrap justify-content-center text-muted mt-3"></div>
+  </div>
+</div>

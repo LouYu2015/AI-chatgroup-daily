@@ -7,23 +7,10 @@
 {%- assign grouped = '|' -%}
 {%- for g in cfg.groups -%}{%- for t in g.tags -%}{%- assign grouped = grouped | append: t | append: '|' -%}{%- endfor -%}{%- endfor -%}
 
-{%- comment -%} 最近 30 天（以最新一篇文章为准），出现 ≥2 次的标签 {%- endcomment -%}
-{%- assign latest_ts = site.posts.first.date | date: '%s' | plus: 0 -%}
-{%- assign cutoff = latest_ts | minus: 2592000 -%}
-{%- assign recent = '' | split: '' -%}
+{%- include recent-tags.html -%}
 {%- assign others = '' | split: '' -%}
 {%- assign tail = '' | split: '' -%}
 {%- for t in site.tags -%}
-  {%- assign n = 0 -%}
-  {%- for p in t[1] -%}
-    {%- assign ts = p.date | date: '%s' | plus: 0 -%}
-    {%- if ts < cutoff -%}{%- break -%}{%- endif -%}
-    {%- assign n = n | plus: 1 -%}
-  {%- endfor -%}
-  {%- if n >= 2 -%}
-    {%- capture key -%}{{ n | prepend: '0000' | slice: -4, 4 }}|{{ t[0] }}{%- endcapture -%}
-    {%- assign recent = recent | push: key -%}
-  {%- endif -%}
   {%- capture needle -%}|{{ t[0] }}|{%- endcapture -%}
   {%- unless grouped contains needle -%}
     {%- if t[1].size >= 3 -%}
@@ -34,7 +21,6 @@
     {%- endif -%}
   {%- endunless -%}
 {%- endfor -%}
-{%- assign recent = recent | sort | reverse -%}
 {%- assign others = others | sort | reverse -%}
 {%- assign tail = tail | sort_natural -%}
 
@@ -45,11 +31,11 @@
   </div>
   <p class="tag-index-hint text-muted">共 {{ site.tags.size }} 个标签。数字是文章数，鼠标悬停可看最近一次出现的日期。</p>
 
-  {%- if recent.size > 0 %}
+  {%- if recent_tags.size > 0 %}
   <section class="tag-group tag-group-recent">
     <h2>最近 30 天热门</h2>
     <div class="tag-chips">
-      {%- for item in recent limit: 24 -%}
+      {%- for item in recent_tags limit: 24 -%}
         {%- assign parts = item | split: '|' -%}
         {%- assign c = parts[0] | plus: 0 -%}
 {%- assign nm = parts[1] -%}

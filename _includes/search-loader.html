@@ -1,17 +1,29 @@
 <!--
   覆盖 Chirpy 7.6 的 search-loader.html：搜索引擎由 Simple-Jekyll-Search 换成 Pagefind。
   - 索引在 CI 里 `jekyll build` 之后由 `npx pagefind` 生成到 /pagefind/（配置见 pagefind.yml）
-  - 结果仍渲染进主题的 #search-results，显示/隐藏仍由主题的 search-display.js 负责
-  - 每篇文章最多列出 3 个命中小节（按命中次数），摘要带 <mark> 高亮，点进去跳到对应小节并高亮关键词
+  - 类型筛选 / 按时间排序 / 卡片上的类型和日期来自 _plugins/pagefind-meta.rb 注入的字段
+  - 结果仍渲染进主题的 #search-results，显示/隐藏仍由主题的 JS 负责；
+    桌面端搜索框为空时，这里额外显示 #search-hints（最近热门标签 + 快捷键，见 search-results.html）
+  - 注意：主题的 compress_html 会把换行压掉，脚本里只能用块注释
 -->
 
 <script type="module">
   const BASE = '{{ "/pagefind/" | relative_url }}';
+  const NO_RESULTS = '{{ site.data.locales[include.lang].search.no_results }}';
   const PAGE_SIZE = 10;
-  const MAX_SUBS = 3;
+  const TYPES = { 日报: 'daily', 周报: 'weekly', 实测: 'review' };
+  const WEEKDAYS = '日一二三四五六';
 
   const input = document.getElementById('search-input');
   const results = document.getElementById('search-results');
+  const wrapper = document.getElementById('search-result-wrapper');
+  const hints = document.getElementById('search-hints');
+  const trigger = document.getElementById('search-trigger');
+  const cancel = document.getElementById('search-cancel');
+  const mainRows = () => document.querySelectorAll('#main-wrapper>.container>.row');
+  /* 主题的移动端搜索模式：点放大镜后显示「取消」 */
+  const mobileMode = () => cancel.classList.contains('d-block');
+  const narrow = () => matchMedia('(max-width: 575.98px)').matches;
 
   /* 从搜索结果点进文章时（URL 带 ?highlight=），在正文里高亮关键词 */
   if (new URLSearchParams(location.search).has('highlight')) {
@@ -32,13 +44,33 @@
       pagefind = await import(BASE + 'pagefind.js');
       await pagefind.options({ highlightParam: 'highlight', excerptLength: 40 });
       pagefind.init();
+      /* 先加载筛选索引，否则不带筛选的搜索不返回各类型的计数 */
+      await pagefind.filters();
     }
     return pagefind;
   }
 
+  /* ── 文本处理 ── */
   const esc = (s) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+  const reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
-  /* Pagefind 的小节摘要以「小节标题. 」开头，和上面的链接重复，去掉 */
+  /* Pagefind 的 <mark> 会带上词尾空格，相邻的词也各自一个 mark：把空格挪出去，再把相邻的合并 */
+  function tidyMarks(html) {
+    return html
+      .replace(/<mark>(\s+)/g, '$1<mark>')
+      .replace(/(\s+)<\/mark>/g, '</mark>$1')
+      .replace(/<\/mark>(\s*)<mark>/g, '$1');
+  }
+
+  /* 标题里的关键词也高亮（Pagefind 只高亮摘要） */
+  let termRe = null;
+  function setTerms(query) {
+    const terms = query.split(/\s+/).filter(Boolean).sort((a, b) => b.length - a.length);
+    termRe = terms.length ? new RegExp('(' + terms.map((t) => reEsc(esc(t))).join('|') + ')', 'gi') : null;
+  }
+  const markTerms = (text) => (termRe ? esc(text).replace(termRe, '<mark>$1</mark>') : esc(text));
+
+  /* 小节摘要以「小节标题. 」开头，和小节标题重复，去掉 */
   function dropHeading(excerpt, heading) {
     const idx = excerpt.indexOf('. ');
     if (idx < 0 || !heading) return excerpt;
@@ -46,36 +78,64 @@
     return head && heading.endsWith(head) ? excerpt.slice(idx + 2) : excerpt;
   }
 
+  function fmtDate(d, withDate) {
+    const wd = '周' + WEEKDAYS[new Date(d + 'T00:00:00').getDay()];
+    return withDate ? `${d} ${wd}` : wd;
+  }
+
+  /* ── 渲染 ── */
+  const state = { type: '', sort: 'relevance' };
+
   function renderResult(data) {
     const title = data.meta.title || data.url;
+    const type = data.meta.type || '';
+    const date = data.meta.date || (data.url.match(/\/(\d{4})\/(\d{2})\/(\d{2})\//) || []).slice(1).join('-');
     /* 小节按命中次数取前几个，再按原文顺序展示；没有锚点的那段是导读 */
-    const subs = (data.sub_results || [])
+    const all = data.sub_results || [];
+    const subs = all
       .map((s, i) => ({ ...s, i }))
       .sort((a, b) => b.locations.length - a.locations.length)
-      .slice(0, MAX_SUBS)
+      .slice(0, narrow() ? 1 : 2)
       .sort((a, b) => a.i - b.i);
-    const hits = data.locations.length;
-    const hidden = (data.sub_results || []).length - subs.length;
+    const hidden = all.length - subs.length;
 
     const items = subs.length
       ? subs.map((s) => {
           const subTitle = s.title && s.title !== title ? s.title : '导读';
-          return `<li><a href="${s.url}">${esc(subTitle)}</a><p>…${dropHeading(s.excerpt, s.title)}…</p></li>`;
+          return `<li><a class="pf-sub" href="${s.url}"><span class="pf-sub-title">${markTerms(subTitle)}</span><span class="pf-excerpt">…${tidyMarks(dropHeading(s.excerpt, s.title))}…</span></a></li>`;
         }).join('')
-      : `<li><p>…${data.excerpt}…</p></li>`;
+      : `<li><a class="pf-sub" href="${data.url}"><span class="pf-excerpt">…${tidyMarks(data.excerpt)}…</span></a></li>`;
 
+    /* 日报标题里已经有日期，只补星期 */
+    const when = date ? fmtDate(date, type !== '日报') : '';
+    const badge = type ? `<span class="pf-badge pf-type-${TYPES[type] || 'other'}">${esc(type)}</span>` : '';
     return `
-      <article class="pf-result px-1 px-sm-2 px-lg-4 px-xl-0">
-        <header>
-          <h2><a href="${data.url}">${esc(title)}</a></h2>
-          <div class="post-meta text-muted mt-1 mb-1">${hits} 处命中${hidden > 0 ? `，另有 ${hidden} 个小节` : ''}</div>
-        </header>
+      <article class="pf-result">
+        <div class="pf-meta">${badge}<span>${when}</span></div>
+        <h2 class="pf-title"><a href="${data.url}">${markTerms(title)}</a></h2>
         <ul class="pf-subs">${items}</ul>
+        ${hidden > 0 ? `<div class="pf-foot">另有 ${hidden} 个小节命中</div>` : ''}
       </article>`;
   }
 
+  function renderToolbar(total, counts) {
+    const all = Object.values(counts).reduce((a, b) => a + b, 0);
+    const typeBtn = (value, label, n) =>
+      `<button type="button" data-pf-type="${value}" class="${state.type === value ? 'active' : ''}" ${n ? '' : 'disabled'}>${label}<span>${n}</span></button>`;
+    const sortBtn = (value, label) =>
+      `<button type="button" data-pf-sort="${value}" class="${state.sort === value ? 'active' : ''}">${label}</button>`;
+    return `
+      <div class="pf-toolbar">
+        <div class="pf-summary">共 ${total} 篇</div>
+        <div class="pf-seg pf-seg-type" role="group" aria-label="文章类型">${typeBtn('', '全部', all)}${Object.keys(TYPES).map((t) => typeBtn(t, t, counts[t] || 0)).join('')}</div>
+        <div class="pf-seg pf-seg-sort" role="group" aria-label="排序">${sortBtn('relevance', '相关')}${sortBtn('date', '最新')}</div>
+      </div>`;
+  }
+
+  /* ── 搜索 ── */
   let token = 0;
   let pending = [];
+  let active = -1;
 
   async function showMore(myToken) {
     const batch = pending.splice(0, PAGE_SIZE);
@@ -95,6 +155,7 @@
   async function runSearch() {
     const myToken = ++token;
     const query = input.value.trim();
+    active = -1;
     if (!query) {
       results.innerHTML = '';
       return;
@@ -103,18 +164,27 @@
     try {
       pf = await getPagefind();
     } catch (e) {
-      results.innerHTML = '<p class="mt-5">搜索索引未生成。本地预览请在构建后运行 <code>npx pagefind --site _site</code>。</p>';
+      results.innerHTML = '<p class="pf-empty">搜索索引未生成。本地预览请在构建后运行 <code>npx pagefind --site _site</code>。</p>';
       return;
     }
-    const search = await pf.search(query);
-    if (myToken !== token) return;
-    results.innerHTML = '';
+    const opts = { filters: state.type ? { type: state.type } : {} };
+    if (state.sort === 'date') opts.sort = { date: 'desc' };
+    const search = await pf.search(query, opts);
+    if (myToken !== token || !search) return;
+    setTerms(query);
     pending = search.results;
+    /* 没加筛选时计数在 filters 里，加了筛选后不受筛选影响的计数在 totalFilters 里 */
+    const counts = (state.type ? search.totalFilters : search.filters)?.type || {};
+    results.innerHTML = renderToolbar(pending.length, counts);
     if (!pending.length) {
-      results.innerHTML = '<p class="mt-5">{{ site.data.locales[include.lang].search.no_results }}</p>';
+      results.insertAdjacentHTML(
+        'beforeend',
+        state.type
+          ? `<p class="pf-empty">${esc(state.type)}里没有找到，<button type="button" class="btn btn-link p-0 align-baseline" data-pf-type="">看看全部</button></p>`
+          : `<p class="pf-empty">${NO_RESULTS}</p>`
+      );
       return;
     }
-    results.insertAdjacentHTML('beforeend', `<div class="pf-summary w-100 mb-2">共 ${pending.length} 篇，按相关度排序</div>`);
     await showMore(myToken);
   }
 
@@ -125,4 +195,94 @@
   });
   /* 首次聚焦时预加载索引入口，减少第一次搜索的等待 */
   input.addEventListener('focus', () => getPagefind().catch(() => {}), { once: true });
+
+  /* 筛选 / 排序按钮 */
+  results.addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-pf-type], [data-pf-sort]');
+    if (!btn) return;
+    if (btn.dataset.pfType !== undefined) state.type = btn.dataset.pfType;
+    else state.sort = btn.dataset.pfSort;
+    runSearch();
+    if (!mobileMode()) input.focus({ preventScroll: true });
+  });
+
+  /* ── 桌面端的空状态：聚焦空搜索框时显示最近热门标签 ── */
+  function showHints() {
+    if (mobileMode() || input.value) return;
+    results.innerHTML = '';
+    hints.classList.remove('d-none');
+    wrapper.classList.remove('d-none');
+    mainRows().forEach((r) => r.classList.add('d-none'));
+  }
+  function hideHints() {
+    if (mobileMode() || input.value || wrapper.classList.contains('d-none')) return;
+    wrapper.classList.add('d-none');
+    mainRows().forEach((r) => r.classList.remove('d-none'));
+  }
+  input.addEventListener('focus', showHints);
+  input.addEventListener('input', () => {
+    /* 等主题自己的 input 处理跑完（它在清空时会收起结果区） */
+    setTimeout(() => {
+      if (mobileMode()) return;
+      if (input.value) hints.classList.add('d-none');
+      else if (document.activeElement === input) showHints();
+    }, 0);
+  });
+  document.addEventListener('pointerdown', (e) => {
+    if (e.target.closest('#search, #search-results, #search-hints a')) return;
+    hideHints();
+  });
+
+  /* ── 键盘 ── */
+  function setActive(i) {
+    const cards = [...results.querySelectorAll('.pf-result')];
+    if (!cards.length) return;
+    active = Math.max(0, Math.min(i, cards.length - 1));
+    cards.forEach((c, j) => c.classList.toggle('pf-active', j === active));
+    cards[active].scrollIntoView({ block: 'nearest' });
+  }
+
+  input.addEventListener('keydown', async (e) => {
+    if (e.isComposing || e.keyCode === 229) return; /* 中文输入法选词中 */
+    const cards = results.querySelectorAll('.pf-result');
+    if (e.key === 'ArrowDown') {
+      e.preventDefault();
+      if (active >= cards.length - 1 && pending.length) {
+        await showMore(token);
+      }
+      setActive(active + 1);
+    } else if (e.key === 'ArrowUp') {
+      e.preventDefault();
+      setActive(active - 1);
+    } else if (e.key === 'Enter') {
+      const card = cards[Math.max(active, 0)];
+      if (card) {
+        e.preventDefault();
+        location.href = card.querySelector('.pf-title a').href;
+      }
+    } else if (e.key === 'Escape') {
+      if (input.value) {
+        input.value = '';
+        input.dispatchEvent(new Event('input'));
+      } else if (mobileMode()) {
+        cancel.click();
+      } else {
+        hideHints();
+        input.blur();
+      }
+    }
+  });
+
+  /* 「/」或 Ctrl/⌘+K 聚焦搜索框 */
+  document.addEventListener('keydown', (e) => {
+    const slash = e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey;
+    const modK = (e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k';
+    if (!slash && !modK) return;
+    const t = e.target;
+    if (slash && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
+    e.preventDefault();
+    if (input.offsetParent === null) trigger.click();
+    input.focus();
+    input.select();
+  });
 </script>

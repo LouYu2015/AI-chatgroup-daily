@@ -170,66 +170,225 @@ a.post-tag,
 }
 
 /* ── Pagefind 搜索结果（见 _includes/search-loader.html）─────────────────── */
-// 带摘要的结果单列更好读；同时抵消主题按奇偶排两列的位移
+// 单列卡片；同时抵消主题按奇偶排两列的位移和 #search-results a 的大号标题字体
 #search-results {
-  > .pf-summary {
+  > .pf-toolbar {
+    width: 100%;
     max-width: none;
-    font-size: 0.9rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    font-size: 0.85rem;
+
+    .pf-summary { margin-right: auto; }
+
+    // 手机上：「共 N 篇」和排序一行，类型筛选单独一行
+    @media (max-width: 575.98px) {
+      .pf-seg-type { order: 1; }
+    }
+  }
+
+  .pf-seg {
+    display: inline-flex;
+    border: 1px solid var(--btn-border-color);
+    border-radius: 999px;
+    overflow: hidden;
+
+    button {
+      border: 0;
+      background: transparent;
+      color: var(--text-muted-color);
+      padding: 0.2rem 0.75rem;
+      font-size: 0.8rem;
+      line-height: 1.5;
+
+      + button { border-left: 1px solid var(--btn-border-color); }
+      &:hover:not(:disabled) { color: var(--tech-blue); }
+      &:disabled { opacity: 0.4; }
+
+      &.active {
+        background: var(--tech-blue-soft);
+        color: var(--tech-blue);
+        font-weight: 600;
+      }
+
+      span {
+        margin-left: 0.3rem;
+        font-size: 0.72rem;
+        opacity: 0.75;
+      }
+    }
   }
 
   > article.pf-result {
     width: 100%;
-    margin: 0 0 1.5rem !important;
+    margin: 0 0 0.9rem !important;
     right: auto !important;
+    padding: 0.85rem 1.1rem;
+    border: 1px solid var(--btn-border-color);
+    border-radius: 0.75rem;
+    background: var(--card-bg);
+    transition: border-color 0.15s, box-shadow 0.15s;
 
-    h2 { margin-bottom: 0; }
-    .post-meta { font-size: 0.85rem; }
+    &:hover { border-color: var(--tech-blue-border); }
+
+    &.pf-active {
+      border-color: var(--tech-blue);
+      box-shadow: 0 0 0 3px var(--tech-blue-soft);
+    }
+  }
+
+  .pf-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.78rem;
+    color: var(--text-muted-color);
+  }
+
+  .pf-badge {
+    padding: 0 0.45rem;
+    border-radius: 4px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    line-height: 1.6;
+  }
+
+  .pf-type-daily { background: var(--tech-blue-soft); color: var(--tech-blue); }
+  .pf-type-weekly { background: rgba(16, 185, 129, 0.14); color: #047857; }
+  .pf-type-review { background: rgba(245, 158, 11, 0.16); color: #b45309; }
+
+  .pf-title {
+    margin: 0.3rem 0 0;
+    font-size: 1.1rem;
+    line-height: 1.45;
+    font-weight: 600;
+
+    a {
+      font-size: inherit;
+      line-height: inherit;
+      color: var(--heading-color);
+    }
+
+    a:hover { color: var(--tech-blue); }
   }
 
   .pf-subs {
     list-style: none;
-    padding-left: 0;
-    margin: 0.5rem 0 0;
+    padding: 0;
+    margin: 0.4rem 0 0;
 
-    li {
-      padding-left: 0.9rem;
-      border-left: 2px solid var(--tech-blue-border);
-      margin-bottom: 0.6rem;
-    }
+    li + li { margin-top: 0.15rem; }
+  }
 
-    a {
-      font-size: 1rem;
-      line-height: 1.5;
-      font-weight: 600;
-    }
+  a.pf-sub {
+    display: block;
+    margin: 0 -0.6rem;
+    padding: 0.35rem 0.6rem;
+    border-radius: 0.5rem;
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+    font-weight: normal;
+    color: var(--text-color);
 
-    p {
-      margin: 0.15rem 0 0;
-      color: var(--text-color);
-      font-size: 0.92rem;
-      line-height: 1.6;
-    }
+    &:hover { background: var(--tech-blue-soft); }
+  }
+
+  .pf-sub-title {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--tech-blue);
+
+    &::before { content: "› "; }
+  }
+
+  .pf-excerpt {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+    font-size: 0.88rem;
+    line-height: 1.65;
+  }
+
+  .pf-foot {
+    margin-top: 0.3rem;
+    font-size: 0.75rem;
+    color: var(--text-muted-color);
+  }
+
+  .pf-empty {
+    width: 100%;
+    margin-top: 2rem;
+    text-align: center;
+
+    .btn-link { font-size: inherit; }
   }
 
   > .pf-more { max-width: none; }
+
+  @media (max-width: 575.98px) {
+    > article.pf-result { padding: 0.75rem 0.85rem; }
+    .pf-title { font-size: 1rem; }
+    .pf-excerpt { -webkit-line-clamp: 3; }
+  }
+}
+
+@mixin dark-search {
+  #search-results {
+    .pf-type-weekly { background: rgba(16, 185, 129, 0.18); color: #34d399; }
+    .pf-type-review { background: rgba(245, 158, 11, 0.18); color: #fbbf24; }
+  }
+
+  #search-results mark,
+  mark.pagefind-highlight {
+    background: rgba(250, 204, 21, 0.38);
+    color: #fff8db;
+  }
 }
 
 // 关键词高亮：搜索结果摘要 + 从结果点进文章后的正文
 #search-results mark,
 mark.pagefind-highlight {
-  padding: 0 0.1em;
+  padding: 0 1px;
   border-radius: 3px;
   color: inherit;
   background: #fde68a;
-}
-@mixin dark-mark {
-  #search-results mark,
-  mark.pagefind-highlight { background: rgba(250, 204, 21, 0.3); }
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 @media (prefers-color-scheme: dark) {
-  html:not([data-bs-theme]) { @include dark-mark; }
+  html:not([data-bs-theme]) { @include dark-search; }
 }
-html[data-bs-theme="dark"] { @include dark-mark; }
+html[data-bs-theme="dark"] { @include dark-search; }
+
+// 搜索框为空时的提示（_includes/search-results.html）；主题在桌面端默认隐藏它
+@media (min-width: 992px) {
+  #search-hints:not(.d-none) { display: block; }
+}
+
+#search-hints {
+  .pf-tips {
+    margin-top: 1.5rem;
+    font-size: 0.8rem;
+  }
+
+  kbd {
+    padding: 0.05rem 0.35rem;
+    border: 1px solid var(--btn-border-color);
+    border-radius: 4px;
+    background: var(--card-bg);
+    color: var(--text-muted-color);
+    margin: 0 0.1rem;
+    font-size: 0.75rem;
+    box-shadow: none;
+  }
+}
 
 /* ── 标签页（_includes/tag-index.html）─────────────────────────────────────── */
 #tag-index {
@@ -271,7 +430,23 @@ html[data-bs-theme="dark"] { @include dark-mark; }
     }
   }
 
-  .tag-group-recent .tag-chip {
+  .tag-group-tail {
+    summary {
+      cursor: pointer;
+      color: var(--text-muted-color);
+      margin-bottom: 0.75rem;
+    }
+
+    .tag-chip { font-size: 0.8rem; }
+  }
+}
+
+/* 标签胶囊：标签页和搜索框空状态共用（_includes/tag-chip.html） */
+// 包一层 id 选择器，压过主题 .content a 的下划线和边框
+#tag-index,
+#search-hints {
+  .tag-group-recent .tag-chip,
+  .tag-chips-recent .tag-chip {
     border-color: var(--tech-blue-border);
     background: var(--tech-blue-soft);
   }
@@ -307,15 +482,5 @@ html[data-bs-theme="dark"] { @include dark-mark; }
   .tag-count {
     font-size: 0.75rem;
     color: var(--text-muted-color);
-  }
-
-  .tag-group-tail {
-    summary {
-      cursor: pointer;
-      color: var(--text-muted-color);
-      margin-bottom: 0.75rem;
-    }
-
-    .tag-chip { font-size: 0.8rem; }
   }
 }

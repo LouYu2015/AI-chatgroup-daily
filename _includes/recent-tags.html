@@ -1,0 +1,21 @@
+{%- comment -%}
+  最近 30 天（以最新一篇文章为准）出现 ≥2 次的标签。
+  不输出内容，只设置变量 recent_tags：按次数降序的 "0003|tag" 字符串数组。
+  用于标签页（tag-index.html）和搜索框的空状态（search-results.html）。
+{%- endcomment -%}
+{%- assign latest_ts = site.posts.first.date | date: '%s' | plus: 0 -%}
+{%- assign cutoff = latest_ts | minus: 2592000 -%}
+{%- assign recent_tags = '' | split: '' -%}
+{%- for t in site.tags -%}
+  {%- assign n = 0 -%}
+  {%- for p in t[1] -%}
+    {%- assign ts = p.date | date: '%s' | plus: 0 -%}
+    {%- if ts < cutoff -%}{%- break -%}{%- endif -%}
+    {%- assign n = n | plus: 1 -%}
+  {%- endfor -%}
+  {%- if n >= 2 -%}
+    {%- capture key -%}{{ n | prepend: '0000' | slice: -4, 4 }}|{{ t[0] }}{%- endcapture -%}
+    {%- assign recent_tags = recent_tags | push: key -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign recent_tags = recent_tags | sort | reverse -%}
