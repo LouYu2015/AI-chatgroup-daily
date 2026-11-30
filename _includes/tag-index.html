@@ -1,0 +1,143 @@
+{%- comment -%}
+  标签页：过滤框 + 最近 30 天热门 + 按 _data/tags.yml 分组 + 其他 + 折叠的长尾。
+  分组与别名的说明见 _data/tags.yml。
+{%- endcomment -%}
+
+{%- assign cfg = site.data.tags -%}
+{%- assign grouped = '|' -%}
+{%- for g in cfg.groups -%}{%- for t in g.tags -%}{%- assign grouped = grouped | append: t | append: '|' -%}{%- endfor -%}{%- endfor -%}
+
+{%- comment -%} 最近 30 天（以最新一篇文章为准），出现 ≥2 次的标签 {%- endcomment -%}
+{%- assign latest_ts = site.posts.first.date | date: '%s' | plus: 0 -%}
+{%- assign cutoff = latest_ts | minus: 2592000 -%}
+{%- assign recent = '' | split: '' -%}
+{%- assign others = '' | split: '' -%}
+{%- assign tail = '' | split: '' -%}
+{%- for t in site.tags -%}
+  {%- assign n = 0 -%}
+  {%- for p in t[1] -%}
+    {%- assign ts = p.date | date: '%s' | plus: 0 -%}
+    {%- if ts < cutoff -%}{%- break -%}{%- endif -%}
+    {%- assign n = n | plus: 1 -%}
+  {%- endfor -%}
+  {%- if n >= 2 -%}
+    {%- capture key -%}{{ n | prepend: '0000' | slice: -4, 4 }}|{{ t[0] }}{%- endcapture -%}
+    {%- assign recent = recent | push: key -%}
+  {%- endif -%}
+  {%- capture needle -%}|{{ t[0] }}|{%- endcapture -%}
+  {%- unless grouped contains needle -%}
+    {%- if t[1].size >= 3 -%}
+      {%- capture key -%}{{ t[1].size | prepend: '0000' | slice: -4, 4 }}|{{ t[0] }}{%- endcapture -%}
+      {%- assign others = others | push: key -%}
+    {%- else -%}
+      {%- assign tail = tail | push: t[0] -%}
+    {%- endif -%}
+  {%- endunless -%}
+{%- endfor -%}
+{%- assign recent = recent | sort | reverse -%}
+{%- assign others = others | sort | reverse -%}
+{%- assign tail = tail | sort_natural -%}
+
+<div id="tag-index">
+  <div class="tag-filter-wrap">
+    <i class="fas fa-filter fa-fw"></i>
+    <input id="tag-filter" type="search" placeholder="过滤标签，如 claude、pricing…" autocomplete="off" aria-label="过滤标签">
+  </div>
+  <p class="tag-index-hint text-muted">共 {{ site.tags.size }} 个标签。数字是文章数，鼠标悬停可看最近一次出现的日期。</p>
+
+  {%- if recent.size > 0 %}
+  <section class="tag-group tag-group-recent">
+    <h2>最近 30 天热门</h2>
+    <div class="tag-chips">
+      {%- for item in recent limit: 24 -%}
+        {%- assign parts = item | split: '|' -%}
+        {%- assign c = parts[0] | plus: 0 -%}
+{%- assign nm = parts[1] -%}
+        {% include tag-chip.html name=nm count=c %}
+      {%- endfor -%}
+    </div>
+  </section>
+  {%- endif %}
+
+  {%- for g in cfg.groups -%}
+    {%- assign items = '' | split: '' -%}
+    {%- for t in g.tags -%}
+      {%- assign size = site.tags[t].size | default: 0 -%}
+      {%- if size > 0 -%}
+        {%- capture key -%}{{ size | prepend: '0000' | slice: -4, 4 }}|{{ t }}{%- endcapture -%}
+        {%- assign items = items | push: key -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- if items.size > 0 -%}
+      {%- assign items = items | sort | reverse %}
+  <section class="tag-group">
+    <h2>{{ g.name }}</h2>
+    <div class="tag-chips">
+      {%- for item in items -%}
+        {%- assign parts = item | split: '|' -%}
+        {%- assign c = parts[0] | plus: 0 -%}
+{%- assign nm = parts[1] -%}
+        {% include tag-chip.html name=nm count=c %}
+      {%- endfor -%}
+    </div>
+  </section>
+    {%- endif -%}
+  {%- endfor %}
+
+  {%- if others.size > 0 %}
+  <section class="tag-group">
+    <h2>其他</h2>
+    <div class="tag-chips">
+      {%- for item in others -%}
+        {%- assign parts = item | split: '|' -%}
+        {%- assign c = parts[0] | plus: 0 -%}
+{%- assign nm = parts[1] -%}
+        {% include tag-chip.html name=nm count=c %}
+      {%- endfor -%}
+    </div>
+  </section>
+  {%- endif %}
+
+  {%- if tail.size > 0 %}
+  <section class="tag-group tag-group-tail">
+    <details id="tag-tail">
+      <summary>更多标签（{{ tail.size }} 个，只出现过 1–2 次）</summary>
+      <div class="tag-chips">
+        {%- for t in tail -%}
+          {%- assign c = site.tags[t].size -%}
+          {% include tag-chip.html name=t count=c %}
+        {%- endfor -%}
+      </div>
+    </details>
+  </section>
+  {%- endif %}
+
+  <p id="tag-filter-empty" class="text-muted d-none">没有匹配的标签。</p>
+</div>
+
+<script>
+  (() => {
+    const input = document.getElementById('tag-filter');
+    const root = document.getElementById('tag-index');
+    const tail = document.getElementById('tag-tail');
+    const empty = document.getElementById('tag-filter-empty');
+    let savedOpen = null;  /* 过滤时临时展开长尾，清空后恢复 */
+    input.addEventListener('input', () => {
+      const q = input.value.trim().toLowerCase();
+      let any = false;
+      root.querySelectorAll('.tag-group').forEach((sec) => {
+        let shown = 0;
+        sec.querySelectorAll('.tag-chip').forEach((chip) => {
+          const hit = !q || chip.dataset.tag.includes(q);
+          chip.classList.toggle('d-none', !hit);
+          if (hit) shown++;
+        });
+        sec.classList.toggle('d-none', shown === 0);
+        if (shown) any = true;
+      });
+      if (tail && q && savedOpen === null) { savedOpen = tail.open; tail.open = true; }
+      if (tail && !q && savedOpen !== null) { tail.open = savedOpen; savedOpen = null; }
+      empty.classList.toggle('d-none', any);
+    });
+  })();
+</script>

@@ -5,12 +5,12 @@ permalink: /review/2026/06/06/codex/
 categories:
   - Reviews
 tags:
-  - codex
-  - claude-code
-  - gpt-5-5
-  - agentic-coding
-  - usage-limit
-  - openai
+  - "codex"
+  - "claude-code"
+  - "gpt-5-5"
+  - "ai-coding"
+  - "rate-limit"
+  - "openai"
 layout: post
 toc: true
 license: "CC BY-NC 4.0"

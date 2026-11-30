@@ -5,12 +5,12 @@ permalink: /review/2026/06/06/deepseek-v4/
 categories:
   - Reviews
 tags:
-  - deepseek-v4
-  - harness
-  - tool-calling
-  - instruction-following
-  - ai-writing
-  - model-economics
+  - "deepseek-v4"
+  - "harness"
+  - "tool-use"
+  - "instruction-following"
+  - "ai-writing"
+  - "token-economics"
 layout: post
 toc: true
 license: "CC BY-NC 4.0"

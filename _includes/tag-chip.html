@@ -1,0 +1,7 @@
+{%- comment -%}
+  一个标签胶囊。参数：name（标签名）、count（文章数）
+  最近一次出现的日期取自文章文件名（front matter 的 date 带时区，换算后可能差一天）
+{%- endcomment -%}
+{%- assign _posts = site.tags[include.name] -%}
+{%- assign _last = _posts.first.path | split: '/' | last | slice: 0, 10 -%}
+<a class="tag-chip" href="{{ include.name | slugify | url_encode | prepend: '/tags/' | append: '/' | relative_url }}" data-tag="{{ include.name }}" title="{{ include.count }} 篇 · 最近 {{ _last }}">{{ include.name }}<span class="tag-count">{{ include.count }}</span></a>

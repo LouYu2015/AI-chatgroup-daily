@@ -5,13 +5,13 @@ permalink: /review/2026/04/22/mythos/
 categories:
   - Reviews
 tags:
-  - mythos
-  - claude
-  - anthropic
-  - system-card
-  - ai-safety
-  - interpretability
-  - cybersecurity
+  - "mythos"
+  - "claude"
+  - "anthropic"
+  - "system-card"
+  - "ai-safety"
+  - "interpretability"
+  - "security"
 layout: post
 toc: true
 license: "CC BY-NC 4.0"

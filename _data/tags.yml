@@ -1,0 +1,145 @@
+# 标签别名与分组
+#
+# 网站标签页（_includes/tag-index.html）和日报生成端（主仓库 wechat_daily/tag_vocab.py）共用这一份。
+# - aliases：同义标签 → 规范名。生成新日报时自动套用；改了之后在主仓库运行
+#   scripts/retag_posts.py 回写历史文章。
+# - groups：标签页的分组；组里的标签同时是喂给模型的「标准标签表」。
+#   没归组、出现 ≥3 次的标签显示在「其他」，其余折叠进长尾。
+
+aliases:
+  agent-workflow: workflow
+  agentic-coding: ai-coding
+  agentic-workflow: workflow
+  ai-agent: agent
+  ai-cost: token-economics
+  ai-docs: documentation
+  ai-hardware: hardware
+  ai-image: image-generation
+  ai-policy: ai-regulation
+  ai-pricing: model-pricing
+  ai-workflow: workflow
+  ai-writing-style: ai-writing
+  ai4math: ai-math
+  api-pricing: model-pricing
+  asr: speech-recognition
+  astra: gpt-6-astra
+  browser-agent: browser-automation
+  claude-code-subagent: subagent
+  coding: ai-coding
+  coding-agent: ai-coding
+  coding-economics: token-economics
+  context: context-management
+  context-infra: context-infrastructure
+  cybersecurity: security
+  data-privacy: privacy
+  education: ai-education
+  enterprise-ai: enterprise
+  eval: model-evaluation
+  evals: model-evaluation
+  fable: fable-5
+  fun: humor
+  funny: humor
+  github-copilot: copilot
+  local-llm: local-inference
+  local-model: local-inference
+  math: ai-math
+  math-agents: ai-math
+  memory: agent-memory
+  model-benchmarks: benchmark
+  model-degradation: model-regression
+  model-economics: token-economics
+  opus: claude-opus
+  policy: ai-regulation
+  pricing: model-pricing
+  prompting: prompt-engineering
+  regulation: ai-regulation
+  rtx-5060-ti: 5060ti
+  safety: ai-safety
+  skills: skill
+  speech-to-text: speech-recognition
+  stt: speech-recognition
+  sub-agent: subagent
+  superlinear-academy: superlinear
+  test-automation: testing
+  token-cost: token-economics
+  token-pricing: model-pricing
+  tool-calling: tool-use
+  transcription: speech-recognition
+  usage-limit: rate-limit
+  video-generation: ai-video
+  voice: voice-input
+  writing: ai-writing
+
+groups:
+  - name: Claude / Anthropic
+    tags: [
+      anthropic, claude, claude-opus, opus-5, opus-4-8, opus-4-7, opus-4-6, sonnet, sonnet-5,
+      fable-5, mythos, claude-design, claude-ban, opus-degradation, anthropic-ipo,
+      system-card, j-space, claude-outage,
+    ]
+  - name: OpenAI
+    tags: [
+      openai, gpt-6, gpt-6-astra, astra-cost, gpt-5-6, gpt-5-5, gpt-5, sol, luna, gpt-pro,
+      chatgpt, chatgpt-ads, gpt-image-2, openai-devday, gpt,
+    ]
+  - name: 国产模型
+    tags: [
+      deepseek, deepseek-v4, deepseek-v4-pro, deepseek-flash, v4-flash, v4-pro, dsh, kimi,
+      kimi-k3, k2-6, moonshot, glm, glm-5-2, glm-5-3-flash, qwen, qwen-3-8-27b, qwen-3-6,
+      minimax, minimax-h3, doubao, doubao-2-1,
+    ]
+  - name: 其他海外模型
+    tags: [
+      gemini, gemini-flash, gemini-3-5-flash, grok, grok-4-5, grok-4-6, supergrok-heavy, meta,
+      muse, muse-spark, microsoft, mai, mai-thinking-1, hugging-face,
+    ]
+  - name: 编程工具与产品
+    tags: [
+      codex, codex-quota, codex-reset, reset, banked-reset, reset-card, codex-goal, codex-app,
+      claude-code, cursor, copilot, opencode, antigravity, openclaw, grok-cli, herdr, herd,
+      paseo, agenthub, manus, superpowers, workbuddy, openrouter, ollama-cloud, tavily, mcp,
+      cli, tui, playwright, api,
+    ]
+  - name: Agent 与工程方法
+    tags: [
+      agent, multi-agent, subagent, harness, vibe-coding, ai-coding, context-management,
+      context-infrastructure, context-engineering, agent-memory, skill, workflow,
+      prompt-engineering, methodology, loop-engineering, tdd, testing, code-review,
+      computer-use, browser-automation, tool-use, model-routing, rag, distillation, know-how,
+      alpha-beta, instruction-following, agent-orchestration, agent-safety, a2a,
+      session-management, remote-control, documentation, git, github, disposable-software,
+      decision-model, personal-agent,
+    ]
+  - name: 模型评测与原理
+    tags: [
+      benchmark, model-comparison, model-evaluation, model-selection, model-release,
+      model-regression, open-source, open-weights, interpretability, ai-math, fields-medal,
+      rlhf, kv-cache, rope, nvfp4, performance, math-harness,
+    ]
+  - name: 价格与商业
+    tags: [
+      model-pricing, token-economics, coding-plan, subsidy-war, subscription, rate-limit,
+      gpu-pricing, business-model, saas, fde, a16z, jev, tokenmaxxing, superlinear, opc, seo,
+      enterprise,
+    ]
+  - name: 安全与政策
+    tags: [
+      security, ai-safety, privacy, export-control, account-ban, prompt-injection,
+      ai-regulation, misinformation, reverse-engineering,
+    ]
+  - name: 本地推理与硬件
+    tags: [
+      local-inference, hardware, nvidia, gpu, "5090", 5060ti, dgx-spark, mac-studio, sglang,
+      quantization, esp32, e-ink, eink-diary, 3d-printing, robotics, insta360, cloudflare,
+    ]
+  - name: 语音与多模态
+    tags: [
+      voice-input, voiceflow, typeless, speech-recognition, whisper, tts, image-generation,
+      ai-video, seedance, product-video,
+    ]
+  - name: 工作与生活
+    tags: [
+      future-of-work, fake-work, productivity, developer-experience, ai-writing,
+      chinese-writing, ai-education, parenting, adhd, humor, wechat, wechat-xiaowei, game-dev,
+      gtlc, gacui, meta-layoffs, rss, automation, career,
+    ]

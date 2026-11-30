@@ -230,3 +230,92 @@ mark.pagefind-highlight {
   html:not([data-bs-theme]) { @include dark-mark; }
 }
 html[data-bs-theme="dark"] { @include dark-mark; }
+
+/* ── 标签页（_includes/tag-index.html）─────────────────────────────────────── */
+#tag-index {
+  .tag-filter-wrap {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    max-width: 420px;
+    padding: 0 0.75rem;
+    border: 1px solid var(--btn-border-color);
+    border-radius: 999px;
+    background: var(--card-bg);
+    color: var(--text-muted-color);
+
+    &:focus-within { border-color: var(--tech-blue); }
+
+    input {
+      flex: 1;
+      min-width: 0;
+      height: 2.25rem;
+      border: none;
+      outline: none;
+      background: transparent;
+      color: var(--text-color);
+    }
+  }
+
+  .tag-index-hint {
+    margin: 0.75rem 0 0.5rem;
+    font-size: 0.85rem;
+  }
+
+  .tag-group {
+    margin-top: 1.75rem;
+
+    h2 {
+      margin: 0 0 0.75rem;
+      font-size: 1.1rem;
+    }
+  }
+
+  .tag-group-recent .tag-chip {
+    border-color: var(--tech-blue-border);
+    background: var(--tech-blue-soft);
+  }
+
+  .tag-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .tag-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.15rem 0.6rem;
+    border: 1px solid var(--btn-border-color);
+    border-radius: 999px;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: var(--text-color) !important;
+    border-bottom: 1px solid var(--btn-border-color);
+    text-decoration: none;
+    transition: border-color 0.15s, color 0.15s;
+
+    &:hover {
+      color: var(--tech-blue) !important;
+      border-color: var(--tech-blue);
+    }
+
+    &.d-none { display: none !important; }
+  }
+
+  .tag-count {
+    font-size: 0.75rem;
+    color: var(--text-muted-color);
+  }
+
+  .tag-group-tail {
+    summary {
+      cursor: pointer;
+      color: var(--text-muted-color);
+      margin-bottom: 0.75rem;
+    }
+
+    .tag-chip { font-size: 0.8rem; }
+  }
+}

@@ -5,12 +5,12 @@ permalink: /review/2026/06/06/opus-4-8/
 categories:
   - Reviews
 tags:
-  - opus-4-8
-  - claude
-  - model-regression
-  - version-rollback
-  - sycophancy
-  - eval
+  - "opus-4-8"
+  - "claude"
+  - "model-regression"
+  - "version-rollback"
+  - "sycophancy"
+  - "model-evaluation"
 layout: post
 toc: true
 license: "CC BY-NC 4.0"

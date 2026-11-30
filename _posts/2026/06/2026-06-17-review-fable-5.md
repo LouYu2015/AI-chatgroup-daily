@@ -5,13 +5,13 @@ permalink: /review/2026/06/17/fable-5/
 categories:
   - Reviews
 tags:
-  - fable-5
-  - claude
-  - anthropic
-  - export-control
-  - ai-safety
-  - benchmark
-  - pricing
+  - "fable-5"
+  - "claude"
+  - "anthropic"
+  - "export-control"
+  - "ai-safety"
+  - "benchmark"
+  - "model-pricing"
 layout: post
 toc: true
 license: "CC BY-NC 4.0"
