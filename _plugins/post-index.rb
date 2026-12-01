@@ -14,9 +14,9 @@
 #   post.data["sections"]  [{ "id", "title", "level" }]，h2/h3
 #   post.data["lead"]      正文第一段（导读）的纯文本，跳过引用块，截断到 ~90 字
 #   post.data["cover"]     正文第一张图的地址
-#   post.data["tag_hits"][tag] = { "hits" => [{ "id", "title", "in_title" }], "more" => n }
-#     标签对应的小节，最多 3 个，按原文顺序排列。有小节标签的文章直接取打了这个标签的 h3；
-#     没有的（周报、实测、未回填的旧文）退回文本匹配：标题或正文里出现了这个标签
+#   post.data["tag_hits"][tag] = { "hits" => [{ "id", "title", "in_title" }] }
+#     标签对应的小节，按原文顺序排列。有小节标签的文章全部列出打了这个标签的 h3；
+#     没有的（最多 3 个）（周报、实测、未回填的旧文）退回文本匹配：标题或正文里出现了这个标签
 #     （claude-code ↔ Claude Code）的小节，标题命中优先、再按出现次数
 require "cgi"
 require "date"
@@ -166,10 +166,7 @@ module PostIndex
     post.data["tag_hits"] = Array(post.data["tags"]).each_with_object({}) do |tag, acc|
       if tagged
         hit = sections.select { |s| s["tags"].include?(tag.to_s) }
-        acc[tag.to_s] = {
-          "hits" => hit.first(MAX_HITS).map { |s| s.slice("id", "title").merge("in_title" => false) },
-          "more" => [hit.size - MAX_HITS, 0].max,
-        }
+        acc[tag.to_s] = { "hits" => hit.map { |s| s.slice("id", "title").merge("in_title" => false) } }
         next
       end
 
@@ -184,10 +181,7 @@ module PostIndex
         { "id" => s["id"], "title" => s["title"], "in_title" => in_title, "n" => n, "i" => i }
       end
       top = scored.sort_by { |s| [s["in_title"] ? 0 : 1, -s["n"], s["i"]] }.first(MAX_HITS).sort_by { |s| s["i"] }
-      acc[tag.to_s] = {
-        "hits" => top.map { |s| s.slice("id", "title", "in_title") },
-        "more" => scored.size - top.size,
-      }
+      acc[tag.to_s] = { "hits" => top.map { |s| s.slice("id", "title", "in_title") } }
     end
   end
 end
