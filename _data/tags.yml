@@ -74,6 +74,7 @@ aliases:
   tool-calling: tool-use
   transcription: speech-recognition
   usage-limit: rate-limit
+  v4-flash: deepseek-flash
   video-generation: ai-video
   voice: voice-input
   writing: ai-writing
