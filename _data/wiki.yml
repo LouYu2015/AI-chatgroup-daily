@@ -75,9 +75,10 @@ pages:
     kind: concept
     tags: [subscription, rate-limit, reset, reset-card, banked-reset, coding-plan]
   - id: local-inference
-    title: 本地推理与硬件
+    title: 本地模型与推理
     kind: concept
-    tags: [local-inference, "5090", gpu-pricing, gpu]
+    tags: [local-inference, "5090", gpu-pricing, gpu, qwen-3-8-27b, quantization, kv-cache, sglang]
+    keywords: [MLX, llama.cpp, vLLM, SGLang, GGUF, Ollama, LM Studio, 本地模型, 本地跑]
   - id: skill
     title: Skill
     kind: concept
@@ -169,22 +170,22 @@ pages:
   - id: frontier-models
     title: 前沿模型
     kind: hub
-    members: [fable-5, claude-opus, gpt-6-astra, gpt-sol, gemini, grok]
+    members: [fable-5, claude-opus, gpt-6-astra, gpt-sol, gemini, grok, benchmark]
     tags: [model-comparison, model-selection, model-routing]
   - id: open-models
     title: 开源与国产模型
     kind: hub
-    members: [deepseek, qwen, kimi, glm]
+    members: [deepseek, qwen, kimi, glm, local-inference, nvidia]
     tags: [open-weights, open-source]
   - id: coding-agents
     title: 编程 Agent
     kind: hub
-    members: [claude-code, codex, antigravity, opencode, cursor, copilot]
+    members: [claude-code, codex, antigravity, opencode, cursor, copilot, dsh]
     tags: [ai-coding]
   - id: agent-engineering
     title: Agent 工程
     kind: hub
-    members: [skill, harness, multi-agent, context-engineering, context-infrastructure, lao-ya-tang, agent-memory]
+    members: [skill, harness, multi-agent, context-engineering, context-infrastructure, lao-ya-tang, agent-memory, know-how-distillation]
     tags: [agent, workflow]
   # ── 自选页面（2026-12-01 夜，用户授权自选；待用户逐页决定去留）──
   - id: personal-agent
@@ -235,3 +236,93 @@ pages:
     title: 模型拒答
     kind: concept
     tags: [model-refusal]
+  # ── 第三批（2026-12-01，用户批准）──
+  - id: model-regression
+    title: 模型降智
+    kind: concept
+    tags: [model-regression, opus-degradation]
+    keywords: [降智]
+  - id: ai-security
+    title: AI 安全与 Agent 安全
+    kind: concept
+    tags: [security, ai-safety, agent-safety]
+  - id: business-model
+    title: AI 商业模式与创业
+    kind: concept
+    tags: [business-model, saas]
+  - id: enterprise-ai
+    title: 企业里的 AI
+    kind: concept
+    tags: [enterprise]
+  - id: fde
+    title: FDE
+    kind: concept
+    tags: [fde]
+    keywords: [FDE, forward deployed]
+  - id: tokenmaxxing
+    title: Tokenmaxxing
+    kind: concept
+    tags: [tokenmaxxing]
+    keywords: [tokenmaxxing]
+  - id: cognitive-offloading
+    title: 认知卸载
+    kind: concept
+    tags: [cognitive-offloading]
+  - id: distillation
+    title: 模型蒸馏
+    kind: concept
+    tags: [distillation]
+    keywords: [反蒸馏, 蒸馏指控]
+  - id: know-how-distillation
+    title: Know-how 蒸馏
+    kind: concept
+    tags: [know-how, distillation]
+  - id: dsh
+    title: DSH（DeepSeek Harness）
+    kind: tool
+    tags: [dsh]
+    keywords: [DSH, DeepSeek Harness]
+  - id: jev
+    title: Jev 与决策模型
+    kind: model
+    tags: [jev, decision-model]
+    keywords: [Jev, Kev-27B, Kev 1.0, Decision-1, 决策模型]
+  - id: anthropic
+    title: Anthropic
+    kind: hub
+    company: true
+    members: [fable-5, claude-opus, claude-code, claude-ban, anthropic-ipo, subscription]
+    tags: [anthropic]
+  - id: openai
+    title: OpenAI
+    kind: hub
+    company: true
+    members: [gpt-sol, gpt-6-astra, codex, chatgpt, image-generation]
+    tags: [openai]
+    keywords: [DeployCo, HF 入侵, 攻击 Hugging Face, 德语维基, OpenAI 窃听案]
+  # ── 主题综述页（用户 2026-12-01 批准）：把概念页按主题串起来 ──
+  - id: coding-practice
+    title: 编程实践
+    kind: hub
+    members: [vibe-coding, code-review, testing, prompt-engineering, mcp, reverse-engineering, game-dev]
+    tags: [developer-experience, methodology]
+  - id: cost
+    title: 额度与成本
+    kind: hub
+    members: [token-economics, subscription, claude-ban, tokenmaxxing, model-regression]
+    tags: [model-pricing]
+  - id: ai-and-work
+    title: AI 与工作
+    kind: hub
+    members: [ai-career, opc, enterprise-ai, fde, business-model, anthropic-ipo, cognitive-offloading, ai-education]
+    tags: [productivity]
+  - id: safety-policy
+    title: 安全与政策
+    kind: hub
+    members: [ai-security, model-refusal, export-control, distillation]
+    tags: [ai-regulation]
+  - id: ai-apps
+    title: 多模态与应用
+    kind: hub
+    members: [voice-input, ai-video, image-generation, ai-writing, ai-math, computer-use, personal-agent, chatgpt]
+    tags: [automation]

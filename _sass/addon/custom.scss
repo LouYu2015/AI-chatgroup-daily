@@ -988,7 +988,8 @@ article .wiki-meta {
 
 #wiki-index {
   .wiki-intro { color: var(--text-muted-color); }
-  .wiki-kind { font-size: 1.1rem; margin: 2rem 0 0.75rem; }
+  .wiki-kind { font-size: 1.1rem; margin: 2rem 0 0.5rem; }
+  .wiki-group-lead { margin: 0 0 0.75rem; font-size: 0.92rem; color: var(--text-muted-color); }
   .wiki-list {
     list-style: none;
     padding-left: 0;

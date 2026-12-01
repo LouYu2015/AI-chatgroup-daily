@@ -3,7 +3,7 @@ layout: wiki
 title: Agent 工程
 wiki_id: agent-engineering
 kind: hub
-updated: 2026-11-29
+updated: 2026-11-28
 permalink: /wiki/agent-engineering/
 ---
 

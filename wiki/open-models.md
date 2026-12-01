@@ -42,7 +42,7 @@ permalink: /wiki/open-models/
 | 场景 | 群里用过的 | 依据 |
 |---|---|---|
 | 批量、长跑的便宜活 | DeepSeek Flash、GLM-5.3-Flash | 一位群友约 40 亿 token 花 ¥260.44〔2026-10-22-daily#3〕；一位群友用 GLM-5.3-Flash 做每日新闻调研和批量打标〔2026-09-29-daily#12〕〔2026-11-24-daily#7〕 |
-| 本地部署 | Qwen 3.8-27B 为主 | 硬件、速度和经济账见[本地推理与硬件]({{ '/wiki/local-inference/' | relative_url }}) |
+| 本地部署 | Qwen 3.8-27B 为主 | 硬件、速度和经济账见[本地模型与推理]({{ '/wiki/local-inference/' | relative_url }}) |
 | 前端、小游戏 | Kimi K3 / K3.1 Pro | K3 发布时登顶 Frontend Code Arena〔2026-07-16-daily#1〕；11 月一位群友直接让 K3.1 在 chat 里写 APK〔2026-11-15-daily#1〕 |
 | 中文写作 | DeepSeek（有争议）、Kimi | 5–6 月两位群友称赞 DeepSeek 中文〔2026-05-04-daily#3〕〔2026-06-05-daily#6〕，9 月有群友嫌 V4.1 AI 味浓〔2026-09-12-daily#15〕；一位群友觉得 K3 写的文章可直接用〔2026-07-16-daily#2〕；GLM、Qwen 的写作都有群友嫌弃〔2026-06-17-daily#8〕〔2026-08-17-daily#2〕 |
 | 读代码、理逻辑 | GLM 5.3 | 一位群友觉得这类活 GLM 5.3 比 Kimi 3.1 好用〔2026-11-15-daily#1〕 |
