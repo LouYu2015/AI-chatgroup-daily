@@ -1,0 +1,12 @@
+# 覆盖主题 _data/origin/cors.yml 中的两项（Jekyll 会与主题数据深合并，其余库地址仍跟随主题）：
+# 正文改用系统字体，不再加载 Google Fonts（国内访问也不稳）。
+
+# 去掉 fonts.googleapis.com / fonts.gstatic.com 的预连接，只保留 jsDelivr
+resource_hints:
+  - url: https://cdn.jsdelivr.net
+    links:
+      - rel: preconnect
+      - rel: dns-prefetch
+
+# head.html 无条件输出这个 <link>；给一个空的 data URI，不产生任何请求
+webfonts: "data:text/css,"
