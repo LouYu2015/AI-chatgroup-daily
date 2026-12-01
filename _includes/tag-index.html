@@ -29,11 +29,11 @@
     <i class="fas fa-filter fa-fw"></i>
     <input id="tag-filter" type="search" placeholder="过滤标签，如 claude、定价、pricing…" autocomplete="off" aria-label="过滤标签">
   </div>
-  <p class="tag-index-hint text-muted">共 {{ site.tags.size }} 个标签。数字是文章数，鼠标悬停可看最近一次出现的日期。</p>
+  <p class="tag-index-hint text-muted">共 {{ site.tags.size }} 个标签</p>
 
   {%- if recent_tags.size > 0 %}
   <section class="tag-group tag-group-recent">
-    <h2>最近 30 天热门</h2>
+    <h2>最近热门</h2>
     <div class="tag-chips">
       {%- for item in recent_tags limit: 24 -%}
         {%- assign parts = item | split: '|' -%}
@@ -87,7 +87,7 @@
   {%- if tail.size > 0 %}
   <section class="tag-group tag-group-tail">
     <details id="tag-tail">
-      <summary>更多标签（{{ tail.size }} 个，只出现过 1–2 次）</summary>
+      <summary>更多标签（{{ tail.size }} 个）</summary>
       <div class="tag-chips">
         {%- for t in tail -%}
           {%- assign c = site.tags[t].size -%}

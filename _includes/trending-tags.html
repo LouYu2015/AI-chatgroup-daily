@@ -5,7 +5,7 @@
 {%- include recent-tags.html -%}
 {%- if recent_tags.size > 0 %}
   <section>
-    <h2 class="panel-heading">最近 30 天热门</h2>
+    <h2 class="panel-heading">最近热门</h2>
     <div class="d-flex flex-wrap mt-3 mb-1 me-3">
       {%- for item in recent_tags limit: 10 -%}
         {%- assign parts = item | split: '|' -%}
@@ -13,7 +13,7 @@
         {%- assign nm = parts[1] -%}
         {%- assign label = site.data.tags.names[nm] | default: nm -%}
         {%- assign url = nm | slugify | url_encode | prepend: '/tags/' | append: '/' %}
-        <a class="post-tag btn btn-outline-primary" href="{{ url | relative_url }}" title="{{ nm }} · 最近 30 天 {{ c }} 篇">{{ label }}</a>
+        <a class="post-tag btn btn-outline-primary" href="{{ url | relative_url }}" title="{{ nm }} · {{ c }} 篇">{{ label }}</a>
       {%- endfor %}
     </div>
   </section>
