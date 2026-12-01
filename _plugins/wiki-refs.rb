@@ -13,7 +13,7 @@ require "cgi"
 
 module WikiRefs
   REF_RE = /〔(\d{4}-\d{2}-\d{2}-[\w.-]+)#(\d+)〕/
-  KIND_LABEL = { "model" => "模型", "tool" => "工具", "concept" => "概念" }.freeze
+  KIND_LABEL = { "hub" => "综述", "model" => "模型", "tool" => "工具", "concept" => "概念" }.freeze
 
   module_function
 

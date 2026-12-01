@@ -3,7 +3,7 @@
 {%- endcomment -%}
 <div id="wiki-index">
   <p class="wiki-intro">日报按天记录群里的讨论，这里按话题整理：每页把散在几十篇日报里关于同一个模型或工具的讨论综合起来，结论后的日期链接指向原日报小节。</p>
-  {%- assign kinds = "model:模型,tool:工具,concept:概念" | split: "," -%}
+  {%- assign kinds = "hub:综述,model:模型,tool:工具,concept:概念" | split: "," -%}
   {%- for k in kinds -%}
     {%- assign kv = k | split: ":" -%}
     {%- assign group = site.data.wiki_pages | where_exp: "p", "p.wiki.kind == kv[0]" -%}

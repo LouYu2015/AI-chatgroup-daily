@@ -1,0 +1,194 @@
+---
+layout: wiki
+title: 多 Agent 与编排
+wiki_id: multi-agent
+kind: concept
+updated: 2026-11-28
+permalink: /wiki/multi-agent/
+---
+
+群里说的「多 Agent 与编排」，指的是让不止一个 agent 一起干活的各种安排：主 agent 开 subagent、同时开多个 session 或 thread、一个调度者管一群执行者、强模型规划交给便宜模型执行，以及把这些串起来的控制台和 harness。日报存档从 2026 年 4 月中开始就有这类讨论，此后几乎每周都有人晒新做法，也有人踩坑，主要是额度烧穿、限流、上下文被污染和派出去的活没人验收〔2026-04-27-daily#4〕〔2026-06-03-daily#7〕〔2026-11-09-daily#5〕。截至 2026 年 11 月，有群友认为对 vibe coding 来说做编排已失去意义〔2026-11-28-daily#4〕，也有两位群友仍在搭自己的多 agent 系统，争的是瓶颈卡在哪〔2026-11-27-daily#6〕。10 月转进群里的一篇长文的结论是：多 agent 买不到更强的智能，能买到的是并行、上下文隔离和独立核验〔2026-10-18-daily#1〕。
+
+| 项目 | 内容 |
+|---|---|
+| 典型做法（各一位群友） | 主 agent 开 subagent 并行读、调研、审查〔2026-05-04-daily#4〕〔2026-06-08-daily#1〕；写入收回给一个 Merger〔2026-10-26-daily#2〕 |
+| 代价 | 转来的文章（10 月那篇引 Anthropic 数据）：agent 约为聊天的 4 倍 token，多 agent 约 15 倍〔2026-05-25-daily#10〕〔2026-10-18-daily#1〕 |
+| 最大的坑 | 并发乘数烧额度、触发限流，子任务默认继承贵模型〔2026-06-03-daily#7〕〔2026-07-08-daily#8〕 |
+| 主要分歧 | 自己做编排还有没有用；agent 之间该不该直接对话；瓶颈在成本、人的审查还是单点决策 |
+| 目前状况 | 11 月 Codex 里的 Astra max 动不动就开 subagent，有群友质疑质量是否更好〔2026-11-26-daily#3〕；11 月有群友用 Grok Bot 当「董秘」式常驻调度者，几位群友反馈好用〔2026-11-03-daily#1〕〔2026-11-10-daily#5〕 |
+
+## 核心问题
+
+### 群里试过哪些编排方式
+
+结论：试过的形式很多，留下来的多是「一个主控 + 隔离的执行者 + 独立核验」这一类，差别在执行者是 subagent、独立进程、另一个 session 还是另一家模型。
+
+| 方式 | 做法 | 工具 · 时期 | 适合什么 |
+|---|---|---|---|
+| subagent 分波派活 | 一个 subagent 管 10 个任务，一波派 10 个，每波收回做 QA〔2026-05-04-daily#4〕 | opencode、Claude Code · 4–5 月〔2026-04-27-daily#4〕 | 大批同质的调研、爬取任务 |
+| 自动大规模分发 | 模型自定计划，并行开几十个 subagent 再汇总验证；Codex Ultra 则是默认并行调度 4 个 agent | CC Dynamic Workflows（Opus 4.8，5 月）〔2026-05-28-daily#2〕；Codex Ultra（GPT-5.6，7 月）〔2026-07-12-daily#8〕 | 大规模 audit、review、refactor |
+| 独立进程 | skill 里用脚本起 `claude -p` 子进程，子进程还能再分〔2026-04-29-daily#14〕〔2026-05-12-daily#3〕 | Claude Code · 4–5 月；Codex 上 7 月有群友开源了子任务分发 skill〔2026-07-19-daily#9〕 | 隔离上下文，按任务指定模型 |
+| 多 session / thread | 主 thread 不干活，数据、分析、回测交给 worker thread〔2026-09-20-daily#3〕 | Codex + GPT-6 Astra · 9 月 | 长项目，保持主线程清醒 |
+| 规划与执行分开 | planning 和 execution 各开新 session，规划时写好验收清单〔2026-09-12-daily#2〕 | Codex · 9 月 | 治偷懒和 scope creep |
+| worktree + Merger | 各 session 拉 worktree，主目录只许一个 Merger 写〔2026-10-26-daily#2〕 | 10 月 | 多 agent 同改一个 repo |
+| 独立审查 | 不共享上下文的 reviewer、adversary 先挑刺〔2026-04-29-daily#13〕〔2026-05-08-daily#3〕 | Claude Code CLI · 4–5 月 | 写作、plan 和代码审查 |
+| 多模型分工 | 强模型规划验收，便宜模型干活（见下文） | 5–11 月 | 省额度 |
+| 常驻调度者 | 一个入口 agent 只接活分活，子 agent 挂本机 CLI〔2026-11-03-daily#1〕 | Grok Bot、DeepSeek Super-agent 原型 · 10–11 月〔2026-10-31-daily#1〕 | 一个人同时跟很多条线 |
+
+### 内置 subagent：先是管不住，后来又嫌它乱开
+
+结论：两家的抱怨方向不同。Claude Code 在 5 月底到 6 月被抱怨开太多、烧穿额度；Codex 在同一时期和 10 月被说不肯开，11 月又被说动不动就开。
+
+| 时间 | 工具 | 变化与群里的体验 |
+|---|---|---|
+| 4 月 | Codex | 内置带角色的 subagent，如 Feynman agent〔2026-04-23-daily#14〕 |
+| 5 月下旬 | Claude Code | 一位群友前几天还能自开 50 个，之后似乎限到 8 个；另一位一直以为上限就是 8〔2026-05-25-daily#8〕 |
+| 5 月下旬 | CC Dynamic Workflows | 一位群友的审计任务一次开了 43 个，以前最多两三个〔2026-05-28-daily#2〕 |
+| 5 月 | Codex | 一位群友说文档规定要多开，它一直不执行〔2026-05-28-daily#2〕 |
+| 6 月初 | Claude Code | 官方修复了生成过多并行 subagent 的 bug，并重置了 Pro/Max 额度〔2026-06-01-daily#10〕 |
+| 7 月 | Codex Ultra | 官方说明 Ultra 的 root agent 默认并行调度 4 个 agent；一位群友嫌它所有 subagent 都用 Sol max〔2026-07-12-daily#8〕 |
+| 7 月中 | Codex 0.144.4 | 自定义多个 agent，各自指定模型和推理档位〔2026-07-14-daily#9〕 |
+| 10 月底–11 月初 | Codex | 一位群友把 Windows 版子智能体上限改到 100〔2026-10-28-daily#3〕；他说客户端开了 ultra 每会话也最多 3 个，可以改〔2026-11-01-daily#1〕 |
+| 11 月下旬 | Codex | 一位群友说 Codex CLI 里的 Astra max 动不动就开 subagent，另一位说 Codex「经常一言不合就开」〔2026-11-26-daily#3〕 |
+
+一篇 Dynamic Workflows 的[分析文章](https://yage.ai/share/claude-code-workflow-determinism-20260528.html)指出：控制流由 Claude 生成的 JS 脚本锁定，subagent 自主执行，多个独立 agent 交叉验证；但脚本本身有缺陷时，它也会照着有问题的计划稳稳执行下去〔2026-05-29-daily#1〕。作者拿一个移植任务实测，十分钟跑完，可只做了最简单的部分，没写测试也没集成；十几次用下来，作者觉得和 Oh My OpenCode 差不多，建议吸收思路，不要无脑用这个功能〔2026-05-29-daily#1〕。
+
+### 多 session 并行：主线程只调度
+
+结论：9 月起，至少两位用 Codex 的群友改用多个 primary session / thread 分工，不依赖内置 subagent。理由是主线程的上下文要留给思考，以及 Codex 管 subagent 的方式有毛病。
+
+- **主线程不做具体的事**：一位群友让 Astra xHigh 做顶层设计，验证思路时要求它另开 primary agent thread 去测，主线程不做实验；他觉得这样推理效率高很多〔2026-09-16-daily#3〕〔2026-09-20-daily#3〕。
+- **coding 和 review 分 session**：另一位群友认为不分开会有「思维惯性」〔2026-09-20-daily#3〕。
+- **为什么不用 subagent**：一位群友说 Codex 的主 session 会花大量 token 去看长跑 subagent 的进度，他改成自己估算范围、手动拆任务；另一位对比说 OpenCode 不会这样〔2026-09-12-daily#2〕。8 月有群友挖到 Codex 等待子 agent 的路由 bug，还有一个关联问题：一个 11 小时的任务里 45% 的 token 花在状态检查上〔2026-08-25-daily#5〕。
+- **反过来的意见**：10 月一位群友说 Claude 上下文 rot 得快，开 subagent、由主 agent 微操效果好不少；他认为 Codex 自己不太愿意开 subagent〔2026-10-15-daily#6〕〔2026-10-16-daily#5〕。
+
+session 之间也开始直接对话。7 月有群友在 Codex 里专门开一个 thread 让两个 AI 讨论问题，觉得深度比 subagent 好〔2026-07-26-daily#7〕。9 月有群友看到 Astra 自己跑到同一 project 的另一个对话汇报进度，用的是 Codex 的跨会话通信（另一位群友说已上线约一个月）〔2026-09-05-daily#3〕。10 月一位群友同时开两个 OpenCode job 改同一个 repo，其中一个 Astra 自己找到 OpenCode API 去协调（他事先写过介绍这类 API 的 skill）：各用独立 worktree，交接时报 commit SHA，把「已收到」和「已 merge」分开报告〔2026-10-08-daily#1〕。
+
+### 主从调度：「董秘」与「刘亚楼」
+
+结论：10 月底 DeepSeek 发布了常驻 Router 的原型，11 月初一位群友把 Grok Bot 用成只接活、分活、盯进度的「董秘」，几位群友反馈好用。他说工程上不难，难的是「调教董秘」〔2026-10-31-daily#1〕〔2026-11-03-daily#1〕。
+
+- **DeepSeek Super-agent 原型**（10 月底）：Router 常驻，不执行任务，连 Bash 都不配；Worker 隔离并发，配最强模型。团队的合成负载测试里 p95 为 15.7 分钟，单 session + subagent 为 29.5 分钟，作者说明只供初步参考〔2026-10-31-daily#1〕。
+- **Grok Bot 当董秘**（11 月）：一位群友让 Grok Bot 只接活分活，子 agent 绑定本机的 CLI 和仓库根目录，用自己的 token 跑，原有上下文都能读到，一周下来评价「简直太爽了」〔2026-11-03-daily#1〕。
+- **刘亚楼模式**：一位群友把「管所有 session 的 session」分成两种，一种是随便开一个 session 直接聊（去中心化），一种是固定入口（中心化）。他认为现在的 harness 都能从一个 session 找到或新建别的 session〔2026-11-10-daily#5〕。
+- **验收没人管**：委派出去的会话做完不回来报告，秘书也常常不去验收，还会自己跑去干活〔2026-11-09-daily#5〕。提问的这位群友 10 月底就遇到过：他的本地秘书被上下文污染、开始瞎干活，他打算退回只催进度的 daemon〔2026-10-27-daily#2〕。
+
+### 多模型分工：强模型想，弱模型干
+
+结论：一位群友的概括是「弱一些的模型不能去想，只能去干」〔2026-09-16-daily#3〕，下表多数组合都是这个思路。规划写得越周全，便宜模型跑得越久；规划漏一处，执行端就会跑飞。
+
+| 组合 | 时期 · 工具 | 结果 |
+|---|---|---|
+| Opus 4.6 调度，4.7 执行 | 5 月 · Claude Code | 一位群友：4.7「当打手可以，当老板不太行」〔2026-05-21-daily#9〕 |
+| GPT-5.5 主控，5.3 Spark 点 GUI | 6 月 · Computer Use | 一位实测者说比手动还快；Spark 只适合不动脑子的活〔2026-06-19-daily#11〕 |
+| DeepSeek、GLM、Gemini、GPT 并行吵 | 6 月 · OpenCode | 用于 brainstorm〔2026-06-08-daily#1〕 |
+| Fable 规划验收，Sonnet 5 / Opus 4.8 执行 | 7 月 | 写明分工后 Fable 会照做〔2026-07-12-daily#8〕 |
+| Sol xhigh 调度，Terra 干常规活，Sol max 攻难题 | 7 月 · Codex 0.144.4 | 一位群友的分层配置，附升级条件〔2026-07-14-daily#9〕 |
+| GPT + DeepSeek 子代理 | 9 月 · `.codex/agents/*.toml` | DeepSeek 要另付费，提出者担心缓存一致性〔2026-09-14-daily#6〕 |
+| Astra 写 plan，Terra xHigh 执行 | 9 月 · Codex | 一位群友：能跑十几小时；另一位：前提是执行时没有意外〔2026-09-16-daily#3〕 |
+| Claude 调 Codex | 10 月 | 一位群友：不省 token，两边一起扣；另一位用 ccswitch 接 Codex 模型效果更好〔2026-10-11-daily#4〕 |
+| Grok Bot 按任务派给 Astra、Grok fast、Gemini Argon、Opus 5.5 | 11 月 | 子 agent 按「机器-工具-模型-档位」命名〔2026-11-03-daily#1〕 |
+| Claude Code 把 Antigravity CLI 封成 subagent | 11 月 | 用 Gemini 做大范围初搜和润色〔2026-11-18-daily#8〕 |
+
+省钱效果有具体数字：9 月一位群友让 Astra 调度子任务时显式用 Terra Medium，他说单位工作量的 token 降到原来的 5%〔2026-09-21-daily#11〕。但转来的文章也指出，能力路由跨不过主控模型的天花板，弱主控带一群便宜 worker 不如强模型单干〔2026-10-18-daily#1〕。8 月有两位群友说，让 Opus 5 管一群 Sol agent，一天后它忘了要干什么〔2026-08-12-daily#14〕。
+
+### 多 agent 到底买到了什么
+
+结论：10 月转进群里的长文[《多 agent 不是更聪明，是更贵》](https://yage.ai/share/multi-agent-what-it-buys-20261021.html)给出的答案是四样：端到端时间、查漏补缺、搜索多样性和上下文隔离，每样都有前提〔2026-10-18-daily#1〕。
+
+- **读和写要分开**：一篇被群友转述的文章认为，写入要保持单线程，额外的 agent 贡献的是智能而不是动作〔2026-05-25-daily#10〕。11 月转来的文章引 Cognition 的立场：多 agent 只适合只读的信息搜集〔2026-11-28-daily#4〕。
+- **一起讨论会互相拉低**：5 月转来的一篇论文显示，GPT-5.4 遇到两个坚持错误答案的 agent 后，正确率从 100% 跌到 23%。群里做过类似系统的两位群友，一位说让 AI 互相 debate 的系统「维持不了」，另一位说多人格分析「除了浪费 token 外基本没啥用」〔2026-05-18-daily#7〕。
+- **独立判断再汇总有用**：一位群友的做法是，第一轮每个 session 独立给意见，peer review 期间不改代码，最后让一个旁观者 AI 总结〔2026-05-18-daily#7〕。
+- **一位群友的实际用途**：多派几个 subagent 分别试不同算法、调研不同主题；做 prompt engineering 时，用 subagent 代替 API 测 prompt 来省钱〔2026-10-18-daily#1〕。
+
+## 关键数字
+
+| 数字 | 含义 | 时间 | 出处 |
+|---|---|---|---|
+| 4 倍 / 15 倍 | agent、多 agent 相对聊天的 token 消耗 | 5 月、10 月 | 〔2026-05-25-daily#10〕〔2026-10-18-daily#1〕 |
+| 1.8–5.1 倍 | 组队相对单干的开销；四组里只有一组显著提分 | 10 月 | 〔2026-10-18-daily#1〕 |
+| 100 → 23% | 旁观者效应论文里 GPT-5.4 的正确率 | 5 月 | 〔2026-05-18-daily#7〕 |
+| 39 + 28 秒 | 一次子代理测试：启动加一次往返 | 8 月 | 〔2026-08-31-daily#6〕 |
+| 22 个 | 一次开的 Opus subagent 数，触发限流后所有任务被杀 | 6 月 | 〔2026-06-03-daily#7〕 |
+| 108 个 | 默认跑 Fable 的子任务，四个 Max 账号用完 | 7 月 | 〔2026-07-08-daily#8〕 |
+| 45% | Codex 长任务里花在状态检查上的 token | 8 月 | 〔2026-08-25-daily#5〕 |
+| 266 vs 21 | Anthropic 研究：协作集群与并行独立搜索找到的漏洞数 | 8 月 | 〔2026-08-15-daily#8〕 |
+| 约 1 万个 | OpenAI 公告称解 Navier–Stokes 时的并发 agent 数，用了 88 小时 | 9 月 | 〔2026-09-08-daily#1〕〔2026-11-03-daily#4〕 |
+| 3–5 个 | DeepSeek 团队观察：一个人能同时跟进的活跃 session 数 | 10 月 | 〔2026-10-31-daily#1〕 |
+
+子代理测试那位群友的结论是：几十秒内能做完的小检索直接做，子代理适合并行消化一分钟以上的大范围读取〔2026-08-31-daily#6〕。
+
+## 争议与分歧
+
+### 编排还值不值得自己做
+
+- **认为不值得的一方**：5 月一位群友说模型才是最重要的，他在 GPT-5.4 和 Opus 4.6 出来后清理了自己写的大量 orchestration；另一位也说现在提醒一句「用 subagent」就够了〔2026-05-20-daily#1〕。另一位群友 10 月说，单一任务没必要引入 orchestration，做完再看，做烂了 revert 就行，但他仍把 orchestration 用在 IT 系统的自动化流水线上〔2026-10-27-daily#2〕〔2026-10-11-daily#4〕；11 月他进一步认为，对 vibe coding 来说做 orchestration「应该完全摒弃」〔2026-11-28-daily#4〕。
+- **认为要自己做的一方**：7 月一位群友嫌 Codex Ultra 调度「有点呆」，另一位确认这一代 Codex 的 subagent 不能指定模型；第三位群友随后主张 harness 要自己做，免得被一家绑定〔2026-07-12-daily#8〕。8 月一位群友说，同一个 prompt 在他自写的 harness 上表现很好，Codex 原生方案却跑了 10 小时〔2026-08-25-daily#5〕。
+- **折中**：11 月有群友认为 Super-agent 的设计「充满了上一代的思路」，用 GPT 的话一份 coordinator skill 就够了；争论双方最后都同意，多 agent 之间上下文的养成和交接才是关键〔2026-11-03-daily#2〕。
+
+### agent 之间该不该直接对话
+
+- **不直接对话，共享文件**：5 月一位群友的做法是各 agent 写同一个 handoff file 或知识库〔2026-05-09-daily#13〕。7 月一篇长文主张：同一个 owner 内部，AI 之间少沟通、多共享上下文〔2026-07-07-daily#13〕。
+- **让它们对话**：7 月有群友在 Codex 里开 thread 让两个 AI 讨论，效果比 subagent 好〔2026-07-26-daily#7〕。Claude Code 的 teammate mode 也能让 subagent 互相通信，但两位群友评价不高〔2026-07-09-daily#13〕。
+- **对话的副作用**：两个 Claude session 互审，越聊越 high，over-engineering 停不下来，被叫作「token 托」〔2026-09-24-daily#12〕；agent 之间的聊天还会挤占人的信息位，有群友的建议是「开个群」〔2026-09-19-daily#7〕。
+
+### 云端董秘还是本地上下文
+
+- **云端产品方便**：Grok Bot 每个 bot 有独立的「Computer」，手机上一目了然〔2026-10-24-daily#1〕。
+- **云端接不上本地上下文**：两位群友试过后弃用或卡住，原因是 bot 用不了本地[老鸭汤]({{ '/wiki/lao-ya-tang/' | relative_url }})（群里常用的一套上下文仓库）里的记忆和 skill〔2026-10-24-daily#1〕；11 月也有群友说 dots 开的云端 session 加载不了老鸭汤〔2026-11-10-daily#5〕。11 月初的解法是让 Grok Bot 只做调度，子 agent 挂在本机执行〔2026-11-03-daily#1〕。
+
+### 瓶颈在哪
+
+11 月转来的 Steve Yegge 访谈说，多 agent 的瓶颈在推理成本和人的审查精力〔2026-11-27-daily#6〕。两位在搭多 agent 系统的群友看法不同：一位认为他那套 blackboard + superagent + project manager 的架构，解决的就是速度上来后人怎么跟上；另一位认为人怎么跟上有解法，「单点 decode 才是 bottleneck」〔2026-11-27-daily#6〕。
+
+## 实用做法
+
+- **先判断该不该拆**（6 月起）：一份公开的并行 subagent 工作流文档要求至少满足两条正向条件（信息面宽、能拆成独立的读任务、需要独立判断），并且不命中反模式（单点小任务、强顺序依赖、共享状态写入）〔2026-06-08-daily#1〕。
+- **并行调用写在同一条消息里**（同上）：否则实际是串行；每个 subagent 的 prompt 写清负责维度、重叠范围、输出格式和落盘路径〔2026-06-08-daily#1〕。
+- **显式指定子任务的模型**（7 月 Claude Code）：子任务默认继承主会话模型〔2026-07-08-daily#8〕。
+- **存中间产物**（7 月）：subagent 中途挂了，没落盘就白跑〔2026-07-10-daily#13〕。
+- **写入只留一个出口**（10 月）：各 session 用 worktree，主目录只许 Merger 写；长任务拆成里程碑，到点就合〔2026-10-26-daily#2〕。worktree 用完要删，不然占硬盘〔2026-10-03-daily#9〕。
+- **回执不等于完成**（11 月）：一份 coordinator skill 把收到、执行完成、验收分开记录，主线程要读回实际落盘的产物〔2026-11-03-daily#2〕。
+- **把「做完找秘书」写进 skill**（11 月）：一位群友说管用，但会把秘书刷屏；另一位用定期巡检〔2026-11-09-daily#5〕。
+- **让 AI 直接调别家 CLI**（11 月）：几位群友说不必拘泥 subagent 形式，用一份 markdown 交代 CLI 用法就行〔2026-11-17-daily#7〕。
+- **看住机器资源**（11 月）：并行 agent 先撑爆内存，清完轮到 CPU；有群友把无依赖的任务分到不同电脑上〔2026-11-14-daily#11〕。
+
+### 工具一览
+
+| 工具 | 定位 | 时间 | 群里的反馈 |
+|---|---|---|---|
+| Vibe Island、CodePal | 监控多个 agent 会话 | 5 月 | 一位付费用户称「戒断反应明显」〔2026-05-06-daily#5〕 |
+| cmux、AWS CAO | 多 agent 终端；tmux 隔离 + MCP 编排 | 5 月 | 分享 CAO 的群友自己用 Ghostty 开多个 tab〔2026-05-20-daily#12〕 |
+| 群友自制控制台 | 个人 agent 集群控制台 | 7–10 月 | 一位用户喜欢它额度用完能换账号接着跑〔2026-07-06-daily#1〕〔2026-10-23-daily#11〕 |
+| Herdr | 管 headless Claude Code 会话，可当 tmux 的替代 | 7 月 | 两位群友说开箱即用〔2026-07-02-daily#11〕〔2026-07-28-daily#13〕 |
+| Codex 子任务分发 skill | 把子任务交给独立 Codex worker | 7 月 | alpha 版，按任务限定写入路径〔2026-07-19-daily#9〕 |
+| Paseo | 跨 agent、跨 provider 编排层 | 8–9 月 | 有群友装上后 Codex CLI 自己开始给 Opus 派活〔2026-08-06-daily#6〕〔2026-09-27-daily#4〕 |
+| Orca、Cindy | ADE，管多任务并行和跨模型接力 | 8 月 | Cindy 初版的 Codex 通道报 502〔2026-08-20-daily#1〕〔2026-08-20-daily#4〕 |
+| Grok Bot | 一句话拉起一组 bot | 10–11 月 | 一个 5 分钟 MV 吃掉 $100 套餐 30% 周额度〔2026-10-24-daily#1〕 |
+| OAR | 用同一套 API 驱动 claude、codex、grok、pi | 11 月 | 有群友推荐〔2026-11-18-daily#8〕 |
+
+### 踩过的坑
+
+| 坑 | 工具 · 时间 | 后果 / 应对 |
+|---|---|---|
+| subagent 没按要求用 Sonnet，跑成了 Haiku | OpenCode · 5 月 | 让它修路由〔2026-05-12-daily#19〕 |
+| agent 并发 × subagent 并发，触发限流 | CC Dynamic Workflows · 6 月 | 控制并发量〔2026-06-03-daily#7〕〔2026-07-08-daily#7〕 |
+| 主会话开了免审批，sub-agent 不继承 | Antigravity 2 · 6 月 | 20 个 sub-agent 只能逐个 approve〔2026-06-06-daily#11〕 |
+| 对模型说 Tavily 和 subagent「随便用，没有 limit」 | Fable · 7 月 | 一次调研刷掉约 1.7 万 Tavily credit〔2026-07-10-daily#13〕 |
+| 额度用完，子会话被自动切到 Spark | Codex · 8 月 | Spark 十几分钟耗掉 21%〔2026-08-04-daily#8〕 |
+| 父对子的指令加密，本地看不到 | Codex Multi-Agent V2 · 9 月 | 审计变难；跨厂商子 agent 退回 V1〔2026-09-05-daily#3〕 |
+| 主 agent 的说明和 skill 冲突时，builder 听主 agent | Opus · 10 月 | 主 agent 没指明版式示例，builder 自造了一套〔2026-10-30-daily#6〕 |
+| agent 在 Teams 上拉错人 | 9 月 | 给 agent 专用账号，或让消息加 `-agent` 后缀〔2026-09-01-daily#10〕 |
+
+## 大事记
+
+| 月份 | 主要变化 |
+|---|---|
+| 2026 年 4 月 | Kimi K2.6 Agent Swarm 一句话开 30 多个 subagent 出百页报告〔2026-04-21-daily#1〕；群里开始用 skill 起独立进程隔离上下文〔2026-04-29-daily#14〕 |
+| 5 月 | Opus 4.8 带来 Dynamic Workflows 和 ultracode 档，一位群友说 5 小时额度 1 小时烧完〔2026-05-28-daily#2〕；旁观者效应论文引发十余人讨论 debate 式多 agent〔2026-05-18-daily#7〕 |
+| 6 月 | Claude Code 修复 subagent 过多的 bug 并重置额度〔2026-06-01-daily#10〕，用户侧仍频繁撞限流〔2026-06-03-daily#7〕 |
+| 7 月 | GPT-5.6 Ultra 默认并行调度 4 个 agent，烧额度极快，「规划用强模型、干活用别的」成为省钱打法〔2026-07-10-daily#2〕；多款 agent 控制台集中出现〔2026-07-06-daily#1〕 |
+| 8 月 | Anthropic 发布多智能体研究：协作集群找到的漏洞远多于并行独立搜索，也会集体出错〔2026-08-15-daily#8〕 |
+| 9 月 | 群里注意到 Codex 的跨会话通信，Astra 会主动用〔2026-09-05-daily#3〕；OpenAI 公告称用约一万个 agent 解出 Navier–Stokes〔2026-09-08-daily#1〕 |
+| 10 月 | 「多 agent 不是更聪明，是更贵」一文引发讨论〔2026-10-18-daily#1〕；DeepSeek 开源 Super-agent 原型〔2026-10-31-daily#1〕 |
+| 11 月 | 有群友用 Grok Bot 当「董秘」，群里讨论「刘亚楼模式」〔2026-11-03-daily#1〕〔2026-11-10-daily#5〕；有群友提出 orchestration「应该完全摒弃」〔2026-11-28-daily#4〕 |
