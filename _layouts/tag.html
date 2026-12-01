@@ -1,15 +1,17 @@
 ---
 layout: page
-# 覆盖 Chirpy 7.6 的标签详情页：按月分组，每篇列出提到这个标签的小节（数据见 _plugins/post-index.rb）
+# 覆盖 Chirpy 7.6 的标签详情页：按月分组，每篇列出打了这个标签的小节（数据见 _plugins/post-index.rb）
 ---
 
 {%- assign tag = page.title -%}
 {%- assign related = site.data.tag_related[tag] -%}
+{%- assign label = site.data.tags.names[tag] | default: tag -%}
 
 <div id="page-tag">
   <h1 class="ps-lg-2">
     <i class="fa fa-tag fa-fw text-muted"></i>
-    {{ tag }}
+    {{ label }}
+    {%- if label != tag %}<code class="tag-id ps-2">{{ tag }}</code>{% endif %}
     <span class="lead text-muted ps-2">{{ page.posts | size }} 篇</span>
   </h1>
 
@@ -17,7 +19,8 @@ layout: page
   <p class="tag-related">
     <span class="text-muted">常一起出现：</span>
     {%- for r in related -%}
-      <a href="{{ r[0] | slugify | url_encode | prepend: '/tags/' | append: '/' | relative_url }}" title="一起出现 {{ r[1] }} 次">{{ r[0] }}</a>
+      {%- assign rname = r[0] -%}
+      <a href="{{ rname | slugify | url_encode | prepend: '/tags/' | append: '/' | relative_url }}" title="{{ rname }} · 一起出现 {{ r[1] }} 次">{{ site.data.tags.names[rname] | default: rname }}</a>
     {%- endfor -%}
   </p>
   {%- endif %}

@@ -27,7 +27,7 @@
 <div id="tag-index">
   <div class="tag-filter-wrap">
     <i class="fas fa-filter fa-fw"></i>
-    <input id="tag-filter" type="search" placeholder="过滤标签，如 claude、pricing…" autocomplete="off" aria-label="过滤标签">
+    <input id="tag-filter" type="search" placeholder="过滤标签，如 claude、定价、pricing…" autocomplete="off" aria-label="过滤标签">
   </div>
   <p class="tag-index-hint text-muted">共 {{ site.tags.size }} 个标签。数字是文章数，鼠标悬停可看最近一次出现的日期。</p>
 
@@ -114,7 +114,7 @@
       root.querySelectorAll('.tag-group').forEach((sec) => {
         let shown = 0;
         sec.querySelectorAll('.tag-chip').forEach((chip) => {
-          const hit = !q || chip.dataset.tag.includes(q);
+          const hit = !q || chip.dataset.tag.includes(q) || chip.dataset.label.includes(q);
           chip.classList.toggle('d-none', !hit);
           if (hit) shown++;
         });

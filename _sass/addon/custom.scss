@@ -658,6 +658,13 @@ article.px-1 {
 
 /* ── 标签详情页（_layouts/tag.html）──────────────────────────────────────── */
 #page-tag {
+  .tag-id {
+    font-size: 0.85rem;
+    font-weight: 400;
+    color: var(--text-muted-color);
+    background: none;
+  }
+
   .tag-related {
     margin: 0.75rem 0 0;
     padding-left: 0.5rem;

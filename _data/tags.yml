@@ -5,6 +5,9 @@
 #   scripts/retag_posts.py 回写历史文章。
 # - groups：标签页的分组；组里的标签同时是喂给模型的「标准标签表」。
 #   没归组、出现 ≥3 次的标签显示在「其他」，其余折叠进长尾。
+# - names：页面上显示的名字（产品名用正确大小写，概念用中文）；URL 仍用英文 ID。
+#   没列的标签直接显示英文 ID。也喂给模型，写成「model-pricing（模型定价）」当释义。
+# - notes：只喂给模型的一句说明，给容易混淆或看名字猜不出意思的标签。
 
 aliases:
   agent-workflow: workflow
@@ -90,7 +93,7 @@ groups:
     ]
   - name: 其他海外模型
     tags: [
-      gemini, gemini-flash, gemini-3-5-flash, grok, grok-4-5, grok-4-6, supergrok-heavy, meta,
+      gemini, gemini-flash, gemini-3-5-flash, neon, jev, grok, grok-4-5, grok-4-6, supergrok-heavy, meta,
       muse, muse-spark, microsoft, mai, mai-thinking-1, hugging-face,
     ]
   - name: 编程工具与产品
@@ -106,31 +109,32 @@ groups:
       context-infrastructure, context-engineering, agent-memory, skill, workflow,
       prompt-engineering, methodology, loop-engineering, tdd, testing, code-review,
       computer-use, browser-automation, tool-use, model-routing, rag, distillation, know-how,
-      alpha-beta, instruction-following, agent-orchestration, agent-safety, a2a,
+      instruction-following, agent-orchestration, agent-safety, a2a,
       session-management, remote-control, documentation, git, github, disposable-software,
       decision-model, personal-agent,
     ]
   - name: 模型评测与原理
     tags: [
       benchmark, model-comparison, model-evaluation, model-selection, model-release,
-      model-regression, open-source, open-weights, interpretability, ai-math, fields-medal,
+      model-regression, open-source, open-weights, interpretability, ai-math, fields-medal, reinforcement-learning, model-bias,
+      llm-basics,
       rlhf, kv-cache, rope, nvfp4, performance, math-harness,
     ]
   - name: 价格与商业
     tags: [
       model-pricing, token-economics, coding-plan, subsidy-war, subscription, rate-limit,
-      gpu-pricing, business-model, saas, fde, a16z, jev, tokenmaxxing, superlinear, opc, seo,
+      gpu-pricing, business-model, saas, fde, a16z, tokenmaxxing, superlinear, opc, seo,
       enterprise,
     ]
   - name: 安全与政策
     tags: [
-      security, ai-safety, privacy, export-control, account-ban, prompt-injection,
+      security, ai-safety, privacy, export-control, account-ban, prompt-injection, model-refusal,
       ai-regulation, misinformation, reverse-engineering,
     ]
   - name: 本地推理与硬件
     tags: [
       local-inference, hardware, nvidia, gpu, "5090", 5060ti, dgx-spark, mac-studio, sglang,
-      quantization, esp32, e-ink, eink-diary, 3d-printing, robotics, insta360, cloudflare,
+      quantization, esp32, e-ink, eink-diary, 3d-printing, robotics, insta360, cloudflare, macos,
     ]
   - name: 语音与多模态
     tags: [
@@ -141,5 +145,302 @@ groups:
     tags: [
       future-of-work, fake-work, productivity, developer-experience, ai-writing,
       chinese-writing, ai-education, parenting, adhd, humor, wechat, wechat-xiaowei, game-dev,
-      gtlc, gacui, meta-layoffs, rss, automation, career,
+      gtlc, gacui, meta-layoffs, rss, automation, career, alpha-beta, cognitive-offloading,
+      ai-certification,
     ]
+
+names:
+  # Claude / Anthropic
+  anthropic: Anthropic
+  claude: Claude
+  claude-opus: Claude Opus
+  opus-5: Opus 5
+  opus-4-8: Opus 4.8
+  opus-4-7: Opus 4.7
+  opus-4-6: Opus 4.6
+  sonnet: Sonnet
+  sonnet-5: Sonnet 5
+  fable-5: Fable 5
+  mythos: Mythos
+  claude-design: Claude Design
+  claude-ban: Claude 封号
+  opus-degradation: Opus 降智
+  anthropic-ipo: Anthropic IPO
+  system-card: 系统卡
+  j-space: J-space
+  claude-outage: Claude 宕机
+  # OpenAI
+  openai: OpenAI
+  gpt-6: GPT-6
+  gpt-6-astra: GPT-6 Astra
+  astra-cost: Astra 成本
+  gpt-5-6: GPT-5.6
+  gpt-5-5: GPT-5.5
+  gpt-5: GPT-5
+  sol: Sol
+  luna: Luna
+  gpt-pro: GPT Pro
+  chatgpt: ChatGPT
+  chatgpt-ads: ChatGPT 广告
+  gpt-image-2: GPT Image 2
+  openai-devday: OpenAI DevDay
+  gpt: GPT
+  # 国产模型
+  deepseek: DeepSeek
+  deepseek-v4: DeepSeek V4
+  deepseek-v4-pro: DeepSeek V4 Pro
+  deepseek-flash: DeepSeek Flash
+  v4-flash: V4 Flash
+  v4-pro: V4 Pro
+  dsh: DSH
+  kimi: Kimi
+  kimi-k3: Kimi K3
+  k2-6: K2.6
+  moonshot: 月之暗面
+  glm: GLM
+  glm-5-2: GLM-5.2
+  glm-5-3-flash: GLM-5.3 Flash
+  qwen: 通义千问
+  qwen-3-8-27b: Qwen3.8 27B
+  qwen-3-6: Qwen3.6
+  minimax: MiniMax
+  minimax-h3: MiniMax H3
+  doubao: 豆包
+  doubao-2-1: 豆包 2.1
+  # 其他海外模型
+  gemini: Gemini
+  gemini-flash: Gemini Flash
+  gemini-3-5-flash: Gemini 3.5 Flash
+  neon: Gemini Neon
+  grok: Grok
+  grok-4-5: Grok 4.5
+  grok-4-6: Grok 4.6
+  supergrok-heavy: SuperGrok Heavy
+  meta: Meta
+  muse: Muse
+  muse-spark: Muse Spark
+  microsoft: 微软
+  mai: MAI
+  mai-thinking-1: MAI Thinking 1
+  hugging-face: Hugging Face
+  # 编程工具与产品
+  codex: Codex
+  codex-quota: Codex 额度
+  codex-reset: Codex 额度重置
+  reset: 额度重置
+  banked-reset: Banked Reset
+  reset-card: 重置卡
+  codex-goal: Codex Goal
+  codex-app: Codex App
+  claude-code: Claude Code
+  cursor: Cursor
+  copilot: Copilot
+  opencode: OpenCode
+  antigravity: Antigravity
+  openclaw: OpenClaw
+  grok-cli: Grok CLI
+  herdr: Herdr
+  herd: Herd
+  paseo: Paseo
+  agenthub: AgentHub
+  manus: Manus
+  superpowers: Superpowers
+  workbuddy: WorkBuddy
+  openrouter: OpenRouter
+  ollama-cloud: Ollama Cloud
+  tavily: Tavily
+  mcp: MCP
+  cli: 命令行工具
+  tui: 终端界面
+  playwright: Playwright
+  api: API
+  # Agent 与工程方法
+  agent: Agent
+  multi-agent: 多 Agent
+  subagent: 子 Agent
+  harness: Harness
+  vibe-coding: Vibe Coding
+  ai-coding: AI 编程
+  context-management: 上下文管理
+  context-infrastructure: 上下文基建
+  context-engineering: 上下文工程
+  agent-memory: Agent 记忆
+  skill: Skill
+  workflow: 工作流
+  prompt-engineering: 提示词工程
+  methodology: 方法论
+  loop-engineering: Loop Engineering
+  tdd: 测试驱动开发
+  testing: 测试
+  code-review: 代码审查
+  computer-use: Computer Use
+  browser-automation: 浏览器自动化
+  tool-use: 工具调用
+  model-routing: 模型路由
+  rag: RAG
+  distillation: 蒸馏
+  know-how: 行业 Know-how
+  alpha-beta: Alpha/Beta 理论
+  instruction-following: 指令遵循
+  agent-orchestration: Agent 编排
+  agent-safety: Agent 安全
+  a2a: A2A
+  session-management: 会话管理
+  remote-control: 远程操控
+  documentation: 文档
+  git: Git
+  github: GitHub
+  disposable-software: 一次性软件
+  decision-model: 决策模型
+  personal-agent: 个人 Agent
+  # 模型评测与原理
+  benchmark: 基准测试
+  model-comparison: 模型对比
+  model-evaluation: 模型评测
+  model-selection: 模型选型
+  model-release: 模型发布
+  model-regression: 模型退化
+  open-source: 开源
+  open-weights: 开放权重
+  interpretability: 可解释性
+  ai-math: AI 数学
+  fields-medal: 菲尔兹奖
+  reinforcement-learning: 强化学习
+  llm-basics: 大模型原理科普
+  model-bias: 模型立场偏向
+  rlhf: RLHF
+  kv-cache: KV Cache
+  rope: RoPE
+  nvfp4: NVFP4
+  performance: 性能
+  math-harness: Math Harness
+  # 价格与商业
+  model-pricing: 模型定价
+  token-economics: Token 经济学
+  coding-plan: Coding Plan
+  subsidy-war: 补贴战
+  subscription: 订阅
+  rate-limit: 限额
+  gpu-pricing: GPU 价格
+  business-model: 商业模式
+  saas: SaaS
+  fde: FDE
+  a16z: a16z
+  jev: Jev
+  tokenmaxxing: Tokenmaxxing
+  superlinear: Superlinear
+  opc: 一人公司
+  seo: SEO
+  enterprise: 企业应用
+  # 安全与政策
+  security: 安全
+  ai-safety: AI 安全
+  privacy: 隐私
+  export-control: 出口管制
+  account-ban: 封号
+  prompt-injection: 提示词注入
+  model-refusal: 模型拒答
+  ai-regulation: AI 监管
+  misinformation: 虚假信息
+  reverse-engineering: 逆向工程
+  # 本地推理与硬件
+  local-inference: 本地推理
+  hardware: 硬件
+  nvidia: NVIDIA
+  gpu: GPU
+  "5090": RTX 5090
+  5060ti: RTX 5060 Ti
+  dgx-spark: DGX Spark
+  mac-studio: Mac Studio
+  sglang: SGLang
+  quantization: 量化
+  esp32: ESP32
+  e-ink: 墨水屏
+  eink-diary: 墨水屏日记
+  3d-printing: 3D 打印
+  robotics: 机器人
+  insta360: Insta360
+  cloudflare: Cloudflare
+  macos: macOS
+  # 语音与多模态
+  voice-input: 语音输入
+  voiceflow: VoiceFlow
+  typeless: Typeless
+  speech-recognition: 语音识别
+  whisper: Whisper
+  tts: 语音合成
+  image-generation: 图像生成
+  ai-video: AI 视频
+  seedance: Seedance
+  product-video: 产品视频
+  # 工作与生活
+  future-of-work: 工作的未来
+  fake-work: Fake Work
+  productivity: 生产力
+  developer-experience: 开发者体验
+  ai-writing: AI 写作
+  chinese-writing: 中文写作
+  ai-education: AI 教育
+  parenting: 育儿
+  adhd: ADHD
+  humor: 段子
+  wechat: 微信
+  wechat-xiaowei: 微信小微
+  game-dev: 游戏开发
+  gtlc: GTLC
+  gacui: GacUI
+  meta-layoffs: Meta 裁员
+  rss: RSS
+  automation: 自动化
+  career: 职业发展
+  cognitive-offloading: 认知外包
+  ai-certification: AI 认证考试
+
+notes:
+  claude: Claude 产品或公司整体；讲具体型号时用 opus-* / sonnet-* / fable-*，不再加 claude
+  claude-ban: Anthropic 封禁账号或地区；模型拒绝回答用 model-refusal
+  model-refusal: 模型拒绝执行或拒答某类任务
+  account-ban: 非 Claude 的封号；Claude 封号用 claude-ban
+  opus-degradation: 群友感觉 Opus 变笨；可度量的版本间退化用 model-regression
+  codex-reset: Codex 额度被官方重置；只讲额度够不够用 codex-quota
+  reset: 各家（非 Codex）额度重置
+  sol: OpenAI 的 Sol 档模型（GPT-5.6 Sol、GPT-6.1 Sol）；讲 Sol 档的价格、能力、上线时用 sol，不要只打 gpt-5-6 / gpt-6
+  luna: OpenAI 的 Luna 档模型（便宜档）
+  dsh: DeepSeek 的 DSH 产品
+  j-space: Anthropic 可解释性研究里的「全局工作空间」
+  jev: 快速决策模型 Jev：不生成文本，只对结构化问题返回选项、评分或概率并带校准置信度（基于 RLCD）
+  herdr: 多主机 Agent 调度工具 Herdr；和 herd 是两个产品
+  herd: Agent 管理工具 Herd；和 herdr 是两个产品
+  alpha-beta: 借投资里的 Alpha/Beta：Alpha 是超额收益（魔改 prompt、追新工具），Beta 是跟随大流的收益；用来讨论 AI 使用、招聘与职业选择
+  know-how: 把行业经验沉淀给 AI 用
+  gacui: GacUI 这个 C++ UI 库及其 Coding Agent 实践
+  gtlc: GTLC 技术社区 / 大会
+  fde: Forward Deployed Engineer 模式
+  opc: 一人公司 / 独立开发者生存
+  superlinear: Stay Superlinear 社区与它的 Skill Registry
+  tokenmaxxing: 把 token 消耗量当 KPI 的现象
+  loop-engineering: 设计 Agent 自主迭代循环
+  math-harness: 群友搭的数学证明 harness
+  disposable-software: 用完即弃的一次性小软件
+  voice-input: 用语音打字的输入工具和习惯（Typeless、VoiceFlow 等）；语音转写模型本身用 speech-recognition
+  speech-recognition: 语音转文字的模型和技术（Whisper、ASR、会议录音转写）
+  rlhf: 专指人类反馈强化学习；泛讲强化学习用 reinforcement-learning
+  interpretability: 研究模型内部机制；不用于采样参数、温度等使用层面的科普
+  llm-basics: 大模型工作原理与使用常识的科普（温度、上下文长度、token 等）
+  tool-use: 大模型调用工具 / 函数调用；不是泛指「用工具」
+  cli: 命令行工具本身是话题时才打
+  humor: 这一节本身是段子或玩笑；严肃讨论里带一句俏皮话不算
+  coding-plan: 国内厂商的编程包月套餐
+  subscription: 订阅档位与订阅制（非 Coding Plan）
+  enterprise: 企业采购与企业内落地
+  claude-design: Anthropic 的 Claude Design 产品；泛讲设计审美不用它
+  context-infrastructure: 给 Agent 准备上下文的仓库约定与工具（如 AGENTS.md 体系）
+  context-engineering: 单次对话里如何组织上下文
+  context-management: 上下文长度、压缩与窗口管理
+  parenting: 育儿本身；泛讲教育用 ai-education
+  macos: macOS 系统、权限与生态
+  methodology: 只用于专门讨论方法论本身的小节；「方法论」分组下的小节按各自的具体话题打，不要统一打它
+  model-bias: 模型在政治、地域、品牌等立场上的偏向（如测评中国模型「亲中」）
+  cognitive-offloading: 把思考交给 AI 后人自己的能力退化（「认知缴械」）
+  ai-certification: AI 相关的认证考试与证书（如 CCA）
+  fake-work: 课代表立正的 fake work 理论：大厂里多数工作是 fake work，而 fake work 能挣钱只是历史上的短暂现象
