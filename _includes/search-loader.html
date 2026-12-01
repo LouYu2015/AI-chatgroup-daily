@@ -12,7 +12,6 @@
   const NO_RESULTS = '{{ site.data.locales[include.lang].search.no_results }}';
   const PAGE_SIZE = 10;
   const TYPES = { 日报: 'daily', 周报: 'weekly', 实测: 'review' };
-  const WEEKDAYS = '日一二三四五六';
 
   const input = document.getElementById('search-input');
   const results = document.getElementById('search-results');
@@ -78,11 +77,6 @@
     return head && heading.endsWith(head) ? excerpt.slice(idx + 2) : excerpt;
   }
 
-  function fmtDate(d, withDate) {
-    const wd = '周' + WEEKDAYS[new Date(d + 'T00:00:00').getDay()];
-    return withDate ? `${d} ${wd}` : wd;
-  }
-
   /* ── 渲染 ── */
   const state = { type: '', sort: 'relevance' };
 
@@ -106,12 +100,11 @@
         }).join('')
       : `<li><a class="pf-sub" href="${data.url}"><span class="pf-excerpt">…${tidyMarks(data.excerpt)}…</span></a></li>`;
 
-    /* 日报标题里已经有日期，只补星期 */
-    const when = date ? fmtDate(date, type !== '日报') : '';
-    const badge = type ? `<span class="kind-badge kind-${TYPES[type] || 'other'}">${esc(type)}</span>` : '';
+    /* 标题里已经写了类型（群聊日报 / 群聊周报 / 群友实测）；日报标题还带日期，其他的补上日期 */
+    const meta = date && type !== '日报' ? `<div class="pf-meta"><span>${date}</span></div>` : '';
     return `
       <article class="pf-result">
-        <div class="pf-meta">${badge}<span>${when}</span></div>
+        ${meta}
         <h2 class="pf-title"><a href="${data.url}">${markTerms(title)}</a></h2>
         <ul class="pf-subs">${items}</ul>
         ${hidden > 0 ? `<div class="pf-foot">另有 ${hidden} 个小节命中</div>` : ''}
