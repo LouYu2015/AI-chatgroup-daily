@@ -8,6 +8,11 @@
 # - names：页面上显示的名字（产品名用正确大小写，概念用中文）；URL 仍用英文 ID。
 #   没列的标签直接显示英文 ID。也喂给模型，写成「model-pricing（模型定价）」当释义。
 # - notes：只喂给模型的一句说明，给容易混淆或看名字猜不出意思的标签。
+# - not_in_top：几乎每篇都有、不说明文章主题的标签。不进文章底部的前 8 个标签，
+#   也不进「最近 30 天热门」；标签页照常列出。改了之后在主仓库运行 retag_posts.py。
+
+not_in_top:
+  - humor
 
 aliases:
   agent-workflow: workflow

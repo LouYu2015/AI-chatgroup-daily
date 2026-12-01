@@ -1,12 +1,14 @@
 {%- comment -%}
-  最近 30 天（以最新一篇文章为准）出现 ≥2 次的标签。
+  最近 30 天（以最新一篇文章为准）出现 ≥2 次的标签，去掉 tags.yml 的 not_in_top。
   不输出内容，只设置变量 recent_tags：按次数降序的 "0003|tag" 字符串数组。
-  用于标签页（tag-index.html）和搜索框的空状态（search-results.html）。
+  用于标签页（tag-index.html）、搜索框的空状态（search-results.html）和右侧面板（trending-tags.html）。
 {%- endcomment -%}
 {%- assign latest_ts = site.posts.first.date | date: '%s' | plus: 0 -%}
 {%- assign cutoff = latest_ts | minus: 2592000 -%}
 {%- assign recent_tags = '' | split: '' -%}
+{%- assign _skip = site.data.tags.not_in_top -%}
 {%- for t in site.tags -%}
+  {%- if _skip contains t[0] -%}{%- continue -%}{%- endif -%}
   {%- assign n = 0 -%}
   {%- for p in t[1] -%}
     {%- assign ts = p.date | date: '%s' | plus: 0 -%}

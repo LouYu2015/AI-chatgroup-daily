@@ -1,0 +1,20 @@
+<!--
+  覆盖 Chirpy 7.6 的 trending-tags.html（右侧面板）：原版按全部时间的篇数排前 10、显示英文 ID；
+  这里改用 recent-tags.html 的最近 30 天口径（与标签页、搜索框一致），显示 tags.yml 的显示名。
+-->
+{%- include recent-tags.html -%}
+{%- if recent_tags.size > 0 %}
+  <section>
+    <h2 class="panel-heading">最近 30 天热门</h2>
+    <div class="d-flex flex-wrap mt-3 mb-1 me-3">
+      {%- for item in recent_tags limit: 10 -%}
+        {%- assign parts = item | split: '|' -%}
+        {%- assign c = parts[0] | plus: 0 -%}
+        {%- assign nm = parts[1] -%}
+        {%- assign label = site.data.tags.names[nm] | default: nm -%}
+        {%- assign url = nm | slugify | url_encode | prepend: '/tags/' | append: '/' %}
+        <a class="post-tag btn btn-outline-primary" href="{{ url | relative_url }}" title="{{ nm }} · 最近 30 天 {{ c }} 篇">{{ label }}</a>
+      {%- endfor %}
+    </div>
+  </section>
+{%- endif %}
