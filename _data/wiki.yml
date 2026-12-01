@@ -1,0 +1,106 @@
+# wiki 栏目的页面清单
+#
+# 每页按话题综述群友讨论，素材是打了这些标签的日报 ### 小节（主仓库 scripts/wiki_sources.py 提取）。
+# - id：页面地址 /wiki/<id>/，也是 wiki/<id>.md 的文件名
+# - title：页面标题
+# - kind：model（模型）/ tool（工具）/ concept（概念）
+# - tags：素材标签，命中任意一个的小节都算；front matter 带这些标签的实测文章也整篇收进来
+
+pages:
+  - id: fable-5
+    title: Fable 5
+    kind: model
+    tags: [fable-5]
+  - id: deepseek
+    title: DeepSeek
+    kind: model
+    tags: [deepseek, deepseek-v4, deepseek-v4-pro, deepseek-flash, deepseek-outage]
+  - id: codex
+    title: Codex
+    kind: tool
+    tags: [codex, codex-quota, codex-reset, codex-goal, codex-app, codex-outage, codex-composer]
+  - id: gpt-6-astra
+    title: GPT-6 Astra
+    kind: model
+    tags: [gpt-6-astra, astra-cost]
+  - id: claude-code
+    title: Claude Code
+    kind: tool
+    tags: [claude-code]
+  - id: token-economics
+    title: Token 经济学
+    kind: concept
+    tags: [token-economics]
+  # ── 第一批批量（2026-12-01）──
+  - id: gpt-sol
+    title: GPT Sol 系列
+    kind: model
+    tags: [sol, gpt-5-6]
+  - id: claude-opus
+    title: Claude Opus
+    kind: model
+    tags: [opus-5, opus-5-5, opus-4-8, opus-4-7, opus-4-6, opus-degradation]
+  - id: gemini
+    title: Gemini
+    kind: model
+    tags: [gemini, neon, gemini-flash, gemini-3-5-flash]
+  - id: qwen
+    title: 通义千问
+    kind: model
+    tags: [qwen, qwen-3-8-27b]
+  - id: kimi
+    title: Kimi
+    kind: model
+    tags: [kimi-k3, kimi]
+  - id: glm
+    title: GLM
+    kind: model
+    tags: [glm, glm-5-2, glm-5-3-flash]
+  - id: antigravity
+    title: Antigravity
+    kind: tool
+    tags: [antigravity]
+  - id: opencode
+    title: OpenCode
+    kind: tool
+    tags: [opencode]
+  - id: claude-ban
+    title: Claude 封号
+    kind: concept
+    tags: [claude-ban]
+  - id: subscription
+    title: 订阅与额度
+    kind: concept
+    tags: [subscription, rate-limit, reset, reset-card, banked-reset, coding-plan]
+  - id: local-inference
+    title: 本地推理与硬件
+    kind: concept
+    tags: [local-inference, "5090", gpu-pricing, gpu]
+  - id: skill
+    title: Skill
+    kind: concept
+    tags: [skill]
+  - id: multi-agent
+    title: 多 Agent 与编排
+    kind: concept
+    tags: [multi-agent, agent-orchestration, subagent]
+  - id: context-engineering
+    title: 上下文工程
+    kind: concept
+    tags: [context-infrastructure, context-management, context-engineering]
+  - id: benchmark
+    title: 评测与跑分
+    kind: concept
+    tags: [benchmark, model-evaluation]
+  - id: harness
+    title: Harness
+    kind: concept
+    tags: [harness]
+  - id: ai-writing
+    title: AI 写作
+    kind: concept
+    tags: [ai-writing, chinese-writing]
+  - id: ai-math
+    title: AI 数学
+    kind: concept
+    tags: [ai-math, formal-math, math-harness]

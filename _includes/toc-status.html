@@ -1,0 +1,11 @@
+{% comment %}
+  覆盖 Chirpy 7.6：Determine TOC state and return it through variable "enable_toc"
+  多了 wiki 页：普通页面套布局时 page.content 还是 Markdown 原文，找不到 '<h2'，所以按 wiki_id 直接打开
+{% endcomment %}
+
+{% assign enable_toc = false %}
+{% if site.toc and page.toc %}
+  {% if page.content contains '<h2' or page.content contains '<h3' or page.wiki_id %}
+    {% assign enable_toc = true %}
+  {% endif %}
+{% endif %}

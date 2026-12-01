@@ -950,3 +950,57 @@ article.px-1 {
 kbd {
   font-family: inherit;
 }
+
+/* ── wiki 栏目（_plugins/wiki-refs.rb、_includes/wiki-index.html）──────────── */
+article .wiki-meta {
+  font-size: 0.88rem;
+  color: var(--text-muted-color);
+  margin-bottom: 1.5rem;
+}
+
+// 引用：句末的小号日期链接，几个连写时用细点隔开
+.content a.wiki-ref {
+  font-size: 0.72em;
+  vertical-align: super;
+  line-height: 0;
+  margin-left: 0.15em;
+  color: var(--text-muted-color);
+  border-bottom: none;
+  white-space: nowrap;
+  &:hover { color: var(--tech-blue); text-decoration: underline; }
+}
+.content .wiki-ref-sep::before {
+  content: "·";
+  font-size: 0.72em;
+  vertical-align: super;
+  line-height: 0;
+  margin-left: 0.15em;
+  color: var(--text-muted-color);
+}
+
+.content .wiki-note {
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--main-border-color);
+  font-size: 0.85rem;
+  color: var(--text-muted-color);
+}
+
+#wiki-index {
+  .wiki-intro { color: var(--text-muted-color); }
+  .wiki-kind { font-size: 1.1rem; margin: 2rem 0 0.75rem; }
+  .wiki-list {
+    list-style: none;
+    padding-left: 0;
+    li { margin-bottom: 1.25rem; }
+  }
+  .wiki-title { font-size: 1.05rem; font-weight: 600; }
+  .wiki-stat { margin-left: 0.5rem; font-size: 0.82rem; color: var(--text-muted-color); }
+  .wiki-lead { margin: 0.25rem 0 0; font-size: 0.92rem; }
+}
+
+#page-tag .tag-wiki {
+  margin: 0.75rem 0 0;
+  padding-left: 0.5rem;
+  font-size: 0.92rem;
+}

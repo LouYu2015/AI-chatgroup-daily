@@ -1,0 +1,43 @@
+---
+layout: default
+# 覆盖 Chirpy 7.6 的 page 布局：只多了目录面板。目录仅在 page.toc 为真时显示（目前只有 wiki 页，见 _plugins/wiki-refs.rb）
+panel_includes:
+  - toc
+---
+
+{% include lang.html %}
+
+{% include toc-status.html %}
+
+<article class="px-1"{% if enable_toc %} data-toc="true"{% endif %}>
+  {% if page.layout == 'page' or page.collection == 'tabs' %}
+    {% assign tab_key = page.title | downcase %}
+    {% assign title = site.data.locales[lang].tabs[tab_key] | default: page.title %}
+    <h1 class="dynamic-title">
+      {{ title }}
+    </h1>
+    {%- if page.wiki_meta %}
+    <p class="wiki-meta">{{ page.wiki_meta }}</p>
+    {%- endif %}
+    <div class="content">
+      {{ content }}
+    </div>
+  {% else %}
+    {{ content }}
+  {% endif %}
+</article>
+
+{%- comment -%} wiki 页的目录脚本：Chirpy 的 js-selector 同样按 page.content 判断，普通页面判断不到 {%- endcomment -%}
+{% if page.wiki_id and site.toc and page.toc %}
+  {% include origin-type.html %}
+  <script src="{{ site.data.origin[type].toc.js | relative_url }}"></script>
+  {%- comment -%} page.min.js 不初始化目录（只有 post.min.js 会），这里照 post.min.js 的桌面端配置初始化；窄屏不显示目录 {%- endcomment -%}
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (typeof tocbot === 'undefined' || !matchMedia('(min-width: 1200px)').matches) return;
+      tocbot.init({ tocSelector: '#toc', contentSelector: '.content', ignoreSelector: '[data-toc-skip]',
+        headingSelector: 'h2, h3, h4', orderedList: false, scrollSmooth: false, headingsOffset: 32 });
+      document.getElementById('toc-wrapper')?.classList.remove('invisible');
+    });
+  </script>
+{% endif %}

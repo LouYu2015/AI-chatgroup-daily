@@ -14,6 +14,11 @@ layout: page
     <span class="lead text-muted ps-2">{{ page.posts | size }} 篇</span>
   </h1>
 
+  {%- assign wiki = site.data.wiki_pages | where_exp: "p", "p.wiki.tags contains tag" | first -%}
+  {%- if wiki %}
+  <p class="tag-wiki"><i class="fas fa-layer-group fa-fw"></i> 话题综述：<a href="{{ wiki.url | relative_url }}">{{ wiki.title }}</a></p>
+  {%- endif %}
+
   {%- if related and related.size > 0 %}
   <p class="tag-related">
     <span class="text-muted">常一起出现：</span>

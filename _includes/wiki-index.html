@@ -1,0 +1,23 @@
+{%- comment -%}
+  wiki 栏目首页：按类型分组列出 wiki 页（顺序见 _data/wiki.yml，数据见 _plugins/wiki-refs.rb）
+{%- endcomment -%}
+<div id="wiki-index">
+  <p class="wiki-intro">日报按天记录群里的讨论，这里按话题整理：每页把散在几十篇日报里关于同一个模型或工具的讨论综合起来，结论后的日期链接指向原日报小节。</p>
+  {%- assign kinds = "model:模型,tool:工具,concept:概念" | split: "," -%}
+  {%- for k in kinds -%}
+    {%- assign kv = k | split: ":" -%}
+    {%- assign group = site.data.wiki_pages | where_exp: "p", "p.wiki.kind == kv[0]" -%}
+    {%- if group.size > 0 %}
+  <h2 class="wiki-kind">{{ kv[1] }}</h2>
+  <ul class="wiki-list">
+      {%- for p in group %}
+    <li>
+      <a class="wiki-title" href="{{ p.url | relative_url }}">{{ p.title }}</a>
+      <span class="wiki-stat">截至 {{ p.updated }} · {{ p.ref_posts }} 篇日报</span>
+      <p class="wiki-lead">{{ p.lead | truncate: 140 }}</p>
+    </li>
+      {%- endfor %}
+  </ul>
+    {%- endif -%}
+  {%- endfor %}
+</div>
