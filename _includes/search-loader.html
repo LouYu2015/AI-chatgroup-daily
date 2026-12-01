@@ -11,7 +11,7 @@
   const BASE = '{{ "/pagefind/" | relative_url }}';
   const NO_RESULTS = '{{ site.data.locales[include.lang].search.no_results }}';
   const PAGE_SIZE = 10;
-  const TYPES = { 日报: 'daily', 周报: 'weekly', 实测: 'review' };
+  const TYPES = { 日报: 'daily', 周报: 'weekly', 实测: 'review', Wiki: 'wiki' };
 
   const input = document.getElementById('search-input');
   const results = document.getElementById('search-results');
@@ -101,7 +101,9 @@
       : `<li><a class="pf-sub" href="${data.url}"><span class="pf-excerpt">…${tidyMarks(data.excerpt)}…</span></a></li>`;
 
     /* 标题里已经写了类型（群聊日报 / 群聊周报 / 群友实测）；日报标题还带日期，其他的补上日期 */
-    const meta = date && type !== '日报' ? `<div class="pf-meta"><span>${date}</span></div>` : '';
+    /* wiki 页标题里没有类型，补上「Wiki · 截至 日期」 */
+    const metaText = type === 'Wiki' ? `Wiki${date ? ` · 截至 ${date}` : ''}` : date;
+    const meta = metaText && type !== '日报' ? `<div class="pf-meta"><span>${metaText}</span></div>` : '';
     return `
       <article class="pf-result">
         ${meta}

@@ -2,7 +2,7 @@
 #
 # 读入后（post_read）：
 #   wiki 页统一用 Chirpy 的 page 布局并打开目录（目录面板见 _layouts/page.html），
-#   补上 page.data["wiki"]（wiki.yml 里这一页的条目）、["lead"]（导语纯文本）、["search_text"]（站内搜索用的全文）、["ref_posts"]（引用了几篇文章）、
+#   补上 page.data["wiki"]（wiki.yml 里这一页的条目）、["lead"]（导语纯文本）、["ref_posts"]（引用了几篇文章）、
 #   ["wiki_meta"]（标题下的「类型 · 截至 · 素材」）。
 #   site.data["wiki_pages"]：按 wiki.yml 顺序排好的 wiki 页，标签页用。
 #   site.data["wiki_groups"] / ["wiki_companies"] / ["wiki_ungrouped"]：栏目首页按主题综述页分组用。
@@ -40,8 +40,6 @@ module WikiRefs
       body = page.content.to_s
       first = body.split(/\n\s*\n/).map(&:strip).find { |p| !p.empty? && !p.start_with?("#", "-", ">", "|") }
       page.data["lead"] = first ? plain(first) : ""
-      # 站内搜索（assets/js/data/search.json）用的纯文本：去掉 Liquid、表格竖线、引用编号和 Markdown 符号
-      page.data["search_text"] = plain(body.gsub(/\{\{.*?\}\}|\{%.*?%\}/m, "").gsub(/^\|[-: |]+\|\s*$/, "").tr("|", " "))
       page.data["ref_posts"] = body.scan(REF_RE).map(&:first).uniq.size
       meta = [KIND_LABEL[page.data["kind"] || page.data["wiki"]["kind"]]]
       meta << "截至 #{page.data['updated']}" if page.data["updated"]
