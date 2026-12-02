@@ -20,6 +20,32 @@ permalink: /wiki/frontier-models/
 | [Gemini]({{ '/wiki/gemini/' | relative_url }}) | Google；Gemini 4 按元素命名分档〔2026-11-18-daily#1〕 | Neon $3/$15〔2026-11-18-daily#1〕；订阅主要经 Antigravity〔2026-10-25-daily#4〕 | 4 代之前跑分好看体感差〔2026-05-19-daily#4〕；10 月起写作被多位夸〔2026-11-16-daily#9〕 | Neon 成为几位群友主力〔2026-11-29-daily#2〕 |
 | [Grok]({{ '/wiki/grok/' | relative_url }}) | xAI；群里拿来干量大的脏活和 Claude 拒绝的任务〔2026-09-21-daily#5〕〔2026-09-09-daily#9〕 | 4.7 为 $2/$6〔2026-09-21-daily#5〕；订阅额度大〔2026-07-30-daily#1〕 | 额度大、快、限制松都有人提到〔2026-08-16-daily#1〕〔2026-09-09-daily#9〕〔2026-10-29-daily#3〕；终端编程落后 Fable〔2026-09-21-daily#5〕 | Grok 4.7；11 月初几位吐槽降智卡顿〔2026-11-07-daily#3〕 |
 
+## 档位与价格
+
+三家都按档位出型号，下表按 2026 年 11 月底的现行版本，从便宜到贵大致对齐。各家档位的划分和定价不同，对齐只是大致的：OpenAI 的 Sol 在 GPT-6 起降为次一档〔2026-09-22-daily#3〕；Google 的 Carbon 是官方说的最强模型〔2026-11-10-daily#11〕，放在旗舰行，但它的价格和 Opus 5.5 相同，主力行 Google 一格空着。
+
+| 档位 | Anthropic | OpenAI | Google |
+|---|---|---|---|
+| 轻量 | Haiku 5.5〔2026-10-07-daily#3〕 | GPT-6 Luna〔2026-09-22-daily#3〕 | 4 Hydrogen〔2026-11-18-daily#1〕 |
+| 中档 | Sonnet 5.5〔2026-09-28-daily#1〕 | GPT-6.1 Terra〔2026-10-26-daily#7〕 | 4 Neon〔2026-11-18-daily#1〕 |
+| 主力 | Opus 5.5〔2026-09-22-daily#1〕 | GPT-6.2 Sol〔2026-11-24-daily#3〕 | — |
+| 旗舰 | Fable 5.2〔2026-11-09-daily#1〕 | GPT-6.2 Astra〔2026-11-18-daily#3〕 | 4 Carbon〔2026-11-10-daily#11〕 |
+
+Neon 的定位在 Hydrogen 和 Carbon 之间〔2026-11-18-daily#1〕；4 Argon 被群里认为已被架空或被 Carbon 取代，没有列入〔2026-11-18-daily#1〕。
+
+主力和旗舰档的现行 API 牌价如下。OpenAI 现行的 6.2 Sol、6.2 Astra 日报没记具体单价，表中给出 GPT-6 时的发布价作参照。
+
+| 模型 | 输入 / 输出（$/百万 token） | 生效 |
+|---|---|---|
+| Opus 5.5 | $4 / $20 | 2026-09-22 起〔2026-09-22-daily#1〕 |
+| Fable 5.2 | $8 / $40 | 2026-11-09 起，比 5.1 便宜 20%〔2026-11-09-daily#1〕 |
+| GPT-6 Sol | $2 / $10 | 9 月 22 日发布价〔2026-09-22-daily#3〕 |
+| GPT-6 Astra | $10 / $50 | 9 月发布价〔2026-09-03-daily#2〕 |
+| GPT-6.2 Astra | 日报未记 | 据一篇报道降了 20%（11 月）〔2026-11-18-daily#3〕 |
+| 4 Carbon | $4 / $20 | 11 月 30 日后；此前 $2 / $10〔2026-11-10-daily#11〕〔2026-11-18-daily#1〕 |
+
+各家完整的模型阵容、旧版本和历史价格见 [Anthropic]({{ '/wiki/anthropic/' | relative_url }})、[OpenAI]({{ '/wiki/openai/' | relative_url }})、[Google]({{ '/wiki/google/' | relative_url }}) 三个公司页。
+
 ## 选型与分工
 
 下表按时期列出群里出现过的分工做法，各行多是一两位群友的个例，不代表全群。负责规划的模型 6–8 月多是 Fable，9 月有人换成 Astra，11 月有人换成 Neon。

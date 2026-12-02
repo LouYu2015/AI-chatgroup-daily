@@ -21,6 +21,8 @@ permalink: /wiki/ai-and-work/
 | [Anthropic IPO]({{ '/wiki/anthropic-ipo/' | relative_url }}) | 上市后订阅会不会缩水，利润怎么算 | 11 月 19 日以 83 美元发行价上市〔2026-11-18-daily#11〕 | 有没有护城河〔2026-11-19-daily#2〕 |
 | [认知卸载]({{ '/wiki/cognitive-offloading/' | relative_url }}) | 把思考交给 AI，人会不会退化 | 有群友提出交付和学习分开算账〔2026-09-09-daily#13〕 | 退化是代价还是解放〔2026-05-30-daily#4〕 |
 | [AI 教育]({{ '/wiki/ai-education/' | relative_url }}) | 学生用 AI 后学得更好还是更差 | 几项研究都是练习变好、脱离 AI 的考试变差〔2026-10-03-daily#8〕〔2026-10-11-daily#9〕 | 怪 AI 还是怪评价体系〔2026-08-19-daily#14〕〔2026-10-11-daily#9〕 |
+| [Alpha/Beta 理论]({{ '/wiki/alpha-beta/' | relative_url }}) | 用 AI 该自己折腾（Alpha）还是跟着官方工具走（Beta） | 有群友主张多数人折腾的收益不如等工具升级〔2026-05-30-daily#1〕 | Alpha 是技能、运气还是做出不同的东西〔2026-06-01-daily#1〕〔2026-06-01-daily#3〕 |
+| [Fake Work]({{ '/wiki/fake-work/' | relative_url }}) | AI 会让假工作变多还是变少 | 课代表立正的判断：先变多，再变得不值钱〔2026-10-21-daily#5〕 | 领导看不见算不算产出〔2026-09-01-daily#9〕 |
 
 ## 三个层面
 

@@ -5,6 +5,7 @@
 # - title：页面标题
 # - kind：hub（综述/集合页）/ model（模型）/ tool（工具）/ concept（概念）
 # - members（集合页用）：成员页 id，集合页据此写对比表并链过去
+# - cites（可选）：还可以引用这些页面的素材（不算成员，首页分组不显示）
 # - tags：素材标签，命中任意一个的小节都算；front matter 带这些标签的实测文章也整篇收进来
 # - keywords（可选）：标题或正文含任一关键词的小节也算，给没有专门标签的话题用
 
@@ -171,6 +172,7 @@ pages:
     title: 前沿模型
     kind: hub
     members: [fable-5, claude-opus, gpt-6-astra, gpt-sol, gemini, grok, benchmark]
+    cites: [anthropic, openai, google]
     tags: [model-comparison, model-selection, model-routing]
   - id: open-models
     title: 开源与国产模型
@@ -293,13 +295,31 @@ pages:
     company: true
     members: [fable-5, claude-opus, claude-code, claude-ban, anthropic-ipo, subscription]
     tags: [anthropic]
+    keywords: [Sonnet, Haiku, Opus 4.5, Opus 4.6, Opus 5.6]
   - id: openai
     title: OpenAI
     kind: hub
     company: true
     members: [gpt-sol, gpt-6-astra, codex, chatgpt, image-generation]
     tags: [openai]
-    keywords: [DeployCo, HF 入侵, 攻击 Hugging Face, 德语维基, OpenAI 窃听案]
+    keywords: [DeployCo, HF 入侵, 攻击 Hugging Face, 德语维基, OpenAI 窃听案, Terra, Luna, Spark, GPT-5.5, 5.5 Pro, 5.5-Codex]
+  - id: google
+    title: Google
+    kind: hub
+    company: true
+    members: [gemini, antigravity, image-generation]
+    tags: []
+    keywords: [Google, 谷歌, DeepMind, TPU, Demis]
+  - id: alpha-beta
+    title: Alpha/Beta 理论
+    kind: concept
+    tags: [alpha-beta]
+    keywords: [Beta 哲学, Alpha/Beta, Alpha-Beta]
+  - id: fake-work
+    title: Fake Work
+    kind: concept
+    tags: [fake-work]
+    keywords: [fake work, 假工作]
   # ── 主题综述页（用户 2026-12-01 批准）：把概念页按主题串起来 ──
   - id: coding-practice
     title: 编程实践
@@ -314,7 +334,7 @@ pages:
   - id: ai-and-work
     title: AI 与工作
     kind: hub
-    members: [ai-career, opc, enterprise-ai, fde, business-model, anthropic-ipo, cognitive-offloading, ai-education]
+    members: [ai-career, opc, enterprise-ai, fde, business-model, anthropic-ipo, cognitive-offloading, ai-education, alpha-beta, fake-work]
     tags: [productivity]
   - id: safety-policy
     title: 安全与政策
