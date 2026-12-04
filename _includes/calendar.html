@@ -1,7 +1,9 @@
 {%- comment -%}
   日历页：每月一张日历，日报点日期进入，周报 / 实测单独标出。数据来自 _plugins/post-index.rb。
   桌面端格子里显示当天日报的第一个专题，悬停可看全部专题。
+  专题取 ## 标题；旧的固定栏目日报（## 只有 行业新闻/方法论/工具/闲聊花絮）取 ### 标题。
 {%- endcomment -%}
+{%- assign bucket_names = '行业新闻,方法论,工具,闲聊花絮' | split: ',' -%}
 <div id="calendar">
   <nav class="cal-jump">
     {%- for m in site.data.calendar -%}
@@ -23,7 +25,11 @@
         {%- if c -%}
           {%- assign topics = '' | split: '' -%}
           {%- if c.daily -%}
-            {%- for s in c.daily.sections -%}{%- if s.level == 2 -%}{%- assign t = s.title | escape -%}{%- assign topics = topics | push: t -%}{%- endif -%}{%- endfor -%}
+            {%- comment -%}旧的固定栏目格式（## 全是 行业新闻/方法论/工具/闲聊花絮）：改用 ### 标题当专题{%- endcomment -%}
+            {%- assign fixed = true -%}
+            {%- for s in c.daily.sections -%}{%- if s.level == 2 -%}{%- unless bucket_names contains s.title -%}{%- assign fixed = false -%}{%- endunless -%}{%- endif -%}{%- endfor -%}
+            {%- if fixed -%}{%- assign lvl = 3 -%}{%- else -%}{%- assign lvl = 2 -%}{%- endif -%}
+            {%- for s in c.daily.sections -%}{%- if s.level == lvl -%}{%- assign t = s.title | escape -%}{%- assign topics = topics | push: t -%}{%- endif -%}{%- endfor -%}
           {%- endif -%}
           <div class="cal-cell{% if c.daily %} has-daily{% endif %}">
             {%- if c.daily -%}
