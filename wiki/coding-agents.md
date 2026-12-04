@@ -3,7 +3,7 @@ layout: wiki
 title: 编程 Agent
 wiki_id: coding-agents
 kind: hub
-updated: 2026-11-30
+updated: 2026-12-02
 permalink: /wiki/coding-agents/
 ---
 
@@ -14,7 +14,7 @@ permalink: /wiki/coding-agents/
 | 成员 | 定位 | 价格/门槛 | 群里的评价 | 目前状况 |
 |---|---|---|---|---|
 | [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) | Anthropic 自家 agent，CLI、App、云端会话都有〔2026-05-18-daily#13〕〔2026-06-10-daily#13〕〔2026-09-23-daily#2〕 | 4 月起 $20 Pro 对新用户不含 CC〔2026-04-21-daily#6〕；两位嫌 $20 档不经用〔2026-05-15-daily#2〕 | 5–6 月有群友抱怨额度不够、等重置〔2026-05-11-daily#14〕〔2026-06-18-daily#11〕 | 11 月讨论多是配置细节〔2026-11-17-daily#8〕，一位 Codex 用户说 Claude 动不动要等重置〔2026-11-16-daily#8〕；团队几人宣布离开〔2026-11-05-daily#10〕 |
-| [Codex]({{ '/wiki/codex/' | relative_url }}) | OpenAI 自家 agent，CLI 和桌面 App，7 月并入 ChatGPT 应用〔2026-07-09-daily#1〕 | Plus 有 5 小时限制〔2026-08-25-daily#5〕，Pro 100/200/500 没有〔2026-11-08-daily#1〕 | 能长时间自主跑〔2026-06-16-daily#13〕；多位嫌过度工程〔2026-08-04-daily#9〕〔2026-09-20-daily#1〕 | 评价分化〔2026-11-16-daily#8〕；12 月起与 ChatGPT 额度合池〔2026-11-01-daily#2〕 |
+| [Codex]({{ '/wiki/codex/' | relative_url }}) | OpenAI 自家 agent，CLI 和桌面 App，7 月并入 ChatGPT 应用〔2026-07-09-daily#1〕 | Plus 有 5 小时限制〔2026-08-25-daily#5〕，Pro 100/200/500 没有〔2026-11-08-daily#1〕 | 能长时间自主跑〔2026-06-16-daily#13〕；多位嫌过度工程〔2026-08-04-daily#9〕〔2026-09-20-daily#1〕 | 评价分化〔2026-11-16-daily#8〕；12 月起与 ChatGPT 额度合池〔2026-11-01-daily#2〕；12-01 全员重置后普遍变慢〔2026-12-02-daily#2〕 |
 | [Antigravity]({{ '/wiki/antigravity/' | relative_url }}) | Google；桌面 App、IDE 和 `agy` CLI，Gemini CLI 6 月 18 日起对 Pro/Ultra 停服〔2026-05-19-daily#4〕 | 随 Gemini 订阅：Pro $20，Ultra $100/$200〔2026-11-23-daily#4〕〔2026-11-13-daily#7〕 | 有群友夸里面的 Gemini 4 写作、规划〔2026-10-25-daily#4〕〔2026-11-30-daily#3〕；软件难用〔2026-11-21-daily#6〕 | 额度规则多变〔2026-11-29-daily#3〕；账号地区检测严〔2026-11-23-daily#6〕 |
 | [OpenCode]({{ '/wiki/opencode/' | relative_url }}) | 第三方 harness，接 Codex 订阅或 DeepSeek、GLM〔2026-07-15-daily#12〕〔2026-05-14-daily#4〕 | 自带推理服务 Zen〔2026-07-31-daily#7〕；Anthropic 订阅走它违反 ToS〔2026-07-15-daily#12〕 | 一位说比原生 Codex 慢很多〔2026-07-15-daily#12〕；OMO 插件被几位卸掉〔2026-05-29-daily#3〕 | 8–10 月的讨论多围绕开源的第三方手机客户端〔2026-08-26-daily#10〕〔2026-10-17-daily#8〕〔2026-10-18-daily#11〕 |
 | [Cursor]({{ '/wiki/cursor/' | relative_url }}) | AI 编程 IDE，有自研 Composer 模型〔2026-05-18-daily#3〕 | 据一位群友，按 30 天给额度〔2026-07-11-daily#16〕，不设 5 小时/周限额（7 月）〔2026-07-29-daily#8〕 | 7 月有群友纳闷还有什么场景要用它〔2026-07-29-daily#8〕 | SpaceX 收购〔2026-06-16-daily#5〕；据转述 OpenAI 定于 11 月 12 日停供，日报没有后续〔2026-08-29-daily#1〕 |
@@ -28,6 +28,7 @@ permalink: /wiki/coding-agents/
 
 ### 各自在群里的位置
 
+- **实操人数 Codex 最多**：12 月初，一位群友用群聊 MCP 统计 7 个 AI 主题群近 3 周的聊天，跨群去重后明确在实操的 87 人里，用 Codex 的 54 人，Antigravity 33 人，Claude Code 20 人（只比较了这三个工具，有人同时用几个）〔2026-12-01-daily#2〕。
 - **Claude Code 和 Codex 是群里比较最多的一对**：比较多落在同价位的耐用度和模型脾气上，见下文「主力更替」和「争议与分歧」。
 - **Antigravity 是 Argon 的入口**：10 月有群友说，想用 Gemini 4 Argon 得走它，token 导出给别的工具会封号〔2026-10-25-daily#4〕；里面也有 Claude，但多位群友说额度很少〔2026-11-13-daily#7〕〔2026-11-20-daily#7〕〔2026-11-30-daily#3〕。
 - **OpenCode 是接别家订阅和国产模型的壳**：一位群友半个月来用 DeepSeek 当它的主力开发模型，说简单和中等难度的迭代够用，深度复杂的搞不定〔2026-06-03-daily#5〕。
