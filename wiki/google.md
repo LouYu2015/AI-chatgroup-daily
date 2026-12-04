@@ -3,19 +3,19 @@ layout: wiki
 title: Google
 wiki_id: google
 kind: hub
-updated: 2026-11-30
+updated: 2026-12-03
 permalink: /wiki/google/
 ---
 
-Google 在群里主要以三样东西出现：[Gemini]({{ '/wiki/gemini/' | relative_url }}) 模型、编程工具 [Antigravity]({{ '/wiki/antigravity/' | relative_url }})，以及捆绑两者的 Google AI 订阅。截至 2026 年 11 月，群里对它的评价经历了一次反转：5 月就有群友说 Gemini「数值一直很好看，体感很垃圾」，3.5 Flash 发布后集体差评〔2026-05-19-daily#4〕〔2026-05-20-daily#11〕，6 月还得了「美国豆包」的外号〔2026-06-17-daily#12〕，9 月底一张流传的社区 Tier List 把 Google 全线放在最底部〔2026-09-27-daily#1〕；10 月 Gemini 4 Argon 起写作口碑上来，11 月 Carbon、Neon 上线后，几位群友把主力从 Opus 换成了 Neon〔2026-10-15-daily#4〕〔2026-11-29-daily#2〕。对公司本身，群里吐槽最多的是产品分裂、命名混乱和 Antigravity 难用，被概括为「谷歌病」〔2026-06-29-daily#12〕〔2026-07-01-daily#3〕〔2026-11-20-daily#7〕；8 月 DeepMind 高层换血〔2026-08-05-daily#1〕；11 月几位群友的 Google 账号被归到中国、用不了 agy〔2026-11-13-daily#7〕〔2026-11-27-daily#2〕。
+Google 在群里主要以三样东西出现：[Gemini]({{ '/wiki/gemini/' | relative_url }}) 模型、编程工具 [Antigravity]({{ '/wiki/antigravity/' | relative_url }})，以及捆绑两者的 Google AI 订阅。截至 2026 年 12 月初，群里对它的评价经历了一次反转：5 月就有群友说 Gemini「数值一直很好看，体感很垃圾」，3.5 Flash 发布后集体差评〔2026-05-19-daily#4〕〔2026-05-20-daily#11〕，6 月还得了「美国豆包」的外号〔2026-06-17-daily#12〕，9 月底一张流传的社区 Tier List 把 Google 全线放在最底部〔2026-09-27-daily#1〕；10 月 Gemini 4 Argon 起写作口碑上来，11 月 Carbon、Neon 上线后，几位群友把主力从 Opus 换成了 Neon〔2026-10-15-daily#4〕〔2026-11-29-daily#2〕，11 月 29 日 OpenRouter 上用户花在 Google 模型上的钱今年首次超过 Anthropic〔2026-12-01-daily#2〕。对公司本身，群里吐槽最多的是产品分裂、命名混乱和 Antigravity 难用，被概括为「谷歌病」〔2026-06-29-daily#12〕〔2026-07-01-daily#3〕〔2026-11-20-daily#7〕；8 月 DeepMind 高层换血〔2026-08-05-daily#1〕；11 月几位群友的 Google 账号被归到中国、用不了 agy〔2026-11-13-daily#7〕〔2026-11-27-daily#2〕。
 
 | 项目 | 内容 |
 |---|---|
 | 产品线 | 模型 Gemini（4 代为 Hydrogen / Neon / Argon / Carbon），工具 Antigravity（桌面、IDE、`agy` CLI），订阅 AI Pro / Ultra |
 | 订阅与价格要点 | 5 月 I/O 起 Ultra 分 $100、$200 两档〔2026-05-19-daily#4〕；10 月有群友测得 $200 档的 Argon 配额是 $100 档的 40 倍〔2026-10-28-daily#2〕 |
 | 群里的总体态度 | 11 月前以嘲讽为主〔2026-07-21-daily#10〕〔2026-09-28-daily#6〕；11 月模型口碑转好，「要不是 agy 拖后腿，我感觉谷歌要上天了」〔2026-11-23-daily#5〕 |
-| 对中国用户 | 账号关联地区被判为中国就用不了 Antigravity，网页 Gemini 不受影响〔2026-11-13-daily#7〕〔2026-11-27-daily#2〕；也有群友说谷歌是封号最少的一家〔2026-11-21-daily#10〕 |
-| 目前状况 | 11 月 10 日上线 Carbon、18 日上线 Neon〔2026-11-10-daily#11〕〔2026-11-18-daily#1〕；谷歌给出的 AA 指数 Neon 61、Carbon 60〔2026-11-18-daily#1〕 |
+| 对中国用户 | 账号关联地区被判为中国就用不了 Antigravity，网页 Gemini 不受影响〔2026-11-13-daily#7〕〔2026-11-27-daily#2〕；也有群友说谷歌是封号最少的一家〔2026-11-21-daily#10〕；12 月初有群友说 agy 已支持港澳〔2026-12-03-daily#7〕 |
+| 目前状况 | 11 月 10 日上线 Carbon、18 日上线 Neon〔2026-11-10-daily#11〕〔2026-11-18-daily#1〕；谷歌给出的 AA 指数 Neon 61、Carbon 60〔2026-11-18-daily#1〕；Neon 上线后 Google 在 OpenRouter 的花费份额从 10 月初约 30% 涨过 50%〔2026-12-01-daily#2〕；另一组数据里，T3 Code 用户中 Claude 的对话份额从 75% 降到 61%，Gemini 从 1% 涨到 15%，GPT 基本没动〔2026-12-02-daily#4〕 |
 
 ## 产品线
 
@@ -24,7 +24,7 @@ Google 在群里主要以三样东西出现：[Gemini]({{ '/wiki/gemini/' | rela
 | 产品 | 定位 | 群里的评价 | 目前状况 |
 |---|---|---|---|
 | [Gemini]({{ '/wiki/gemini/' | relative_url }}) | Google / DeepMind 的大模型系列，订阅里主要经 Antigravity 调用〔2026-10-25-daily#4〕 | 4 代之前跑分好看体感差〔2026-05-20-daily#11〕；10 月后写作被多位推崇〔2026-10-25-daily#4〕〔2026-11-16-daily#9〕 | Neon 成了几位群友的主力〔2026-11-29-daily#2〕 |
-| [Antigravity]({{ '/wiki/antigravity/' | relative_url }}) | 编程 agent，5 月 2.0 版独立成桌面应用并推出 `agy`〔2026-05-19-daily#4〕 | 夸的是里面的模型，软件本身多是吐槽〔2026-10-18-daily#8〕〔2026-11-21-daily#6〕 | 11 月多次重置额度〔2026-11-27-daily#3〕；地区检测严〔2026-11-23-daily#6〕 |
+| [Antigravity]({{ '/wiki/antigravity/' | relative_url }}) | 编程 agent，5 月 2.0 版独立成桌面应用并推出 `agy`〔2026-05-19-daily#4〕 | 夸的是里面的模型，软件本身多是吐槽〔2026-10-18-daily#8〕〔2026-11-21-daily#6〕 | 11 月 26 日、30 日两次提前重置额度〔2026-11-27-daily#3〕〔2026-12-01-daily#4〕；地区检测严〔2026-11-23-daily#6〕；一位群友统计 7 个 AI 群近 3 周，87 名实操者中 33 人在用，少于 Codex、多于 Claude Code〔2026-12-01-daily#2〕 |
 | [图像生成]({{ '/wiki/image-generation/' | relative_url }}) | Nano Banana 系列等生图模型 | Nano Banana 2 多轮修改易崩〔2026-04-22-daily#1〕；有群友说 GPT-Image-2 出来后就很久没用 Gemini 做图〔2026-05-13-daily#12〕 | 11 月有群友觉得 agy 里出图质量明显高于 Cursor 内置〔2026-11-07-daily#4〕 |
 
 成员页之外，群里零星提到的 Google 产品：
@@ -91,11 +91,11 @@ API 价格只收日报里出现过的数字。3.x Pro 系列日报未提及价�
 
 | 档位 | 价格 | 备注 |
 |---|---|---|
-| AI Pro | $20/月〔2026-05-20-daily#11〕 | 每月送 $10 API 抵用金〔2026-11-27-daily#2〕；10 月 15 日起可用 Argon〔2026-10-15-daily#4〕；Carbon 原本要约 $99 档，11 月 23 日起 Pro 也能用〔2026-11-21-daily#10〕〔2026-11-23-daily#4〕 |
+| AI Pro | $20/月〔2026-05-20-daily#11〕 | 每月送 $10 API 抵用金〔2026-11-27-daily#2〕；10 月 15 日起可用 Argon〔2026-10-15-daily#4〕；Carbon 原本要约 $99 档，11 月 23 日起 Pro 也能在 agy 里用〔2026-11-21-daily#10〕〔2026-11-23-daily#4〕；12 月初群里流传的一张来源未说明的整理表称 Gemini App 里用 Carbon 要 Ultra，有群友嫌 Pro 额度不够〔2026-12-03-daily#7〕 |
 | AI Ultra | $100 / $200 每月 | 5 月 I/O 新增 $100 档，原 $250 档降到 $200〔2026-05-19-daily#4〕；一位群友算出 $200 档折合 API 约 9000–12000 美元〔2026-10-31-daily#10〕 |
 | 土耳其区 Ultra | ₺1,479.99/月 | 一位群友换算约 $30（10 月）〔2026-10-14-daily#1〕 |
 | 新加坡区 Ultra | SGD 139.99 / 289.98 每月 | 分别对应 5 倍、20 倍 Pro 用量（11 月）〔2026-11-13-daily#7〕 |
-| 黑五折扣 | AI Plus、Pro 年付最高五折 | 现有订阅用户至 11 月 26 日，不含 Ultra〔2026-11-21-daily#10〕 |
+| 黑五折扣 | AI Plus、Pro 年付最高五折 | 现有订阅用户至 11 月 26 日，不含 Ultra〔2026-11-21-daily#10〕；一位群友以老会员半价买到 Pro $100/年〔2026-12-03-daily#7〕 |
 
 Antigravity、Flow 和 AI Credits 的额度全家共享〔2026-11-13-daily#7〕。
 
@@ -137,6 +137,7 @@ Antigravity、Flow 和 AI Credits 的额度全家共享〔2026-11-13-daily#7〕�
 - **对华**：6 月 G7 午餐会上 Demis Hassabis 与 Dario Amodei 呼吁建立排除中国的美国主导联盟〔2026-06-26-daily#6〕。11 月起多位群友的 Google 账号被归到中国，agy 用不了，归属不看登录 IP，可申请更改〔2026-11-13-daily#7〕〔2026-11-23-daily#6〕〔2026-11-27-daily#2〕。日报没有 Google 官方对华政策的公告。
 - **发布与政府**：6 月底传闻 Google 主动问美国政府 Gemini 3.5 Pro 要不要管制，得到「no need」；一位群友调侃这是「装作被政府 review 的样子晚发布」〔2026-06-29-daily#2〕〔2026-06-30-daily#3〕。8 月白宫召集 Meta、Anthropic、OpenAI、Google 讨论自愿网络安全测试框架〔2026-08-06-daily#4〕。
 - **开源立场**：7 月英伟达牵头的「开放安全 AI 联盟」成立时，Google 与 OpenAI 属于补签联名、未入盟的一方〔2026-07-28-daily#3〕。
+- **后量子密码**：12 月 3 日 Google 与 Amazon、Anthropic、Apple、Cloudflare、Microsoft、OpenAI、Oracle 联名，呼吁尽快迁移到 NIST 后量子密码标准〔2026-12-03-daily#1〕。
 - **水印**：SynthID 已为超 1000 亿张图片打水印，OpenAI 宣布加入〔2026-05-19-daily#4〕；10 月一篇文章拆解了它文字和图片两套做法，指出改写能消掉九成以上的文字水印〔2026-10-10-daily#12〕。
 
 ### 研究：DeepMind 的论文被挑刺多于被夸
@@ -148,6 +149,8 @@ Antigravity、Flow 和 AI Credits 的额度全家共享〔2026-11-13-daily#7〕�
 | 6 月 | Vision Banana：纯生图模型做分割和深度估计超过专家模型 | 一篇深度分析文章做了介绍〔2026-06-08-daily#5〕 |
 | 6 月 | 回测 GraphCast 天气预报 | 一篇文章指出后续 GenCast 等把对比基准换成了自家上一代模型〔2026-06-29-daily#3〕 |
 | 8 月 | ICML 立场论文 LLMs can't jump | 群里不买账，有群友说是「moving the goal post」〔2026-08-01-daily#4〕 |
+
+表外还有一例个人实验：12 月一位 Google 苏黎世研究员周末用笔记本跑 48 个多模态 agent 扫激光雷达数据，「发现」一座玛雅金字塔，结果它早已发表在杜兰大学团队的论文里。一篇文章把查重失败归为两层：遗址登记库只收走完建档流程的遗址，本身不全；查重只搜文字和坐标，而考古论文为防盗墓通常不写坐标〔2026-12-03-daily#4〕。
 
 ## 群里的态度变化
 
@@ -162,6 +165,7 @@ Antigravity、Flow 和 AI Credits 的额度全家共享〔2026-11-13-daily#7〕�
 | 9 月 | Tier List、Argon 发布 | 体感霸权模型编年里没有 Google，「Google：？」〔2026-09-28-daily#6〕；Argon 发布时「benchmark 很好看，用起来一坨」〔2026-09-30-daily#1〕 |
 | 10 月 | Argon 可用 | 写作被夸，额度被骂〔2026-10-14-daily#1〕〔2026-10-15-daily#4〕；一位群友说 Google 产品力一直不行，另一位说「聪明的人放到一起不一定做得出聪明的成果」〔2026-10-18-daily#8〕 |
 | 11 月 | Carbon、Neon 上线 | 「谷歌终于回来了，以后不担心封号了」〔2026-11-18-daily#1〕；多位群友从 Opus 换到 Neon，有人琢磨买 Google 股票〔2026-11-29-daily#2〕 |
+| 12 月初 | Neon 与 Astra 分工 | 几位群友让 Neon 理计划、做 review，执行交给 GPT-6 Astra，两位群友说 Neon 直接干细活容易出错〔2026-12-01-daily#1〕 |
 
 11 月 23 日流传的一张梗图把这次转向画了出来：上排「Gemini then」是 3.5 到 3.8 Flash 四条呆龙，下排「Gemini now」是 Gemini 4 四条金龙〔2026-11-23-daily#5〕。
 
@@ -176,6 +180,7 @@ Antigravity、Flow 和 AI Credits 的额度全家共享〔2026-11-13-daily#7〕�
 
 - **看衰的一方**：6 月 Polymarket 给 Google 年底拥有第一模型的概率 44%，一位群友的估计是「0%」〔2026-06-02-daily#4〕；8 月一条外部评论称 Qwen 3.8 Max 这级别的性能「是 Google 苦苦追寻而不得的」〔2026-08-03-daily#1〕。这些都是 Gemini 4 之前的看法。
 - **看好的一方**：11 月 19 日 Anthropic 上市当天，一位群友认为谷歌这波更新恰好说明用户迁移成本低，谷歌「只要跟得上，最后可能全拿」，问题是 Antigravity「太烂了」；另一位补充谷歌还握着分发渠道〔2026-11-19-daily#2〕。
+- **认为领先未必持久的一方**：OpenRouter 上 Google 花费超过 Anthropic 后，一位群友说「群众就是毫无粘性，模型就是 commodity，谁牛逼一周就切过去了」，各家「各领风骚一两周」，下一个「等 OAI 了」；另一位群友提醒 Claude 要是也天天重置额度，用户可能就回去了〔2026-12-01-daily#2〕。
 
 ### 搜索广告会不会被 agent 吃掉（10 月）
 
@@ -196,4 +201,5 @@ Antigravity、Flow 和 AI Credits 的额度全家共享〔2026-11-13-daily#7〕�
 | 2026-08 | Jeff Dean 离职，Demis 卸任 DeepMind CEO〔2026-08-05-daily#1〕 |
 | 2026-09 | 跳过 3.9，9 月 30 日发布 Gemini 4 Argon〔2026-09-30-daily#1〕 |
 | 2026-10 | Argon 开放，写作口碑起来、额度被骂〔2026-10-15-daily#4〕；TPUv7 vLLM 成绩公布〔2026-10-18-daily#11〕 |
-| 2026-11 | Carbon、Neon 上线，口碑转好〔2026-11-10-daily#11〕〔2026-11-23-daily#5〕；GTIG 机顶盒后门报告〔2026-11-08-daily#9〕；账号地区判定挡住国内用户用 agy〔2026-11-27-daily#2〕；`--agent` 4 倍扣额度风波〔2026-11-29-daily#3〕 |
+| 2026-11 | Carbon、Neon 上线，口碑转好〔2026-11-10-daily#11〕〔2026-11-23-daily#5〕；GTIG 机顶盒后门报告〔2026-11-08-daily#9〕；账号地区判定挡住国内用户用 agy〔2026-11-27-daily#2〕；`--agent` 4 倍扣额度风波〔2026-11-29-daily#3〕；29 日 OpenRouter 上 Google 花费今年首超 Anthropic〔2026-12-01-daily#2〕 |
+| 2026-12 | T3 Code 数据显示 Neon 抢的是 Claude 的份额〔2026-12-02-daily#4〕；与七家公司联名催迁后量子密码〔2026-12-03-daily#1〕 |

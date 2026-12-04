@@ -3,11 +3,11 @@ layout: wiki
 title: 前沿模型
 wiki_id: frontier-models
 kind: hub
-updated: 2026-11-30
+updated: 2026-12-03
 permalink: /wiki/frontier-models/
 ---
 
-本页横向比较群里常用的六条闭源前沿模型线：Anthropic 的 Fable、Opus，OpenAI 的 GPT-6 Astra、Sol，Google 的 Gemini，xAI 的 Grok。日报存档期间，一位群友统计的「体感霸权模型」从 GPT-5.5 换到 Fable 5，再到 GPT-6 Astra 和 Opus 5.5，单个模型的领先期短的只有十几天〔2026-09-28-daily#6〕。截至 2026 年 11 月，9 月以后的分工讨论多围绕 Opus 5.5 和 Astra 展开，11 月下旬 Gemini 4 Neon 成了几位群友的新主力〔2026-10-13-daily#5〕〔2026-11-17-daily#2〕〔2026-11-29-daily#2〕。多位群友混用多家模型，各人的分工不同〔2026-08-31-daily#3〕〔2026-10-13-daily#5〕〔2026-11-29-daily#2〕。
+本页横向比较群里常用的六条闭源前沿模型线：Anthropic 的 Fable、Opus，OpenAI 的 GPT-6 Astra、Sol，Google 的 Gemini，xAI 的 Grok。日报存档期间，一位群友统计的「体感霸权模型」从 GPT-5.5 换到 Fable 5，再到 GPT-6 Astra 和 Opus 5.5，单个模型的领先期短的只有十几天〔2026-09-28-daily#6〕。截至 2026 年 12 月初，9 月以后的分工讨论多围绕 Opus 5.5 和 Astra 展开，11 月下旬 Gemini 4 Neon 成了几位群友的新主力，12 月初几位群友用 Neon 定方向、Astra 执行〔2026-10-13-daily#5〕〔2026-11-17-daily#2〕〔2026-11-29-daily#2〕〔2026-12-01-daily#1〕。多位群友混用多家模型，各人的分工不同〔2026-08-31-daily#3〕〔2026-10-13-daily#5〕〔2026-11-29-daily#2〕。
 
 ## 对比
 
@@ -17,7 +17,7 @@ permalink: /wiki/frontier-models/
 | [Claude Opus]({{ '/wiki/claude-opus/' | relative_url }}) | Anthropic 主力线，Opus 5 起是 Max 默认模型〔2026-07-24-daily#1〕 | 5.5 为 $4/$20〔2026-09-22-daily#1〕；国内用不了〔2026-09-27-daily#1〕 | 6 月初 4.8 被嫌退步，有人回退旧版〔2026-06-03-daily#1〕；5.5 口碑回升，快、适合调度〔2026-10-02-daily#10〕〔2026-11-13-daily#6〕 | Opus 5.5；11 月有群友遇到安全拦截变严〔2026-11-02-daily#3〕 |
 | [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) | OpenAI 旗舰，GPT-6 起排在 Sol 之上〔2026-09-22-daily#3〕 | API $10/$50〔2026-09-03-daily#2〕；ChatGPT Pro 或 Codex 可用〔2026-09-04-daily#1〕 | 规格明确的长任务强〔2026-10-20-daily#6〕；过度工程、防御式措辞、烧额度〔2026-10-21-daily#1〕〔2026-09-13-daily#1〕 | 6.2 Astra 11 月中旬上线 Codex，评价不一〔2026-11-17-daily#1〕〔2026-11-21-daily#5〕 |
 | [GPT Sol 系列]({{ '/wiki/gpt-sol/' | relative_url }}) | 5.6 起的旗舰档命名，GPT-6 起上面多了 Astra〔2026-06-26-daily#1〕〔2026-09-22-daily#3〕 | GPT-6 Sol 降到 $2/$10〔2026-09-22-daily#3〕 | 5.6 执行踏实、不如 Fable 聪明〔2026-07-10-daily#1〕；过度设计、慢〔2026-07-31-daily#17〕 | 6.2 Sol 已进 Codex〔2026-11-17-daily#1〕，两派对立〔2026-11-24-daily#3〕 |
-| [Gemini]({{ '/wiki/gemini/' | relative_url }}) | Google；Gemini 4 按元素命名分档〔2026-11-18-daily#1〕 | Neon $3/$15〔2026-11-18-daily#1〕；订阅主要经 Antigravity〔2026-10-25-daily#4〕 | 4 代之前跑分好看体感差〔2026-05-19-daily#4〕；10 月起写作被多位夸〔2026-11-16-daily#9〕 | Neon 成为几位群友主力〔2026-11-29-daily#2〕 |
+| [Gemini]({{ '/wiki/gemini/' | relative_url }}) | Google；Gemini 4 按元素命名分档〔2026-11-18-daily#1〕 | Neon $3/$15〔2026-11-18-daily#1〕；订阅主要经 Antigravity〔2026-10-25-daily#4〕 | 4 代之前跑分好看体感差〔2026-05-19-daily#4〕；10 月起写作被多位夸〔2026-11-16-daily#9〕 | Neon 成为几位群友主力，多用来定方向、review〔2026-11-29-daily#2〕〔2026-12-01-daily#1〕 |
 | [Grok]({{ '/wiki/grok/' | relative_url }}) | xAI；群里拿来干量大的脏活和 Claude 拒绝的任务〔2026-09-21-daily#5〕〔2026-09-09-daily#9〕 | 4.7 为 $2/$6〔2026-09-21-daily#5〕；订阅额度大〔2026-07-30-daily#1〕 | 额度大、快、限制松都有人提到〔2026-08-16-daily#1〕〔2026-09-09-daily#9〕〔2026-10-29-daily#3〕；终端编程落后 Fable〔2026-09-21-daily#5〕 | Grok 4.7；11 月初几位吐槽降智卡顿〔2026-11-07-daily#3〕 |
 
 ## 档位与价格
@@ -59,15 +59,18 @@ Neon 的定位在 Hydrogen 和 Carbon 之间〔2026-11-18-daily#1〕；4 Argon �
 | 9 月 | Astra 写 plan，Terra 或 Luna 执行 | 一位群友提出，另一位认可〔2026-09-12-daily#1〕〔2026-09-16-daily#3〕〔2026-09-24-daily#8〕 |
 | 9–10 月 | Astra 思考和派活，Opus 5.5 干活 | 两位群友〔2026-09-30-daily#9〕〔2026-10-13-daily#5〕；另一位让 Opus 当中层、Sonnet 和 Sol 当劳工〔2026-10-13-daily#5〕 |
 | 10–11 月 | Claude 写指令或调度，Gemini、Sol 干活 | 一位群友〔2026-10-16-daily#5〕〔2026-11-13-daily#6〕 |
-| 11 月 | Neon 做计划或带队，Astra 执行、开荒 | 几位群友〔2026-11-29-daily#2〕〔2026-11-30-daily#3〕 |
+| 11 月–12 月初 | Neon 做计划、带队或 review，Astra 执行、开荒；有人再加 Claude 做第三方 review | 几位群友〔2026-11-29-daily#2〕〔2026-11-30-daily#3〕〔2026-12-01-daily#1〕 |
 
 按场景，群里提到的选择（注明时期和人数）：
 
 - **写作**：4 月多位群友认为 Opus 写作好〔2026-04-16-daily#11〕；7 月底一位群友的排位是 Gemini 最强、GPT 蛮差〔2026-07-30-daily#4〕；10–11 月多位群友夸 Gemini 4 写作，有人最后都让 Gemini 把关重写〔2026-11-16-daily#9〕〔2026-11-23-daily#5〕。GPT 写报告处处免责，是 11 月几位群友的共同抱怨〔2026-11-13-daily#6〕。
 - **长任务放手跑**：6 月一位群友用 GPT-5.5 一个目标跑几十小时〔2026-06-06-daily#3〕；7 月一位群友说用 GPT-5.6 时可以 set and forget，用 Claude 或 Gemini 干超过半小时就会焦虑〔2026-07-31-daily#17〕。
 - **急活、排障**：10 月一位群友的 Web 应用在福建打不开，Astra 查不出、Opus 5.5 很快查明是域名被屏蔽，另一位附议它处理 incident 更强〔2026-10-01-daily#7〕；11 月一位群友说 Opus 干苦力活「又快又准」，Astra 适合不盯着的时候用〔2026-11-17-daily#2〕。
-- **写清楚的大活**：一位群友把苦力活完整写进 markdown 再整个交给 Astra〔2026-11-17-daily#2〕；另一位日常用 6.1 Sol high，审核和设计方案用 Astra〔2026-11-16-daily#8〕。
+- **写清楚的大活**：一位群友把苦力活完整写进 markdown 再整个交给 Astra〔2026-11-17-daily#2〕；另一位日常用 6.1 Sol high，审核和设计方案用 Astra〔2026-11-16-daily#8〕；12 月初一位群友认为只要说得清什么是对的，Astra 就是最好的选择，需要发挥时先让 Neon 发挥，再把细节写成「什么是对的」交给 Astra〔2026-12-01-daily#1〕。
 - **前端审美**：10 月一位群友认为 Gemini 4 做网站「远远不如 opus 5.5」〔2026-10-14-daily#1〕；11 月底换到 Neon 的群友也承认前端还是 Opus 5.5 好〔2026-11-29-daily#2〕。
+- **守规则的细活**：12 月初一位群友在文档里写明 comment 必须锚定原文，Opus 和 Fable 从没出错，Neon 一上来就把 comment 删了；另一位也说 Neon 干细活会出错〔2026-12-01-daily#1〕。
+- **写代码与复合型工作**：12 月初一位群友认为 coding 还是 Opus「独一份儿」，带 research 的复合型工作用 Astra 6，Fable 好但太贵〔2026-12-01-daily#1〕。
+- **开放式科研优化**：12 月初群里转的一篇文章介绍，一个天文团队让编程 agent 反复改写海王星外天体搜索程序，同样设置下 Fable 5.2 第 3 轮就超过 Opus 5.5 跑 152 轮的最好成绩；两种方案的总账面成本分别是 238 美元（Fable）和 630 美元（Opus）〔2026-12-03-daily#3〕。
 - **简单活图速度**：7 月一位群友简单任务用 Gemini 3.5 Flash，难任务用 Opus，因为「一次能完工不返工」〔2026-07-07-daily#18〕；8 月他把简单活交给 Grok fast 和 Gemini Flash，大活才上 Sol xhigh〔2026-08-22-daily#7〕。
 
 几条跨模型的经验：
@@ -92,9 +95,11 @@ Neon 的定位在 Hydrogen 和 Carbon 之间〔2026-11-18-daily#1〕；4 Argon �
 - **认为溢出的一方**：9 月一位群友说 90% 以上的任务都在用便宜模型，10 月又说 95% 以上，只有长时间自主或一点错都不能犯的任务才需要强模型〔2026-09-02-daily#4〕〔2026-10-13-daily#5〕；11 月又有至少四位群友说智能已经溢出或够大多数行业用〔2026-11-16-daily#8〕〔2026-11-24-daily#3〕。
 - **认为不够的一方**：一位群友说几年前的一句话 TODO 至今仍要扩写 100 倍 AI 才能干好〔2026-11-13-daily#6〕；另一位认为 Astra 这一级也常犯错，尤其是视觉类的活〔2026-11-16-daily#8〕。
 
+12 月初还有一位群友换了个角度：模型能力普遍到了一个阶段，各家的特色比能力水平更重要〔2026-12-01-daily#2〕。
+
 ### 榜单能不能信
 
-下表后三份排名都有群友质疑，社区 Tier List 则没有人反对。
+下表除社区 Tier List 外，几份排名都有群友质疑或追问。
 
 | 榜单 | 结果 | 群里的反应 |
 |---|---|---|
@@ -102,6 +107,7 @@ Neon 的定位在 Hydrogen 和 Carbon 之间〔2026-11-18-daily#1〕；4 Argon �
 | 群友自测（9 月底） | Astra 当裁判时 6.1 Sol 第一，换 GLM 当裁判 Opus 5.5 第一〔2026-09-30-daily#9〕 | 有群友怀疑 Astra 裁判不中立〔2026-09-30-daily#9〕 |
 | AA 指数 v5.0（10 月底） | Opus 5.5 58，Astra 57，Fable 5.1 只有 49〔2026-10-29-daily#3〕 | 一位群友称「完全扯淡」〔2026-10-29-daily#3〕 |
 | GDPx 软件工程（11 月） | Fable 5.2 24.4% 断档，6.2 Astra 13.3%〔2026-11-26-daily#1〕 | 只有 15 题，两位群友不信〔2026-11-26-daily#1〕 |
+| AA 指数 v5.0.2（12 月初） | Fable 5.2 65，6.2 Astra 与 Neon 并列 62〔2026-12-02-daily#3〕 | 有群友问为何 Astra 用起来更笨，另一位答榜单题目说得清楚，Astra 怕模糊任务〔2026-12-02-daily#3〕 |
 
 ### 谁领先谁
 
@@ -120,4 +126,4 @@ Neon 的定位在 Hydrogen 和 Carbon 之间〔2026-11-18-daily#1〕；4 Argon �
 | 2026-08 | Grok 订阅折扣引来一轮薅羊毛，热度被比作御三家〔2026-08-16-daily#1〕 |
 | 2026-09 | Astra（3 日）和 Opus 5.5（22 日）相继发布，一位群友统计的体感领先从 Fable 换到 Astra 再到 Opus 5.5〔2026-09-28-daily#6〕 |
 | 2026-10 | Gemini 4 Argon 13 日起可用〔2026-10-13-daily#1〕，写作口碑起来〔2026-10-25-daily#4〕；Carbon 在 AA 指数上拿到 59 分〔2026-10-28-daily#1〕 |
-| 2026-11 | Fable 5.2 降价 20%〔2026-11-09-daily#1〕，6.2 Astra、Sol 上线〔2026-11-17-daily#1〕；几位群友从 Opus 换到 Neon〔2026-11-29-daily#2〕 |
+| 2026-11 | Fable 5.2 降价 20%〔2026-11-09-daily#1〕，6.2 Astra、Sol 上线〔2026-11-17-daily#1〕；几位群友从 Opus 换到 Neon〔2026-11-29-daily#2〕；29 日 OpenRouter 上 Google 模型花费今年首次超过 Anthropic〔2026-12-01-daily#2〕 |

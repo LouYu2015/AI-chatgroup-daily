@@ -84,7 +84,7 @@ groups:
     tags: [
       anthropic, claude, claude-opus, opus-5, opus-4-8, opus-4-7, opus-4-6, sonnet, sonnet-5,
       fable-5, mythos, claude-design, claude-ban, opus-degradation, anthropic-ipo,
-      system-card, j-space, claude-outage,
+      system-card, j-space, claude-outage, opus-5-5,
     ]
   - name: OpenAI
     tags: [
@@ -106,7 +106,7 @@ groups:
     tags: [
       codex, codex-quota, codex-reset, reset, banked-reset, reset-card, codex-goal, codex-app,
       claude-code, cursor, copilot, opencode, antigravity, openclaw, grok-cli, herdr, herd,
-      paseo, agenthub, manus, superpowers, workbuddy, openrouter, ollama-cloud, tavily, mcp,
+      paseo, orca, agenthub, manus, superpowers, workbuddy, openrouter, ollama-cloud, tavily, mcp,
       cli, tui, playwright, api,
     ]
   - name: Agent 与工程方法
@@ -117,14 +117,14 @@ groups:
       computer-use, browser-automation, tool-use, model-routing, rag, distillation, know-how,
       instruction-following, agent-orchestration, agent-safety, a2a,
       session-management, remote-control, documentation, git, github, disposable-software,
-      decision-model, personal-agent,
+      decision-model, personal-agent, soul-md,
     ]
   - name: 模型评测与原理
     tags: [
       benchmark, model-comparison, model-evaluation, model-selection, model-release,
       model-regression, open-source, open-weights, interpretability, ai-math, fields-medal, reinforcement-learning, model-bias,
       llm-basics,
-      rlhf, kv-cache, rope, nvfp4, performance, math-harness,
+      rlhf, kv-cache, rope, nvfp4, performance, math-harness, formal-math, lean, ai-for-science,
     ]
   - name: 价格与商业
     tags: [
@@ -135,7 +135,7 @@ groups:
   - name: 安全与政策
     tags: [
       security, ai-safety, privacy, export-control, account-ban, prompt-injection, model-refusal,
-      ai-regulation, misinformation, reverse-engineering,
+      ai-regulation, misinformation, reverse-engineering, watermark, post-quantum-crypto,
     ]
   - name: 本地推理与硬件
     tags: [
@@ -145,7 +145,7 @@ groups:
   - name: 语音与多模态
     tags: [
       voice-input, voiceflow, typeless, speech-recognition, whisper, tts, image-generation,
-      ai-video, seedance, product-video,
+      ai-video, seedance, product-video, 3d-modeling,
     ]
   - name: 工作与生活
     tags: [
@@ -175,6 +175,7 @@ names:
   system-card: 系统卡
   j-space: J-space
   claude-outage: Claude 宕机
+  opus-5-5: Opus 5.5
   # OpenAI
   openai: OpenAI
   gpt-6: GPT-6
@@ -248,6 +249,7 @@ names:
   herdr: Herdr
   herd: Herd
   paseo: Paseo
+  orca: Orca
   agenthub: AgentHub
   manus: Manus
   superpowers: Superpowers
@@ -299,6 +301,7 @@ names:
   disposable-software: 一次性软件
   decision-model: 决策模型
   personal-agent: 个人 Agent
+  soul-md: SOUL.md
   # 模型评测与原理
   benchmark: 基准测试
   model-comparison: 模型对比
@@ -320,6 +323,9 @@ names:
   nvfp4: NVFP4
   performance: 性能
   math-harness: Math Harness
+  formal-math: 形式化数学
+  lean: Lean
+  ai-for-science: AI for Science
   # 价格与商业
   model-pricing: 模型定价
   token-economics: Token 经济学
@@ -349,6 +355,8 @@ names:
   ai-regulation: AI 监管
   misinformation: 虚假信息
   reverse-engineering: 逆向工程
+  watermark: AI 水印
+  post-quantum-crypto: 后量子密码
   # 本地推理与硬件
   local-inference: 本地推理
   hardware: 硬件
@@ -379,6 +387,7 @@ names:
   ai-video: AI 视频
   seedance: Seedance
   product-video: 产品视频
+  3d-modeling: 3D 建模
   # 工作与生活
   future-of-work: 工作的未来
   fake-work: Fake Work
@@ -427,6 +436,11 @@ notes:
   tokenmaxxing: 把 token 消耗量当 KPI 的现象
   loop-engineering: 设计 Agent 自主迭代循环
   math-harness: 群友搭的数学证明 harness
+  formal-math: 形式化数学与机器可验证的证明（Lean、Coq、Isabelle 等证明助手，证明核验）；AI 做数学但不涉及形式化用 ai-math
+  lean: 证明助手 Lean 本身（Lean 代码、Mathlib 等）；讲形式化证明时同时打 formal-math
+  ai-for-science: AI 用于科研发现（天文、物理、生物等），纯数学用 ai-math / formal-math
+  soul-md: 给 Agent 写的人格/价值观文件 SOUL.md
+  orca: Agent 终端管理工具 Orca
   disposable-software: 用完即弃的一次性小软件
   voice-input: 用语音打字的输入工具和习惯（Typeless、VoiceFlow 等）；语音转写模型本身用 speech-recognition
   speech-recognition: 语音转文字的模型和技术（Whisper、ASR、会议录音转写）

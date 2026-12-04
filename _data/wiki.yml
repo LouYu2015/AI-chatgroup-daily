@@ -107,7 +107,7 @@ pages:
   - id: ai-math
     title: AI 数学
     kind: concept
-    tags: [ai-math, formal-math, math-harness]
+    tags: [ai-math, formal-math, lean, math-harness]
   - id: lao-ya-tang
     title: 老鸭汤
     kind: tool
@@ -247,7 +247,7 @@ pages:
   - id: ai-security
     title: AI 安全与 Agent 安全
     kind: concept
-    tags: [security, ai-safety, agent-safety]
+    tags: [security, ai-safety, agent-safety, post-quantum-crypto, watermark]
   - id: business-model
     title: AI 商业模式与创业
     kind: concept
