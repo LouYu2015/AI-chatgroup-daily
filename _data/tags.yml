@@ -91,6 +91,8 @@ groups:
       openai, gpt-6, gpt-6-astra, astra-cost, gpt-5-6, gpt-5-5, gpt-5, sol, luna, gpt-pro,
       chatgpt, chatgpt-ads, gpt-image-2, openai-devday, gpt,
     ]
+  - name: Google
+    tags: [gemini, gemini-flash, gemini-3-5-flash, neon]
   - name: 国产模型
     tags: [
       deepseek, deepseek-v4, deepseek-v4-pro, deepseek-flash, v4-flash, v4-pro, dsh, kimi,
@@ -99,14 +101,14 @@ groups:
     ]
   - name: 其他海外模型
     tags: [
-      gemini, gemini-flash, gemini-3-5-flash, neon, jev, grok, grok-4-5, grok-4-6, supergrok-heavy, meta,
+      jev, grok, grok-4-5, grok-4-6, supergrok-heavy, meta,
       muse, muse-spark, microsoft, mai, mai-thinking-1, hugging-face,
     ]
   - name: 编程工具与产品
     tags: [
       codex, codex-quota, codex-reset, reset, banked-reset, reset-card, codex-goal, codex-app,
       claude-code, cursor, copilot, opencode, antigravity, openclaw, grok-cli, herdr, herd,
-      paseo, orca, agenthub, manus, superpowers, workbuddy, openrouter, ollama-cloud, tavily, mcp,
+      paseo, orca, agenthub, manus, superpowers, workbuddy, openrouter, ollama-cloud, tavily,
       cli, tui, playwright, api,
     ]
   - name: Agent 与工程方法
@@ -115,7 +117,7 @@ groups:
       context-infrastructure, context-engineering, agent-memory, skill, workflow,
       prompt-engineering, methodology, loop-engineering, tdd, testing, code-review,
       computer-use, browser-automation, tool-use, model-routing, rag, distillation, know-how,
-      instruction-following, agent-orchestration, agent-safety, a2a,
+      instruction-following, agent-orchestration, agent-safety, a2a, mcp,
       session-management, remote-control, documentation, git, github, disposable-software,
       decision-model, personal-agent, soul-md,
     ]

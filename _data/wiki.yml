@@ -187,7 +187,7 @@ pages:
   - id: agent-engineering
     title: Agent 工程
     kind: hub
-    members: [skill, harness, multi-agent, context-engineering, context-infrastructure, lao-ya-tang, agent-memory, know-how-distillation]
+    members: [skill, harness, multi-agent, context-engineering, context-infrastructure, lao-ya-tang, agent-memory, know-how-distillation, mcp]
     tags: [agent, workflow]
   # ── 自选页面（2026-12-01 夜，用户授权自选；待用户逐页决定去留）──
   - id: personal-agent
@@ -324,7 +324,7 @@ pages:
   - id: coding-practice
     title: 编程实践
     kind: hub
-    members: [vibe-coding, code-review, testing, prompt-engineering, mcp, reverse-engineering, game-dev]
+    members: [vibe-coding, code-review, testing, prompt-engineering, reverse-engineering, game-dev]
     tags: [developer-experience, methodology]
   - id: cost
     title: 额度与成本
