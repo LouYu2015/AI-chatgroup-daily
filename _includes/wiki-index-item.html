@@ -1,9 +1,8 @@
 {%- comment -%} wiki 栏目首页的一行：标题、类型、截至日期、导语。参数 p：wiki 页 {%- endcomment -%}
-{%- assign kind_labels = "hub:综述,model:模型,tool:工具,concept:概念" | split: "," -%}
-{%- assign kind_label = "" -%}
-{%- for k in kind_labels -%}{%- assign kv = k | split: ":" -%}{%- if kv[0] == include.p.wiki.kind -%}{%- assign kind_label = kv[1] -%}{%- endif -%}{%- endfor -%}
+{%- assign kind_key = 'wiki_kinds.' | append: include.p.wiki.kind -%}
+{%- assign kind_label = kind_key | i18n | default: '' -%}
 <li>
       <a class="wiki-title" href="{{ include.p.url | relative_url }}">{{ include.p.title }}</a>
-      <span class="wiki-stat">{{ kind_label }} · 截至 {{ include.p.updated }} · {{ include.p.ref_posts }} 篇日报</span>
+      <span class="wiki-stat">{{ 'wiki.index_stat' | t: include.p.ref_posts, kind: kind_label, date: include.p.updated }}</span>
       <p class="wiki-lead">{{ include.p.lead | truncate: 140 }}</p>
     </li>

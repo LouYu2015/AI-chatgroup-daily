@@ -25,6 +25,14 @@ analytics:
 lang: zh-CN
 timezone: Asia/Shanghai
 
+# 中英双语：英文版是 en/ 下单独构建的第二个站点（配置叠加 _config_en.yml，输出到本站的 /en/），
+# 两版共用插件、模板和 _data，界面文字见 _data/i18n.yml，插件见 _plugins/i18n.rb
+i18n:
+  root: /AI-chatgroup-daily         # 两版共用的根：Pagefind 索引在 <root>/pagefind/
+  alt_lang: en
+  alt_baseurl: /AI-chatgroup-daily/en
+  alt_source: en                    # 英文版源目录（相对本站 source），判断英文版有没有对应页面
+
 toc: true
 
 paginate: 10
@@ -72,6 +80,7 @@ compress_html:
     envs: [development]
 
 exclude:
+  - en # 英文版，单独构建（见上面的 i18n）
   - "*.gem"
   - "*.gemspec"
   - docs

@@ -5,13 +5,24 @@
   - 结果仍渲染进主题的 #search-results，显示/隐藏仍由主题的 JS 负责；
     桌面端搜索框为空时，这里额外显示 #search-hints（最近热门标签 + 快捷键，见 search-results.html）
   - 注意：主题的 compress_html 会把换行压掉，脚本里只能用块注释
+  - 界面文字取自 _data/i18n.yml 的 search / kinds（按 site.lang）；英文版和中文版共用站点根目录下的同一个
+    /pagefind/（Pagefind 按 <html lang> 分语言建索引），所以 BASE 用 site.i18n.root 而不是本版的 baseurl
 -->
 
 <script type="module">
-  const BASE = '{{ "/pagefind/" | relative_url }}';
+  const BASE = '{{ site.i18n.root | default: site.baseurl }}/pagefind/';
   const NO_RESULTS = '{{ site.data.locales[include.lang].search.no_results }}';
   const PAGE_SIZE = 10;
-  const TYPES = { 日报: 'daily', 周报: 'weekly', 实测: 'review', Wiki: 'wiki' };
+  {%- assign _kinds = 'kinds' | i18n %}
+  const TYPES = { [{{ _kinds.daily | jsonify }}]: 'daily', [{{ _kinds.weekly | jsonify }}]: 'weekly', [{{ _kinds.review | jsonify }}]: 'review', Wiki: 'wiki' };
+  const DAILY = {{ _kinds.daily | jsonify }};
+  /* 界面文字：{n} 等占位符替换；{ one, other } 按单复数选 */
+  const STR = {{ 'search' | i18n | jsonify }};
+  const t = (key, vars = {}) => {
+    let s = STR[key];
+    if (s && typeof s === 'object') s = vars.n === 1 && s.one ? s.one : s.other;
+    return String(s).replace(/\{(\w+)\}/g, (m, k) => (k in vars ? vars[k] : m));
+  };
 
   const input = document.getElementById('search-input');
   const results = document.getElementById('search-results');
@@ -95,21 +106,21 @@
 
     const items = subs.length
       ? subs.map((s) => {
-          const subTitle = s.title && s.title !== title ? s.title : '导读';
+          const subTitle = s.title && s.title !== title ? s.title : t('lead');
           return `<li><a class="pf-sub" href="${s.url}"><span class="pf-sub-title">${markTerms(subTitle)}</span><span class="pf-excerpt">…${tidyMarks(dropHeading(s.excerpt, s.title))}…</span></a></li>`;
         }).join('')
       : `<li><a class="pf-sub" href="${data.url}"><span class="pf-excerpt">…${tidyMarks(data.excerpt)}…</span></a></li>`;
 
     /* 标题里已经写了类型（群聊日报 / 群聊周报 / 群友实测）；日报标题还带日期，其他的补上日期 */
     /* wiki 页标题里没有类型，补上「Wiki · 截至 日期」 */
-    const metaText = type === 'Wiki' ? `Wiki${date ? ` · 截至 ${date}` : ''}` : date;
-    const meta = metaText && type !== '日报' ? `<div class="pf-meta"><span>${metaText}</span></div>` : '';
+    const metaText = type === 'Wiki' ? (date ? t('wiki_meta', { date }) : 'Wiki') : date;
+    const meta = metaText && type !== DAILY ? `<div class="pf-meta"><span>${metaText}</span></div>` : '';
     return `
       <article class="pf-result">
         ${meta}
         <h2 class="pf-title"><a href="${data.url}">${markTerms(title)}</a></h2>
         <ul class="pf-subs">${items}</ul>
-        ${hidden > 0 ? `<div class="pf-foot">另有 ${hidden} 个小节命中</div>` : ''}
+        ${hidden > 0 ? `<div class="pf-foot">${t('more_hits', { n: hidden })}</div>` : ''}
       </article>`;
   }
 
@@ -121,9 +132,9 @@
       `<button type="button" data-pf-sort="${value}" class="${state.sort === value ? 'active' : ''}">${label}</button>`;
     return `
       <div class="pf-toolbar">
-        <div class="pf-summary">共 ${total} 篇</div>
-        <div class="pf-seg pf-seg-type" role="group" aria-label="文章类型">${typeBtn('', '全部', all)}${Object.keys(TYPES).map((t) => typeBtn(t, t, counts[t] || 0)).join('')}</div>
-        <div class="pf-seg pf-seg-sort" role="group" aria-label="排序">${sortBtn('relevance', '相关')}${sortBtn('date', '最新')}</div>
+        <div class="pf-summary">${t('total', { n: total })}</div>
+        <div class="pf-seg pf-seg-type" role="group" aria-label="${t('type_label')}">${typeBtn('', t('all'), all)}${Object.keys(TYPES).map((k) => typeBtn(k, k, counts[k] || 0)).join('')}</div>
+        <div class="pf-seg pf-seg-sort" role="group" aria-label="${t('sort_label')}">${sortBtn('relevance', t('relevance'))}${sortBtn('date', t('newest'))}</div>
       </div>`;
   }
 
@@ -141,7 +152,7 @@
     if (pending.length) {
       results.insertAdjacentHTML(
         'beforeend',
-        `<div class="pf-more w-100 text-center my-3"><button type="button" class="btn btn-outline-secondary btn-sm">显示更多（还有 ${pending.length} 篇）</button></div>`
+        `<div class="pf-more w-100 text-center my-3"><button type="button" class="btn btn-outline-secondary btn-sm">${t('show_more', { n: pending.length })}</button></div>`
       );
       results.querySelector('.pf-more button').addEventListener('click', () => showMore(myToken));
     }
@@ -159,7 +170,7 @@
     try {
       pf = await getPagefind();
     } catch (e) {
-      results.innerHTML = '<p class="pf-empty">搜索索引未生成。本地预览请在构建后运行 <code>npx pagefind --site _site</code>。</p>';
+      results.innerHTML = `<p class="pf-empty">${t('no_index')}</p>`;
       return;
     }
     const opts = { filters: state.type ? { type: state.type } : {} };
@@ -175,7 +186,7 @@
       results.insertAdjacentHTML(
         'beforeend',
         state.type
-          ? `<p class="pf-empty">${esc(state.type)}里没有找到，<button type="button" class="btn btn-link p-0 align-baseline" data-pf-type="">看看全部</button></p>`
+          ? `<p class="pf-empty">${t('none_in_type', { type: esc(state.type) })}<button type="button" class="btn btn-link p-0 align-baseline" data-pf-type="">${t('see_all')}</button></p>`
           : `<p class="pf-empty">${NO_RESULTS}</p>`
       );
       return;

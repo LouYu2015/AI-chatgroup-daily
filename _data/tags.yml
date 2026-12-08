@@ -7,6 +7,7 @@
 #   没归组、出现 ≥3 次的标签显示在「其他」，其余折叠进长尾。
 # - names：页面上显示的名字（产品名用正确大小写，概念用中文）；URL 仍用英文 ID。
 #   没列的标签直接显示英文 ID。也喂给模型，写成「model-pricing（模型定价）」当释义。
+# - names_en：英文版（en/）的显示名，与 names 一一对应；groups 里的 name_en 是英文版的分组名（没有就用 name）。
 # - notes：只喂给模型的一句说明，给容易混淆或看名字猜不出意思的标签。
 # - not_in_top：几乎每篇都有、不说明文章主题的标签。不进文章底部的前 8 个标签，
 #   也不进「最近热门」；标签页照常列出。改了之后在主仓库运行 retag_posts.py。
@@ -94,17 +95,20 @@ groups:
   - name: Google
     tags: [gemini, gemini-flash, gemini-3-5-flash, neon]
   - name: 国产模型
+    name_en: Chinese Models
     tags: [
       deepseek, deepseek-v4, deepseek-v4-pro, deepseek-flash, v4-flash, v4-pro, dsh, kimi,
       kimi-k3, k2-6, moonshot, glm, glm-5-2, glm-5-3-flash, qwen, qwen-3-8-27b, qwen-3-6,
       minimax, minimax-h3, doubao, doubao-2-1,
     ]
   - name: 其他海外模型
+    name_en: Other Models
     tags: [
       jev, grok, grok-4-5, grok-4-6, supergrok-heavy, meta,
       muse, muse-spark, microsoft, mai, mai-thinking-1, hugging-face,
     ]
   - name: 编程工具与产品
+    name_en: Coding Tools & Products
     tags: [
       codex, codex-quota, codex-reset, reset, banked-reset, reset-card, codex-goal, codex-app,
       claude-code, cursor, copilot, opencode, antigravity, openclaw, grok-cli, herdr, herd,
@@ -112,6 +116,7 @@ groups:
       cli, tui, playwright, api,
     ]
   - name: Agent 与工程方法
+    name_en: Agents & Engineering
     tags: [
       agent, multi-agent, subagent, harness, vibe-coding, ai-coding, context-management,
       context-infrastructure, context-engineering, agent-memory, skill, workflow,
@@ -122,6 +127,7 @@ groups:
       decision-model, personal-agent, soul-md,
     ]
   - name: 模型评测与原理
+    name_en: Evaluation & How Models Work
     tags: [
       benchmark, model-comparison, model-evaluation, model-selection, model-release,
       model-regression, open-source, open-weights, interpretability, ai-math, fields-medal, reinforcement-learning, model-bias,
@@ -129,27 +135,32 @@ groups:
       rlhf, kv-cache, rope, nvfp4, performance, math-harness, formal-math, lean, ai-for-science,
     ]
   - name: 价格与商业
+    name_en: Pricing & Business
     tags: [
       model-pricing, token-economics, coding-plan, subsidy-war, subscription, rate-limit,
       gpu-pricing, business-model, saas, fde, a16z, tokenmaxxing, superlinear, opc, seo,
       enterprise,
     ]
   - name: 安全与政策
+    name_en: Security & Policy
     tags: [
       security, ai-safety, privacy, export-control, account-ban, prompt-injection, model-refusal,
       ai-regulation, misinformation, reverse-engineering, watermark, post-quantum-crypto,
     ]
   - name: 本地推理与硬件
+    name_en: Local Inference & Hardware
     tags: [
       local-inference, hardware, nvidia, gpu, "5090", 5060ti, dgx-spark, mac-studio, sglang,
       quantization, esp32, e-ink, eink-diary, 3d-printing, robotics, insta360, cloudflare, macos,
     ]
   - name: 语音与多模态
+    name_en: Voice & Multimodal
     tags: [
       voice-input, voiceflow, typeless, speech-recognition, whisper, tts, image-generation,
       ai-video, seedance, product-video, 3d-modeling,
     ]
   - name: 工作与生活
+    name_en: Work & Life
     tags: [
       future-of-work, fake-work, productivity, developer-experience, ai-writing,
       chinese-writing, ai-education, parenting, adhd, humor, wechat, wechat-xiaowei, game-dev,
@@ -412,6 +423,263 @@ names:
   career: 职业发展
   cognitive-offloading: 认知外包
   ai-certification: AI 认证考试
+
+names_en:
+  # 英文版（en/）的显示名：产品名照抄 names，概念译成英文；没列的显示英文 ID
+  # Claude / Anthropic
+  anthropic: Anthropic
+  claude: Claude
+  claude-opus: Claude Opus
+  opus-5: Opus 5
+  opus-4-8: Opus 4.8
+  opus-4-7: Opus 4.7
+  opus-4-6: Opus 4.6
+  sonnet: Sonnet
+  sonnet-5: Sonnet 5
+  fable-5: Fable 5
+  mythos: Mythos
+  claude-design: Claude Design
+  claude-ban: Claude Bans
+  opus-degradation: Opus Dumbing Down
+  anthropic-ipo: Anthropic IPO
+  system-card: System Card
+  j-space: J-space
+  claude-outage: Claude Outage
+  opus-5-5: Opus 5.5
+  # OpenAI
+  openai: OpenAI
+  gpt-6: GPT-6
+  gpt-6-astra: GPT-6 Astra
+  astra-cost: Astra Cost
+  gpt-5-6: GPT-5.6
+  gpt-5-5: GPT-5.5
+  gpt-5: GPT-5
+  sol: Sol
+  luna: Luna
+  gpt-pro: GPT Pro
+  chatgpt: ChatGPT
+  chatgpt-ads: ChatGPT Ads
+  gpt-image-2: GPT Image 2
+  openai-devday: OpenAI DevDay
+  gpt: GPT
+  # 国产模型
+  deepseek: DeepSeek
+  deepseek-v4: DeepSeek V4
+  deepseek-v4-pro: DeepSeek V4 Pro
+  deepseek-flash: DeepSeek Flash
+  v4-flash: V4 Flash
+  v4-pro: V4 Pro
+  dsh: DSH
+  kimi: Kimi
+  kimi-k3: Kimi K3
+  k2-6: K2.6
+  moonshot: Moonshot AI
+  glm: GLM
+  glm-5-2: GLM-5.2
+  glm-5-3-flash: GLM-5.3 Flash
+  qwen: Qwen
+  qwen-3-8-27b: Qwen3.8 27B
+  qwen-3-6: Qwen3.6
+  minimax: MiniMax
+  minimax-h3: MiniMax H3
+  doubao: Doubao
+  doubao-2-1: Doubao 2.1
+  # 其他海外模型
+  gemini: Gemini
+  gemini-flash: Gemini Flash
+  gemini-3-5-flash: Gemini 3.5 Flash
+  neon: Gemini Neon
+  grok: Grok
+  grok-4-5: Grok 4.5
+  grok-4-6: Grok 4.6
+  supergrok-heavy: SuperGrok Heavy
+  meta: Meta
+  muse: Muse
+  muse-spark: Muse Spark
+  microsoft: Microsoft
+  mai: MAI
+  mai-thinking-1: MAI Thinking 1
+  hugging-face: Hugging Face
+  # 编程工具与产品
+  codex: Codex
+  codex-quota: Codex Quota
+  codex-reset: Codex Quota Reset
+  reset: Quota Reset
+  banked-reset: Banked Reset
+  reset-card: Reset Card
+  codex-goal: Codex Goal
+  codex-app: Codex App
+  claude-code: Claude Code
+  cursor: Cursor
+  copilot: Copilot
+  opencode: OpenCode
+  antigravity: Antigravity
+  openclaw: OpenClaw
+  grok-cli: Grok CLI
+  herdr: Herdr
+  herd: Herd
+  paseo: Paseo
+  orca: Orca
+  agenthub: AgentHub
+  manus: Manus
+  superpowers: Superpowers
+  workbuddy: WorkBuddy
+  openrouter: OpenRouter
+  ollama-cloud: Ollama Cloud
+  tavily: Tavily
+  mcp: MCP
+  cli: CLI Tools
+  tui: TUI
+  playwright: Playwright
+  api: API
+  # Agent 与工程方法
+  agent: Agent
+  multi-agent: Multi-Agent
+  subagent: Subagent
+  harness: Harness
+  vibe-coding: Vibe Coding
+  ai-coding: AI Coding
+  context-management: Context Management
+  context-infrastructure: Context Infrastructure
+  context-engineering: Context Engineering
+  agent-memory: Agent Memory
+  skill: Skill
+  workflow: Workflow
+  prompt-engineering: Prompt Engineering
+  methodology: Methodology
+  loop-engineering: Loop Engineering
+  tdd: TDD
+  testing: Testing
+  code-review: Code Review
+  computer-use: Computer Use
+  browser-automation: Browser Automation
+  tool-use: Tool Use
+  model-routing: Model Routing
+  rag: RAG
+  distillation: Distillation
+  know-how: Domain Know-how
+  alpha-beta: Alpha/Beta Theory
+  instruction-following: Instruction Following
+  agent-orchestration: Agent Orchestration
+  agent-safety: Agent Safety
+  a2a: A2A
+  session-management: Session Management
+  remote-control: Remote Control
+  documentation: Documentation
+  git: Git
+  github: GitHub
+  disposable-software: Disposable Software
+  decision-model: Decision Models
+  personal-agent: Personal Agent
+  soul-md: SOUL.md
+  # 模型评测与原理
+  benchmark: Benchmarks
+  model-comparison: Model Comparison
+  model-evaluation: Model Evaluation
+  model-selection: Model Selection
+  model-release: Model Releases
+  model-regression: Model Regression
+  open-source: Open Source
+  open-weights: Open Weights
+  interpretability: Interpretability
+  ai-math: AI for Math
+  fields-medal: Fields Medal
+  reinforcement-learning: Reinforcement Learning
+  llm-basics: LLM Basics
+  model-bias: Model Bias
+  rlhf: RLHF
+  kv-cache: KV Cache
+  rope: RoPE
+  nvfp4: NVFP4
+  performance: Performance
+  math-harness: Math Harness
+  formal-math: Formal Math
+  lean: Lean
+  ai-for-science: AI for Science
+  # 价格与商业
+  model-pricing: Model Pricing
+  token-economics: Token Economics
+  coding-plan: Coding Plan
+  subsidy-war: Subsidy War
+  subscription: Subscriptions
+  rate-limit: Rate Limits
+  gpu-pricing: GPU Pricing
+  business-model: Business Models
+  saas: SaaS
+  fde: FDE
+  a16z: a16z
+  jev: Jev
+  tokenmaxxing: Tokenmaxxing
+  superlinear: Superlinear
+  opc: One-Person Company
+  seo: SEO
+  enterprise: Enterprise AI
+  # 安全与政策
+  security: Security
+  ai-safety: AI Safety
+  privacy: Privacy
+  export-control: Export Controls
+  account-ban: Account Bans
+  prompt-injection: Prompt Injection
+  model-refusal: Model Refusals
+  ai-regulation: AI Regulation
+  misinformation: Misinformation
+  reverse-engineering: Reverse Engineering
+  watermark: AI Watermarks
+  post-quantum-crypto: Post-Quantum Cryptography
+  # 本地推理与硬件
+  local-inference: Local Inference
+  hardware: Hardware
+  nvidia: NVIDIA
+  gpu: GPU
+  "5090": RTX 5090
+  5060ti: RTX 5060 Ti
+  dgx-spark: DGX Spark
+  mac-studio: Mac Studio
+  sglang: SGLang
+  quantization: Quantization
+  esp32: ESP32
+  e-ink: E-ink
+  eink-diary: E-ink Diary
+  3d-printing: "3D Printing"
+  robotics: Robotics
+  insta360: Insta360
+  cloudflare: Cloudflare
+  macos: macOS
+  # 语音与多模态
+  voice-input: Voice Input
+  voiceflow: VoiceFlow
+  typeless: Typeless
+  speech-recognition: Speech Recognition
+  whisper: Whisper
+  tts: Text-to-Speech
+  image-generation: Image Generation
+  ai-video: AI Video
+  seedance: Seedance
+  product-video: Product Videos
+  3d-modeling: "3D Modeling"
+  # 工作与生活
+  future-of-work: Future of Work
+  fake-work: Fake Work
+  productivity: Productivity
+  developer-experience: Developer Experience
+  ai-writing: AI Writing
+  chinese-writing: Chinese Writing
+  ai-education: AI Education
+  parenting: Parenting
+  adhd: ADHD
+  humor: Humor
+  wechat: WeChat
+  wechat-xiaowei: WeChat Xiaowei
+  game-dev: Game Dev
+  gtlc: GTLC
+  gacui: GacUI
+  meta-layoffs: Meta Layoffs
+  rss: RSS
+  automation: Automation
+  career: Careers
+  cognitive-offloading: Cognitive Offloading
+  ai-certification: AI Certifications
 
 notes:
   claude: Claude 产品或公司整体；讲具体型号时用 opus-* / sonnet-* / fable-*，不再加 claude

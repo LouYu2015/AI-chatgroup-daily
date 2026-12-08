@@ -45,6 +45,13 @@ jobs:
         env:
           JEKYLL_ENV: "production"
 
+      # 英文版：en/ 是第二个 Jekyll 源目录（共用的目录是指回上一级的符号链接），输出到 <base>/en
+      - name: Build English site
+        run: bundle exec jekyll b -s en -d "_site${{ steps.pages.outputs.base_path }}/en" --config _config.yml,_config_en.yml
+        env:
+          JEKYLL_ENV: "production"
+
+      # 中英文一起索引，Pagefind 按 <html lang> 分语言（配置见 pagefind.yml）
       - name: Build search index
         run: npx -y pagefind@1.6.0 --site "_site${{ steps.pages.outputs.base_path }}"
 

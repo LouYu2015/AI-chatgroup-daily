@@ -8,7 +8,7 @@
     <div id="search-hints">
       {%- if recent_tags.size > 0 %}
       <section>
-        <h2 class="panel-heading">最近热门</h2>
+        <h2 class="panel-heading">{{ 'tags.recent' | t }}</h2>
         <div class="tag-chips tag-chips-recent mt-3 mb-1">
           {%- for item in recent_tags limit: 16 -%}
             {%- assign parts = item | split: '|' -%}
@@ -20,7 +20,7 @@
       </section>
       {%- endif %}
       <p class="pf-tips text-muted d-none d-md-block">
-        <kbd>/</kbd> 聚焦搜索　<kbd>↑</kbd><kbd>↓</kbd> 选择结果　<kbd>Enter</kbd> 打开　<kbd>Esc</kbd> 关闭
+        {{ 'search.tips' | t }}
       </p>
     </div>
     <div id="search-results" class="d-flex flex-wrap justify-content-center text-muted mt-3"></div>

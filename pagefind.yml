@@ -1,6 +1,7 @@
 # Pagefind 搜索索引配置（CI 在 jekyll build 之后运行 `npx pagefind --site <输出目录>`）
 # 只索引文章页（日报 / 周报 / 测评）和 wiki 话题页（不含栏目首页），只取标题 + 正文。
-glob: "{daily,weekly,review,wiki/*}/**/*.html"
+# 英文版（en/ 下）一起索引：Pagefind 按页面的 <html lang> 分语言建索引，搜索时只加载当前页面语言的索引。
+glob: "{daily,weekly,review,wiki/*,en/daily,en/weekly,en/review,en/wiki/*}/**/*.html"
 root_selector: "article[data-toc]"
 exclude_selectors:
   - ".post-meta"

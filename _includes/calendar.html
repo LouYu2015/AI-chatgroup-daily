@@ -3,23 +3,24 @@
   桌面端格子里显示当天日报的第一个专题，悬停可看全部专题。
   专题取 ## 标题；旧的固定栏目日报（## 只有 行业新闻/方法论/工具/闲聊花絮）取 ### 标题。
 {%- endcomment -%}
-{%- assign bucket_names = '行业新闻,方法论,工具,闲聊花絮' | split: ',' -%}
+{%- assign bucket_names = 'calendar.bucket_names' | t | split: ',' -%}
+{%- assign wd_names = 'weekdays_short' | i18n -%}
 <div id="calendar">
   <nav class="cal-jump">
     {%- for m in site.data.calendar -%}
-      <a href="#m-{{ m.id }}">{{ m.id | split: '-' | last | plus: 0 }} 月</a>
+      <a href="#m-{{ m.id }}">{{ m.id | month_label: 'short' }}</a>
     {%- endfor -%}
   </nav>
   <p class="cal-legend text-muted">
-    点日期进入当天日报。
+    {{ 'calendar.legend' | t }}
   </p>
 
   {%- for m in site.data.calendar %}
   <section class="cal-month" id="m-{{ m.id }}">
-    <h2>{{ m.label }}<small>{{ m.daily_count }} 篇日报{% if m.extra_count > 0 %} · {{ m.extra_count }} 篇周报 / 实测{% endif %}</small></h2>
+    <h2>{{ m.label }}<small>{{ 'calendar.daily_count' | t: m.daily_count }}{% if m.extra_count > 0 %} · {{ 'calendar.extra_count' | t: m.extra_count }}{% endif %}</small></h2>
     <div class="cal-grid">
       {%- for wd in (1..7) -%}
-        <div class="cal-wd">{{ '一二三四五六日' | slice: forloop.index0, 1 }}</div>
+        <div class="cal-wd">{{ wd_names[forloop.index0] }}</div>
       {%- endfor -%}
       {%- for week in m.weeks -%}{%- for c in week -%}
         {%- if c -%}

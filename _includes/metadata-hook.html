@@ -1,0 +1,8 @@
+<!-- 覆盖 Chirpy 7.6 的 metadata-hook.html（<head> 末尾的占位）：中英两版互相标注 hreflang，见 _plugins/i18n.rb -->
+{%- if site.i18n.alt_baseurl %}
+  {%- assign _alt = page.url | alt_lang_url: 'exact' -%}
+  {%- if _alt %}
+  <link rel="alternate" hreflang="{{ site.lang }}" href="{{ page.url | absolute_url }}">
+  <link rel="alternate" hreflang="{{ site.i18n.alt_lang }}" href="{{ site.url }}{{ _alt }}">
+  {%- endif %}
+{%- endif %}

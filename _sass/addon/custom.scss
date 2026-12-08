@@ -543,6 +543,13 @@ article.px-1 {
         font-weight: 700;
         letter-spacing: 0.25em;
       }
+
+      // 英文版（en/，<html lang="en">）
+      @at-root html[lang^="en"] article.px-1[data-toc] .content > p:first-child::before {
+        content: 'Summary';
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
     }
 
     // H2：章节分隔线 + 更大的上留白，和 H3 拉开层级

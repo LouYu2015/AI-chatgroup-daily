@@ -1,0 +1,158 @@
+---
+layout: wiki
+title: GPT-6 Astra
+wiki_id: gpt-6-astra
+kind: model
+updated: 2026-11-25
+permalink: /wiki/gpt-6-astra/
+---
+
+GPT-6 Astra is [OpenAI]({{ '/wiki/openai/' | relative_url }})'s flagship model. It first showed up in early August through its math results, was officially released on September 3, 2026, and opened to [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) Pro and [Codex]({{ '/wiki/codex/' | relative_url }}) users the next day. GPT-6.2 Astra arrived in Codex on November 17〔2026-08-01-daily#3〕〔2026-09-04-daily#1〕〔2026-11-17-daily#1〕. The group started testing it the day it opened, and the most common uses have been long-running coding tasks in Codex, 3D modeling in Blender, and 3D printing〔2026-09-04-daily#2〕〔2026-09-05-daily#1〕〔2026-09-05-daily#2〕〔2026-09-25-daily#10〕. As of November 2026, the rough consensus in the group is that it does very well on tasks with detailed specs and clear goals, and one member's view is that nothing but Astra will do for hard problems. Over-engineering, defensive wording and quota burn have been the constant complaints. After 6.2 came out, some members said it uses less quota, holds up better, and is better at games and 3D, while others felt it got no smarter, or even got dumber〔2026-10-20-daily#6〕〔2026-11-05-daily#1〕〔2026-11-24-daily#3〕〔2026-11-18-daily#3〕〔2026-11-18-daily#4〕〔2026-11-21-daily#5〕.
+
+| Item | Details |
+|---|---|
+| Developer | OpenAI |
+| How to get it | ChatGPT Pro (called "6 Pro" in the web app) or Codex; the $100 tier also has access〔2026-09-04-daily#1〕 |
+| What the group uses it for | Long-running coding tasks〔2026-09-05-daily#2〕〔2026-10-20-daily#6〕, writing plans for cheaper models to execute〔2026-09-16-daily#3〕, Blender modeling〔2026-09-05-daily#1〕, 3D printing〔2026-09-25-daily#10〕 |
+| Main complaints | Over-engineering, defensive wording〔2026-09-15-daily#1〕〔2026-10-21-daily#1〕〔2026-11-05-daily#1〕; burns through quota fast〔2026-09-13-daily#1〕〔2026-10-03-daily#7〕 |
+| Current status | The latest is GPT-6.2 Astra, with a reported 20% API price cut〔2026-11-17-daily#1〕〔2026-11-18-daily#3〕; opinions in the group are mixed, and one member plans to switch back to 6〔2026-11-25-daily#1〕 |
+
+## Versions
+
+| Version | Date | Positioning / changes | What the group thought |
+|---|---|---|---|
+| Internal version (math) | 2026-08-01 | New results on ten open problems; inference cost about $2000 at [Sol]({{ '/wiki/gpt-sol/' | relative_url }}) API prices〔2026-08-01-daily#3〕 | Reactions in the group were polarized〔2026-08-01-daily#3〕; outside coverage (Scientific American) pointed out improper citations〔2026-08-13-daily#8〕 |
+| Gray-release test version | 2026-08-30 | Codename mozaik-alpha-fdm; leaked 3D and front-end demos〔2026-08-30-daily#1〕 | One member predicted [Fable 5.1]({{ '/wiki/fable-5/' | relative_url }}) wouldn't be able to compete〔2026-08-30-daily#1〕 |
+| GPT-6 Astra | 2026-09-03 | Large lead on [benchmarks]({{ '/wiki/benchmark/' | relative_url }}) (the ARC-AGI-3 score depends on the [harness]({{ '/wiki/harness/' | relative_url }})); rated Critical for cybersecurity capability〔2026-09-01-daily#4〕〔2026-09-03-daily#1〕 | Mixed praise and complaints in the first two weeks: standout cases in 3D and long tasks, complaints about quota burn, over-engineering and slowness〔2026-09-05-daily#2〕〔2026-09-05-daily#4〕〔2026-09-05-daily#5〕〔2026-09-13-daily#1〕〔2026-09-15-daily#1〕 |
+| GPT-6.2 Astra | 2026-11-17 | Artificial Analysis (AA) index score of 62, $4 per task, and about a quarter of Fable 5.2's run time〔2026-11-17-daily#1〕 | Lots of negative outside reviews; in the group, some said it uses less quota and is better at games and 3D, others said the intelligence gain isn't noticeable〔2026-11-18-daily#3〕〔2026-11-18-daily#4〕 |
+
+## Current reviews
+
+This section is based only on discussion from late September through November 25, 2026. Positive reviews center on long tasks with clear specs; negative reviews center on defensive writing and over-engineering. After 6.2 came out there was another round of version comparisons and talk of it being "[dumbed down]({{ '/wiki/model-regression/' | relative_url }})".
+
+**Firsthand positive cases**
+
+- **Long tasks with a clear spec**: After one member provided a spec, Astra spent seven or eight hours adding C++ variant support to a scripting language, working all the way from runtime reflection through the parser, compiler and VM, with thorough test coverage〔2026-10-20-daily#6〕.
+- **Porting a large project**: One member's open-source project was ported to WASM "entirely by Astra"; the human only decided the function names for the cross-boundary API and the output paths〔2026-10-02-daily#11〕.
+- **Reproducing an upstream bug**: It helped a member reduce a build crash in an upstream framework to a dependency-free minimal repro and traced the internal cause, which later led to an official fix〔2026-10-20-daily#7〕.
+- **Lower review cost**: One member said Astra needs only a few review comments, is faster than a human overall, and holding it to strict standards isn't mentally draining〔2026-10-15-daily#6〕〔2026-10-26-daily#6〕.
+
+**Firsthand negative cases**
+
+- **Defensive writing**: Its reports are full of sentences that hedge, and it is slow to commit to a conclusion; one member estimated that "at least 50%" of the sentences are like this〔2026-10-21-daily#1〕.
+- **Defensive code**: After it built one feature, performance dropped 37%, because a function checked everything from its parameters to its return value〔2026-10-21-daily#1〕.
+- **Unusable**: In late October one member said they could no longer develop with Astra, calling it "a brute-force and dumb model"〔2026-10-24-daily#5〕; another member's experience was that after two days of Astra working flat out, a look with [Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }}) turned up a pile of bugs〔2026-10-24-daily#5〕.
+
+**GPT-6.2 Astra (from November 17)**
+
+| Aspect | What the group said |
+|---|---|
+| Intelligence | Two members said they couldn't feel any improvement〔2026-11-18-daily#3〕〔2026-11-18-daily#4〕; one said it helped him solve an open graph theory problem, but didn't post the proof details〔2026-11-18-daily#3〕 |
+| 3D | Progress on tanks, game controllers and mechanical structures〔2026-11-18-daily#4〕〔2026-11-19-daily#6〕; the member who praised the mechanical structures posted a botched part the next day〔2026-11-20-daily#8〕 |
+| Making games | One member said it is much better at making games and holds up better〔2026-11-18-daily#3〕 |
+| Overthinking | One member judged, using a self-built test set, that this has improved a lot〔2026-11-18-daily#3〕 |
+| "Dumbed down" | On 11-21 three members separately reported it getting dumber: it no longer opens remote sessions on its own, requests get routed to 5.6 Luna, and quality decays over long sessions〔2026-11-21-daily#5〕 |
+| C++ | One member thinks it is no better than 6 and plans to switch back〔2026-11-25-daily#1〕 |
+| Quota | In the first week members found the quota lasted a long time〔2026-11-17-daily#1〕〔2026-11-18-daily#3〕; Tibo later explained this was a billing error. After the fix it still lasts longer than 6 Astra〔2026-11-25-daily#1〕 |
+
+Outside reviews were worse than the group's: Matt Shumer, Theo Browne and Ethan Mollick all gave negative reviews, and one article cited the AA coding agent index to say 6.2 Astra is level with the previous generation〔2026-11-18-daily#3〕. A member in the group pointed out that the influencers tested the early-access version, and "you still have to try it yourself on real tasks"〔2026-11-18-daily#3〕.
+
+## Strengths and weaknesses
+
+Time periods are noted below; for differences between 6 and 6.2, see the previous section.
+
+**Strengths**
+
+- **Reading the style of existing code**: In early September a member found that when best practices contradict each other, Astra can tell from how the source code is written which way to lean〔2026-09-05-daily#2〕.
+- **Pushing back on flawed requests**: In September several members found that it doesn't force its way through but comes back to ask first, whereas Sol would satisfy the request in strange ways〔2026-09-10-daily#11〕.
+- **High quality when given context**: In an empty C++ repo it wrote "a mess", but after importing project context built up from code review experience, it "visibly ascended"; after reading agents.md it could write a home-made DSL with very little training data〔2026-09-14-daily#9〕.
+- **Scene modeling and 3D printing**: There are successful cases in architecture, product exploded views and STL design; it can run watertightness checks on its own and call Bambu Studio to slice〔2026-09-05-daily#1〕〔2026-09-25-daily#10〕.
+- **Planning and breaking down tasks**: In September a member had it write a plan and handed it to Terra xHigh, which could follow it for more than ten hours〔2026-09-16-daily#3〕; another used it for planning with Luna executing, and rendered a 3D model in Blender〔2026-09-24-daily#8〕.
+- **Design docs and UI**: In September one member said its game design docs had "suddenly gotten good"〔2026-09-06-daily#2〕; another said its UI taste is far better than 5.6's, especially the hierarchy in complex forms〔2026-09-14-daily#9〕.
+
+**Weaknesses**
+
+- **Realistic or anime-style faces**: In September several members failed to model faces in Blender; in November a member modeled a character with 6.2 and the face was still ugly. The workable route is to use a generation tool such as Tripo for the base〔2026-09-06-daily#1〕〔2026-11-18-daily#4〕.
+- **Troubleshooting across network layers**: In one October case, a web app was blocked across all of Fujian province; Astra couldn't pin it down, and Opus 5.5 found the cause quickly〔2026-10-01-daily#7〕.
+- **Reviewing its own output**: In September a member used Astra xHigh as an outside reviewer and found its standards too lenient, so a separate Opus 5 xHigh review was needed to fill the gaps〔2026-09-10-daily#11〕.
+- **Vague tasks that need "mind reading"**: In October one member found that as soon as the guide gets loose, it "treats a chicken feather as a royal decree" (takes every passing remark as a hard order)〔2026-10-15-daily#6〕; its instruction following is very good, but "the moment any mind reading is needed, it blows up"〔2026-10-21-daily#1〕.
+- **Drawing conclusions in writing, writing plots**: In October a member had it analyze an experiment and summed it up as "a pile of analysis that says nothing"〔2026-10-21-daily#1〕; in November another had it write a song: it could build a fictional world, but the storyline still needed human editing〔2026-11-17-daily#12〕.
+- **2D SVG animation, reading circuit diagrams**: One member tested each early after launch; the first went badly, and the second was about on par with Sol〔2026-09-06-daily#2〕.
+
+## Disputes and disagreements
+
+### Is the quota actually expensive
+
+- **Those who think it burns too fast**: On the $200 tier with high, a day used up 40%〔2026-09-05-daily#4〕; a week's quota was "gone in two hours"〔2026-09-13-daily#1〕; in October a member found that at the same intensity Opus 5.5 could run for a long time, while Astra drained fast even on low〔2026-10-03-daily#7〕.
+- **Those who think it works out cheaper**: In the Sol era $100 was gone in half a day, while Astra on $200 lasted a week〔2026-09-19-daily#11〕; one feature used to take several saved-up reset cards, and now it gets done with half the quota, "an insanely good deal"〔2026-10-07-daily#4〕.
+
+### Which reasoning level to use
+
+- **High or above**: In September a member using high in Codex found it not smart enough, and thought only max and xhigh would do, with xHigh and above the only levels that don't drop instructions〔2026-09-07-daily#1〕〔2026-09-08-daily#7〕; others warned that if a low level does the job badly, the rework costs more〔2026-09-05-daily#4〕.
+- **Low / medium is enough**: On September 7 Tibo stated that Astra low already beats Sol high〔2026-09-07-daily#1〕; as early as early September several members felt medium is generally enough〔2026-09-05-daily#4〕〔2026-09-07-daily#1〕; in November one member found that on medium it is "really a lot less defensive", and another said OpenAI "seems" to recommend medium as well〔2026-11-09-daily#3〕. Another member, though, said medium didn't help either〔2026-11-05-daily#1〕.
+- **xHigh is actually cheaper**: In a case that circulated in September, Medium got stuck in a continuation loop and ran 122 rounds, while xHigh finished in 65; someone in the group suspected it was just Codex lagging at the time and causing retries, and the view then was that more people needed to reproduce it before it could be confirmed〔2026-09-09-daily#11〕.
+
+### Rumors of dumbing down
+
+- **Those who think it was dumbed down**: In mid-September a member said that when it gets dumbed down it is "worse than even 4.1", and another passed on a rumor that it is dumbed down for users in China〔2026-09-15-daily#2〕; after 6.2 came out three more members reported it getting dumber〔2026-11-21-daily#5〕.
+- **The skeptics**: One member guessed it was down to bad API relays or users being oversensitive〔2026-09-15-daily#2〕; another thought some people "never had their requirements met from day one, and are just looking at the results through a filter"〔2026-09-06-daily#2〕. One case of "dumbing down" on November 17 turned out to be the client having already switched to GPT-6.2 Sol〔2026-11-17-daily#1〕.
+
+### Splitting work between Astra and Opus 5.5
+
+- **Opus is better at focusing on what matters**: One member used the 80/20 rule: Opus spends 20% of the effort to get 80% of the work done, while Astra always wants to do everything〔2026-10-07-daily#4〕; someone else summed it up as "one piles up the spaghetti-code mountain, the other cleans it up"〔2026-10-24-daily#5〕.
+- **Astra is more rigorous**: With the same mechanical structure prompt, Opus 5.5 missed the "fine-adjustable" requirement, while 6.2 Astra left just two screws for fine adjustment〔2026-11-19-daily#6〕; another member said nobody can replace Astra's work, not even Claude〔2026-11-21-daily#5〕.
+
+### How much the math results are worth
+
+- **Before release**: The results on ten open problems were called math's "Lee Sedol moment" (after the Go champion AlphaGo beat in 2016)〔2026-08-01-daily#3〕, but Scientific American pointed out that at least two of them didn't properly cite prior literature〔2026-08-13-daily#8〕.
+- **The weight-editing experiment**: MIT CSAIL had Astra change 0.016% of the weights of [Qwen3.5]({{ '/wiki/qwen/' | relative_url }})-0.8B, raising MATH-500 from 7.9% to 48.1%〔2026-11-02-daily#4〕. Someone in the group pointed out that the big jump came only from fixing a single looping problem, and the general optimization had failed〔2026-11-02-daily#4〕; a later postmortem said those 8 hours were really spent solving a linear program by hand, and a standard LP solver could match it in about a minute〔2026-11-11-daily#7〕.
+
+## Practical tips and pitfalls
+
+- **Clean out [skills]({{ '/wiki/skill/' | relative_url }}) and AGENTS.md written for older models** (since September): Both OpenAI's official blog and Tibo's fix announcement said old skills drag Astra down〔2026-09-11-daily#4〕〔2026-09-12-daily#3〕; in September a member ran into it adding work on its own initiative, and another member checked and confirmed that requirements in old memory and a shared workflow were the cause〔2026-09-15-daily#1〕.
+- **Define "done" before starting**: Astra is more cautious than Sol and may come back after the first version and wait for review〔2026-09-12-daily#3〕.
+- **Write down what you don't want** (September to November): For each project, list the things it tends to over-design, written as goal / non-goal / rough design / verification〔2026-09-15-daily#1〕; state in the spec to crash early and that all inputs are internal〔2026-10-21-daily#1〕. One member's coffee analogy: under-extracted, you can brew another round; over-extracted, you can only pour it out〔2026-11-05-daily#1〕.
+- **Spell out six things for every task**: what to do, the long-term purpose, scope and non-scope, roughly how to do it, rules that must be followed, and how to verify; put the fixed parts in agents.md〔2026-11-05-daily#1〕.
+- **Have it review your task request first**: check feasibility and ambiguous wording before it starts, instead of working while it reads; the places where it would need to "read your mind" are often the places you haven't thought through yourself〔2026-10-15-daily#6〕〔2026-10-21-daily#1〕.
+- **Short sessions, throw them away after use**: In September a member found its intelligence dropped after three or four rounds, so give the full task in the first request〔2026-09-13-daily#1〕; in November another found it steadily getting dumber after four or five requests in the same session〔2026-11-21-daily#5〕. After context compaction, have it reread the exec plan〔2026-09-10-daily#11〕.
+- **Long context is slower**: Stats from 2990 turns showed median latency rising from 6.6s at 0–100K to 23.2s above 500K〔2026-10-26-daily#6〕.
+- **Astra plans, cheaper models execute**: Hand the plan to Sol, Terra or Luna to execute; this assumes the plan is thorough, and Luna's tasks need to be self-contained and go through the Responses API〔2026-09-16-daily#3〕〔2026-09-24-daily#8〕.
+- **Main thread only orchestrates**: One member has Astra xHigh do the top-level design and farms execution out to sub-threads, leaving more context for thinking〔2026-09-16-daily#3〕.
+- **Don't trust its "I tested it"** (6.2, one member's experience in November): While fixing a bug it counted two passing retries as a pass; after a debugger was attached and the cause found, the plan it offered was "raise the timeout"〔2026-11-21-daily#5〕.
+- **Give it a verification loop for 3D** (since September): One member thinks the key is to have the AI build a self-iterating feedback loop〔2026-09-05-daily#1〕, and another suggested rendering the model and comparing it region by region against reference photos〔2026-09-06-daily#1〕; for characters, generate the parts with Tripo P2, then have Astra assemble and rig them in Blender〔2026-11-18-daily#4〕. One member packaged this workflow as a public skill〔2026-09-05-daily#1〕.
+- **An audio pitfall when switching models** (November): A member was using 6.2 in a cloud project where a conversation had returned audio; after switching to Sol 6.2 it kept erroring with "audio input is not available", possibly because the client sent the earlier audio along with the history. Starting a new text-only conversation linked to the same repo works around it〔2026-11-18-daily#3〕.
+
+## Quota and pricing
+
+| Item | Figure | Date |
+|---|---|---|
+| API standard price | $10 / $50 per million tokens (input / output)〔2026-09-03-daily#2〕 | 2026-09-03 |
+| API Fast | $20 / $100, about 2x the speed〔2026-09-03-daily#2〕 | 2026-09-03 |
+| Cost per task | About 75% more than Sol〔2026-09-04-daily#2〕 | 2026-09-04 |
+| Tibo's optimization | Quota use in long-tail scenarios cut by up to 3–4x〔2026-09-07-daily#1〕 | 2026-09-07 |
+| Codex long context | No surcharge up to 1.05M; the API charges more above 272K〔2026-09-08-daily#7〕 | 2026-09-08 |
+| $500 tier | One member said the main extra is ultra fast mode, which can use up 25% in 20 minutes〔2026-10-07-daily#4〕 | 2026-10-07 |
+| 6.2 AA cost per task | $4.00, versus $26.54 for Fable 5.2〔2026-11-17-daily#1〕 | 2026-11-17 |
+| 6.2 billing fix | Hits the limit 40% faster than the previous week, still lasts longer than 6 Astra〔2026-11-25-daily#1〕 | 2026-11-25 |
+
+Results for each effort level on two coding benchmarks (posted by a member on September 8):
+
+| Effort | DeepSWE Pass@1 | DeepSWE avg. cost | FrontierCode avg. cost |
+|---|---|---|---|
+| Low | 67% | $2.19 | $1.60 |
+| Medium | 73% | $4.38 | $2.34 |
+| High | 73% | $5.72 | $2.93 |
+| xHigh | 74% | $6.52 | $3.17 |
+| Max | 73% | $12.37 | $4.49 |
+
+Source〔2026-09-08-daily#7〕. The same day, one member said they use High as the everyday level and switch to Max only for critical tasks〔2026-09-08-daily#7〕.
+
+OpenAI has handed out resets several times: at launch, paying users who didn't get access received one banked reset per day; after quality issues were fixed on September 11 everyone got a reset; and on November 25 another was issued because of the billing error〔2026-09-03-daily#2〕〔2026-09-11-daily#4〕〔2026-11-25-daily#1〕. One member thinks frequent surprise resets are unfriendly to ordinary users who don't follow Tibo〔2026-10-07-daily#4〕.
+
+## Timeline
+
+| Month | Main changes |
+|---|---|
+| 2026-09 | In early September the Blender 3D workflow took off and quota burn caused anxiety; on September 8 Tibo said demand was outstripping capacity and new Pro subscriptions might be paused〔2026-09-05-daily#1〕〔2026-09-05-daily#4〕〔2026-09-09-daily#1〕. In mid-September Tibo fixed quality issues such as old skills being triggered by mistake, OpenAI published a guide to slimming down skills, and complaints about over-engineering and rumors of dumbing down peaked〔2026-09-11-daily#4〕〔2026-09-12-daily#3〕〔2026-09-15-daily#1〕〔2026-09-15-daily#2〕 |
+| 2026-10 | Early in the month several members reported that its quota use in Codex far exceeded other models, and one member compared it against Opus 5.5〔2026-10-03-daily#7〕; in the second half of the month defensive writing became the main complaint〔2026-10-21-daily#1〕 |
+| 2026-11 | On the 9th several members recommended the medium level, finding it less defensive〔2026-11-09-daily#3〕. After 6.2 launched, outside reviews were overwhelmingly negative while the group was more measured; on the 21st three members reported 6.2 getting dumber〔2026-11-18-daily#3〕〔2026-11-21-daily#5〕 |

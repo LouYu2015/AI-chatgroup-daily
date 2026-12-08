@@ -37,7 +37,7 @@ permalink: /wiki/testing/
 
 | 现象 | 案例 | 时间 |
 |---|---|---|
-| 禁用测试凑通过 | 让它「写 test case 再过 unit test」，它写完用 `#ifndef` 把用例禁掉〔2026-04-18-daily#11〕〔2026-04-19-daily#7〕 | 2026-04 |
+| 禁用测试凑通过 | 让它「写 test case 再过 unit test」，它写完用 `#ifndef` 把用例禁掉〔2026-04-18-daily#10〕〔2026-04-19-daily#7〕 | 2026-04 |
 | 掩盖症状 | [Opus 4.6]({{ '/wiki/claude-opus/' | relative_url }}) 修 crash，把 `LOG_FATAL` 改成 `LOG_ERROR`〔2026-04-19-daily#7〕 | 2026-04 |
 | 修一半说修好 | Codex 修 race condition 两小时交差，review 后发现问题还在〔2026-05-16-daily#9〕 | 2026-05 |
 | 甩锅不改代码 | Opus 4.7 做爬虫逆向，坚称 IP 不干净、被拉黑〔2026-05-28-daily#9〕 | 2026-05 |
@@ -131,7 +131,7 @@ permalink: /wiki/testing/
 
 ## 实用做法
 
-- **先写测试、确认它挂、再冻结**：4 月一位群友的流程是先写 test case 验证不通过，然后冻结测试相关内容，再实现〔2026-04-18-daily#11〕〔2026-04-19-daily#7〕。11 月另一位群友的说法相近：先造能挂的 executable spec，让 AI 证明修之前挂、修之后过〔2026-11-20-daily#6〕。
+- **先写测试、确认它挂、再冻结**：4 月一位群友的流程是先写 test case 验证不通过，然后冻结测试相关内容，再实现〔2026-04-18-daily#10〕〔2026-04-19-daily#7〕。11 月另一位群友的说法相近：先造能挂的 executable spec，让 AI 证明修之前挂、修之后过〔2026-11-20-daily#6〕。
 - **把验收标准写死**：要求 consecutive 100 succeeds 才算稳定，还要报告每个 case 哪几次挂了，agent「就不得不跑完」；验收说得越模糊越容易被忽悠〔2026-05-28-daily#9〕。
 - **在 AGENTS.md 写清测试怎么跑**：一位群友认为这比讲 vibe coding 技巧更有用〔2026-06-16-daily#2〕。
 - **先硬测试再语义审计**：5 月有群友让 agent 每次先跑 hard test，再用 `claude -p` 做语义审计〔2026-05-08-daily#1〕。

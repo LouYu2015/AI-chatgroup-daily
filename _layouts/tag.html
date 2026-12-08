@@ -5,26 +5,26 @@ layout: page
 
 {%- assign tag = page.title -%}
 {%- assign related = site.data.tag_related[tag] -%}
-{%- assign label = site.data.tags.names[tag] | default: tag -%}
+{%- assign label = tag | tag_name -%}
 
 <div id="page-tag">
   <h1 class="ps-lg-2">
     <i class="fa fa-tag fa-fw text-muted"></i>
     {{ label }}
-    <span class="lead text-muted ps-2">{{ page.posts | size }} 篇</span>
+    <span class="lead text-muted ps-2">{{ 'tags.posts' | t: page.posts.size }}</span>
   </h1>
 
   {%- assign wiki = site.data.wiki_pages | where_exp: "p", "p.wiki.tags contains tag" | first -%}
   {%- if wiki %}
-  <p class="tag-wiki"><i class="fas fa-layer-group fa-fw"></i> 话题综述：<a href="{{ wiki.url | relative_url }}">{{ wiki.title }}</a></p>
+  <p class="tag-wiki"><i class="fas fa-layer-group fa-fw"></i> {{ 'tags.wiki' | t }}<a href="{{ wiki.url | relative_url }}">{{ wiki.title }}</a></p>
   {%- endif %}
 
   {%- if related and related.size > 0 %}
   <p class="tag-related">
-    <span class="text-muted">常一起出现：</span>
+    <span class="text-muted">{{ 'tags.related' | t }}</span>
     {%- for r in related -%}
       {%- assign rname = r[0] -%}
-      <a href="{{ rname | slugify | url_encode | prepend: '/tags/' | append: '/' | relative_url }}" title="{{ rname }} · 一起出现 {{ r[1] }} 次">{{ site.data.tags.names[rname] | default: rname }}</a>
+      <a href="{{ rname | slugify | url_encode | prepend: '/tags/' | append: '/' | relative_url }}" title="{{ 'tags.related_title' | t: r[1], tag: rname }}">{{ rname | tag_name }}</a>
     {%- endfor -%}
   </p>
   {%- endif %}
@@ -35,8 +35,7 @@ layout: page
     {%- assign month = post.day | slice: 0, 7 -%}
     {%- if month != cur_month -%}
       {%- unless forloop.first %}</div>{% endunless -%}
-      {%- assign parts = month | split: '-' -%}
-      <h2 class="tag-month">{{ parts[0] }} 年 {{ parts[1] | plus: 0 }} 月</h2>
+      <h2 class="tag-month">{{ month | month_label }}</h2>
       <div class="tag-posts">
       {%- assign cur_month = month -%}
     {%- endif -%}

@@ -2,8 +2,8 @@
 #
 # 生成阶段（Generator，渲染前）：
 #   post.data["day"]       文件名里的日期 YYYY-MM-DD（front matter 带 -0800 时区，换算后会差一天）
-#   post.data["weekday"]   周一…周日
-#   post.data["kind"]      daily / weekly / review；post.data["kind_label"] 日报 / 周报 / 实测
+#   post.data["weekday"]   周一…周日（英文版 Mon…Sun；界面文字见 _data/i18n.yml）
+#   post.data["kind"]      daily / weekly / review；post.data["kind_label"] 日报 / 周报 / 实测（Daily / Weekly / Review）
 #   site.data["calendar"]  按月的日历格子，新的月份在前
 #   site.data["tag_related"][tag]  常一起出现的标签 [[name, count], ...]
 #   post.data["section_tags"]  每个 ### 下一行 {: data-tags="a b"} 的标签（日报，wechat_daily/section_tags.py 写入）
@@ -22,8 +22,7 @@ require "cgi"
 require "date"
 
 module PostIndex
-  KINDS = { "daily" => %w[daily 日报], "weekly" => %w[weekly 周报], "reviews" => %w[review 实测] }.freeze
-  WEEKDAYS = %w[周日 周一 周二 周三 周四 周五 周六].freeze
+  KINDS = { "daily" => "daily", "weekly" => "weekly", "reviews" => "review" }.freeze
   MAX_HITS = 3
   IAL_RE = /\A\{:\s*data-tags="([^"]*)"\s*\}\s*\z/
   LEAD_LEN = 90
@@ -73,20 +72,21 @@ module PostIndex
 
   # ── 渲染前 ──
   def prepare(site)
+    weekdays = Array(SiteI18n.lookup(site, "weekdays"))
     site.posts.docs.each do |post|
       merge_section_tags(post)
       day = File.basename(post.path)[0, 10]
       post.data["day"] = day
-      post.data["weekday"] = WEEKDAYS[Date.parse(day).wday]
-      kind, label = KINDS[Array(post.data["categories"]).first.to_s.downcase]
+      post.data["weekday"] = weekdays[Date.parse(day).wday]
+      kind = KINDS[Array(post.data["categories"]).first.to_s.downcase]
       post.data["kind"] = kind || "other"
-      post.data["kind_label"] = label || ""
+      post.data["kind_label"] = kind ? SiteI18n.t(site, "kinds.#{kind}") : ""
     end
-    site.data["calendar"] = build_calendar(site.posts.docs)
+    site.data["calendar"] = build_calendar(site, site.posts.docs)
     site.data["tag_related"] = build_related(site)
   end
 
-  def build_calendar(posts)
+  def build_calendar(site, posts)
     by_day = posts.group_by { |p| p.data["day"] }
     days = by_day.keys.sort
     return [] if days.empty?
@@ -112,7 +112,7 @@ module PostIndex
       month_posts = (m..month_end).flat_map { |d| by_day[d.strftime("%Y-%m-%d")] || [] }
       months << {
         "id" => m.strftime("%Y-%m"),
-        "label" => "#{m.year} 年 #{m.month} 月",
+        "label" => SiteI18n.month_label(site, m.strftime("%Y-%m")),
         "weeks" => cells.each_slice(7).to_a,
         "daily_count" => month_posts.count { |p| p.data["kind"] == "daily" },
         "extra_count" => month_posts.count { |p| p.data["kind"] != "daily" },

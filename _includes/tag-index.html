@@ -27,13 +27,13 @@
 <div id="tag-index">
   <div class="tag-filter-wrap">
     <i class="fas fa-filter fa-fw"></i>
-    <input id="tag-filter" type="search" placeholder="过滤标签，如 claude、定价、pricing…" autocomplete="off" aria-label="过滤标签">
+    <input id="tag-filter" type="search" placeholder="{{ 'tags.filter_placeholder' | t }}" autocomplete="off" aria-label="{{ 'tags.filter_label' | t }}">
   </div>
-  <p class="tag-index-hint text-muted">共 {{ site.tags.size }} 个标签</p>
+  <p class="tag-index-hint text-muted">{{ 'tags.total' | t: site.tags.size }}</p>
 
   {%- if recent_tags.size > 0 %}
   <section class="tag-group tag-group-recent">
-    <h2>最近热门</h2>
+    <h2>{{ 'tags.recent' | t }}</h2>
     <div class="tag-chips">
       {%- for item in recent_tags limit: 24 -%}
         {%- assign parts = item | split: '|' -%}
@@ -57,7 +57,7 @@
     {%- if items.size > 0 -%}
       {%- assign items = items | sort | reverse %}
   <section class="tag-group">
-    <h2>{{ g.name }}</h2>
+    <h2>{% if site.lang contains 'en' %}{{ g.name_en | default: g.name }}{% else %}{{ g.name }}{% endif %}</h2>
     <div class="tag-chips">
       {%- for item in items -%}
         {%- assign parts = item | split: '|' -%}
@@ -72,7 +72,7 @@
 
   {%- if others.size > 0 %}
   <section class="tag-group">
-    <h2>其他</h2>
+    <h2>{{ 'tags.others' | t }}</h2>
     <div class="tag-chips">
       {%- for item in others -%}
         {%- assign parts = item | split: '|' -%}
@@ -87,7 +87,7 @@
   {%- if tail.size > 0 %}
   <section class="tag-group tag-group-tail">
     <details id="tag-tail">
-      <summary>更多标签（{{ tail.size }} 个）</summary>
+      <summary>{{ 'tags.more' | t: tail.size }}</summary>
       <div class="tag-chips">
         {%- for t in tail -%}
           {%- assign c = site.tags[t].size -%}
@@ -98,7 +98,7 @@
   </section>
   {%- endif %}
 
-  <p id="tag-filter-empty" class="text-muted d-none">没有匹配的标签。</p>
+  <p id="tag-filter-empty" class="text-muted d-none">{{ 'tags.filter_empty' | t }}</p>
 </div>
 
 <script>

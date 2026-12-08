@@ -1,0 +1,8 @@
+# Supplements Chirpy's built-in en locale (deep-merged with the theme's file of the same name), used by the
+# English edition (en/, see _config_en.yml). The theme looks up tab names under `tabs` both by the tab's URL
+# slug (sidebar, top bar) and by its lowercased title (page <title>), so custom tabs are registered here.
+tabs:
+  calendar: Calendar
+  highlights: Weekly & Reviews
+  wiki: Wiki
+  weekly & reviews: Weekly & Reviews

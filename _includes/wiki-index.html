@@ -3,7 +3,7 @@
   分组和顺序见 _data/wiki.yml，数据由 _plugins/wiki-refs.rb 准备。
 {%- endcomment -%}
 <div id="wiki-index">
-  <p class="wiki-intro">日报按天记录群里的讨论，这里按话题整理：每页把散在几十篇日报里关于同一个模型、工具或话题的讨论综合起来，结论后的日期链接指向原日报小节。每组第一页是综述，先看它再按需点进具体页面。</p>
+  <p class="wiki-intro">{{ 'wiki.intro' | t }}</p>
   {%- for g in site.data.wiki_groups %}
   <h2 class="wiki-kind"><a href="{{ g.hub.url | relative_url }}">{{ g.hub.title }}</a></h2>
   <p class="wiki-group-lead">{{ g.hub.lead | truncate: 160 }}</p>
@@ -14,7 +14,7 @@
   </ul>
   {%- endfor %}
   {%- if site.data.wiki_companies.size > 0 %}
-  <h2 class="wiki-kind">公司</h2>
+  <h2 class="wiki-kind">{{ 'wiki.companies' | t }}</h2>
   <ul class="wiki-list">
     {%- for p in site.data.wiki_companies %}
     {% include wiki-index-item.html p=p %}
@@ -22,7 +22,7 @@
   </ul>
   {%- endif %}
   {%- if site.data.wiki_ungrouped.size > 0 %}
-  <h2 class="wiki-kind">其他</h2>
+  <h2 class="wiki-kind">{{ 'wiki.others' | t }}</h2>
   <ul class="wiki-list">
     {%- for p in site.data.wiki_ungrouped %}
     {% include wiki-index-item.html p=p %}

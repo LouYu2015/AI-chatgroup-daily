@@ -1,14 +1,14 @@
 {%- comment -%}
   周报与实测：日报以外的长文，按类型分组，新的在前。封面和导读来自 _plugins/post-index.rb。
 {%- endcomment -%}
-{%- assign groups = 'weekly|群聊周报,review|群友实测' | split: ',' -%}
+{%- assign groups = 'weekly,review' | split: ',' -%}
 <div id="highlights">
   {%- for g in groups -%}
-    {%- assign kv = g | split: '|' -%}
-    {%- assign list = site.posts | where: 'kind', kv[0] | sort: 'day' | reverse -%}
+    {%- assign list = site.posts | where: 'kind', g | sort: 'day' | reverse -%}
     {%- if list.size > 0 %}
     <section class="hl-group">
-      <h2>{{ kv[1] }}<small>{{ list.size }} 篇</small></h2>
+      {%- assign gkey = 'highlights.' | append: g -%}
+      <h2>{{ gkey | t }}<small>{{ 'highlights.count' | t: list.size }}</small></h2>
       <div class="hl-cards">
         {%- for post in list %}
         <a class="hl-card" href="{{ post.url | relative_url }}">

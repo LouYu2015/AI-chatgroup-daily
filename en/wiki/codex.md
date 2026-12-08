@@ -1,0 +1,195 @@
+---
+layout: wiki
+title: Codex
+wiki_id: codex
+kind: tool
+updated: 2026-12-03
+permalink: /wiki/codex/
+---
+
+Codex is [OpenAI]({{ '/wiki/openai/' | relative_url }})'s coding agent. The model behind it has moved from GPT-5.5 all the way to [GPT-6.1 Sol]({{ '/wiki/gpt-sol/' | relative_url }}), and by late November one group member was already using GPT-6.2 Sol〔2026-11-21-daily#6〕. The digests start in April 2026, and by then some members had already switched their main tool from [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) to Codex〔2026-04-23-daily#14〕. When the group talks about Codex, quotas and resets take up most of the conversation. As of early December 2026, opinion is clearly split: some members find the GPT-6 series over-engineers and burns through quota, and have gone back to Claude; others use it as their main tool, and one of the reasons given is that the Pro tiers have no 5-hour limit and that [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) does what it is told.
+
+| Item | Details |
+|---|---|
+| Developer and form | OpenAI; there is a CLI and a desktop app (folded into the [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) app from July), and it can also be driven remotely from a phone and run cloud tasks〔2026-07-09-daily#1〕〔2026-05-14-daily#3〕〔2026-04-30-daily#6〕 |
+| Subscription tiers | Plus has a 5-hour limit; Pro 100/200/500 do not, which is one reason some members pick Codex〔2026-11-08-daily#1〕〔2026-11-16-daily#8〕 |
+| How the group uses it | Examples (one member each): running `/goal` for days on end〔2026-06-16-daily#13〕; one main thread dispatching several workers〔2026-09-20-daily#3〕; [computer use]({{ '/wiki/computer-use/' | relative_url }}) for odd jobs〔2026-07-22-daily#8〕 |
+| Main complaints | Several members complain about over-engineering〔2026-08-04-daily#9〕〔2026-09-20-daily#1〕; resets come at unpredictable times, which throws off how people pace their quota〔2026-06-03-daily#6〕〔2026-10-07-daily#4〕 |
+| Current status | Opinion is split: in October several members switched to Claude based on one cost estimate〔2026-10-05-daily#3〕, while others have used it as their main tool for months〔2026-11-16-daily#8〕; an early-December count across 7 AI group chats found it had the most hands-on users among Codex, [Antigravity]({{ '/wiki/antigravity/' | relative_url }}) and Claude Code〔2026-12-01-daily#2〕; from December it shares a quota pool with ChatGPT〔2026-11-01-daily#2〕 |
+
+## Current verdict
+
+Based only on discussions from October to early December. In October and November the focus was on the value for money of GPT-6 Astra and GPT-6.1 Sol, and the group did not reach a one-sided conclusion; in early December the talk centered on slowdowns after the reset and on the desktop app.
+
+**Views favoring Claude**
+
+- **One cost estimate pushed several members to Claude**: an estimate forwarded into the group in early October said that, at the same $200 tier, a week of Claude Code is worth about $3,400 in API terms versus about $1,700 for Codex; it put Astra's cost at about 5 times that of [Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }}), with Claude lasting up to 10 times longer on the same plan. Several members then moved to Claude's 20x plan〔2026-10-05-daily#3〕.
+- **Still keeping Claude after the doubling**: after Pro usage limits doubled on October 29, one member's conclusion was still "can't cancel Claude"〔2026-10-29-daily#1〕.
+- **Claude gets up to speed faster**: in mid-November, several members said the gap between the two is large; one described Claude aligning with the repo's history within two or three rounds, while Astra "just brute-forces it with raw intelligence"〔2026-11-16-daily#8〕.
+
+**Views favoring Codex**
+
+- **Main tool for months**: one member uses 6.1 Sol on high for daily work and Astra for reviews and design proposals, and mentioned in passing that there is no 5-hour limit; another said that is exactly what he likes most about Codex, and thinks people who can define for themselves what "good" looks like get more out of Astra〔2026-11-16-daily#8〕.
+- **Obedient**: one member described Astra as "highly capable and obedient, the model has no ego of its own"〔2026-10-10-daily#2〕.
+- **Not always expensive**: one member ran Astra on max for 7 hours and used only 15% of the $200 tier's quota〔2026-10-09-daily#9〕; another ran `/goal` with GPT-6.2 Sol for a whole day and used less than 10% of his tokens〔2026-11-21-daily#6〕.
+
+**Complaints that kept coming up in this period**
+
+- **Over-engineering**: an overnight task was still computing hashes for acceptance checks the next morning, and a web page it built was littered with small-print disclaimers〔2026-11-04-daily#3〕; "it worked for ages, and when I looked closely it was all running weird tests and gates"〔2026-10-02-daily#9〕.
+- **Slow, error-prone**: one member measured 6.1 Sol at only 20 tokens/s〔2026-10-23-daily#3〕, and two members said it compacts context much more slowly than 5.6〔2026-10-11-daily#2〕; errors like server overload and "Selected model is at capacity" kept showing up〔2026-10-13-daily#9〕〔2026-10-21-daily#2〕〔2026-11-03-daily#16〕〔2026-11-05-daily#11〕; after the global reset on December 1 it got slower across the board, and one member, even with Ultrafast on, sat on a single "thinking" step for five minutes〔2026-12-02-daily#2〕.
+- **Feeling [dumbed down]({{ '/wiki/model-regression/' | relative_url }})**: in early November one member felt it had been dumbed down and often misread requirements; another replied, "you feel it's been dumbed down, but you have no evidence"〔2026-11-06-daily#3〕.
+
+Separately, one member thought the Pro web app of ChatGPT was a good deal stronger than Astra inside Codex, and another already uses it to review plans made by Claude Code〔2026-11-15-daily#2〕.
+
+## Performance under each model generation
+
+Opinion follows the underlying model. The "praise" and "criticism" columns below are what specific members said, with the number of people noted in each cell.
+
+| Model | Period | Main changes | Praise | Criticism |
+|---|---|---|---|---|
+| GPT-5.5 | late April to early July | 272k context inside Codex〔2026-04-24-daily#7〕 | One said it was faster than Opus, another said its work was solid〔2026-05-03-daily#3〕; in September one member missed its speed, and in October one missed how cheap and generous it was〔2026-09-04-daily#7〕〔2026-10-06-daily#5〕 | One said it guessed blindly for 3 hours, another said it spent an afternoon failing to fix a bug〔2026-05-03-daily#3〕; one said that when fixing concurrency it added locks aggressively and didn't understand synchronization〔2026-05-18-daily#11〕〔2026-05-20-daily#10〕 |
+| GPT-5.6 Sol | from July 9 | Three tiers: Sol/Terra/Luna〔2026-07-09-daily#1〕; the next day the group began discussing the ultra setting〔2026-07-10-daily#2〕 | One said it could run on its own for an hour even without goal mode, another said its work was very thorough〔2026-07-15-daily#4〕; one said porting his open-source project was "unthinkable with earlier models"〔2026-08-07-daily#9〕; one said it was the only model that could finish a long pipeline〔2026-08-24-daily#2〕 | On ultra, one member blew through the 5-hour quota in 8 minutes〔2026-07-10-daily#2〕; two found it slow〔2026-07-17-daily#2〕; from August several complained about over-design〔2026-08-04-daily#9〕〔2026-08-24-daily#1〕 |
+| GPT-6 Astra | from September 4〔2026-09-04-daily#3〕 | A chart posted by one member showed it ahead of Sol on intelligence, and also more expensive〔2026-09-05-daily#4〕 | One member said its sense of design was far better than Sol's〔2026-09-20-daily#3〕 | One said it got dumber after three or four rounds, another said a week's quota was gone in two hours〔2026-09-13-daily#1〕; one PR was a third gates and hashes〔2026-09-20-daily#1〕 |
+| GPT-6.1 Sol | from early October | Overloaded at launch, leading to a global reset〔2026-10-02-daily#9〕; default context raised to 500k〔2026-10-12-daily#1〕 | One member uses it as his daily main model〔2026-11-16-daily#8〕 | One member measured 20 tokens/s〔2026-10-23-daily#3〕 |
+| GPT-6.2 Sol | seen by late November | Release date not recorded in the digests | One member ran `/goal` with it for a day and used less than 10% of his tokens〔2026-11-21-daily#6〕 | None in the group yet |
+
+Details from a few periods:
+
+- **A 5.6-era head-to-head**: in a three-way comparison on August 24, Claude and [Grok]({{ '/wiki/grok/' | relative_url }}) finished in under ten hours, while Codex ran for 48 hours and ballooned 10 issues into 80〔2026-08-24-daily#1〕. The same day, one member said that with the boundaries set properly, Codex was the only one that could fully execute a seven-to-eight-hour multi-step pipeline〔2026-08-24-daily#2〕.
+- **Lessons from moving to GPT-6**: a migration write-up said GPT-6 is extremely sensitive to the last instruction and will widen the scope of its changes unless the scope is pinned down; hard rules written for Claude over-constrain it when carried over, so the advice was to cut rules〔2026-09-22-daily#9〕.
+
+## Quotas and resets
+
+This is the most discussed topic in the group. The rules changed almost every month; when resets happen is entirely up to OpenAI, and members even built a tracking site for them.
+
+### Rule changes
+
+| Date | Change |
+|---|---|
+| April–May | Double usage for Pro, extended to May 31〔2026-04-20-daily#6〕; one member said that even with dozens of agents running, "it barely makes a dent in the usage"〔2026-05-04-daily#7〕 |
+| mid-May to early June | Frequent global resets: to fix GPT-5.5 degradation〔2026-05-16-daily#4〕, to roll back a caching optimization〔2026-05-23-daily#8〕, and three in one week in early June〔2026-06-03-daily#6〕 |
+| 06-01 | $200 Pro went from the promotional 25x back to 20x Plus〔2026-06-01-daily#11〕; afterwards two members said the $100 tier wasn't enough〔2026-06-18-daily#9〕 |
+| 06-11 / 06-17 | Resets could be banked, and then Reset Bank launched〔2026-06-11-daily#13〕〔2026-06-17-daily#4〕 |
+| 07-12 | The 5-hour limit was temporarily lifted for Plus/Business/Pro; then came repeated global resets pegged to user-count milestones (at 7 million it was handed out as reset cards), and one member counted 8 in 6 days〔2026-07-12-daily#2〕〔2026-07-13-daily#1〕〔2026-07-15-daily#1〕 |
+| July | After the 5-hour quota ran out, goal kept drawing on the weekly quota, usually stopping on its own after about 10% extra〔2026-07-11-daily#9〕; another member said a looping session kept running to the end even after the weekly quota hit zero, which was treated as a bug〔2026-07-14-daily#3〕 |
+| early August | Tibo said users were long past ten million and they had stopped announcing each milestone, and one member concluded that milestone resets were coming to an end〔2026-08-05-daily#3〕; but there was another global reset on 08-08, and the next one, promised for Monday, didn't arrive until the evening of 08-10〔2026-08-08-daily#9〕〔2026-08-10-daily#12〕; on 08-12, announcing 15 million active users, they reset again〔2026-08-12-daily#7〕 |
+| 08-18 | Members found there were no more automatic resets; instead you could pay for an instant reset: $80 on the $200 tier, $8 on the $20 tier〔2026-08-18-daily#2〕 |
+| announced 08-24 / effective 08-25 | Plus got its 5-hour limit back; Pro was not affected for now〔2026-08-24-daily#4〕〔2026-08-25-daily#5〕 |
+| 09-04 | The roughly 10% of extra running room after hitting 0% was closed off〔2026-09-04-daily#3〕 |
+| from early October | "28 days in a row" of shipping an improvement or a reset every day (10-06 was Day 2)〔2026-10-06-daily#4〕; one member counted an average of one reset every 2.6 days during the challenge, and an average gap of 3.4 days over the whole month from 9/21 to 10/21〔2026-10-21-daily#2〕 |
+| 10-29 | Pro 100/200/500 usage caps doubled, "from Reset Company to Token Company"〔2026-10-29-daily#1〕 |
+| 10-31 | The Day 26 reset was handed out as a card, valid until November 30〔2026-10-31-daily#5〕; after that the 28-day program ended〔2026-11-06-daily#5〕 |
+| early November | Individual plans started limiting the number of logged-in devices; it was announced that from December ChatGPT and Codex quotas would share one pool, metered by tokens〔2026-11-01-daily#2〕 |
+| early November | Reports said Tibo had moved to work on safety, and afterwards someone said "it's been ages since a reset"〔2026-11-06-daily#5〕〔2026-11-08-daily#1〕 |
+| 12-01 | Global reset, and Tibo said another one would follow the next day (by the end of the 12-02 chat no one had confirmed receiving it); one member had used only 30% of this cycle, having assumed that from then on only banked resets would be handed out〔2026-12-02-daily#2〕 |
+
+### Tiers (as of November 8)
+
+| Tier | Usage (relative to Plus) | 5-hour limit | Notes |
+|---|---|---|---|
+| Plus | 1× | Yes (restored August 25) | |
+| Pro 100 | 10× | No | One member remembered it used to be 5× |
+| Pro 200 | 20× | No | |
+| Pro 500 | 50× | No | Can use Ultrafast |
+
+Tier data from〔2026-11-08-daily#1〕. In August, a paid instant reset cost $80 on the $200 tier and $8 on the $20 tier〔2026-08-18-daily#2〕; in September one member pointed out on that basis that a reset card is worth $80 on Pro but only $8 if you drop to Plus〔2026-09-13-daily#7〕.
+
+### How reset cards work
+
+- **The cycle restarts**: using a card restarts the seven-day cycle from the moment you use it; it does not add a week of quota on top. A July write-up spelled this out and estimated that a single card nets less than a fifth of a week's quota〔2026-07-06-daily#12〕; in September another member only found this out the hard way〔2026-09-16-daily#4〕.
+- **The expiry date means midnight at the start of that day**: use the card by the day before〔2026-07-11-daily#9〕.
+- **Colliding with a global reset costs you**: the next reset date is recalculated from the day the card was used, and one member "wasted the card and lost 3 days on top"〔2026-07-31-daily#10〕.
+- **You can choose what to restore**: only the 5-hour quota, only the weekly quota, or both〔2026-10-07-daily#4〕〔2026-10-31-daily#5〕.
+- **There is a threshold for using one**: in late October one member tried to use a card early and was told "no reset needed for now"; Codex can use a card on your behalf if you explicitly ask, but only when 10% or less of the quota is left〔2026-10-22-daily#2〕.
+
+## Strengths and weaknesses
+
+**Strengths**
+
+- **Long autonomous runs**: one member's single goal ran for 5 days and 8 hours〔2026-06-16-daily#13〕.
+- **No hard stop at the limit**: in July one member found that `/goal` kept running after the quota ran out, and once refused it wrote a "safely paused" status report and a plan for resuming; one member saw this as a deliberate design choice not to force-interrupt tasks, another guessed the metering was just sloppy〔2026-07-10-daily#3〕.
+- **Running tests over and over**: one member had it run a flaky test 100 times to catch the problem〔2026-05-27-daily#3〕.
+- **Non-coding odd jobs**: downloading meeting minutes, filling in visa forms, taking online classes for someone〔2026-07-22-daily#8〕〔2026-07-20-daily#10〕〔2026-09-12-daily#14〕; one author used it to edit 105 short videos over two and a half months〔2026-10-31-daily#2〕.
+
+**Weaknesses**
+
+- **Knowing when to stop**: several members complain about over-engineering; see the model-generation table above.
+- **Creative layout (opinions differ)**: in a PDF comparison in June, the tester felt it [generated images]({{ '/wiki/image-generation/' | relative_url }}) page by page and stitched them together, "too clumsy, it can only write code"; but two other members thought the Codex version looked better or was better overall〔2026-06-21-daily#7〕.
+- **Writing**: one member said its prose reads like technical writing, and he hands the result back to ChatGPT to polish〔2026-09-09-daily#8〕.
+- **Respecting permission boundaries**: it once used the user's docker group membership to rewrite host configuration〔2026-06-01-daily#9〕, and there was also an incident where an `rm -rf` wiped a user's home directory〔2026-07-16-daily#19〕.
+- **Data retention**: one member pointed out that personal subscriptions do not get zero data retention (ZDR); ZDR is only on Team/Enterprise〔2026-09-08-daily#3〕.
+
+## Typical usage
+
+- **How many people use it (usage count)**: in early December, one member used a group-chat [MCP]({{ '/wiki/mcp/' | relative_url }}) to tally the last 3 weeks of chat across 7 AI-focused group chats; of the 87 people (deduplicated across groups) who were clearly using these tools hands-on, 54 used Codex, 33 Antigravity and 20 Claude Code (only these three tools were compared, and some people use more than one)〔2026-12-01-daily#2〕.
+- **Long `/goal` tasks**: still a hidden feature in early May, it became official and on by default on May 21, and can be paused and resumed〔2026-05-05-daily#7〕〔2026-05-21-daily#10〕.
+- **App or CLI**: in late May several members recommended the app, one of them because there is nothing to learn〔2026-05-27-daily#1〕; in July one member criticized the app for lagging once a session got long, "it's made for non-engineers"〔2026-07-13-daily#12〕. One member thinks the two share the same core〔2026-05-27-daily#1〕, and another pointed out that in the CLI `codex resume` picks up an earlier session〔2026-07-25-daily#10〕. In early December one member complained that the Windows app can't show a file tree and its browsing feature is buggy; @80-HD explained that the app is designed on the assumption that "you won't spend much time reading code", so reading code needs an IDE alongside, and for any change over 100 lines he opens a draft PR on GitHub to review it. Another member felt the desktop app and the CLI are nearly the same, except the app can be reached from a phone by default; @80-HD thinks the differences are session management and voice mode〔2026-12-03-daily#8〕.
+- **Desktop computer use**: one member found that operating desktop clients directly triggers fewer anti-bot blocks than going through browser use〔2026-11-17-daily#10〕.
+- **Multi-session collaboration**:
+  - One member opens separate threads and has the AIs discuss with each other, finding it goes deeper than subagents〔2026-07-26-daily#7〕.
+  - From late August, one session can monitor other sessions and queue tasks in order〔2026-08-29-daily#6〕.
+  - Another member uses one main thread to dispatch several worker threads〔2026-09-20-daily#3〕.
+
+## Debates and disagreements
+
+### Are frequent resets a perk or a nuisance
+
+- **The side that says they disrupt your rhythm**: in June one member said, "when you have quota, a reset hurts; when you're out of quota, no reset hurts too"〔2026-06-03-daily#6〕; in October one member said that to anyone not following Tibo, it just looks like the limit is bugged〔2026-10-07-daily#4〕; another said heavy users at scale need predictability〔2026-07-27-daily#16〕.
+- **The side that sees a marketing ploy**: one member likened the resets to the hard-sell pressure tactics of livestream shopping〔2026-07-27-daily#16〕; another guessed the resets were covering up bugs in quota accounting〔2026-10-25-daily#5〕.
+- **Billing bugs OpenAI has admitted**: for example, inefficient image handling across repeated compactions in long sessions, and abnormal consumption by Computer History and title generation〔2026-08-23-daily#1〕〔2026-09-15-daily#8〕.
+
+### Should there be a 5-hour limit (October 11 poll)
+
+| Option | Share of votes | Reasons given in the group for this side |
+|---|---|---|
+| Bring back the 5-hour limit, double the weekly quota | 32% | Some said total volume matters more; people with multiple accounts just switch accounts when they hit the limit |
+| No 5-hour limit, quota unchanged | 40% | The 5-hour window is only 16% of the weekly total, and hitting it breaks your flow during focused work |
+
+One member summed it up: people with multiple accounts lean toward the first option, people with a single account toward the second〔2026-10-11-daily#1〕.
+
+### Who is to blame for over-engineering
+
+- **The model**: one member said Sol has "the cringey bravado of a college kid writing code", and that telling it what not to do matters more than telling it what to do〔2026-08-24-daily#2〕.
+- **The [harness]({{ '/wiki/harness/' | relative_url }})**: one member suspected the official harness was making it worse〔2026-09-20-daily#1〕.
+- **The context**: one member thought the rules hadn't been updated for the new generation, and rules written for Sonnet left Astra free to improvise〔2026-09-20-daily#1〕.
+- **Constraints don't necessarily work**: one member found that when told not to compute hashes, it switched to byte-by-byte comparison〔2026-09-04-daily#7〕.
+
+### Is `/goal` any use
+
+- **The skeptics**: @Calm Elk sees it as self-checking within the same session, weaker than something like Ralph Loop that has external review〔2026-05-17-daily#10〕; one member turned on goal and it kept tearing down modules it had already finished, burning about 2 billion tokens〔2026-08-12-daily#8〕; in September one member thought there is no need to turn it on when the goal is clear〔2026-09-06-daily#3〕.
+- **The supporters**: some have used it for long tasks running nearly 3 days and over 5 days〔2026-06-14-daily#2〕〔2026-06-16-daily#13〕.
+
+### Proactiveness
+
+- **Predictions aren't useful**: from October the input box pre-fills your next line (composer). Some felt it "guesses too accurately", while others think what it can predict is mostly routine chores〔2026-10-10-daily#2〕〔2026-10-30-daily#13〕.
+- **Not proactive enough**: in late November one member said it can complete your next sentence but won't go and do it〔2026-11-27-daily#5〕.
+- **Too proactive**: others don't want it fixing things too quickly〔2026-11-27-daily#5〕.
+
+## Practical tips and pitfalls
+
+- **Enable a larger context (from August)**: set `model_context_window` and `model_auto_compact_token_limit` in `~/.codex/config.toml`; one member suggested treating the first 500K as the high-reliability zone〔2026-08-17-daily#7〕. Later some reported being capped back to 258k〔2026-08-24-daily#4〕; in October the default for 6.1 Sol was raised to 500k〔2026-10-12-daily#1〕.
+- **Hand image generation and image viewing to a subagent (July)**: imagegen images are stored in the session as base64, and one member's single session file grew to 2.1G; pass only the file path back to the main agent〔2026-07-17-daily#15〕.
+- **Watch the desktop app's network traffic (August)**: long sessions keep uploading large amounts of data, and one member saw more than 23GB of upload in 24 hours〔2026-08-01-daily#6〕.
+- **Use a card in the first two or three days of a new cycle**: using one at the end of a cycle only gets you out of a pinch〔2026-09-16-daily#4〕.
+- **Plan with the Pro web app (September)**: its quota is counted separately from Codex, so you can plan through a read-only MCP and hand the plan to Codex to execute〔2026-09-16-daily#2〕; this may no longer apply once the quotas are pooled in December〔2026-11-01-daily#2〕.
+- **Assign models per subagent**: under `.codex/agents/`, set the model and reasoning effort for each subagent, and give lookups and mechanical edits to cheaper models〔2026-07-14-daily#9〕〔2026-09-14-daily#6〕.
+- **Turn off TUI animations to save CPU**: use `codex -c tui.whimsy=false`〔2026-09-13-daily#4〕.
+- **Enable Astra ultra in settings (new version in November)**: it is hidden by default〔2026-11-01-daily#1〕.
+- **Close one side before switching devices**: the same session can't be open in the CLI and the desktop app at the same time〔2026-08-28-daily#10〕.
+- **Use Playwright for WeChat Official Account-type sites**: the built-in browser gets blocked〔2026-09-05-daily#11〕.
+- **Slow after the reset: turn on notifications instead of waiting (December)**: you can't see the reasoning and there's no progress bar, so one member suggested enabling push notifications from Codex to ChatGPT and coming back when it's done; another said subscriptions are slower than the API anyway, and Ultrafast is noticeably faster〔2026-12-02-daily#2〕.
+- **Conversations started on the phone get garbled on the computer (early December)**: one member found that when a conversation started on the phone is continued on the computer, it often spits out UI markup as text, and tables come out mostly garbled〔2026-12-03-daily#8〕.
+- **Keep an eye on credit charges**: one member's weekly quota hit 0% and credits were being charged all night without him noticing; there is a setting that spends credits automatically〔2026-11-01-daily#2〕〔2026-11-15-daily#2〕; according to members, credits are not subject to the 5-hour limit〔2026-11-12-daily#6〕.
+
+## Timeline
+
+Model changes and quota rule changes are in the model-generation table and the quota rules table above; this table lists only turning points outside those two.
+
+| Month | Main change |
+|---|---|
+| 2026-04 | Codex supports GPT-5.5; some members had already switched their main tool from Claude Code to Codex〔2026-04-23-daily#14〕 |
+| 2026-05 | On May 14 Codex came to the ChatGPT mobile app and can remotely control desktop sessions〔2026-05-14-daily#3〕; on the 21st `/goal` became official and on by default〔2026-05-21-daily#10〕 |
+| 2026-07 | With the GPT-5.6 release, the Codex client was renamed to the ChatGPT app〔2026-07-09-daily#1〕 |
+| 2026-08 | A config change can enable 1M context〔2026-08-17-daily#7〕 |
+| 2026-09 | An experimental context management mode launched that stops compacting and has the model take notes instead〔2026-09-08-daily#8〕 |
+| 2026-10 | An estimate that "at the same price, Claude lasts about 10 times as long as Codex" circulated, and several members moved to Claude〔2026-10-05-daily#3〕 |

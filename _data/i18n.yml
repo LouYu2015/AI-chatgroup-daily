@@ -1,0 +1,129 @@
+# 本站自定义界面文字（插件和 _includes / _layouts 里用），按 site.lang 取：
+#   Liquid：{{ 'tag.posts' | t: n }}（见 _plugins/i18n.rb；{n} 换成参数，带 one/other 的按单复数选）
+#   Ruby：  I18n.t(site, "tag.posts", n)
+# 主题 Chirpy 自己的界面文字不在这里，见 _data/locales/。
+# 英文版是 en/ 下单独构建的第二个站点（_config_en.yml），两个版本共用这一份。
+
+zh-CN:
+  kinds: { daily: 日报, weekly: 周报, review: 实测 }
+  wiki_kinds: { hub: 综述, model: 模型, tool: 工具, concept: 概念 }
+  weekdays: [周日, 周一, 周二, 周三, 周四, 周五, 周六]   # 从周日开始（Ruby 的 wday）
+  weekdays_short: [一, 二, 三, 四, 五, 六, 日]           # 日历表头，从周一开始
+  months: []                                              # 空：月份直接用数字
+  month_label: "{y} 年 {m} 月"
+  month_short: "{m} 月"
+  list_sep: 、
+  calendar:
+    legend: 点日期进入当天日报。
+    daily_count: "{n} 篇日报"
+    extra_count: "{n} 篇周报 / 实测"
+    # 旧的固定栏目日报的 ## 标题（这类日报的日历格子改用 ### 标题当专题）
+    bucket_names: 行业新闻,方法论,工具,闲聊花絮
+  highlights:
+    weekly: 群聊周报
+    review: 群友实测
+    count: "{n} 篇"
+  tags:
+    posts: "{n} 篇"
+    chip_title: "{tag} · {n} 篇 · 最近 {date}"
+    recent: 最近热门
+    others: 其他
+    more: "更多标签（{n} 个）"
+    total: "共 {n} 个标签"
+    filter_placeholder: 过滤标签，如 claude、定价、pricing…
+    filter_label: 过滤标签
+    filter_empty: 没有匹配的标签。
+    wiki: 话题综述：
+    related: 常一起出现：
+    related_title: "{tag} · 一起出现 {n} 次"
+  wiki:
+    updated: "截至 {date}"
+    sources: "综合 {n} 篇日报的讨论"
+    index_stat: "{kind} · 截至 {date} · {n} 篇日报"
+    ref_title: "{kind} {date}：{title}"
+    ref_label: "{m}/{d}"
+    note: 本页由 AI 根据日报内容综合整理，每条结论后的日期链接指向原日报小节；如有出入，以原文为准。
+    note_tags: 按日期查看全部讨论：
+    intro: 日报按天记录群里的讨论，这里按话题整理：每页把散在几十篇日报里关于同一个模型、工具或话题的讨论综合起来，结论后的日期链接指向原日报小节。每组第一页是综述，先看它再按需点进具体页面。
+    companies: 公司
+    others: 其他
+  search:
+    lead: 导读
+    wiki_meta: "Wiki · 截至 {date}"
+    more_hits: "另有 {n} 个小节命中"
+    total: "共 {n} 篇"
+    type_label: 文章类型
+    sort_label: 排序
+    all: 全部
+    relevance: 相关
+    newest: 最新
+    show_more: "显示更多（还有 {n} 篇）"
+    no_index: 搜索索引未生成。本地预览请在构建后运行 <code>npx pagefind --site _site</code>。
+    none_in_type: "{type}里没有找到，"
+    see_all: 看看全部
+    tips: <kbd>/</kbd> 聚焦搜索　<kbd>↑</kbd><kbd>↓</kbd> 选择结果　<kbd>Enter</kbd> 打开　<kbd>Esc</kbd> 关闭
+  lang_switch:
+    label: English
+    title: 切换到英文版
+
+en:
+  kinds: { daily: Daily, weekly: Weekly, review: Review }
+  wiki_kinds: { hub: Overview, model: Model, tool: Tool, concept: Concept }
+  weekdays: [Sun, Mon, Tue, Wed, Thu, Fri, Sat]
+  weekdays_short: [Mon, Tue, Wed, Thu, Fri, Sat, Sun]
+  months: [January, February, March, April, May, June, July, August, September, October, November, December]
+  month_label: "{month} {y}"
+  month_short: "{mon}"
+  list_sep: ", "
+  calendar:
+    legend: Click a date to open that day's digest.
+    daily_count: { one: "{n} daily", other: "{n} dailies" }
+    extra_count: { one: "{n} weekly / review", other: "{n} weeklies / reviews" }
+    bucket_names: Industry News,Methodology,Tools,Off-topic
+  highlights:
+    weekly: Weekly Digest
+    review: Hands-on Reviews
+    count: { one: "{n} post", other: "{n} posts" }
+  tags:
+    posts: { one: "{n} post", other: "{n} posts" }
+    chip_title: { one: "{tag} · {n} post · latest {date}", other: "{tag} · {n} posts · latest {date}" }
+    recent: Trending
+    others: Other
+    more: "More tags ({n})"
+    total: "{n} tags"
+    filter_placeholder: Filter tags, e.g. claude, pricing…
+    filter_label: Filter tags
+    filter_empty: No matching tags.
+    wiki: "Topic overview: "
+    related: "Often seen with: "
+    related_title: "{tag} · together {n} times"
+  wiki:
+    updated: "As of {date}"
+    sources: { one: "Drawn from {n} daily digest", other: "Drawn from {n} daily digests" }
+    index_stat: "{kind} · as of {date} · {n} dailies"
+    ref_title: "{kind} {date}: {title}"
+    ref_label: "{m}/{d}"
+    ref_title_zh: "{kind} {date} (Chinese): {title}"
+    note: This page was compiled by AI from the daily digests. The date link after each point goes to the section of the original daily digest; where they differ, the original wins.
+    note_tags: "All discussions by date: "
+    intro: The daily digests record the group's discussions day by day; this section organizes them by topic. Each page pulls together what was said about one model, tool or topic across dozens of dailies, and the date links after each point go to the original sections. The first page of each group is an overview — start there, then open the specific pages you need.
+    companies: Companies
+    others: Other
+  search:
+    lead: Summary
+    wiki_meta: "Wiki · as of {date}"
+    more_hits: { one: "{n} more matching section", other: "{n} more matching sections" }
+    total: { one: "{n} result", other: "{n} results" }
+    type_label: Type
+    sort_label: Sort
+    all: All
+    relevance: Relevance
+    newest: Newest
+    show_more: "Show more ({n} left)"
+    no_index: The search index has not been built. For a local preview, run <code>npx pagefind --site _site</code> after building.
+    none_in_type: "No results in {type}. "
+    see_all: Search all
+    tips: <kbd>/</kbd> focus search　<kbd>↑</kbd><kbd>↓</kbd> select　<kbd>Enter</kbd> open　<kbd>Esc</kbd> close
+  lang_switch:
+    label: 中文
+    title: 切换到中文版

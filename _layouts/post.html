@@ -146,7 +146,7 @@ script_includes:
     </div>
 
     <!-- tags：本站改动——只显示 top_tags（front matter 原有的前 8 个，见 _plugins/post-index.rb），
-         文字用 _data/tags.yml 的显示名 -->
+         文字用 _data/tags.yml 的显示名（英文版 names_en） -->
     {% assign shown_tags = page.top_tags | default: page.tags %}
     {% if shown_tags.size > 0 %}
       <div class="post-tags">
@@ -157,7 +157,7 @@ script_includes:
             class="post-tag no-text-decoration"
             title="{{ tag }}"
           >
-            {{- site.data.tags.names[tag] | default: tag -}}
+            {{- tag | tag_name -}}
           </a>
         {% endfor %}
       </div>

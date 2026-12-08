@@ -1,0 +1,35 @@
+# 英文版配置：叠加在 _config.yml 之上，在仓库根目录运行
+#   bundle exec jekyll build -s en -d _site/en --config _config.yml,_config_en.yml
+# en/ 里的 _layouts、_includes、_plugins、_sass、_data、assets 是指回上一级的符号链接；
+# en/_posts、en/wiki 是翻译好的文章和 wiki 页（文件名、front matter 与中文版一一对应，标题译成英文），
+# en/_tabs 是英文的栏目页。界面文字见 _data/i18n.yml，标签英文名见 _data/tags.yml 的 names_en。
+
+title: AI Group Chat Digest
+tagline: Daily highlights from an AI practitioners' WeChat group (anonymized)
+description: >-
+  Daily highlights from a WeChat group of AI practitioners, translated from the Chinese edition
+  and published after anonymization.
+
+baseurl: /AI-chatgroup-daily/en
+lang: en
+
+social:
+  name: AI Productivity Bootcamp members
+
+i18n:
+  root: /AI-chatgroup-daily
+  alt_lang: zh-CN
+  alt_baseurl: /AI-chatgroup-daily
+  alt_source: ..          # 中文版源目录：wiki 引用的文章还没翻译时链到中文版那一节
+  alt_complete: true      # 英文版每一页中文版都有（内容都是翻译的），语言切换直接去同一路径
+  fallback_links: true    # 指向英文版里还没有的页面的站内链接，改指中文版
+
+exclude:
+  - "*.gem"
+  - "*.gemspec"
+  - docs
+  - tools
+  - README.md
+  - LICENSE
+  - "*.config.js"
+  - package*.json
