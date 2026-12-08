@@ -176,7 +176,8 @@ module SiteI18n
       doc.output = doc.output.gsub(re) do
         md = Regexp.last_match
         path = CGI.unescape(md[2])
-        next md[0] if known.include?(path) || known.include?(md[2])
+        # 分页链接写成 /page2（没有结尾斜杠），对应页面的 URL 是 /page2/
+        next md[0] if known.include?(path) || known.include?(md[2]) || known.include?("#{path}/")
 
         count += 1
         %(#{md[1]}#{c['alt_baseurl']}#{md[2]}#{md[3]}")
