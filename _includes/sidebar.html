@@ -1,6 +1,6 @@
 <!-- The Side Bar -->
 {% comment %}
-  复制自 jekyll-theme-chirpy 7.6.0 的 _includes/sidebar.html，只在导航末尾加了语言切换（搜「本站改动」）。
+  复制自 jekyll-theme-chirpy 7.6.0 的 _includes/sidebar.html，只在导航末尾加了语言切换（搜「本站改动」），并把「跟随系统」的图标从显示器换成半黑半白圆（fa-circle-half-stroke，更像明暗切换）。
   升级主题时拿新版重新复制一份，再把那一块加回来。对应页面的判断见 _plugins/i18n.rb。
 {% endcomment %}
 
@@ -56,7 +56,7 @@
   <div class="sidebar-bottom d-flex flex-wrap align-items-center w-100">
     {% unless site.theme_mode == 'light' or site.theme_mode == 'dark' %}
       {%- capture icon_system -%}
-        <i class="fa-solid fa-display" data-theme-mode="system"></i>
+        <i class="fa-solid fa-circle-half-stroke" data-theme-mode="system"></i>
       {%- endcapture -%}
 
       {%- capture icon_light -%}

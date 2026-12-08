@@ -150,6 +150,18 @@ a.post-tag,
   .nav-link.active::before {
     background: var(--tech-blue) !important;
   }
+
+  // 主题把标语高度定死 3rem：英文标语三行会压到下面的菜单，改成至少 3rem（中文版不变）
+  .site-subtitle {
+    height: auto;
+    min-height: 3rem;
+  }
+
+  // 菜单名不换行（英文「WEEKLY & REVIEWS」原来折成两行，菜单高低不齐）；图标间距收一点腾出宽度
+  ul li.nav-item a.nav-link {
+    i { margin-right: 1.1rem; }
+    span { white-space: nowrap; }
+  }
 }
 
 #toc-wrapper {
