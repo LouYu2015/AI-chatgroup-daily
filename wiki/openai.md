@@ -25,9 +25,9 @@ permalink: /wiki/openai/
 | [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) | 旗舰模型，9 月 3 日发布〔2026-09-04-daily#1〕 | 规格明确的长任务很强；防御式写作、烧额度被吐槽〔2026-10-20-daily#6〕〔2026-10-21-daily#1〕 | 6.2 版外部差评多，群里评价不一〔2026-11-18-daily#3〕〔2026-11-25-daily#1〕 |
 | [Codex]({{ '/wiki/codex/' | relative_url }}) | coding agent，CLI + 桌面 App〔2026-07-09-daily#1〕 | 额度和重置规则反复变〔2026-10-07-daily#4〕〔2026-10-29-daily#1〕；多位群友抱怨过度工程〔2026-08-04-daily#9〕〔2026-09-20-daily#1〕 | 有人转投 Claude，也有人当主力几个月〔2026-10-05-daily#3〕〔2026-11-16-daily#8〕 |
 | [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) | 聊天产品，网页、手机、桌面〔2026-07-09-daily#1〕 | 网页版 Pro 仍有群友评价很高；入口和 UI 被吐槽乱〔2026-11-15-daily#2〕〔2026-10-07-daily#1〕 | 个人档限设备数，12 月起与 Codex 合池〔2026-11-01-daily#2〕 |
-| [GPT Image]({{ '/wiki/image-generation/' | relative_url }}) | 生图模型，4 月 Image-2、9 月 2.5〔2026-04-21-daily#4〕〔2026-09-08-daily#6〕 | 编辑听指令、文字准〔2026-04-21-daily#4〕〔2026-04-22-daily#1〕；有群友说 Image-2 出来后就很久没用 Gemini〔2026-05-13-daily#12〕 | 人物换场景后一致性仍是痛点〔2026-10-28-daily#7〕 |
+| [GPT Image]({{ '/wiki/image-generation/' | relative_url }}) | 生图模型，4 月 Image-2、9 月 2.5〔2026-04-21-daily#4〕〔2026-09-08-daily#6〕 | 编辑听指令、文字准〔2026-04-21-daily#4〕〔2026-04-22-daily#1〕；有群友说 Image-2 出来后就很久没用 [Gemini]({{ '/wiki/gemini/' | relative_url }})〔2026-05-13-daily#12〕 | 人物换场景后一致性仍是痛点〔2026-10-28-daily#7〕 |
 
-DevDay 上另发布了 Astra 驱动的常驻个人 agent「dots」，Tibo 称它自己干活不占套餐用量；有群友夸语音通话「反应快不啰嗦」，也有人发现云端电脑连不上微信、没有 root〔2026-09-29-daily#3〕。7 月发布的企业客服 agent 产品 Presence，被一篇分析文章解读为把 FDE 现场的「捕获—修正—回流」闭环做进产品〔2026-07-22-daily#1〕。
+DevDay 上另发布了 Astra 驱动的常驻[个人 agent]({{ '/wiki/personal-agent/' | relative_url }})「dots」，Tibo 称它自己干活不占套餐用量；有群友夸语音通话「反应快不啰嗦」，也有人发现云端电脑连不上微信、没有 root〔2026-09-29-daily#3〕。7 月发布的企业客服 agent 产品 Presence，被一篇分析文章解读为把 FDE 现场的「捕获—修正—回流」闭环做进产品〔2026-07-22-daily#1〕。
 
 ## 模型阵容
 
@@ -40,14 +40,14 @@ DevDay 上另发布了 Astra 驱动的常驻个人 agent「dots」，Tibo 称它
 | 5.6 以前：mini | GPT-5 mini | 5 月有群友截到 Pro 被追问后自称 GPT-5 mini〔2026-07-28-daily#7〕 |
 | | GPT-5.3 mini | 7 月初一位群友的网页版 Pro 首轮常被路由到它〔2026-07-03-daily#16〕 |
 | | GPT-5.5 mini | 8 月有群友说 Pro 被降级时直接问，模型会承认是它〔2026-08-07-daily#8〕 |
-| Codex 里用的 | GPT-5.3（Codex 默认） | 5 月一位群友说 Codex 默认的 5.3 比 5.5 差太多〔2026-05-05-daily#6〕；8 月有人用「回到 Codex 5.3 时代」形容 Sol 降智〔2026-08-25-daily#5〕 |
+| Codex 里用的 | GPT-5.3（Codex 默认） | 5 月一位群友说 Codex 默认的 5.3 比 5.5 差太多〔2026-05-05-daily#6〕；8 月有人用「回到 Codex 5.3 时代」形容 Sol [降智]({{ '/wiki/model-regression/' | relative_url }})〔2026-08-25-daily#5〕 |
 | | GPT-5.3 Codex Spark | 快但不聪明：一位群友让 5.5 派它做 GUI 点击子代理，说它智力约 Sonnet 4.0，另一位实测「比我自己手动操作还快点」〔2026-06-19-daily#11〕；8 月有群友说它免费、占独立额度〔2026-08-01-daily#2〕，也有人说它很不经用，十几分钟耗掉 21%〔2026-08-04-daily#8〕 |
 | 通用 | GPT-5.4 | 一位群友说到 5.4 才「终于能在 rich instruction 下干活」〔2026-07-12-daily#6〕；7 月模型列表提示它 7 月 23 日下线〔2026-07-09-daily#1〕 |
 | | GPT-5.5 | 4 月上线时被夸比 5.4 快、中文黑话少〔2026-04-25-daily#1〕；后来有群友怀念它快、便宜大碗〔2026-09-04-daily#7〕〔2026-10-06-daily#5〕 |
 | 5.6 起：Luna（最便宜） | GPT-5.6 Luna | 8 月替代 5.5 成为 ChatGPT 免费档默认模型〔2026-08-06-daily#2〕；一位群友说没有高级模型监督，很多任务搞不定〔2026-09-12-daily#1〕 |
 | | GPT-6 Luna | 有群友看了定价说「比 DS 都便宜了吧」；AA 智能指数 36〔2026-09-22-daily#3〕 |
 | Terra（日常） | GPT-5.6 Terra | 官方标的是 5.5 水平，有群友说「更新了个寂寞」〔2026-07-10-daily#1〕；9 月有人拿它当 Astra 的执行档，也有人嫌它干一半撂挑子〔2026-09-12-daily#1〕〔2026-09-16-daily#3〕 |
-| | GPT-6.1 Terra | 官方主打更便宜、更快的 computer use〔2026-10-26-daily#7〕；两位群友说很快，但也有人嫌它「不如 luna 听话，不如 sol 聪明」〔2026-10-27-daily#5〕〔2026-10-29-daily#3〕 |
+| | GPT-6.1 Terra | 官方主打更便宜、更快的 [computer use]({{ '/wiki/computer-use/' | relative_url }})〔2026-10-26-daily#7〕；两位群友说很快，但也有人嫌它「不如 luna 听话，不如 sol 聪明」〔2026-10-27-daily#5〕〔2026-10-29-daily#3〕 |
 | Sol（5.6 旗舰，GPT-6 起次一档） | GPT-5.6 Sol | 执行踏实但慢，7 月底起多人吐槽过度设计〔2026-07-10-daily#1〕〔2026-07-31-daily#17〕 |
 | | GPT-6 Sol | 有群友说和 5.6 区别不大；另一位说回到了「怎么用都不心疼」的日子〔2026-09-24-daily#7〕 |
 | | GPT-6.1 Sol | 有人说耐用，有人说慢、拖泥带水〔2026-09-29-daily#2〕〔2026-09-30-daily#9〕 |
@@ -55,7 +55,7 @@ DevDay 上另发布了 Astra 驱动的常驻个人 agent「dots」，Tibo 称它
 | Astra（GPT-6 起旗舰） | GPT-6 Astra | 规格明确的长任务很强；过度工程、防御式写作、烧额度是主要槽点〔2026-10-20-daily#6〕〔2026-10-21-daily#1〕〔2026-09-13-daily#1〕 |
 | | GPT-6.2 Astra | 外部差评多；群里用过的几位说更省额度、更抗造，智能提升不明显〔2026-11-18-daily#3〕；12 月初 AA 智能指数与 Gemini 4 Neon 并列 62，有群友问为何用起来更笨，另一位说它碰上说不清楚的任务就不行〔2026-12-02-daily#3〕 |
 
-**Pro 是推理模式，不是型号。** 官网说法是并行的 test-time compute，有群友比作 Gemini 的 Deep Think。7 月有群友抓包看到，OpenCode 里的「Sol Pro」请求是 `model: gpt-5.6-sol` 加 `reasoning.mode: "pro"`，可以和 effort、Fast 自由组合〔2026-07-11-daily#2〕。5.5 Pro 与 5.4 Pro 同价，有群友据此推测成本主要在 Pro 机制本身，与底层是哪代模型关系不大〔2026-04-25-daily#1〕。群里对各代 Pro 的印象：
+**Pro 是推理模式，不是型号。** 官网说法是并行的 test-time compute，有群友比作 Gemini 的 Deep Think。7 月有群友抓包看到，[OpenCode]({{ '/wiki/opencode/' | relative_url }}) 里的「Sol Pro」请求是 `model: gpt-5.6-sol` 加 `reasoning.mode: "pro"`，可以和 effort、Fast 自由组合〔2026-07-11-daily#2〕。5.5 Pro 与 5.4 Pro 同价，有群友据此推测成本主要在 Pro 机制本身，与底层是哪代模型关系不大〔2026-04-25-daily#1〕。群里对各代 Pro 的印象：
 
 - **5.5 时期**：6 月初有群友说「GPT-Pro 一项就足以使 GPT 成为 Must」，两人附议〔2026-06-01-daily#12〕；7 月初有人说 5.5 Pro 突然基本秒出答案，另一位怀疑背后被换成了 5.3 mini〔2026-07-07-daily#25〕。
 - **被换成 mini（5—8 月，见上表 mini 档）**：5 月已有截图显示 Pro 被追问后自称 GPT-5 mini；7 月下旬多人说 Pro 被换成 mini，没注明是哪一代 Pro〔2026-07-28-daily#7〕。
@@ -76,7 +76,7 @@ DevDay 上另发布了 Astra 驱动的常驻个人 agent「dots」，Tibo 称它
 | GPT-6.1 Terra | $1.00 / $5.00 | 缓存命中 $0.05（AA 对比图里的价格）；10 月下旬发布，官方称比 5.6 Terra 标准价低 50%，与上面 5.6 Terra 的价格算不拢〔2026-10-26-daily#7〕〔2026-10-27-daily#5〕 |
 | GPT-5.6 Sol | $5 / $30 | 缓存输入 $0.50；5.6 起 cache writes 收费，短上下文 $6.25、长上下文 $12.5，5.5 时不收；7 月 30 日 API 上 Fast〔2026-06-26-daily#1〕〔2026-07-11-daily#7〕〔2026-07-30-daily#5〕 |
 | GPT-6 Sol | $2 / $10 | 缓存输入 $0.20；9 月 22 日发布价〔2026-09-22-daily#3〕 |
-| GPT-6.1 Sol | 日报未记 | 9 月底 HN 上的讨论称缓存价减半，有人算出各计价项恰好是 Opus 5.5 的一半〔2026-09-29-daily#2〕 |
+| GPT-6.1 Sol | 日报未记 | 9 月底 HN 上的讨论称缓存价减半，有人算出各计价项恰好是 [Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }}) 的一半〔2026-09-29-daily#2〕 |
 | GPT-6 Astra | $10 / $50 | 缓存输入 $1；Fast $20 / $100，约 2 倍速；API 超 272K 全量按高费率，Codex 内 1.05M 以内不加价〔2026-09-03-daily#2〕〔2026-09-22-daily#3〕〔2026-09-08-daily#7〕 |
 | GPT-6.2 Astra | 日报未记 | 据一篇报道 API 单价降了 20%（11 月）〔2026-11-18-daily#3〕 |
 
@@ -115,12 +115,12 @@ DevDay 上另发布了 Astra 驱动的常驻个人 agent「dots」，Tibo 称它
 
 结论：日报里的相关消息多是转发，群里讨论不多。
 
-- **微软**：5 月有群友转发 Nadella 的「我跟 OpenAI 其实从来没有快乐过」〔2026-05-10-daily#13〕；9 月 3 日 Claude、Grok、ChatGPT/Codex 先后中断时，Copilot 内置的 GPT 因走微软自有机房照常可用〔2026-09-03-daily#3〕。
+- **微软**：5 月有群友转发 Nadella 的「我跟 OpenAI 其实从来没有快乐过」〔2026-05-10-daily#13〕；9 月 3 日 Claude、[Grok]({{ '/wiki/grok/' | relative_url }})、ChatGPT/Codex 先后中断时，[Copilot]({{ '/wiki/copilot/' | relative_url }}) 内置的 GPT 因走微软自有机房照常可用〔2026-09-03-daily#3〕。
 - **美国政府**：6 月白宫要求 GPT-5.6 分阶段发布、逐客户审批访问，一篇文章称这是政府首次在发布前主动介入〔2026-06-25-daily#1〕；7 月 OpenAI 磋商把 5% 股份捐给美国公众，仍在概念阶段〔2026-07-02-daily#5〕。5 月一篇文章把 OpenAI 的合规赌注概括为「押消费端监管豁免」〔2026-05-21-daily#1〕。
-- **Cursor 与 Musk**：SpaceX 收购 Cursor 后，OpenAI 通知 11 月 12 日终止向 Cursor 提供模型，理由是 Musk 旗下公司违约的前例；Musk 在 X 上回骂 Altman 等人是「骗子」〔2026-08-29-daily#1〕。
+- **[Cursor]({{ '/wiki/cursor/' | relative_url }}) 与 Musk**：SpaceX 收购 Cursor 后，OpenAI 通知 11 月 12 日终止向 Cursor 提供模型，理由是 Musk 旗下公司违约的前例；Musk 在 X 上回骂 Altman 等人是「骗子」〔2026-08-29-daily#1〕。
 - **Apple**：8 月 OpenAI 发声明逐条反驳 Apple 的商业秘密诉讼〔2026-08-04-daily#3〕。
-- **开源**：7 月英伟达牵头的「开放安全 AI 联盟」成立时，OpenAI 在补签了联名、未入盟的一方〔2026-07-28-daily#3〕。8 月有报道称 Codex Harness「全面开源」，次日有群友指出代码一直是开源的，这次只是官方开始维护 SDK〔2026-08-20-daily#7〕〔2026-08-21-daily#7〕。
-- **Anthropic**：两家在价格、额度、招人上针锋相对，见 [Anthropic]({{ '/wiki/anthropic/' | relative_url }})。11 月 Claude Code 团队的 Cat Wu 加入 OpenAI 管核心产品〔2026-11-05-daily#10〕。
+- **开源**：7 月[英伟达]({{ '/wiki/nvidia/' | relative_url }})牵头的「开放安全 AI 联盟」成立时，OpenAI 在补签了联名、未入盟的一方〔2026-07-28-daily#3〕。8 月有报道称 Codex [Harness]({{ '/wiki/harness/' | relative_url }})「全面开源」，次日有群友指出代码一直是开源的，这次只是官方开始维护 SDK〔2026-08-20-daily#7〕〔2026-08-21-daily#7〕。
+- **Anthropic**：两家在价格、额度、招人上针锋相对，见 [Anthropic]({{ '/wiki/anthropic/' | relative_url }})。11 月 [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) 团队的 Cat Wu 加入 OpenAI 管核心产品〔2026-11-05-daily#10〕。
 
 ### 科研与数学
 

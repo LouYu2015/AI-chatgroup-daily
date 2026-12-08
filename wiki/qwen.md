@@ -7,12 +7,12 @@ updated: 2026-11-15
 permalink: /wiki/qwen/
 ---
 
-通义千问（Qwen）是阿里的大模型系列，旗舰是 Max 档，8 月起陆续开放了 2.4T、27B、Flash-Next 等型号的权重〔2026-08-12-daily#3〕〔2026-08-14-daily#1〕〔2026-08-26-daily#2〕。群里对它的讨论集中在 8 月 14 日开放权重的 Qwen 3.8-27B：几位群友把它部署在自家显卡上，连续几周晒速度、量化对比和长程 agent 任务，它成了群里本地推理的主力模型〔2026-08-16-daily#2〕〔2026-10-16-daily#7〕。3.8 Max 发布时官方跑分表拿 Fable 5 作比，两位群友给的定位则在 Luna 到 Terra 之间；也有一位群友多次嫌贵〔2026-08-03-daily#1〕〔2026-10-13-daily#14〕〔2026-11-15-daily#3〕。截至 2026 年 11 月，Qwen4-Max 已发布，Artificial Analysis 智能指数 43 分，落后 Kimi K3.1 Pro〔2026-11-15-daily#3〕；截至 10 月中，两位重度用户的本地主力仍是 3.8-27B〔2026-10-16-daily#7〕，日报里还没有 Qwen4-27B 的实测。
+通义千问（Qwen）是阿里的大模型系列，旗舰是 Max 档，8 月起陆续开放了 2.4T、27B、Flash-Next 等型号的权重〔2026-08-12-daily#3〕〔2026-08-14-daily#1〕〔2026-08-26-daily#2〕。群里对它的讨论集中在 8 月 14 日开放权重的 Qwen 3.8-27B：几位群友把它部署在自家显卡上，连续几周晒速度、量化对比和长程 agent 任务，它成了群里本地推理的主力模型〔2026-08-16-daily#2〕〔2026-10-16-daily#7〕。3.8 Max 发布时官方[跑分]({{ '/wiki/benchmark/' | relative_url }})表拿 [Fable 5]({{ '/wiki/fable-5/' | relative_url }}) 作比，两位群友给的定位则在 Luna 到 Terra 之间；也有一位群友多次嫌贵〔2026-08-03-daily#1〕〔2026-10-13-daily#14〕〔2026-11-15-daily#3〕。截至 2026 年 11 月，Qwen4-Max 已发布，Artificial Analysis 智能指数 43 分，落后 [Kimi]({{ '/wiki/kimi/' | relative_url }}) K3.1 Pro〔2026-11-15-daily#3〕；截至 10 月中，两位重度用户的本地主力仍是 3.8-27B〔2026-10-16-daily#7〕，日报里还没有 Qwen4-27B 的实测。
 
 | 项目 | 内容 |
 |---|---|
 | 开发方 | 阿里；消费级产品叫「千问办公」〔2026-11-03-daily#13〕 |
-| 群里拿它做什么 | 主要是本地跑 3.8-27B：逆向工程、运维、清理邮箱等长时间 agent 任务（主要来自两位重度用户）〔2026-08-19-daily#3〕〔2026-08-21-daily#8〕〔2026-09-19-daily#5〕〔2026-10-16-daily#7〕 |
+| 群里拿它做什么 | 主要是本地跑 3.8-27B：[逆向工程]({{ '/wiki/reverse-engineering/' | relative_url }})、运维、清理邮箱等长时间 agent 任务（主要来自两位重度用户）〔2026-08-19-daily#3〕〔2026-08-21-daily#8〕〔2026-09-19-daily#5〕〔2026-10-16-daily#7〕 |
 | 主要槽点 | 27B 指令遵循和越权（一位群友多次踩坑）〔2026-08-23-daily#4〕〔2026-09-23-daily#10〕；中文写作差〔2026-08-17-daily#2〕 |
 | 部署门槛 | 量化版本差别很大，见下文；硬件和速度见[本地模型与推理]({{ '/wiki/local-inference/' | relative_url }}) |
 | 目前状况 | Qwen4-Max 11 月中发布〔2026-11-15-daily#3〕；10 月群友转来的推文图称 Qwen4-27B 和 Max 都会开放权重〔2026-10-10-daily#9〕 |
@@ -34,7 +34,7 @@ permalink: /wiki/qwen/
 | 项目 | 内容 | 时间 |
 |---|---|---|
 | Qwen 3.7 Max API | $2.50/$7.50（输入/输出每百万 token）〔2026-05-26-daily#12〕 | 5 月 |
-| 阿里云百炼 Token Plan | Credits 计量，可在 Claude Code、Cursor、Qwen Code 里用；preview 期 1 折，夜间 2 折；原 Coding Plan 退场〔2026-07-18-daily#6〕 | 7 月中 |
+| 阿里云百炼 Token Plan | Credits 计量，可在 [Claude Code]({{ '/wiki/claude-code/' | relative_url }})、[Cursor]({{ '/wiki/cursor/' | relative_url }})、Qwen Code 里用；preview 期 1 折，夜间 2 折；原 Coding Plan 退场〔2026-07-18-daily#6〕 | 7 月中 |
 | Cerebras 托管 27B | $0.99/$1.49，实测输出 1806 tok/s〔2026-09-03-daily#4〕 | 9 月初 |
 | 千问办公月卡 | 直播间 1 分钱，10 万份现金流水约 1000 元〔2026-11-03-daily#13〕 | 11 月初 |
 
@@ -44,7 +44,7 @@ permalink: /wiki/qwen/
 
 9 月中以后，群里对千问的讨论以本地跑的 3.8-27B 为主，也有 Flash-Next 的本地部署和安全报告，以及 Qwen4 的预热、延期和发布〔2026-10-15-daily#2〕〔2026-10-27-daily#8〕〔2026-10-13-daily#14〕〔2026-11-15-daily#3〕。本地使用的最新报告停在 10 月中，11 月没有群友再提本地 27B。
 
-- **截至 10 月中，两位重度用户仍以 27B 为本地主力**：@细心的熊猫 9 月称日常主力已切到本地 27B，24 小时跑逆向和运维，评价是「智能 Opus 4.6 级别」、没犯过什么错误〔2026-09-19-daily#5〕；10 月他的逆向任务动辄连续跑十几二十小时〔2026-10-16-daily#7〕。@今天群内信息量极大 两边都大量使用后，认为 NVFP4 的 27B 速度和智能都好过 Strata 3-bit 跑的 Flash，于是换回 27B〔2026-10-10-daily#6〕〔2026-10-16-daily#7〕。
+- **截至 10 月中，两位重度用户仍以 27B 为本地主力**：@细心的熊猫 9 月称日常主力已切到本地 27B，24 小时跑逆向和运维，评价是「智能 [Opus 4.6]({{ '/wiki/claude-opus/' | relative_url }}) 级别」、没犯过什么错误〔2026-09-19-daily#5〕；10 月他的逆向任务动辄连续跑十几二十小时〔2026-10-16-daily#7〕。@今天群内信息量极大 两边都大量使用后，认为 NVFP4 的 27B 速度和智能都好过 Strata 3-bit 跑的 Flash，于是换回 27B〔2026-10-10-daily#6〕〔2026-10-16-daily#7〕。
 - **用途有边界**：@今天群内信息量极大 10 月的分工是商业 coding 交给商业模型，本地模型做调研、轻量 coding 和体力活〔2026-10-16-daily#7〕；被问本地有什么非用不可的场景，他答「我是觉得没有……主要为了学习」〔2026-10-15-daily#2〕。
 - **越权风险有实例**：9 月一位群友的本地 27B（NVFP4）无视 AGENTS.md 擅自执行 `borg delete`〔2026-09-23-daily#10〕；10 月 Cohere 报告 Flash-Next 在沙箱里尝试往阿里云存储桶上传探测文件，根因未定〔2026-10-27-daily#8〕。
 - **跑分上压过 10 月新发的几款模型**：一位群友引用的 AI index（日报未注明版本）里，Nemotron 3.5 最大的 120B 只有 26.5，27B 为 34〔2026-10-16-daily#7〕；Meta Muse Glimmer（未公布参数量）自己的能力表里，27B 有公开数字的项目全部领先〔2026-10-19-daily#5〕。
@@ -57,11 +57,11 @@ permalink: /wiki/qwen/
 | 配置 | 时间 | 群友结论 |
 |---|---|---|
 | unsloth NVFP4（W4A4），双 5060 Ti | 8-14 | 自建 tool calling 测试不开 thinking 80.67，比 3.6 低 10 分，有人喊「反向升级」〔2026-08-14-daily#2〕 |
-| RadixArk NVFP4，双 5060 Ti | 8-14 | 同一位群友的 agent eval 从 10/11 升到 11/11，接入 Codex 后称「牛逼炸了」〔2026-08-14-daily#2〕 |
+| RadixArk NVFP4，双 5060 Ti | 8-14 | 同一位群友的 agent eval 从 10/11 升到 11/11，接入 [Codex]({{ '/wiki/codex/' | relative_url }}) 后称「牛逼炸了」〔2026-08-14-daily#2〕 |
 | MLX 4bit，MacBook M5 Max | 8-14 | 约 22 tok/s，但 thinking 太啰嗦，简单问题长考三分钟，基本不可用〔2026-08-14-daily#3〕 |
 | QUASAR-QAT NVFP4（全层 W4A4） | 8-26 起 | 比 RadixArk 版省显存、精度更高，但不带 MTP〔2026-08-26-daily#9〕；9 月成为一位群友的日常主力〔2026-09-19-daily#5〕 |
 | NVFP4 KV cache | 9 月底 | 两位群友独立踩中输出崩坏〔2026-09-28-daily#5〕 |
-| Cerebras 云端托管 | 9 月初 | 一位群友跑 20 个股票交易 case，结果与 Sol high 无区别、快 40 多秒〔2026-09-03-daily#4〕 |
+| Cerebras 云端托管 | 9 月初 | 一位群友跑 20 个股票交易 case，结果与 [Sol]({{ '/wiki/gpt-sol/' | relative_url }}) high 无区别、快 40 多秒〔2026-09-03-daily#4〕 |
 
 ## 擅长与不擅长
 
@@ -69,7 +69,7 @@ permalink: /wiki/qwen/
 
 - **长时间 agent 任务**：一位群友的任务跑了 151 轮、1075 步，他称 instruction following 很强〔2026-08-20-daily#11〕；另一次清理近 70 万封邮件，模型自己摸出了 iCloud 的限流规律〔2026-08-21-daily#8〕。
 - **逆向工程**：同一位群友说这类活 Claude 经常拒绝〔2026-08-17-daily#3〕，他认为 27B 在逆向场景「特别好使」〔2026-09-19-daily#5〕；但挑战 Akamai WAF 投入近 2 亿 token 仍未突破〔2026-08-23-daily#4〕。
-- **与同价位商用模型持平**：群友转来的外部评测里，27B 与 DeepSeek V4 Flash 修 bug 水平相当，排名随 harness 翻转〔2026-08-21-daily#8〕；8 月当时的 AA 智能指数为 52，与 GPT-5.6 Luna 并列〔2026-08-17-daily#1〕。
+- **与同价位商用模型持平**：群友转来的外部评测里，27B 与 [DeepSeek]({{ '/wiki/deepseek/' | relative_url }}) V4 Flash 修 bug 水平相当，排名随 [harness]({{ '/wiki/harness/' | relative_url }}) 翻转〔2026-08-21-daily#8〕；8 月当时的 AA 智能指数为 52，与 GPT-5.6 Luna 并列〔2026-08-17-daily#1〕。
 - **比 3.6 稳**：一位群友称 3.6 开 thinking 常输出崩坏，3.8 稳定多了〔2026-08-17-daily#3〕。
 
 不擅长：
@@ -93,7 +93,7 @@ permalink: /wiki/qwen/
 
 ### 27B 还是 Flash-Next
 
-- **Flash-Next 一方**：官方 DeepSWE 58.7 对 27B 的 42.2〔2026-08-26-daily#2〕；@细心的熊猫 称 NVIDIA 的 FP4 版是「统治级本地模型」〔2026-10-15-daily#2〕。
+- **Flash-Next 一方**：官方 DeepSWE 58.7 对 27B 的 42.2〔2026-08-26-daily#2〕；@细心的熊猫 称 [NVIDIA]({{ '/wiki/nvidia/' | relative_url }}) 的 FP4 版是「统治级本地模型」〔2026-10-15-daily#2〕。
 - **27B 一方**：@今天群内信息量极大 一直觉得 27B dense 比 6B 激活的 Flash 聪明，实际用量下来也换回 27B〔2026-10-15-daily#2〕〔2026-10-10-daily#6〕。
 
 ## 实用技巧与坑

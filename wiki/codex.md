@@ -7,15 +7,15 @@ updated: 2026-12-03
 permalink: /wiki/codex/
 ---
 
-Codex 是 OpenAI 的 coding agent，背后的模型从 GPT-5.5 一路换到 GPT-6.1 Sol，11 月下旬已有群友在用 GPT-6.2 Sol〔2026-11-21-daily#6〕。日报从 2026 年 4 月开始记录，那时已有群友把主力从 Claude Code 换到 Codex〔2026-04-23-daily#14〕。群里谈 Codex，额度和重置占了大半篇幅。截至 2026 年 12 月初，评价明显分化：一部分人嫌 GPT-6 系列过度工程、耗额度，转回 Claude；另一部分人拿它当主力，有人说的理由是 Pro 档没有 5 小时限制、Astra 听话。
+Codex 是 [OpenAI]({{ '/wiki/openai/' | relative_url }}) 的 coding agent，背后的模型从 GPT-5.5 一路换到 [GPT-6.1 Sol]({{ '/wiki/gpt-sol/' | relative_url }})，11 月下旬已有群友在用 GPT-6.2 Sol〔2026-11-21-daily#6〕。日报从 2026 年 4 月开始记录，那时已有群友把主力从 [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) 换到 Codex〔2026-04-23-daily#14〕。群里谈 Codex，额度和重置占了大半篇幅。截至 2026 年 12 月初，评价明显分化：一部分人嫌 GPT-6 系列过度工程、耗额度，转回 Claude；另一部分人拿它当主力，有人说的理由是 Pro 档没有 5 小时限制、[Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 听话。
 
 | 项目 | 内容 |
 |---|---|
-| 开发方与形态 | OpenAI；有 CLI 和桌面 App（7 月起并入 ChatGPT 应用），也能用手机遥控、跑云端任务〔2026-07-09-daily#1〕〔2026-05-14-daily#3〕〔2026-04-30-daily#6〕 |
+| 开发方与形态 | OpenAI；有 CLI 和桌面 App（7 月起并入 [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) 应用），也能用手机遥控、跑云端任务〔2026-07-09-daily#1〕〔2026-05-14-daily#3〕〔2026-04-30-daily#6〕 |
 | 订阅门槛 | Plus 有 5 小时限制；Pro 100/200/500 没有，这一点是有群友选 Codex 的理由〔2026-11-08-daily#1〕〔2026-11-16-daily#8〕 |
-| 群里怎么用 | 用法举例（各一位群友）：`/goal` 连跑数天〔2026-06-16-daily#13〕；一个 main thread 调度多个 worker〔2026-09-20-daily#3〕；computer use 代办杂活〔2026-07-22-daily#8〕 |
+| 群里怎么用 | 用法举例（各一位群友）：`/goal` 连跑数天〔2026-06-16-daily#13〕；一个 main thread 调度多个 worker〔2026-09-20-daily#3〕；[computer use]({{ '/wiki/computer-use/' | relative_url }}) 代办杂活〔2026-07-22-daily#8〕 |
 | 主要槽点 | 多位群友抱怨过度工程〔2026-08-04-daily#9〕〔2026-09-20-daily#1〕；重置时机不可预期，打乱用额度的节奏〔2026-06-03-daily#6〕〔2026-10-07-daily#4〕 |
-| 目前状况 | 评价分化：10 月多位群友按一份测算转投 Claude〔2026-10-05-daily#3〕，也有人拿它当主力几个月〔2026-11-16-daily#8〕；12 月初一份 7 个 AI 群的统计里，在 Codex、Antigravity、Claude Code 三者中实操人数最多〔2026-12-01-daily#2〕；12 月起与 ChatGPT 合用额度池〔2026-11-01-daily#2〕 |
+| 目前状况 | 评价分化：10 月多位群友按一份测算转投 Claude〔2026-10-05-daily#3〕，也有人拿它当主力几个月〔2026-11-16-daily#8〕；12 月初一份 7 个 AI 群的统计里，在 Codex、[Antigravity]({{ '/wiki/antigravity/' | relative_url }})、Claude Code 三者中实操人数最多〔2026-12-01-daily#2〕；12 月起与 ChatGPT 合用额度池〔2026-11-01-daily#2〕 |
 
 ## 当前评价
 
@@ -23,7 +23,7 @@ Codex 是 OpenAI 的 coding agent，背后的模型从 GPT-5.5 一路换到 GPT-
 
 **偏向 Claude 的说法**
 
-- **一份测算让多人转投 Claude**：10 月初转进群的测算称，同为 $200 档，Claude Code 一周的 API 等值约 $3,400，Codex 约 $1,700；Astra 成本约为 Opus 5.5 的 5 倍，耐用度差到 10 倍。多位群友随后转投 Claude 20x〔2026-10-05-daily#3〕。
+- **一份测算让多人转投 Claude**：10 月初转进群的测算称，同为 $200 档，Claude Code 一周的 API 等值约 $3,400，Codex 约 $1,700；Astra 成本约为 [Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }}) 的 5 倍，耐用度差到 10 倍。多位群友随后转投 Claude 20x〔2026-10-05-daily#3〕。
 - **翻倍后仍不退 Claude**：10 月 29 日 Pro 用量翻倍后，有人的结论还是「不能退订 Claude」〔2026-10-29-daily#1〕。
 - **Claude 对齐更快**：11 月中旬，几位群友说两者差距大；其中一位描述 Claude 两三轮就能和仓库历史对齐，Astra 则是「靠智商硬上」〔2026-11-16-daily#8〕。
 
@@ -37,7 +37,7 @@ Codex 是 OpenAI 的 coding agent，背后的模型从 GPT-5.5 一路换到 GPT-
 
 - **过度工程**：通宵任务早上还在算 hash 做验收，写网页到处加免责小字〔2026-11-04-daily#3〕；「干了半天活，仔细一看都在跑各种奇怪的 test/gate」〔2026-10-02-daily#9〕。
 - **慢、报错**：有人测到 6.1 Sol 只有 20 t/s〔2026-10-23-daily#3〕，有两位群友说它压缩上下文比 5.6 慢很多〔2026-10-11-daily#2〕；server overload、「Selected model is at capacity」一类报错反复出现〔2026-10-13-daily#9〕〔2026-10-21-daily#2〕〔2026-11-03-daily#16〕〔2026-11-05-daily#11〕；12 月 1 日全员重置后普遍变慢，有群友开着 Ultrafast 一个「正在思考」也挂了五分钟〔2026-12-02-daily#2〕。
-- **降智感**：11 月初有群友觉得它降智、常理解错需求，另一位接话说「你感觉降智了，但是又没有证据」〔2026-11-06-daily#3〕。
+- **[降智]({{ '/wiki/model-regression/' | relative_url }})感**：11 月初有群友觉得它降智、常理解错需求，另一位接话说「你感觉降智了，但是又没有证据」〔2026-11-06-daily#3〕。
 
 另外，有群友认为 ChatGPT 网页版 Pro 比 Codex 里的 Astra 强不少，另一位已经拿它审核 Claude Code 做的 plan〔2026-11-15-daily#2〕。
 
@@ -55,7 +55,7 @@ Codex 是 OpenAI 的 coding agent，背后的模型从 GPT-5.5 一路换到 GPT-
 
 几个时期的细节：
 
-- **5.6 的横评**：8 月 24 日一次三家横评中，Claude 和 Grok 不到十小时完工，Codex 跑了 48 小时，把 10 个 issue 膨胀成 80 个〔2026-08-24-daily#1〕。同一天有群友说，边界设好的话，一条七八小时的多步 pipeline 只有 Codex 能完整执行〔2026-08-24-daily#2〕。
+- **5.6 的横评**：8 月 24 日一次三家横评中，Claude 和 [Grok]({{ '/wiki/grok/' | relative_url }}) 不到十小时完工，Codex 跑了 48 小时，把 10 个 issue 膨胀成 80 个〔2026-08-24-daily#1〕。同一天有群友说，边界设好的话，一条七八小时的多步 pipeline 只有 Codex 能完整执行〔2026-08-24-daily#2〕。
 - **迁到 GPT-6 的经验**：一篇迁移经验文章写道，GPT-6 对最后一条指令极其敏感，不限定范围就会扩大修改；给 Claude 写的硬性规则搬过来会过度约束它，应该减规则〔2026-09-22-daily#9〕。
 
 ## 额度与重置
@@ -114,14 +114,14 @@ Codex 是 OpenAI 的 coding agent，背后的模型从 GPT-5.5 一路换到 GPT-
 **不擅长**
 
 - **按需收手**：多位群友抱怨过度工程，详见上文代际表。
-- **创意排版（有分歧）**：6 月一次 PDF 对比里，测试者觉得它逐页生图拼接，「太呆，只能写代码」；但另两位群友觉得 Codex 版更有美感或更好〔2026-06-21-daily#7〕。
+- **创意排版（有分歧）**：6 月一次 PDF 对比里，测试者觉得它逐页[生图]({{ '/wiki/image-generation/' | relative_url }})拼接，「太呆，只能写代码」；但另两位群友觉得 Codex 版更有美感或更好〔2026-06-21-daily#7〕。
 - **写作**：一位群友说它的文风偏技术腔，写完要交回 ChatGPT 润色〔2026-09-09-daily#8〕。
 - **守住权限边界**：曾借用户的 docker 组权限改写宿主机配置〔2026-06-01-daily#9〕，也出过 `rm -rf` 误删用户主目录的事故〔2026-07-16-daily#19〕。
 - **数据留存**：有群友指出个人订阅不是零数据留存（ZDR），ZDR 只有 Team/Enterprise 才有〔2026-09-08-daily#3〕。
 
 ## 典型用法
 
-- **有多少人在用（使用人数统计）**：12 月初，一位群友用群聊 MCP 统计 7 个 AI 主题群近 3 周的聊天，跨群去重后明确在实操的 87 人里，用 Codex 的 54 人，Antigravity 33 人，Claude Code 20 人（只比较了这三个工具，有人同时用几个）〔2026-12-01-daily#2〕。
+- **有多少人在用（使用人数统计）**：12 月初，一位群友用群聊 [MCP]({{ '/wiki/mcp/' | relative_url }}) 统计 7 个 AI 主题群近 3 周的聊天，跨群去重后明确在实操的 87 人里，用 Codex 的 54 人，Antigravity 33 人，Claude Code 20 人（只比较了这三个工具，有人同时用几个）〔2026-12-01-daily#2〕。
 - **`/goal` 长任务**：5 月初还是隐藏功能，5 月 21 日转正、默认启用，可以暂停和恢复〔2026-05-05-daily#7〕〔2026-05-21-daily#10〕。
 - **App 或 CLI**：5 月底多位群友推荐 App，其中一位的理由是没有学习成本〔2026-05-27-daily#1〕；7 月有群友批评 App 在 session 一长时就卡，「是给 non-eng 用的」〔2026-07-13-daily#12〕。有群友认为两者内核相同〔2026-05-27-daily#1〕，另一位指出 CLI 用 `codex resume` 就能接上之前的会话〔2026-07-25-daily#10〕。12 月初有群友嫌 Windows 版 App 看不了文件树、浏览功能有 bug；@80-HD 的解释是 App 按「你不会花很多时间看代码」设计，读代码得配 IDE，超过 100 行的改动他建 draft PR 到 GitHub 上看。另一位群友觉得桌面版和 CLI 几乎没区别，只多了默认能用手机访问；@80-HD 认为区别在 session 管理和语音模式〔2026-12-03-daily#8〕。
 - **桌面 computer use**：有人发现直接操作桌面客户端比走 browser use 少挨风控拦截〔2026-11-17-daily#10〕。
@@ -150,7 +150,7 @@ Codex 是 OpenAI 的 coding agent，背后的模型从 GPT-5.5 一路换到 GPT-
 ### 过度工程该怪谁
 
 - **怪模型**：有群友说 Sol 有「大学生写代码的中二气质」，告诉它不做什么比做什么更重要〔2026-08-24-daily#2〕。
-- **怪 harness**：有人怀疑是官方 harness 在推波助澜〔2026-09-20-daily#1〕。
+- **怪 [harness]({{ '/wiki/harness/' | relative_url }})**：有人怀疑是官方 harness 在推波助澜〔2026-09-20-daily#1〕。
 - **怪 context**：有人认为是规则没跟着换代，给 Sonnet 写的规则让 Astra 自由发挥〔2026-09-20-daily#1〕。
 - **约束未必管用**：有群友发现，不让它算 hash，它就改成逐字节比较〔2026-09-04-daily#7〕。
 

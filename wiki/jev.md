@@ -24,7 +24,7 @@ permalink: /wiki/jev/
 | 模型 | 开发方 | 时间 | 定位 | 群里的评价 |
 |---|---|---|---|---|
 | Jev（OpenRouter 上为 1.13） | TypeSafe AI | 2026-09 中 | 仅开放 API〔2026-09-17-daily#7〕，RLCD 训练〔2026-09-16-daily#5〕，32K context〔2026-09-19-daily#1〕 | 「个人感觉不用理解，是个营销产物」〔2026-09-18-daily#1〕 |
-| 社区复刻（SemIf/openjev、NanoJev、reflex-27b 等） | 开源社区 | 2026-09 中下旬 | Qwen 底座读选项概率，多数不微调〔2026-09-18-daily#1〕〔2026-09-21-daily#1〕 | 一周内「在所有维度超越，或者说至少追平」〔2026-09-21-daily#1〕 |
+| 社区复刻（SemIf/openjev、NanoJev、reflex-27b 等） | 开源社区 | 2026-09 中下旬 | [Qwen]({{ '/wiki/qwen/' | relative_url }}) 底座读选项概率，多数不微调〔2026-09-18-daily#1〕〔2026-09-21-daily#1〕 | 一周内「在所有维度超越，或者说至少追平」〔2026-09-21-daily#1〕 |
 | tev1-4B | Together AI | 2026-09 | 号称 $17 训出〔2026-09-24-daily#2〕 | 被报道引为护城河薄的例证〔2026-09-24-daily#2〕 |
 | Kev 1.0（27B / 9B） | Jared Palmer | 2026-10 初 | 开放权重，64K 窗口，可自定义微调〔2026-10-02-daily#5〕 | 「JEV 技术护城河给这个 repo 基本扒光了」〔2026-10-02-daily#5〕 |
 | Microsoft-Decision-1 | Microsoft | 2026-10 上旬 | Qwen3.5-9B 后训练，校准概率打分〔2026-10-09-daily#2〕 | 一位群友：「MAI 不是自己有模型么？」〔2026-10-09-daily#2〕 |
@@ -32,9 +32,9 @@ permalink: /wiki/jev/
 几点补充：
 
 - **Jev 的原理**：prefill 处理完「上下文 + JSON schema」后，对每个字段复用 KV cache 做一次受词表约束的分类，官方称 speculative fan-out；「零幻觉」只指格式合法，不保证答案正确〔2026-09-16-daily#5〕〔2026-09-18-daily#1〕。
-- **RLCD 的思路**：一篇技术拆解文章称，分类器建模标签分布，RLCD 建模的是概率出错给下游决策带来的损失，因下游决策不可导只能用策略梯度训练；作者推断护城河在数据回路，评测参考答案来自 GPT-6 Astra 和 Claude Fable 5.1 high thinking 的平均〔2026-09-20-daily#9〕。
+- **RLCD 的思路**：一篇技术拆解文章称，分类器建模标签分布，RLCD 建模的是概率出错给下游决策带来的损失，因下游决策不可导只能用策略梯度训练；作者推断护城河在数据回路，评测参考答案来自 [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 和 Claude [Fable 5.1]({{ '/wiki/fable-5/' | relative_url }}) high thinking 的平均〔2026-09-20-daily#9〕。
 - **Kev 的来历**：@今天群内信息量极大 介绍，一位研究者发表文章用大量 ablation 逆向了 Jev 架构，Kev 据此复现，「真的可以相当程度上完全重建 JEV Performance」〔2026-10-02-daily#5〕。
-- **OpenAI 侧**：DevDay 期间一位群友在直播中发现 Luna 可以直接模拟 Jev 的功能〔2026-09-29-daily#3〕；微软的对比表里也列了 GPT-6 Luna Decisions〔2026-10-09-daily#2〕。
+- **[OpenAI]({{ '/wiki/openai/' | relative_url }}) 侧**：DevDay 期间一位群友在直播中发现 Luna 可以直接模拟 Jev 的功能〔2026-09-29-daily#3〕；微软的对比表里也列了 GPT-6 Luna Decisions〔2026-10-09-daily#2〕。
 - **Microsoft-Decision-1 的官方数字**（均为微软自测）：36 个 benchmark 平均准确率 83.5%，JevBench p50 延迟 85 ms，Jev 1.13.0 为 240 ms 且未排名；8 种扰动下决策翻转率平均 1.3%；官方称之后会换到 MAI 和 OpenAI 的底座〔2026-10-09-daily#2〕〔2026-10-10-daily#11〕。
 
 ## 当前评价
@@ -63,7 +63,7 @@ permalink: /wiki/jev/
 
 驱动本地桌面/微信属于[电脑操作]({{ '/wiki/computer-use/' | relative_url }})类用法。@冷静的麋鹿 同时表示不会长期依赖闭源 Jev，打算换本地小模型〔2026-09-21-daily#3〕；@细心的熊猫 在同一讨论里也打算试本地部署的 minicpm 5〔2026-10-20-daily#5〕。
 
-另有一个群友转来的开源 Android 聊天副驾：读屏幕上的聊天，让 Jev 一次回答七道判断题（真实意图、危险等级、是否该马上回等），由 DeepSeek 起草候选回复再让 Jev 排序，只填入不自动发送，项目称已在微信、QQ 和 X 私信上跑通〔2026-09-21-daily#10〕。
+另有一个群友转来的开源 Android 聊天副驾：读屏幕上的聊天，让 Jev 一次回答七道判断题（真实意图、危险等级、是否该马上回等），由 [DeepSeek]({{ '/wiki/deepseek/' | relative_url }}) 起草候选回复再让 Jev 排序，只填入不自动发送，项目称已在微信、QQ 和 X 私信上跑通〔2026-09-21-daily#10〕。
 
 群友提过但没有报告实测的设想：
 
@@ -89,7 +89,7 @@ permalink: /wiki/jev/
 
 几点说明：
 
-- **校准误差**：同一篇定量分析给出 ECE，Jev 0.066，Gemini Flash Lite 0.061，Claude Haiku 4.5 0.067，Jev 不领先；Jev 只在对抗样本上高出约 10 个百分点，但样本仅 108 条，评测作者承认结论已反转过三次〔2026-09-19-daily#1〕。
+- **校准误差**：同一篇定量分析给出 ECE，Jev 0.066，[Gemini]({{ '/wiki/gemini/' | relative_url }}) Flash Lite 0.061，Claude Haiku 4.5 0.067，Jev 不领先；Jev 只在对抗样本上高出约 10 个百分点，但样本仅 108 条，评测作者承认结论已反转过三次〔2026-09-19-daily#1〕。
 - **社区高分多由程序代做**：一份社区评测查源码发现，号称 14300 分的俄罗斯方块项目先用固定公式算好最优落点再喂给 Jev，贪吃蛇项目把决策拆成九次局部判断由程序组合〔2026-09-21-daily#3〕。
 - **吃豆人实验的做法**：用搜索 oracle 标注数据，蒸馏微调 0.8B 小 LLM，每步只做一次 prefill、一次返回所有选项概率；Mac 上 10+ fps，iPhone 1.5–2 fps，过热时会卡顿〔2026-09-30-daily#7〕〔2026-10-01-daily#5〕。10 月有一场公开课演示，小规模开源 LLM 不做额外训练也能打平甚至超过 Jev〔2026-10-07-daily#11〕。端侧部署的硬件与速度见[本地模型与推理]({{ '/wiki/local-inference/' | relative_url }})。
 - **其他第三方数字**（转述）：Every.to 预埋 7 个文本缺陷，Jev 抓到 6 个而对照模型全中；Good Start Labs 判定一致率 91.5%，但强调一致不等于正确〔2026-09-18-daily#1〕。
@@ -149,5 +149,5 @@ permalink: /wiki/jev/
 | 月份 | 主要变化 |
 |---|---|
 | 2026-09 | 9 月 16 日日报报道 Jev 发布，推特刷屏，有人只花两小时就开源了 Qwen-2.5-1B-RLCD 复现〔2026-09-16-daily#5〕；9 月 18 日群里转向祛魅〔2026-09-18-daily#1〕；据量子位，TypeSafe 种子轮 2 亿美元估值，九天后洽谈 100 亿美元以上估值〔2026-09-24-daily#2〕；DevDay 上 Luna 被发现可模拟 Jev〔2026-09-29-daily#3〕 |
-| 2026-10 | Kev、Microsoft-Decision-1 相继发布（见上方版本表），@80-HD 判断 Jev「差不多凉了」〔2026-10-02-daily#5〕；谈到个人 agent 的估值时，一位群友说「jev 自己就是彩票」〔2026-10-07-daily#6〕；有群友用 Jev 替代视觉模型做本地自动化〔2026-10-20-daily#5〕 |
+| 2026-10 | Kev、Microsoft-Decision-1 相继发布（见上方版本表），@80-HD 判断 Jev「差不多凉了」〔2026-10-02-daily#5〕；谈到[个人 agent]({{ '/wiki/personal-agent/' | relative_url }}) 的估值时，一位群友说「jev 自己就是彩票」〔2026-10-07-daily#6〕；有群友用 Jev 替代视觉模型做本地自动化〔2026-10-20-daily#5〕 |
 | 2026-11 | 一篇谈「RLHF 是弯路」的编译稿被群友评为过时〔2026-11-17-daily#17〕 |

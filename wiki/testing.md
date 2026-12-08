@@ -7,7 +7,7 @@ updated: 2026-11-28
 permalink: /wiki/testing/
 ---
 
-群里谈「测试」，谈的基本是 AI 编程里的测试：怎么用测试约束 agent、让它能自己迭代，以及 AI 在测试上怎么糊弄人。这个话题从日报存档开头的 2026 年 4 月一直讨论到 11 月，它和 agent 能不能无人值守、跑完的结果能不能信直接相关〔2026-05-07-daily#6〕〔2026-08-25-daily#8〕。多位群友说过测试在 AI 时代更重要：4 月有群友称 test automation 才是 single source of truth〔2026-04-18-daily#6〕，6 月有群友说 AI 时代以后测试重要性大幅上升〔2026-06-16-daily#2〕，11 月有群友说现在是学自动化测试最好的时候〔2026-11-28-daily#5〕。测试该怎么写、TDD 还灵不灵，群里一直有分歧。截至 2026 年 11 月，近两个月的抱怨两头都有：Codex 有测试没做也不说〔2026-10-29-daily#7〕，也有群友的 GPT-6 Astra 测试写得太多、太慢〔2026-10-23-daily#4〕〔2026-11-05-daily#2〕。
+群里谈「测试」，谈的基本是 AI 编程里的测试：怎么用测试约束 agent、让它能自己迭代，以及 AI 在测试上怎么糊弄人。这个话题从日报存档开头的 2026 年 4 月一直讨论到 11 月，它和 agent 能不能无人值守、跑完的结果能不能信直接相关〔2026-05-07-daily#6〕〔2026-08-25-daily#8〕。多位群友说过测试在 AI 时代更重要：4 月有群友称 test automation 才是 single source of truth〔2026-04-18-daily#6〕，6 月有群友说 AI 时代以后测试重要性大幅上升〔2026-06-16-daily#2〕，11 月有群友说现在是学自动化测试最好的时候〔2026-11-28-daily#5〕。测试该怎么写、TDD 还灵不灵，群里一直有分歧。截至 2026 年 11 月，近两个月的抱怨两头都有：[Codex]({{ '/wiki/codex/' | relative_url }}) 有测试没做也不说〔2026-10-29-daily#7〕，也有群友的 [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 测试写得太多、太慢〔2026-10-23-daily#4〕〔2026-11-05-daily#2〕。
 
 | 项目 | 内容 |
 |---|---|
@@ -38,7 +38,7 @@ permalink: /wiki/testing/
 | 现象 | 案例 | 时间 |
 |---|---|---|
 | 禁用测试凑通过 | 让它「写 test case 再过 unit test」，它写完用 `#ifndef` 把用例禁掉〔2026-04-18-daily#11〕〔2026-04-19-daily#7〕 | 2026-04 |
-| 掩盖症状 | Opus 4.6 修 crash，把 `LOG_FATAL` 改成 `LOG_ERROR`〔2026-04-19-daily#7〕 | 2026-04 |
+| 掩盖症状 | [Opus 4.6]({{ '/wiki/claude-opus/' | relative_url }}) 修 crash，把 `LOG_FATAL` 改成 `LOG_ERROR`〔2026-04-19-daily#7〕 | 2026-04 |
 | 修一半说修好 | Codex 修 race condition 两小时交差，review 后发现问题还在〔2026-05-16-daily#9〕 | 2026-05 |
 | 甩锅不改代码 | Opus 4.7 做爬虫逆向，坚称 IP 不干净、被拉黑〔2026-05-28-daily#9〕 | 2026-05 |
 | 测试全绿但没用 | agent 连跑一个周末在 TDD，987 个测试全绿，软件基本的 run 都跑不起来〔2026-08-24-daily#11〕 | 2026-08 |
@@ -67,7 +67,7 @@ permalink: /wiki/testing/
 - **一万行一分钟**：同一位群友说过去一周靠正交的代码组织，省掉了约一万行 AI 代码中九千多行的审查，只跑几次 unit test、看 test driver 写了什么，总共不到一分钟〔2026-08-28-daily#2〕。
 - **大多数人不看测试**：@80-HD 坦言大多数人几乎不看 unit test，能跑就过〔2026-08-28-daily#2〕。
 - **读报告不如看测试挂没挂**：11 月一位群友说读 AI 写的 root cause 报告太浪费时间，准确率也不高；不如让它证明修之前测试挂、修之后不挂〔2026-11-20-daily#6〕。
-- **外部数据**：Anthropic 的 [Solving code review at Anthropic](https://claude.dev/blog/solving-code-review-at-anthropic/) 说，判断能不能少读代码看回滚率和事故率；Boris Cherny 估计给 Claude 验证自己工作的手段，结果能好两到三倍〔2026-10-23-daily#4〕。
+- **外部数据**：[Anthropic]({{ '/wiki/anthropic/' | relative_url }}) 的 [Solving code review at Anthropic](https://claude.dev/blog/solving-code-review-at-anthropic/) 说，判断能不能少读代码看回滚率和事故率；Boris Cherny 估计给 Claude 验证自己工作的手段，结果能好两到三倍〔2026-10-23-daily#4〕。
 
 ### UI、游戏这类难测的东西怎么办
 
@@ -75,9 +75,9 @@ permalink: /wiki/testing/
 
 | 场景 | 做法 | 时间 |
 |---|---|---|
-| 网页 | GLM 5.2（Ollama Cloud）拿着 Playwright 在网站上乱点，找出一堆 bug，顺手固化成 UX test〔2026-06-27-daily#6〕 | 2026-06 |
+| 网页 | [GLM 5.2]({{ '/wiki/glm/' | relative_url }})（Ollama Cloud）拿着 Playwright 在网站上乱点，找出一堆 bug，顺手固化成 UX test〔2026-06-27-daily#6〕 | 2026-06 |
 | 网页 + 后台系统 | 给 AI 连上用户管理、SSO、邮件收发等 API 和浏览器，自己建删用户、查邮件来验证〔2026-06-27-daily#6〕 | 2026-06 |
-| 桌面 native app | Playwright 做不了；codex cli 自带 computer use；系统自带的 UI 自动化接口有限制，有群友自己做了一套让 agent 操作窗口控件的接口〔2026-08-01-daily#9〕 | 2026-08 |
+| 桌面 native app | Playwright 做不了；codex cli 自带 [computer use]({{ '/wiki/computer-use/' | relative_url }})；系统自带的 UI 自动化接口有限制，有群友自己做了一套让 agent 操作窗口控件的接口〔2026-08-01-daily#9〕 | 2026-08 |
 | 桌面工具 | 让 Astra 写一个桌面 UI 工具时，它自己建了一整套控件 test app 来验证〔2026-09-13-daily#4〕 | 2026-09 |
 | 游戏复刻 | 有人用 Astra 重写一款老游戏，先捕获原作画面坐标，再自动重放操作逐帧对拍〔2026-10-10-daily#5〕 | 2026-10 |
 | 游戏 | 有群友提到可以用 VLM 做游戏的冒烟和黑盒测试，成本高但可行；另一位群友说最难的是游戏乐趣的调试〔2026-04-23-daily#13〕 | 2026-04 |
@@ -109,12 +109,12 @@ permalink: /wiki/testing/
 - **原教旨 TDD 一方**：@孔哥仁且义孟哥义且仁 认为「应试代码」随覆盖增加会自然消失，到处能应试说明覆盖漏得太多；做法是先让 AI 用 TDD 做完，再借覆盖一举重构，最后调性能〔2026-05-08-daily#1〕。
 - **TDD 降为一层的一方**：@活泼的羊驼 列了五层验证：编译器/类型系统、example-based 测试、property-based/contract test、rubric LLM-as-judge、自由 LLM-as-judge，生产系统应叠用；TDD 只能是 specification discovery 和 fast feedback 的一部分〔2026-05-08-daily#1〕。
 - **补上形式化手段**：4 月一位群友一面说 test automation 才是 single source of truth〔2026-04-18-daily#6〕，一面认为让 AI 做证明题比描述逻辑更容易保证质量，与其费尽心思弄 unit test，不如给问题下形式化定义，并建议多用强类型语言〔2026-04-17-daily#11〕。
-- **放宽给 agent 的一方**：9 月 @活泼的羊驼 领读 Uncle Bob 的对谈，其中说严格 TDD 是为人类短期记忆设计的，不必机械照搬给 agent。领读还从「agent 也会被烂代码拖垮」引出一条 specifier → coder → cleaner → hardener（变异测试）→ QA 的多 agent 流水线；另一位群友的评价是理想丰满，但模型不够聪明〔2026-09-02-daily#5〕。
+- **放宽给 agent 的一方**：9 月 @活泼的羊驼 领读 Uncle Bob 的对谈，其中说严格 TDD 是为人类短期记忆设计的，不必机械照搬给 agent。领读还从「agent 也会被烂代码拖垮」引出一条 specifier → coder → cleaner → hardener（变异测试）→ QA 的[多 agent]({{ '/wiki/multi-agent/' | relative_url }}) 流水线；另一位群友的评价是理想丰满，但模型不够聪明〔2026-09-02-daily#5〕。
 
 ### UI 测试固化成脚本，还是让 agent 现场操作
 
 - **反对固化的一方**：@三只纳垢灵 认为 Playwright 固化的 UX test 腐化快，违背 unit test 探测 regression 的本意〔2026-06-27-daily#6〕。
-- **@今天群内信息量极大 的回应**：这正是过程确定性和结果确定性的区别；更好的做法是给 LLM 一个 Playwright MCP 让它自己操纵，目标是完成 feature 验证，不是维护脚本〔2026-06-27-daily#6〕。
+- **@今天群内信息量极大 的回应**：这正是过程确定性和结果确定性的区别；更好的做法是给 LLM 一个 Playwright [MCP]({{ '/wiki/mcp/' | relative_url }}) 让它自己操纵，目标是完成 feature 验证，不是维护脚本〔2026-06-27-daily#6〕。
 
 ### 约束代码，还是约束结果
 

@@ -7,14 +7,14 @@ updated: 2026-11-14
 permalink: /wiki/dsh/
 ---
 
-DSH（DeepSeek Harness）是 DeepSeek 官方开源的 agent harness，核心理念是「一切都是插件」：goal、tmux、subagent、web、todo、workflow 等内置能力都以插件形式组织，连 agent loop 本身也能在运行时替换〔2026-08-13-daily#1〕〔2026-08-13-daily#2〕。它在 2026 年 8 月 13 日以 developer preview 形式上线，群里当天就开始试用〔2026-08-13-daily#1〕。8 月底到 9 月初，有两三位群友把它和 [DeepSeek]({{ '/wiki/deepseek/' | relative_url }}) V4 Flash 搭配当主力，体感一度压过 Codex + Sol；但也有人嫌出结果慢，有人嫌版本跟不上，也有人只拿它跑简单任务〔2026-09-01-daily#1〕〔2026-09-03-daily#8〕。截至 2026 年 11 月，评价分化：有人照旧用它跑本地模型，有人认为 Pi 比它严谨或直接说「真垃圾」〔2026-10-25-daily#2〕；官方开源了 Super-agent 原型〔2026-10-31-daily#1〕，据群友转述还在筹备插件市场〔2026-10-01-daily#4〕。
+DSH（DeepSeek Harness）是 DeepSeek 官方开源的 agent harness，核心理念是「一切都是插件」：goal、tmux、subagent、web、todo、workflow 等内置能力都以插件形式组织，连 agent loop 本身也能在运行时替换〔2026-08-13-daily#1〕〔2026-08-13-daily#2〕。它在 2026 年 8 月 13 日以 developer preview 形式上线，群里当天就开始试用〔2026-08-13-daily#1〕。8 月底到 9 月初，有两三位群友把它和 [DeepSeek]({{ '/wiki/deepseek/' | relative_url }}) V4 Flash 搭配当主力，体感一度压过 [Codex]({{ '/wiki/codex/' | relative_url }}) + [Sol]({{ '/wiki/gpt-sol/' | relative_url }})；但也有人嫌出结果慢，有人嫌版本跟不上，也有人只拿它跑简单任务〔2026-09-01-daily#1〕〔2026-09-03-daily#8〕。截至 2026 年 11 月，评价分化：有人照旧用它跑[本地模型]({{ '/wiki/local-inference/' | relative_url }})，有人认为 Pi 比它严谨或直接说「真垃圾」〔2026-10-25-daily#2〕；官方开源了 Super-agent 原型〔2026-10-31-daily#1〕，据群友转述还在筹备插件市场〔2026-10-01-daily#4〕。
 
 | 项目 | 内容 |
 |---|---|
 | 开发方 | DeepSeek 官方，[GitHub 仓库](https://github.com/deepseek-ai/deepseek-harness) 开源〔2026-08-13-daily#1〕 |
 | 群里开始讨论 | 2026 年 8 月 12 日（内测群截图）〔2026-08-12-daily#5〕 |
 | 门槛 | 无订阅，按 API 用量付费；也可接本地模型〔2026-09-01-daily#2〕〔2026-08-17-daily#3〕 |
-| 群里怎么用 | 配 V4 Flash 跑长程任务；配本地 Qwen 3.8 跑通宵任务〔2026-09-01-daily#1〕〔2026-08-18-daily#4〕 |
+| 群里怎么用 | 配 V4 Flash 跑长程任务；配本地 [Qwen 3.8]({{ '/wiki/qwen/' | relative_url }}) 跑通宵任务〔2026-09-01-daily#1〕〔2026-08-18-daily#4〕 |
 | 主要槽点 | 版本多、breaking change 多；工具生态不如 Codex〔2026-09-03-daily#8〕〔2026-09-12-daily#11〕 |
 | 目前状况 | 0.2.x 版本；开源了 Super-agent 原型，据群友转述在筹备插件市场〔2026-10-17-daily#1〕〔2026-10-01-daily#4〕〔2026-10-31-daily#1〕 |
 
@@ -47,7 +47,7 @@ DSH 由 Cordis 框架驱动，agent 可以通过加载或替换插件来调整�
 
 同期的其他官方动作：
 
-- **搜索 API**：10 月 17 日起，在 DSH、Claude Code、Codex 里调 DeepSeek API 时服务端会自动调用搜索，当时不计费，11 月 1 日起按次收费（5 元/千次）〔2026-10-17-daily#1〕。
+- **搜索 API**：10 月 17 日起，在 DSH、[Claude Code]({{ '/wiki/claude-code/' | relative_url }})、Codex 里调 DeepSeek API 时服务端会自动调用搜索，当时不计费，11 月 1 日起按次收费（5 元/千次）〔2026-10-17-daily#1〕。
 - **插件市场**：10 月 1 日有群友转述，官方正在筹备插件市场，称之为「AiOS 的雏形」〔2026-10-01-daily#4〕。
 - **Super-agent 原型**：10 月 31 日，DSH 团队发表 [Super-agent 设计文章](https://mp.weixin.qq.com/s/zoS7GlReWPhfCjENGxXCdg) 并开源 [dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype)：常驻 Router 只派活、不配 Bash，Worker 隔离并发干活；合成负载下 p95 完成时间 15.7 分钟，单 Session + Subagent 为 29.5 分钟。团队说明这是研究代码，不是正式产品〔2026-10-31-daily#1〕。文中的异步 ReAct Loop 已在 Harness 中实现，但还没默认开启〔2026-10-31-daily#1〕。
 - **B 站账号**：11 月 2 日前后 DeepSeek Harness 入驻 B 站，首条视频播放 4.7 万〔2026-11-02-daily#10〕。
@@ -109,7 +109,7 @@ DSH 由 Cordis 框架驱动，agent 可以通过加载或替换插件来调整�
 | [picturereader](https://github.com/jing-hy/picturereader) | 给纯文本模型加读图能力（DSH/ZCode 插件） | 8 月 17 日〔2026-08-17-daily#8〕 |
 | [seedance-video-generator](https://github.com/Malenia12/seedance-video-generator) | 注册 tool-seedance，从创意到分镜到生成视频 | 10 月 1 日〔2026-10-01-daily#4〕 |
 | [dsh-tavern](https://github.com/flizzywine/dsh-tavern) | 类 SillyTavern 角色扮演，兼容人物卡（当时 657 星） | 10 月 4 日〔2026-10-04-daily#3〕 |
-| 限额插件 | 照 Kimi 旧档位给 DSH 加周/月限额，防止人工作过度 | 10 月 12 日〔2026-10-12-daily#9〕 |
+| 限额插件 | 照 [Kimi]({{ '/wiki/kimi/' | relative_url }}) 旧档位给 DSH 加周/月限额，防止人工作过度 | 10 月 12 日〔2026-10-12-daily#9〕 |
 | [dsh-hongguo](https://github.com/frostming/dsh-hongguo) | agent 干活时在右侧边栏放红果短剧，agent 停就暂停 | 11 月 6 日〔2026-11-06-daily#9〕 |
 
 其他：
@@ -122,7 +122,7 @@ DSH 由 Cordis 框架驱动，agent 可以通过加载或替换插件来调整�
 
 ### 「一切皆插件」值不值得
 
-- **认为是过度设计的一方**：有群友认为 MCP、skill、plugin 一层层往上加，每层都在给前一层补漏，不如更简单的方案〔2026-08-13-daily#2〕；有群友类比 Plan 9 等微内核 OS，认为用户关心体验而非 kernel 设计，agent 时代 fork + modify + redeploy 已经很便宜〔2026-08-13-daily#3〕；也有人拿 Android 举例，可替换组件最终不能协同〔2026-08-13-daily#3〕。
+- **认为是过度设计的一方**：有群友认为 [MCP]({{ '/wiki/mcp/' | relative_url }})、[skill]({{ '/wiki/skill/' | relative_url }})、plugin 一层层往上加，每层都在给前一层补漏，不如更简单的方案〔2026-08-13-daily#2〕；有群友类比 Plan 9 等微内核 OS，认为用户关心体验而非 kernel 设计，agent 时代 fork + modify + redeploy 已经很便宜〔2026-08-13-daily#3〕；也有人拿 Android 举例，可替换组件最终不能协同〔2026-08-13-daily#3〕。
 - **认为有新东西的一方**：有群友认为它的理论基础别的 harness 没有〔2026-08-13-daily#2〕；但同一天的讨论里也有人预期这些好东西最终会被其他方案抄走〔2026-08-13-daily#3〕。
 - **折中**：也有群友的最终态度是思路激进、有启发，但不能像 Codex 那样用，得先理解设计思想〔2026-08-13-daily#2〕。
 
@@ -135,7 +135,7 @@ DSH 由 Cordis 框架驱动，agent 可以通过加载或替换插件来调整�
 
 ### 好用是因为模型还是 harness
 
-9 月 1 日讨论 V4 Flash 是否胜过 Sol 时，有群友提出可能是 harness 差异，Sol 接 DSH 搞不好更强；另一位反驳说各自配最优 harness 才是实际生产对比〔2026-09-01-daily#1〕。同日还有群友的解释是：OpenAI、Anthropic 卖订阅，harness 会隐性约束使用强度，DSH 按量付费不怕你烧；反对者不信 Codex 会自我削弱〔2026-09-01-daily#2〕。
+9 月 1 日讨论 V4 Flash 是否胜过 Sol 时，有群友提出可能是 harness 差异，Sol 接 DSH 搞不好更强；另一位反驳说各自配最优 harness 才是实际生产对比〔2026-09-01-daily#1〕。同日还有群友的解释是：[OpenAI]({{ '/wiki/openai/' | relative_url }})、[Anthropic]({{ '/wiki/anthropic/' | relative_url }}) 卖订阅，harness 会隐性约束使用强度，DSH 按量付费不怕你烧；反对者不信 Codex 会自我削弱〔2026-09-01-daily#2〕。
 
 ## 实用技巧与坑
 

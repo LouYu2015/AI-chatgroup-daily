@@ -7,12 +7,12 @@ updated: 2026-11-29
 permalink: /wiki/context-engineering/
 ---
 
-群里说的「上下文工程」，指的是决定 agent 在一次会话里能看到什么：入口文件（CLAUDE.md、AGENTS.md）里写什么、会话满了怎么压缩或换窗、读过的东西留不留、换会话时怎么交接。它反复被讨论，是因为同一个模型在不同上下文下表现差距很大：有群友把自己开源项目里积累的 code review 规则导进空白仓库后，Astra 写出的 C++ 质量明显提升〔2026-09-14-daily#9〕。长期积累的个人或团队上下文体系见 [Context Infrastructure]({{ '/wiki/context-infrastructure/' | relative_url }})，群里常用的开源实现见 [老鸭汤]({{ '/wiki/lao-ya-tang/' | relative_url }})〔2026-05-04-daily#2〕〔2026-10-24-daily#1〕。截至 2026 年 11 月，讨论多集中在「少写、写对、让模型按需去取」：7 月 Anthropic 发布 Claude 5 代上下文工程新规后，有群友让 AI 按这篇文章出方案，把每次会话自动加载的上下文从 30k 砍到 10k，他也承认清掉的不少是久未整理的冗余〔2026-07-29-daily#12〕，9 月 OpenAI 也发布了给 Astra 的 skill 瘦身指南〔2026-09-12-daily#3〕；同时，规则写进文件后模型没读的情况在 10 月、11 月仍有群友遇到〔2026-10-18-daily#5〕〔2026-11-17-daily#8〕。
+群里说的「上下文工程」，指的是决定 agent 在一次会话里能看到什么：入口文件（CLAUDE.md、AGENTS.md）里写什么、会话满了怎么压缩或换窗、读过的东西留不留、换会话时怎么交接。它反复被讨论，是因为同一个模型在不同上下文下表现差距很大：有群友把自己开源项目里积累的 code review 规则导进空白仓库后，[Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 写出的 C++ 质量明显提升〔2026-09-14-daily#9〕。长期积累的个人或团队上下文体系见 [Context Infrastructure]({{ '/wiki/context-infrastructure/' | relative_url }})，群里常用的开源实现见 [老鸭汤]({{ '/wiki/lao-ya-tang/' | relative_url }})〔2026-05-04-daily#2〕〔2026-10-24-daily#1〕。截至 2026 年 11 月，讨论多集中在「少写、写对、让模型按需去取」：7 月 [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) 发布 Claude 5 代上下文工程新规后，有群友让 AI 按这篇文章出方案，把每次会话自动加载的上下文从 30k 砍到 10k，他也承认清掉的不少是久未整理的冗余〔2026-07-29-daily#12〕，9 月 [OpenAI]({{ '/wiki/openai/' | relative_url }}) 也发布了给 Astra 的 skill 瘦身指南〔2026-09-12-daily#3〕；同时，规则写进文件后模型没读的情况在 10 月、11 月仍有群友遇到〔2026-10-18-daily#5〕〔2026-11-17-daily#8〕。
 
 | 项目 | 内容 |
 |---|---|
 | 入口文件 | 11 月群里分享的写法：共享规则写 AGENTS.md，CLAUDE.md 首行只写 `@AGENTS.md`〔2026-11-17-daily#8〕 |
-| 常遇到的坑 | 规则写了但模型没读：DeepSeek、GLM、Claude 都被群友点名过〔2026-08-07-daily#2〕〔2026-07-07-daily#20〕〔2026-08-31-daily#6〕 |
+| 常遇到的坑 | 规则写了但模型没读：[DeepSeek]({{ '/wiki/deepseek/' | relative_url }})、[GLM]({{ '/wiki/glm/' | relative_url }})、Claude 都被群友点名过〔2026-08-07-daily#2〕〔2026-07-07-daily#20〕〔2026-08-31-daily#6〕 |
 | 上下文预算 | 有群友统计 skills 和 memory 启动即各占七八十 K；5 月已有人在模型升级时清 skill，7 月有人把自动加载量从 30k 砍到 10k〔2026-06-23-daily#3〕〔2026-05-28-daily#8〕〔2026-07-29-daily#12〕 |
 | 长会话 | 手动挑压缩时机 5 月起被几位群友认为过时；长会话的代价转为缓存、流量和偷懒〔2026-05-31-daily#5〕〔2026-07-21-daily#14〕〔2026-06-25-daily#8〕 |
 | 主要分歧 | 要不要 AGENTS.md；一个会话一直压缩还是常开新会话；why 当场写还是事后翻记录 |
@@ -26,7 +26,7 @@ permalink: /wiki/context-engineering/
 | 时期 | 做法或变化 | 出处 |
 |---|---|---|
 | 4 月 | 有群友用 CLAUDE.md 软链接到 AGENTS.md、GEMINI.md，统一路由到 `.rules/` | 〔2026-04-26-daily#16〕 |
-| 5 月 | 多人维护两套入口：AGENTS.md 给 Cursor/OpenCode/Codex，CLAUDE.md 给 Claude Code，按模型偏好分别调整 | 〔2026-05-08-daily#4〕 |
+| 5 月 | 多人维护两套入口：AGENTS.md 给 [Cursor]({{ '/wiki/cursor/' | relative_url }})/OpenCode/Codex，CLAUDE.md 给 [Claude Code]({{ '/wiki/claude-code/' | relative_url }})，按模型偏好分别调整 | 〔2026-05-08-daily#4〕 |
 | 5 月 | 一位群友的 CLAUDE.md 只有一句：去读 context 仓库的 AGENTS.md | 〔2026-05-27-daily#5〕 |
 | 8 月 | Shopify CEO 因 Claude Code 只读 CLAUDE.md 导致 split brain，考虑在公司禁用 | 〔2026-08-26-daily#8〕 |
 | 9 月 | Claude Code v2.1.277 起，目录里没有 CLAUDE.md 时回退读 AGENTS.md；`.agents/skills` 与 `.claude/skills` 仍是两套 | 〔2026-09-18-daily#8〕〔2026-09-19-daily#4〕 |
@@ -41,7 +41,7 @@ permalink: /wiki/context-engineering/
 
 ### 写进去了，模型读不读
 
-结论：入口文件只引用其他文件路径时，能不能读到全看模型和 harness。被点名不读的有 DeepSeek、GLM，也有群友说 Claude 不读。加粗强调有时管用（GLM），有时不管用（DeepSeek）；8 月同一段讨论里还提到把规则直接注入会话开头、或用代码事后检查〔2026-08-07-daily#2〕。
+结论：入口文件只引用其他文件路径时，能不能读到全看模型和 [harness]({{ '/wiki/harness/' | relative_url }})。被点名不读的有 DeepSeek、GLM，也有群友说 Claude 不读。加粗强调有时管用（GLM），有时不管用（DeepSeek）；8 月同一段讨论里还提到把规则直接注入会话开头、或用代码事后检查〔2026-08-07-daily#2〕。
 
 | 模型/工具 | 现象 | 出处 |
 |---|---|---|
@@ -49,7 +49,7 @@ permalink: /wiki/context-engineering/
 | DeepSeek V4.1 Flash | 把五份规则文件塞进一条 `cat`，输出被截断，等于没读 | 〔2026-10-18-daily#5〕 |
 | GLM-5.2 | 不展开 AGENTS.md 里的引用路径，GPT 会读；强调一下能解决 | 〔2026-07-07-daily#20〕 |
 | Claude | 一位群友 8 月两次抱怨：自定义配置甚至 user.md 都不读，一骂就道歉补读；他怀疑与 5 系发布后的加载优化有关 | 〔2026-08-31-daily#6〕〔2026-08-22-daily#3〕 |
-| Codex/GPT 5.5 | Claude 风格的 instruction 给它不爱读，得让 Codex 自己重写 | 〔2026-05-08-daily#4〕 |
+| [Codex]({{ '/wiki/codex/' | relative_url }})/GPT 5.5 | Claude 风格的 instruction 给它不爱读，得让 Codex 自己重写 | 〔2026-05-08-daily#4〕 |
 | Astra | AGENTS.md 写了不要 browser use，照样打开浏览器 | 〔2026-09-20-daily#1〕 |
 
 DeepSeek 的问题有一个结构性解释：@今天群内信息量极大 读论文后认为，它的压缩注意力对 prompt 前段只「大概记得」，最重要的指令应放在最后；但多轮对话会把这条指令逐渐挤到前面〔2026-10-29-daily#4〕。
@@ -60,7 +60,7 @@ DeepSeek 的问题有一个结构性解释：@今天群内信息量极大 读论
 
 - **skills 和 memory 占预算**：一家公司的 monorepo 放任大家加 skill，Claude Code 一打开吃掉 70k，「Sonnet 根本没法干活」〔2026-06-10-daily#11〕；另一次统计是 skills header 近 80K、memory 70–80K〔2026-06-23-daily#3〕。
 - **旧规则反噬新模型**：9 月 Astra 频繁给小任务加活，一位群友检查后确认是旧 memory 和共享 workflow 里更宽的要求在驱动〔2026-09-15-daily#1〕。@搞仁义毛义仁 的判断是：换了 Astra 而上下文还是给 Sonnet 设计的，它就会自由发挥、一路 over-engineering〔2026-09-20-daily#1〕。
-- **官方指南**：OpenAI 9 月的 Astra 指南说 skill 描述过长或过多时 Codex 会截短描述，建议描述只写何时使用、根文档做成最小路由器〔2026-09-12-daily#3〕；Fable 5.1 指南建议删掉上一代的抑制类规则〔2026-09-23-daily#9〕。
+- **官方指南**：OpenAI 9 月的 Astra 指南说 skill 描述过长或过多时 Codex 会截短描述，建议描述只写何时使用、根文档做成最小路由器〔2026-09-12-daily#3〕；[Fable 5.1]({{ '/wiki/fable-5/' | relative_url }}) 指南建议删掉上一代的抑制类规则〔2026-09-23-daily#9〕。
 - **对照数据**：skill 库扩到 202 个时 agent 通过率最多降 21%；Vercel 的受控评测里 56% 的案例中 skill 从未被触发（转述自一篇文章）〔2026-07-28-daily#15〕。据 AIE 上海大会的笔记，Agoda 回放生产 MR，去掉全部上下文和只保留精写的 AGENTS.md 完成率相同，带上下文反而多花 8%〔2026-11-13-daily#11〕。
 
 反方向的证据也有：上文那个开源项目的上下文能让 Astra 直接写出自创的 XML 和脚本语言〔2026-09-14-daily#9〕。分歧见下文「要不要 AGENTS.md」。
@@ -73,7 +73,7 @@ DeepSeek 的问题有一个结构性解释：@今天群内信息量极大 读论
 |---|---|---|---|
 | 4 月 | Codex | GPT-5.5 在 Codex 里实际只有 400K，非标称 1M | 〔2026-04-27-daily#6〕 |
 | 5 月 | 通用 | 一位群友：标称 1M 的模型真正有效约 200K；另一位：CC 超过 85% 就不稳 | 〔2026-05-13-daily#7〕 |
-| 8 月 | Codex | 可手动配 1M；Sol 在 512K–1M 区间 MRCR 降到 73.8% | 〔2026-08-17-daily#7〕 |
+| 8 月 | Codex | 可手动配 1M；[Sol]({{ '/wiki/gpt-sol/' | relative_url }}) 在 512K–1M 区间 MRCR 降到 73.8% | 〔2026-08-17-daily#7〕 |
 | 9 月 | Codex | 实验模式「永不压缩」：模型自记笔记、跨窗口检索 | 〔2026-09-08-daily#8〕 |
 | 10 月 | Codex | GPT-6.1 Sol 默认上下文从 272k 提到 500k，官方说法是减少压缩 | 〔2026-10-12-daily#1〕 |
 
@@ -100,7 +100,7 @@ DeepSeek 的问题有一个结构性解释：@今天群内信息量极大 读论
 | 方案 | 做法 | 出处 |
 |---|---|---|
 | 某大型产品团队 | 每个文件夹开 `.ai` 放 prompt，每人维护自己根目录的 AGENTS.md，不设项目级全局文件 | 〔2026-06-10-daily#11〕 |
-| 每文件夹 AGENTS.md | 一位群友不装 skill 和 MCP，靠各文件夹的 AGENTS.md 控制 AI 看到的工具范围 | 〔2026-09-09-daily#12〕 |
+| 每文件夹 AGENTS.md | 一位群友不装 skill 和 [MCP]({{ '/wiki/mcp/' | relative_url }})，靠各文件夹的 AGENTS.md 控制 AI 看到的工具范围 | 〔2026-09-09-daily#12〕 |
 | Home repo | Matt Pocock：skill 和 wiki 放一个 home repo，AGENTS.md 写其他仓库路径 | 〔2026-11-11-daily#10〕 |
 | 一位群友开源的纯 Markdown 方案 | 一份 README 做路由，人确认过的决策 agent 不得改写 | 〔2026-11-29-daily#5〕 |
 
@@ -115,7 +115,7 @@ DeepSeek 的问题有一个结构性解释：@今天群内信息量极大 读论
 | 2.1G | Codex 桌面版单个会话文件（含 base64 图片） | 7 月 | 〔2026-07-17-daily#15〕 |
 | 67 秒 | 一次子代理创建加往返的端到端耗时 | 8 月 | 〔2026-08-31-daily#6〕 |
 | 1.80 s vs 27.17 s | Codex 笔记机制与旧压缩的换窗耗时（单次测试） | 9 月 | 〔2026-09-08-daily#8〕 |
-| 约 8 KB | Antigravity 每轮重新注入的锚点上下文 | 11 月 | 〔2026-11-11-daily#10〕 |
+| 约 8 KB | [Antigravity]({{ '/wiki/antigravity/' | relative_url }}) 每轮重新注入的锚点上下文 | 11 月 | 〔2026-11-11-daily#10〕 |
 | 少 88%，只快 4.5% | 删掉 DeepSeek 历史 reasoning 后的输入量与速度，正确率下降 | 11 月 | 〔2026-11-14-daily#7〕 |
 | 251 KB / 1,351 次 | 一个仓库的入口文件大小，15 天触发的截断次数 | 11 月 | 〔2026-11-29-daily#5〕 |
 
@@ -130,7 +130,7 @@ DeepSeek 的问题有一个结构性解释：@今天群内信息量极大 读论
 ### 一个会话长跑，还是常开新会话
 
 - **长跑派**：一位群友引用字节的 edgebench 论文，说一直 auto compact 比开新窗口好〔2026-07-06-daily#14〕；另一位让跑 workflow 的对话永不关闭，「一个 context window 就是一个同事」〔2026-08-01-daily#6〕；还有人说 Astra 压缩十遍也很少跑偏〔2026-10-16-daily#5〕。
-- **新开派**：4 月有群友建议 Opus 1M 用到 70% 就人工压缩、新开任务〔2026-04-22-daily#8〕；Codex 用户因流量问题主张优先新开项目级会话〔2026-07-21-daily#14〕；同一位说 Astra 稳定的群友也认为每次 `/new` 仍有必要〔2026-10-16-daily#5〕。
+- **新开派**：4 月有群友建议 [Opus]({{ '/wiki/claude-opus/' | relative_url }}) 1M 用到 70% 就人工压缩、新开任务〔2026-04-22-daily#8〕；Codex 用户因流量问题主张优先新开项目级会话〔2026-07-21-daily#14〕；同一位说 Astra 稳定的群友也认为每次 `/new` 仍有必要〔2026-10-16-daily#5〕。
 - **Codex 和 Claude 谁压缩得好**：@敏锐的海狸 认为 Codex 不如 Claude；@搞仁义毛义仁 每个任务压缩好几遍，从没因此出问题〔2026-09-12-daily#2〕。
 
 ### 决策的 why 存在哪

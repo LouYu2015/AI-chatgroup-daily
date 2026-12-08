@@ -7,12 +7,12 @@ updated: 2026-11-29
 permalink: /wiki/skill/
 ---
 
-Skill 是 Claude Code、Codex 等 coding agent 的能力扩展方式：一份 Markdown 说明（常见文件名 `SKILL.md`），可以配脚本和参考文档〔2026-06-07-daily#3〕〔2026-10-31-daily#3〕；描述写何时使用，agent 据此判断要不要调用〔2026-07-01-daily#12〕〔2026-09-12-daily#3〕。有文章把它看作沉淀经验的办法：AI 没有记忆，踩过的坑写成 skill 下次就不用从零开始〔2026-05-26-daily#1〕。4 月起陆续有人开源 skill〔2026-04-23-daily#17〕〔2026-04-24-daily#9〕，也反复讨论怎么写、装多少、能不能分享和卖〔2026-04-24-daily#13〕。截至 2026 年 11 月，几位群友提到的问题是：装太多会挤占上下文、互相抢活，为旧模型写的规则会拖累新模型〔2026-06-23-daily#3〕〔2026-09-15-daily#1〕；有群友发现 AI 已很少建议他抽新 skill，常用的多是工具型〔2026-11-03-daily#6〕。
+Skill 是 [Claude Code]({{ '/wiki/claude-code/' | relative_url }})、[Codex]({{ '/wiki/codex/' | relative_url }}) 等 coding agent 的能力扩展方式：一份 Markdown 说明（常见文件名 `SKILL.md`），可以配脚本和参考文档〔2026-06-07-daily#3〕〔2026-10-31-daily#3〕；描述写何时使用，agent 据此判断要不要调用〔2026-07-01-daily#12〕〔2026-09-12-daily#3〕。有文章把它看作沉淀经验的办法：AI 没有记忆，踩过的坑写成 skill 下次就不用从零开始〔2026-05-26-daily#1〕。4 月起陆续有人开源 skill〔2026-04-23-daily#17〕〔2026-04-24-daily#9〕，也反复讨论怎么写、装多少、能不能分享和卖〔2026-04-24-daily#13〕。截至 2026 年 11 月，几位群友提到的问题是：装太多会挤占上下文、互相抢活，为旧模型写的规则会拖累新模型〔2026-06-23-daily#3〕〔2026-09-15-daily#1〕；有群友发现 AI 已很少建议他抽新 skill，常用的多是工具型〔2026-11-03-daily#6〕。
 
 | 项目 | 内容 |
 |---|---|
 | 它是什么 | 给 agent 读的说明书加工具：描述写何时用〔2026-07-01-daily#12〕〔2026-09-12-daily#3〕，正文写目标和坑，脚本固定确定性步骤〔2026-05-26-daily#1〕〔2026-05-08-daily#11〕 |
-| 群里拿它做什么 | 搜索、转写、剪视频、写作去 AI 味、填表、多 agent 调度等，见下方案例表 |
+| 群里拿它做什么 | 搜索、转写、剪视频、写作去 AI 味、填表、[多 agent]({{ '/wiki/multi-agent/' | relative_url }}) 调度等，见下方案例表 |
 | 主要坑 | 装太多吃上下文、互相抢活；旧规则让新模型加活；skill 写了不读、读了不做〔2026-06-23-daily#3〕〔2026-07-21-daily#13〕〔2026-10-09-daily#5〕 |
 | 主要分歧 | 写步骤还是写目标；用 skill 格式还是一个 AGENTS.md；团队共享是否可行；skill 能不能卖 |
 | 目前状况 | 11 月有群友观察：模型自己选 skill，新 skill 越抽越少，高频的是工具型〔2026-11-03-daily#6〕 |
@@ -21,12 +21,12 @@ Skill 是 Claude Code、Codex 等 coding agent 的能力扩展方式：一份 Ma
 
 ### Skill 和 CLAUDE.md、AGENTS.md、MCP 是什么关系
 
-结论：群里没有统一定义，用法从「严格按 Claude skill 格式」到「一个文件夹 + 索引文件」都有。7 月一篇文章认为文件格式已经统一，各家 harness 仍各自为政〔2026-07-31-daily#13〕。
+结论：群里没有统一定义，用法从「严格按 Claude skill 格式」到「一个文件夹 + 索引文件」都有。7 月一篇文章认为文件格式已经统一，各家 [harness]({{ '/wiki/harness/' | relative_url }}) 仍各自为政〔2026-07-31-daily#13〕。
 
-- **标准格式**：一个 `SKILL.md`，超出的知识放在 references 文件夹按需加载。拆解 Anthropic 开源的 Design 插件，设计工作被拆成六个独立 `SKILL.md`，每份 1500–2000 词〔2026-06-07-daily#3〕。以一个开源的备课 skill 为例，装法是把文件夹放进 `~/.claude/skills/` 或 `~/.codex/skills/`〔2026-10-31-daily#3〕。
+- **标准格式**：一个 `SKILL.md`，超出的知识放在 references 文件夹按需加载。拆解 [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) 开源的 Design 插件，设计工作被拆成六个独立 `SKILL.md`，每份 1500–2000 词〔2026-06-07-daily#3〕。以一个开源的备课 skill 为例，装法是把文件夹放进 `~/.claude/skills/` 或 `~/.codex/skills/`〔2026-10-31-daily#3〕。
 - **松散写法**：一种做法是建 Skills 文件夹，把 index.md 写进 AGENTS.md，agent 启动时自动加载〔2026-05-26-daily#1〕；有开源 skill 的集成方式是在 AGENTS.md 里加一条指针〔2026-06-06-daily#10〕，也有 skill 是把 repo URL 扔给 agent 安装〔2026-05-25-daily#4〕。一位群友说[老鸭汤]({{ '/wiki/lao-ya-tang/' | relative_url }})的 skill 本来就不符合 Claude skill 的定义，脚本甚至不和 skill 放在一起〔2026-06-10-daily#11〕。
 - **和 Rules 的分工**：一份飞书 AI 开发实践总结建议 Rules 只放硬约束，流程经验沉淀成 Skills〔2026-04-26-daily#19〕。
-- **和 MCP**：4 月有群友建议把 MCP 说明直接转成 skill〔2026-04-26-daily#20〕；7 月一位群友让 agent 删掉全部 MCP、换成 skill〔2026-07-31-daily#13〕。
+- **和 [MCP]({{ '/wiki/mcp/' | relative_url }})**：4 月有群友建议把 MCP 说明直接转成 skill〔2026-04-26-daily#20〕；7 月一位群友让 agent 删掉全部 MCP、换成 skill〔2026-07-31-daily#13〕。
 - **跨 harness**：7 月 31 日有群友在群里说 cc 在主推 openskill 标准，却自己带头不遵守，并贴出一篇 7 月 20 日的文章，观点是文件格式已统一、各家 harness 仍各自为政〔2026-07-31-daily#13〕。
 
 ### 怎么写一个好用的 skill
@@ -43,7 +43,7 @@ Skill 是 Claude Code、Codex 等 coding agent 的能力扩展方式：一份 Ma
 | 每条禁令配替代动作 | 同一约束只写一处（微信官方规范） | 〔2026-06-08-daily#3〕 |
 | 写标准不写坐标 | 写死字幕坐标，在一条竖屏里挡住了脸 | 〔2026-10-31-daily#2〕 |
 
-反例来自 10 月：一位群友骂 Opus 5.5「skill 写了不读，读了不做」，查下来是之前让 GPT-5.6 Sol 写的 skill 把笔墨花在 governance、禁令和检测脚本上，真正的调用逻辑藏在脚本里；agent 从没学会怎么用 Firecrawl，脚本没有 key 静默运行也没人察觉。他的反省是「怪我太久没仔细看 skill 内容」〔2026-10-09-daily#5〕。一个仓库的作者也记录了类似教训：v2 走重治理路线，4 个月发了 36 版，skills 目录从 0.8 MB 涨到 1.9 MB，5 个真实仓库没有一个收敛〔2026-11-29-daily#5〕。
+反例来自 10 月：一位群友骂 [Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }})「skill 写了不读，读了不做」，查下来是之前让 [GPT-5.6 Sol]({{ '/wiki/gpt-sol/' | relative_url }}) 写的 skill 把笔墨花在 governance、禁令和检测脚本上，真正的调用逻辑藏在脚本里；agent 从没学会怎么用 Firecrawl，脚本没有 key 静默运行也没人察觉。他的反省是「怪我太久没仔细看 skill 内容」〔2026-10-09-daily#5〕。一个仓库的作者也记录了类似教训：v2 走重治理路线，4 个月发了 36 版，skills 目录从 0.8 MB 涨到 1.9 MB，5 个真实仓库没有一个收敛〔2026-11-29-daily#5〕。
 
 ### 装多了为什么反而变差
 
@@ -53,11 +53,11 @@ Skill 是 Claude Code、Codex 等 coding agent 的能力扩展方式：一份 Ma
 - **抢活**：一位群友全局装了飞书 CLI，官方向导一条命令写入 26 个 lark-* skills，做网页、转 PDF 时总跳出来抢他自己 skill 的活；溯源发现安装指令是他 6 月自己下的，全量安装的建议很可能是文档先诱导 agent 提出的〔2026-07-21-daily#13〕。
 - **优先级**：4 月有群友用 Claude Code 驱动 team skills 时发现，系统 skill 会优先于个人 skill 被触发，他直接删了冲突的系统 skill〔2026-04-30-daily#2〕。
 - **污染上下文触发风控**：一个进攻型安全技能包有 40 个子技能，描述每轮注入；会话里 exploit 出现 845 次，把一个干净的 3DGS 实验 repo 推进了 cybersecurity 审查〔2026-09-07-daily#10〕。
-- **外部数据**：一篇转述的文章称 skill 库扩到 202 个时 agent 通过率最多降 21%，Vercel 的受控评测里 56% 的案例 skill 从未被触发〔2026-07-28-daily#15〕。OpenAI 9 月的博客说 skill 描述太长或太多时 Codex 会截短描述，模型更难判断何时调用〔2026-09-12-daily#3〕。
+- **外部数据**：一篇转述的文章称 skill 库扩到 202 个时 agent 通过率最多降 21%，Vercel 的受控评测里 56% 的案例 skill 从未被触发〔2026-07-28-daily#15〕。[OpenAI]({{ '/wiki/openai/' | relative_url }}) 9 月的博客说 skill 描述太长或太多时 Codex 会截短描述，模型更难判断何时调用〔2026-09-12-daily#3〕。
 
 ### 为旧模型写的 skill 会拖累新模型
 
-结论：skill 有保质期。模型升级后，提醒类的规则会变成多余的约束，甚至驱动模型加活；群里 5 月就有人定期瘦身；9 月 GPT-6 Astra 上线后，OpenAI 博客、一位群友的加活经历和一篇迁移文章都指向这个问题。
+结论：skill 有保质期。模型升级后，提醒类的规则会变成多余的约束，甚至驱动模型加活；群里 5 月就有人定期瘦身；9 月 [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 上线后，OpenAI 博客、一位群友的加活经历和一篇迁移文章都指向这个问题。
 
 - **5 月：瘦身**：一位群友转述 Cat Wu 播客，称 Anthropic 每次新模型发布会通读 system prompt，删掉模型已经会做的段落；他自己在模型升级时也清了不少 skills〔2026-05-28-daily#8〕。
 - **9 月：Astra 加活**：有群友让 Astra 复查三个问题，它自行启动完整 PR review 再补一堆测试。另一位群友诊断根源大概率是项目里积累的 skill、instruction 和 memory，第三位检查后确认旧 memory 和共享 workflow 保留着更宽的要求〔2026-09-15-daily#1〕。OpenAI 博客同期提醒：给 Sol 或 Luna 写的指导可能过度约束 Astra，「记得跑测试」会制造多余测试〔2026-09-12-daily#3〕。
@@ -89,7 +89,7 @@ Skill 是 Claude Code、Codex 等 coding agent 的能力扩展方式：一份 Ma
 | Skill | 做什么 | 看点 |
 |---|---|---|
 | UFO 档案 skill | 把 2.5GB 解密档案变成十分钟可读的报告 | 4 个幂等脚本 + 3 份 reference；eval 带 skill 97%、裸跑 74%〔2026-05-08-daily#11〕 |
-| intake-skill | Voice Memos 本地转写成日报和纪要 | MLX Qwen3 ASR + Codex CLI；设计给 agent 自装〔2026-05-25-daily#4〕〔2026-05-30-daily#6〕 |
+| intake-skill | Voice Memos 本地转写成日报和纪要 | MLX [Qwen3]({{ '/wiki/qwen/' | relative_url }}) ASR + Codex CLI；设计给 agent 自装〔2026-05-25-daily#4〕〔2026-05-30-daily#6〕 |
 | firewalla-local-skill | SSH 进家用路由器审日志 | 严格只读，报告可匿名化 IP/MAC〔2026-06-24-daily#7〕 |
 | logto-management-skill | 用户和角色管理 | 凭证走 1Password，删除两阶段确认〔2026-06-26-daily#4〕 |
 | 代码改动可视化 skill | 用手绘 SVG 页面展示代码改动 | 目标是 review PR 时看图〔2026-06-13-daily#3〕 |
@@ -150,7 +150,7 @@ Anthropic 那组数字，第二篇文章的解释是业务数据模型在变、S
 ### 写步骤还是写目标
 
 - **写目标的一方**：见上文「怎么写」；7 月有群友观察到，不加限制时 Codex 和 Claude 都倾向直接写代码、把决策写死〔2026-07-28-daily#15〕。
-- **步骤有它的位置**：4 月有群友说公司里可分发的 skill 只能是 SOP 或操作某个工具的〔2026-04-17-daily#9〕；10 月一位群友说 Gemini 这类较弱的模型，指令要写得更详细，让 agent 机械执行〔2026-10-09-daily#5〕。
+- **步骤有它的位置**：4 月有群友说公司里可分发的 skill 只能是 SOP 或操作某个工具的〔2026-04-17-daily#9〕；10 月一位群友说 [Gemini]({{ '/wiki/gemini/' | relative_url }}) 这类较弱的模型，指令要写得更详细，让 agent 机械执行〔2026-10-09-daily#5〕。
 - **写了步骤模型也不一定照做**：7 月有群友想用 skill 引导模型先看高层设计再看细节，另一位说模型的思考不会真按写的步骤来，问题没有结论〔2026-07-25-daily#13〕。
 
 ### 流行 skill 值不值得装

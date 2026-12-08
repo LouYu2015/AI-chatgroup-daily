@@ -7,11 +7,11 @@ updated: 2026-10-30
 permalink: /wiki/mcp/
 ---
 
-MCP（Model Context Protocol）是让 agent 调用外部工具和数据的协议。在群里，它一面是接入各种服务的通用插头，群里用过或推荐过的 MCP 从微软官方集成、浏览器到手机、逆向工具都有；一面又有群友吐槽说明太长、加鉴权难，也有文章举例说明工具定义太占上下文，2026 年 7 月起有群友把 MCP 全部换成 [Skill]({{ '/wiki/skill/' | relative_url }})。截至 2026 年 10 月，近两个月群里提到的用法多是「拿 MCP 当桥」：把本地项目、生产数据或手机接给网页版 ChatGPT 或 Claude，而协议本身的设计一直有人不看好。
+MCP（Model Context Protocol）是让 agent 调用外部工具和数据的协议。在群里，它一面是接入各种服务的通用插头，群里用过或推荐过的 MCP 从微软官方集成、浏览器到手机、逆向工具都有；一面又有群友吐槽说明太长、加鉴权难，也有文章举例说明工具定义太占上下文，2026 年 7 月起有群友把 MCP 全部换成 [Skill]({{ '/wiki/skill/' | relative_url }})。截至 2026 年 10 月，近两个月群里提到的用法多是「拿 MCP 当桥」：把本地项目、生产数据或手机接给网页版 [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) 或 Claude，而协议本身的设计一直有人不看好。
 
 | 项目 | 内容 |
 |---|---|
-| 群里拿它做什么 | 接办公全家桶、浏览器、手机、逆向工具；给网页版 Pro 接本地数据省 Codex 额度 |
+| 群里拿它做什么 | 接办公全家桶、浏览器、手机、逆向工具；给网页版 Pro 接本地数据省 [Codex]({{ '/wiki/codex/' | relative_url }}) 额度 |
 | 主要槽点 | 工具定义占上下文；在已有 API 上再套一层要多维护一份；加鉴权麻烦 |
 | 主要分歧 | MCP 还是 Skill/CLI；鉴权到底难不难 |
 | 安全 | 4 月有文章曝出协议安全缺陷；9 月给网页版 Pro 接生产数据的两例都用只读 server |
@@ -23,7 +23,7 @@ MCP（Model Context Protocol）是让 agent 调用外部工具和数据的协议
 
 工具定义占上下文的问题，群里看到的材料有三条，其中只有一条是群友本人的吐槽：
 
-- **一对一映射 API 不可行**：一篇讨论「为 AI 重写工具」的文章举例，Cloudflare 有 2594 个 API endpoint，一对一映射成 MCP tool 要占 244K token，于是压缩成 search + execute 两个工具，让 agent 在 sandbox 里写 JS 调用；文中引用 Anthropic 的数据，134K token 的工具定义下 Opus 4 准确率只有 49%〔2026-05-17-daily#8〕。
+- **一对一映射 API 不可行**：一篇讨论「为 AI 重写工具」的文章举例，Cloudflare 有 2594 个 API endpoint，一对一映射成 MCP tool 要占 244K token，于是压缩成 search + execute 两个工具，让 agent 在 sandbox 里写 JS 调用；文中引用 [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) 的数据，134K token 的工具定义下 [Opus 4]({{ '/wiki/claude-opus/' | relative_url }}) 准确率只有 49%〔2026-05-17-daily#8〕。
 - **说明比代码还长**：一位群友自己写的 MCP 工具代码 1623 行，协议说明压缩后还有 1774 行，他觉得「还不如直接喂源码」〔2026-04-22-daily#15〕。
 - **工具作者也在省**：10 月的逆向工具 REA 默认用精简的 MCP 输入 schema 来减少 context 开销，需要完整字段说明时再用环境变量切换〔2026-10-22-daily#6〕。
 
@@ -62,7 +62,7 @@ MCP 让 agent 直接对外部系统执行操作，群里的担心集中在缺乏
 | 数据开放 | Lenny's Data | 播客和 Newsletter 存档开放为 MCP 数据，群里有人提议效仿〔2026-06-09-daily#13〕 |
 | 金融 | Robinhood agentic trading | 可下单，Beta〔2026-06-05-daily#3〕 |
 
-群友自建的 MCP 也不少：一位群友因 Copilot 难用，自建了一个以 MCP server 提供工具的开源 agent〔2026-05-12-daily#13〕；一位群友开发了签到记录 MCP，让 ChatGPT 定时任务交叉核对信用卡消费，近一个月 47 笔消费里筛出 23 笔线下交易逐条比对〔2026-08-18-daily#6〕；还有群友用另一位群友的 MCP 读取文字记录（归档约 1.46 万条发言），做了一个数字分身〔2026-10-30-daily#8〕。
+群友自建的 MCP 也不少：一位群友因 [Copilot]({{ '/wiki/copilot/' | relative_url }}) 难用，自建了一个以 MCP server 提供工具的开源 agent〔2026-05-12-daily#13〕；一位群友开发了签到记录 MCP，让 ChatGPT 定时任务交叉核对信用卡消费，近一个月 47 笔消费里筛出 23 笔线下交易逐条比对〔2026-08-18-daily#6〕；还有群友用另一位群友的 MCP 读取文字记录（归档约 1.46 万条发言），做了一个数字分身〔2026-10-30-daily#8〕。
 
 ## 关键数字
 
@@ -92,7 +92,7 @@ MCP 让 agent 直接对外部系统执行操作，群里的担心集中在缺乏
 
 ### 协议设计：无状态是不是对的
 
-7 月 28 日的新 spec 把核心改为无状态请求/响应。群里有人转出 7 月初的一篇文章，其观点是 MCP 的状态管理一年半改三版、全被采用率推着走，而 OpenAI 反向用 Responses API 加状态；一位群友则认为无状态是对的，因为 agent 的运行时就是 context window〔2026-07-28-daily#6〕。
+7 月 28 日的新 spec 把核心改为无状态请求/响应。群里有人转出 7 月初的一篇文章，其观点是 MCP 的状态管理一年半改三版、全被采用率推着走，而 [OpenAI]({{ '/wiki/openai/' | relative_url }}) 反向用 Responses API 加状态；一位群友则认为无状态是对的，因为 agent 的运行时就是 context window〔2026-07-28-daily#6〕。
 
 ## 实用做法
 
@@ -101,7 +101,7 @@ MCP 让 agent 直接对外部系统执行操作，群里的担心集中在缺乏
 - **工具少而粗**：参考 Cloudflare 的 search + execute 两工具设计，不要把 API 一对一映射成 tool〔2026-05-17-daily#8〕。
 - **能走 API 就别走 UI 自动化**：接微信这类没有开放接口的应用时，一位群友的原则是有 API 或 bot 就走那条路，UIA 是最后的手段〔2026-10-13-daily#8〕。
 - **注意企业策略**：VS Code 从 116 版本起，企业可以配置关闭 MCP，独立于 VS Code 的入口不受此限制〔2026-05-12-daily#13〕。
-- **harness 没内置 MCP 就让 AI 补**：7 月有群友发现 pi 没有内置 MCP、交给 extension 实现，另一位群友的办法是让 AI 照着 Claude Code 的 MCP 功能做一个〔2026-07-31-daily#13〕。
+- **[harness]({{ '/wiki/harness/' | relative_url }}) 没内置 MCP 就让 AI 补**：7 月有群友发现 pi 没有内置 MCP、交给 extension 实现，另一位群友的办法是让 AI 照着 [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) 的 MCP 功能做一个〔2026-07-31-daily#13〕。
 
 ## 大事记
 

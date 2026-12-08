@@ -7,7 +7,7 @@ updated: 2026-11-30
 permalink: /wiki/chatgpt/
 ---
 
-ChatGPT 是 OpenAI 的聊天产品，有网页版、手机 App 和桌面 App。7 月起 [Codex]({{ '/wiki/codex/' | relative_url }}) 客户端并入 ChatGPT 应用〔2026-07-09-daily#1〕。群里谈它，最常谈的是 Pro 档里的 Pro 模式，其次是 App 改版、广告、额度规则和账号风控。本页只讲产品本身，背后的模型见 [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 和 [GPT Sol]({{ '/wiki/gpt-sol/' | relative_url }})，档位倍数和重置规则见[订阅与额度]({{ '/wiki/subscription/' | relative_url }})。截至 2026 年 11 月，网页版 Pro 仍有群友评价很高，有人说它是把自己锁在 GPT 上的重要原因；界面和入口则一直被吐槽乱〔2026-11-15-daily#2〕〔2026-10-07-daily#1〕。
+ChatGPT 是 [OpenAI]({{ '/wiki/openai/' | relative_url }}) 的聊天产品，有网页版、手机 App 和桌面 App。7 月起 [Codex]({{ '/wiki/codex/' | relative_url }}) 客户端并入 ChatGPT 应用〔2026-07-09-daily#1〕。群里谈它，最常谈的是 Pro 档里的 Pro 模式，其次是 App 改版、广告、额度规则和账号风控。本页只讲产品本身，背后的模型见 [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 和 [GPT Sol]({{ '/wiki/gpt-sol/' | relative_url }})，档位倍数和重置规则见[订阅与额度]({{ '/wiki/subscription/' | relative_url }})。截至 2026 年 11 月，网页版 Pro 仍有群友评价很高，有人说它是把自己锁在 GPT 上的重要原因；界面和入口则一直被吐槽乱〔2026-11-15-daily#2〕〔2026-10-07-daily#1〕。
 
 | 项目 | 内容 |
 |---|---|
@@ -21,7 +21,7 @@ ChatGPT 是 OpenAI 的聊天产品，有网页版、手机 App 和桌面 App。7
 
 只依据 10—11 月的讨论。正面评价集中在网页版 Pro，负面集中在入口混乱和风控。
 
-- **网页版 Pro 被当成审核员**：11 月中旬一位群友试用后说它比 Codex 里的 Astra 强不少；另一位把 Claude Code 做的 plan 和 skill 都拿去给它审，认为能与之匹敌的大概只有网页版 Claude〔2026-11-15-daily#2〕。
+- **网页版 Pro 被当成审核员**：11 月中旬一位群友试用后说它比 Codex 里的 Astra 强不少；另一位把 [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) 做的 plan 和 [skill]({{ '/wiki/skill/' | relative_url }}) 都拿去给它审，认为能与之匹敌的大概只有网页版 Claude〔2026-11-15-daily#2〕。
 - **Pro 底层是什么说不清**：同一天有人猜是 Astra 开高档 reasoning，有人说「完全不是」，有人猜是在 GPT-6 上调过的 agent，也有人猜是 5.6〔2026-11-15-daily#2〕。
 - **入口一团乱**：10 月 7 日 GPT-6 在 ChatGPT 全面放开（6 Pro 此前已可用），Chat 和 Work 是两套入口、模型列表不同；有群友说「很难想象这是市值万亿的公司做的东西」，另一位怀疑两边是两个组在做〔2026-10-07-daily#1〕。
 - **额度要变**：11 月初传出的规则是 12 月起聊天和 Codex 合池、按 token 计量，「即时聊天」仍不占额度；转述这条规则的文章作者担心白天聊多了晚上 Codex 就没额度〔2026-11-01-daily#2〕。
@@ -60,7 +60,7 @@ Pro 的用量规则：
 | 6 月下旬 | 聊天中弹出「想休息一下吗」提示 | 有群友调侃是「用的太多，不给你算例了」〔2026-06-28-daily#12〕 |
 | 7 月 8 日 | GPT-Live 全双工语音，付费用户默认 GPT-Live-1，免费用户 mini 版 | 一位群友看好实时翻译和听写；官方不开放自定义声音〔2026-07-08-daily#1〕 |
 | 7 月 9 日 | Codex 客户端改名 ChatGPT，新增 work 模式 | 两位群友觉得 work 模式和 Codex 没区别或「莫名其妙」〔2026-07-09-daily#1〕 |
-| 7 月底（群里首次提到） | 桌面端 Voice 可用 computer use 操作电脑 | 一位群友用它切到微信发消息，另一位称有 Jarvis 0.1 的感觉〔2026-07-31-daily#12〕 |
+| 7 月底（群里首次提到） | 桌面端 Voice 可用 [computer use]({{ '/wiki/computer-use/' | relative_url }}) 操作电脑 | 一位群友用它切到微信发消息，另一位称有 Jarvis 0.1 的感觉〔2026-07-31-daily#12〕 |
 | 10 月 7 日 | GPT-6 全面放开（6 Pro 此前已可用），Chat 与 Work 分两套入口 | 见当前评价〔2026-10-07-daily#1〕 |
 | 10 月 10 日 | 订阅可连 Devin，GPT 用量从套餐额度扣 | Go、Plus、Pro 均可连接〔2026-10-10-daily#3〕 |
 
@@ -94,7 +94,7 @@ Pro 的用量规则：
 
 5 月已有群友截到 Pro 追问下承认自己是 GPT-5 mini，7 月起这类反馈多起来〔2026-07-28-daily#7〕〔2026-07-03-daily#16〕。模型会不会自己承认，说法不一：7 月底一位群友说他的 Pro 被换成 mini 时从不坦白〔2026-07-28-daily#7〕，8 月另一位说直接问会承认是 GPT-5.5-mini〔2026-08-07-daily#8〕。哪个端会出问题，几次说法相反：
 
-- **网页版出问题**：7 月 3 日一位群友只在网页版被路由到 5.3 mini，手机和 macOS App 正常〔2026-07-03-daily#16〕；8 月一条 X 帖子称网页版检测 IP，机房等「脏网络」下换成 mini，手机 App 不降智〔2026-08-07-daily#8〕。
+- **网页版出问题**：7 月 3 日一位群友只在网页版被路由到 5.3 mini，手机和 macOS App 正常〔2026-07-03-daily#16〕；8 月一条 X 帖子称网页版检测 IP，机房等「脏网络」下换成 mini，手机 App 不[降智]({{ '/wiki/model-regression/' | relative_url }})〔2026-08-07-daily#8〕。
 - **只有网页版稳定**：7 月 28 日一位群友观察到 Codex 里都这样，只有网页版能稳定出 Pro〔2026-07-28-daily#7〕。
 - **归因**：一位群友让 AI 排查后的结论是，OpenAI 官方写明未知地点、并发登录、账号共享、VPN/代理都可能触发临时降级〔2026-07-31-daily#11〕；7 月初也有群友认为是梯子 IP 用的人太多〔2026-07-07-daily#25〕。
 

@@ -22,10 +22,10 @@ permalink: /wiki/copilot/
 9–10 月的讨论集中在三件事：内部额度改成月度 AIC 限额、微软发布 Copilot Code，以及 Copilot 在公司流程里到底能提效多少。其中一位群友给出了可照做的用法。
 
 - **额度改为月度 AIC**：8 月 31 日晚，一位群友发现公司内部 Copilot 额度刷新为每月 1M AIC（约合 $10,000 API 价值）；各团队从 5K 到 10M 不等，1M 最普遍〔2026-09-01-daily#8〕。一位群友认为 1M 有点抠门，5K 的团队翻翻聊天记录就没了〔2026-09-01-daily#8〕。
-- **Copilot Code 与 computer use（微软 Copilot 应用）**：9 月 25 日微软发布 Copilot Code，可在 Copilot 内建文件、跑命令、连 GitHub，形态对标 [Codex]({{ '/wiki/codex/' | relative_url }}) 和 [Claude Code]({{ '/wiki/claude-code/' | relative_url }})；一位群友评价当时 Copilot 的 computer use「依托答辩」，另有群友认为这次发布仍在追赶 ChatGPT 上一代〔2026-09-25-daily#4〕。
+- **Copilot Code 与 [computer use]({{ '/wiki/computer-use/' | relative_url }})（微软 Copilot 应用）**：9 月 25 日微软发布 Copilot Code，可在 Copilot 内建文件、跑命令、连 GitHub，形态对标 [Codex]({{ '/wiki/codex/' | relative_url }}) 和 [Claude Code]({{ '/wiki/claude-code/' | relative_url }})；一位群友评价当时 Copilot 的 computer use「依托答辩」，另有群友认为这次发布仍在追赶 [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) 上一代〔2026-09-25-daily#4〕。
 - **提效卡在 20%（公司配的 Copilot，未说明是哪个产品）**：10 月有群友问公司配的 Copilot 只能提效 20% 怎么办；回答者的做法见下方「实用技巧」〔2026-10-13-daily#10〕。
 - **CLI 长任务卡死**：10 月底一位群友说，近两个月 Copilot CLI 晚上跑的任务到第二天下午都会卡死，与 context window 大小无关〔2026-10-29-daily#11〕。
-- **合规上的卖点**：瑞典政府办公厅 10 月禁用 ChatGPT 和 Claude、改用 Copilot 等获批服务；一位群友解释，Copilot 里的 GPT 不走 OpenAI，IT 能拦截并保存全部请求，另一位群友吐槽「价格却比 Opus 贵」〔2026-10-24-daily#8〕。
+- **合规上的卖点**：瑞典政府办公厅 10 月禁用 ChatGPT 和 Claude、改用 Copilot 等获批服务；一位群友解释，Copilot 里的 GPT 不走 [OpenAI]({{ '/wiki/openai/' | relative_url }})，IT 能拦截并保存全部请求，另一位群友吐槽「价格却比 [Opus]({{ '/wiki/claude-opus/' | relative_url }}) 贵」〔2026-10-24-daily#8〕。
 
 ## 模型与可用性
 
@@ -76,7 +76,7 @@ GitHub Copilot 4 月底宣布从按请求计费改为按用量（token）计费�
 - **CLI 卡死时 resume（10 月）**：关掉窗口、开新窗口 resume 可以恢复，但跑到一半的任务只能杀掉〔2026-10-29-daily#11〕。
 - **别信 auto（7 月）**：auto 可能路由到 Haiku，效果差还耗额度〔2026-07-29-daily#10〕。
 - **steer 两次会忘 prompt（4 月，VS Code）**：一位群友说第二次 steer 时 90% 会忘掉最初的 prompt，另一位确认是 regression〔2026-04-17-daily#12〕。
-- **企业可能关掉 MCP**：VS Code 116 起企业可配置禁用 MCP，有群友就被禁了〔2026-05-12-daily#7〕〔2026-05-12-daily#13〕。
+- **企业可能关掉 [MCP]({{ '/wiki/mcp/' | relative_url }})**：VS Code 116 起企业可配置禁用 MCP，有群友就被禁了〔2026-05-12-daily#7〕〔2026-05-12-daily#13〕。
 - **只有 M365 Copilot 时**：M365 体系有 Agent Builder（零代码）、Copilot Studio（低代码）和 Microsoft 365 Agents SDK（专业开发）三层；SDK 仓库叫 microsoft/Agents，不叫 Copilot SDK〔2026-04-19-daily#6〕〔2026-04-20-daily#10〕。
 
 ## 大事记

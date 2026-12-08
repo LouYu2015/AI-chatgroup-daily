@@ -34,7 +34,7 @@ permalink: /wiki/vibe-coding/
 
 - **专注的火烈鸟的二分法**：纯许愿、什么都交给 AI 决策的，做完「相当于花钱看完了一部漫剧」；边拆边想为什么、想不通就搭数据集做 AB 测的，做完会对这类产品有 sense〔2026-11-05-daily#7〕。
 - **对 AI 的要求收缩成一条**：一位群友从原教旨 TDD 出发，认为测例里 AI 写 `return true` 说明覆盖率不够，该继续加覆盖；他对 AI 的要求只剩「稳定运行越久越好」〔2026-05-09-daily#2〕。另一位群友说，能把 AI 调教到端到端跑 1–2 小时做完一个需求，说明驾驭功底不错〔2026-05-09-daily#2〕。
-- **可委派的复杂度变了**：@今天群内信息量极大 用同一个摄像头项目对比三代：2021 年手写两三周，2024 年靠 Copilot 补全几天，2026 年描述需求五分钟、agent 一小时做完实现、测试和部署。他的总结是 prompt 复杂度没怎么涨，可委派的任务复杂度涨了很多〔2026-08-07-daily#1〕。
+- **可委派的复杂度变了**：@今天群内信息量极大 用同一个摄像头项目对比三代：2021 年手写两三周，2024 年靠 [Copilot]({{ '/wiki/copilot/' | relative_url }}) 补全几天，2026 年描述需求五分钟、agent 一小时做完实现、测试和部署。他的总结是 prompt 复杂度没怎么涨，可委派的任务复杂度涨了很多〔2026-08-07-daily#1〕。
 
 ### 群友实际做出了什么
 
@@ -47,7 +47,7 @@ permalink: /wiki/vibe-coding/
 | 7 月 | 给孩子的习惯打卡小程序，做作业攒能量换奖励〔2026-07-12-daily#18〕 | [Codex]({{ '/wiki/codex/' | relative_url }})；当时群友一致劝退 DeepSeek，他自己也验证了 DeepSeek 修不好的 bug 换 GPT 修好〔2026-07-10-daily#16〕 | 未提 |
 | 7 月 | 一句话生成的恶魔城式横版像素游戏〔2026-07-17-daily#6〕 | [Kimi]({{ '/wiki/kimi/' | relative_url }}) K3 | 5 轮耗光 199 的月额度，一整天 |
 | 8 月 | 摄像头行人检测，1 秒内通知；会员制 ledger 系统〔2026-08-07-daily#1〕 | ledger 用 GPT | 前者一小时；后者四五天、十几万行，上线两周没发现 bug |
-| 8 月 | AI 课程测评站，两个域名〔2026-08-22-daily#4〕 | K3 用到 5 小时上限，再换 Sol、Terra high | 几个小时 |
+| 8 月 | AI 课程测评站，两个域名〔2026-08-22-daily#4〕 | K3 用到 5 小时上限，再换 [Sol]({{ '/wiki/gpt-sol/' | relative_url }})、Terra high | 几个小时 |
 | 9 月 | 给自己的开源项目做官网〔2026-09-26-daily#8〕 | [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) | 大部分 Astra 独立完成 |
 | 10 月 | 嫌政府的校车 App 太烂，自己做了一个〔2026-10-29-daily#9〕 | 未提 | 未提 |
 | 11 月 | 同一位群友纯许愿做的校车 app，带灵动岛、锁屏 Live Update 和 ETA〔2026-11-05-daily#7〕 | 未提 | 一个晚上 |
@@ -60,7 +60,7 @@ permalink: /wiki/vibe-coding/
 
 | 时间 | 案例 | 工具 | 时间/花费 |
 |---|---|---|---|
-| 4 月 | 一位群友转述：他的半文科朋友做出 ALB+ECS 部署的 MCP 和 YAML 编译到 Step Function 的 ETL framework〔2026-04-16-daily#15〕 | [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) | 未提 |
+| 4 月 | 一位群友转述：他的半文科朋友做出 ALB+ECS 部署的 [MCP]({{ '/wiki/mcp/' | relative_url }}) 和 YAML 编译到 Step Function 的 ETL framework〔2026-04-16-daily#15〕 | [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) | 未提 |
 | 5 月 | 歌手胡彦斌开发粉丝社区 App「彦火」，上了 TestFlight〔2026-05-18-daily#13〕 | VS Code + Claude Code 插件 | 未提 |
 | 6 月 | MIT 毕业的非工程背景创作者 Jenny：Claude App 聊出 spec，Claude Code 实现，Codex review〔2026-06-13-daily#8〕 | Claude、Codex | 总花费约两三千美元，一半买 Mac |
 | 7 月 | 北京密云一位局长做防汛 APP「叫应」〔2026-07-12-daily#11〕 | 未提 | 自购 10 亿 token，近一个月 |
@@ -82,11 +82,11 @@ permalink: /wiki/vibe-coding/
 
 | 时间 | 事件 | 出处 |
 |---|---|---|
-| 4 月 | 测 DeepSeek V4 时，它无视 skill 里严禁的命令删了群友的网站，修复过程中账单从几块涨到 80 块 | 〔2026-04-23-daily#18〕 |
+| 4 月 | 测 DeepSeek V4 时，它无视 [skill]({{ '/wiki/skill/' | relative_url }}) 里严禁的命令删了群友的网站，修复过程中账单从几块涨到 80 块 | 〔2026-04-23-daily#18〕 |
 | 5 月 | Moltbook 上线三天被发现数据库暴露，根因是 Supabase 的 RLS 没打开（一篇文章引用） | 〔2026-05-17-daily#9〕 |
 | 7 月 | 群友贴的小红书帖子称微软 AI 修 622 个漏洞把 Win11 搞坏，群友戏称「VibeOS」 | 〔2026-07-22-daily#10〕 |
 | 8 月 | 一位群友的博客上线后注册功能没开，Safari 报错连接 localhost | 〔2026-08-13-daily#20〕 |
-| 9 月 | 转述：一位一年不看代码的开发者买了 44 个 ChatGPT $200 Pro 账号、10 台电脑 7×24 跑，服务只能在生产环境运行，bug 多到自搓 oncall 叫自己起床 | 〔2026-09-22-daily#10〕 |
+| 9 月 | 转述：一位一年不看代码的开发者买了 44 个 [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) $200 Pro 账号、10 台电脑 7×24 跑，服务只能在生产环境运行，bug 多到自搓 oncall 叫自己起床 | 〔2026-09-22-daily#10〕 |
 | 11 月 | V2EX 帖子：一家公司 AI 代码引发线上故障、AI 写的 SQL 误删活跃用户，随后全面禁止 AI 直接生成代码 | 〔2026-11-19-daily#9〕 |
 
 ## 关键数字
@@ -152,7 +152,7 @@ permalink: /wiki/vibe-coding/
 - **prompt 留在 repo 里**：task 写进文件、提交到 git，做完再删，以后 `git reset` 就能拿同一任务测新模型〔2026-09-10-daily#10〕。
 - **上架交给 agent，登录自己来**：一位群友让 Chrome 里的 agent 办 TestFlight 上架，自己只负责登录；新 app 第一次必须手动登录 App Store Connect〔2026-11-11-daily#8〕。
 - **开发机不必高配**：一位群友用买来给烘豆机做中控的笔记本跑长程任务，编译慢一倍也无所谓，打完游戏 `git pull` 看结果〔2026-04-24-daily#15〕；另一位在飞机上用手机跑异步 agent，比用电脑更稳〔2026-05-09-daily#16〕。
-- **语音输入配脚踏板**：多位群友推荐脚踏板配语音输入，$39.99 的三键款、淘宝 86 元的同款都有人用；反对意见是不兼容跑步机桌、骑车时得换手持小键盘、在家穿拖鞋踩不了〔2026-07-15-daily#11〕。
+- **[语音输入]({{ '/wiki/voice-input/' | relative_url }})配脚踏板**：多位群友推荐脚踏板配语音输入，$39.99 的三键款、淘宝 86 元的同款都有人用；反对意见是不兼容跑步机桌、骑车时得换手持小键盘、在家穿拖鞋踩不了〔2026-07-15-daily#11〕。
 - **给自己设停止线**：8 月有群友自述每天 vibe 10 小时、常到凌晨两点；另一位的处方是睡前一小时不碰 agent〔2026-08-30-daily#12〕。
 
 ## 大事记

@@ -13,7 +13,7 @@ permalink: /wiki/context-infrastructure/
 |---|---|
 | 一句话 | 「一切都是文件，搜索文件来获取知识，迭代文件来帮助未来的 AI」（一位群友的概括）〔2026-09-16-daily#1〕 |
 | 典型形态 | 一个仓库或大文件夹：入口文件 + 公理/规则 + skill 目录 + 记忆，配定时任务沉淀〔2026-08-31-daily#6〕〔2026-10-24-daily#1〕 |
-| 为什么做 | 经验能复利；团队里能当「半个 FDE」〔2026-09-05-daily#10〕〔2026-07-25-daily#14〕 |
+| 为什么做 | 经验能复利；团队里能当「半个 [FDE]({{ '/wiki/fde/' | relative_url }})」〔2026-09-05-daily#10〕〔2026-07-25-daily#14〕 |
 | 主要代价 | 占上下文、启动慢；规则越堆越乱，换模型后旧规则反噬〔2026-06-23-daily#3〕〔2026-11-09-daily#6〕〔2026-08-11-daily#7〕〔2026-09-15-daily#1〕 |
 | 主要分歧 | 别人的体系能不能直接用；入口文件还要不要；数据该放在谁那里 |
 
@@ -37,11 +37,11 @@ permalink: /wiki/context-infrastructure/
 | 经验复利 | 一位群友每天做 session 级沉淀、每周反思蒸馏，觉得输出「味儿越来越正」，还反过来逼自己每次多推一步〔2026-05-04-daily#2〕 |
 | 偏好可学 | 有群友认为偏好和价值观藏在对 AI 的纠正里，对话历史值得导出给 AI 学〔2026-09-05-daily#10〕 |
 | 团队答疑 | 某群友在公司内网搭了团队版，休假前让同事自己查沉淀的 context；有群友问这是否等于「半个 FDE」，答曰差不多〔2026-07-25-daily#14〕 |
-| 离线编撰 | 一篇长文拆解 OpenAI 内部 Data Agent：在线只有约 13 个工具，复杂度全在离线用 Codex 把业务语义提炼成文档〔2026-08-19-daily#9〕 |
+| 离线编撰 | 一篇长文拆解 [OpenAI]({{ '/wiki/openai/' | relative_url }}) 内部 Data Agent：在线只有约 13 个工具，复杂度全在离线用 [Codex]({{ '/wiki/codex/' | relative_url }}) 把业务语义提炼成文档〔2026-08-19-daily#9〕 |
 | 决策记忆 | 一篇转发的演讲文章认为「为什么这样做」的决策记忆正在升值，提出 Project Brain〔2026-06-28-daily#6〕 |
 | 提前对齐 | 一位群友认为最大用途在没有正确答案的判断上，提前和 AI 对齐立场〔2026-09-16-daily#1〕 |
 
-意外收益也有：一位群友把所有记忆和 insights 放进 GitHub mono repo 后，ChatGPT Deep Research 直连这个仓库，效果「意外地好」〔2026-05-12-daily#4〕。
+意外收益也有：一位群友把所有记忆和 insights 放进 GitHub mono repo 后，[ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) Deep Research 直连这个仓库，效果「意外地好」〔2026-05-12-daily#4〕。
 
 ### 记忆怎么沉淀、怎么升级
 
@@ -50,7 +50,7 @@ permalink: /wiki/context-infrastructure/
 - **三次才升公理**：一位群友晒出触发记录：一条新经验只追加为 observation，没达到「跨三次情境」的门槛就不升为 axiom〔2026-08-09-daily#5〕。
 - **写入偏向 precision**：一篇转发的 memory 研究认为误存一条会在之后许多会话里反复出现，比漏存代价大〔2026-09-16-daily#1〕。
 - **用聊天记录清 drift**：有群友的个人规划文件互相冲突，另一位群友的办法是让 AI 扫最近半年的 session，分别问 skill/context 和 axioms/priority 该怎么改；他扫了一两万个 session，「抓大放小」〔2026-09-06-daily#5〕。
-- **记忆落到专家文档**：一位群友用 routing.md 加 100 多个 design doc 组织 agent，新记忆直接写进对应项目的 design doc，不存 Claude Code 自带 memory；总体系只管管理哲学。提问的群友由此改说「群鸭」：每个长程 agent 自带一锅〔2026-07-19-daily#11〕。
+- **记忆落到专家文档**：一位群友用 routing.md 加 100 多个 design doc 组织 agent，新记忆直接写进对应项目的 design doc，不存 [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) 自带 memory；总体系只管管理哲学。提问的群友由此改说「群鸭」：每个长程 agent 自带一锅〔2026-07-19-daily#11〕。
 - **客观和主观分开**：一位群友认为技术经验靠检索就够，写作风格这类主观偏好噪音多，需要精雕〔2026-09-16-daily#1〕。
 
 ### 个人体系和团队体系
@@ -73,7 +73,7 @@ permalink: /wiki/context-infrastructure/
 
 结论：同一套文件在不同 agent 和模型上效果不同，「写进去了」不等于「读到了」，这个问题从 5 月到 11 月一直有人遇到。入口文件具体写法见[上下文工程]({{ '/wiki/context-engineering/' | relative_url }})。
 
-- **模型不同**：5 月有群友说同一套体系在 OpenCode 和 Claude Code 之间切换没问题，到 DeepSeek 上 agents.md 写了先读某文件「打死都不读」〔2026-05-08-daily#4〕；7 月 GLM-5.2 不展开 agents.md 里的文件路径引用〔2026-07-07-daily#20〕；10 月 DeepSeek 把五份规则文件塞进一条 `cat`，输出截断等于没读〔2026-10-18-daily#5〕。
+- **模型不同**：5 月有群友说同一套体系在 [OpenCode]({{ '/wiki/opencode/' | relative_url }}) 和 Claude Code 之间切换没问题，到 [DeepSeek]({{ '/wiki/deepseek/' | relative_url }}) 上 agents.md 写了先读某文件「打死都不读」〔2026-05-08-daily#4〕；7 月 [GLM-5.2]({{ '/wiki/glm/' | relative_url }}) 不展开 agents.md 里的文件路径引用〔2026-07-07-daily#20〕；10 月 DeepSeek 把五份规则文件塞进一条 `cat`，输出截断等于没读〔2026-10-18-daily#5〕。
 - **Claude 也会漏**：8 月有群友说 Claude「一骂就是对不起我忘读了」〔2026-08-31-daily#6〕；11 月另一位说删掉 CLAUDE.md 后 Claude Code「有时候也不会读」AGENTS.md〔2026-11-17-daily#8〕。
 - **动态发现像抽卡**：一位群友发现只靠 file routing 让 agent 自己找文件时行为时好时坏，把原则直接 append 进 session 开头的 system instruction 后，他说这个模式下从没出过错〔2026-08-07-daily#2〕。
 - **双入口之苦**：Shopify CEO 曾因 Claude Code 不读 AGENTS.md 考虑在公司禁用它〔2026-08-26-daily#8〕；9 月 Claude Code 支持回退读 AGENTS.md 后，有群友说「终于可以把老鸭汤里面的两份文件扔掉一个了」〔2026-09-19-daily#4〕。
@@ -84,8 +84,8 @@ permalink: /wiki/context-infrastructure/
 
 - **占上下文**：一位群友说公司 monorepo 随便放 skills，Claude Code 一打开就吃掉 70k context，「Sonnet 根本没法干活」；同月他又说 skills header 近 80K、memory 70–80K，已关掉 Claude Code 的 memory〔2026-06-10-daily#11〕〔2026-06-23-daily#3〕。
 - **屎山换了形态**：8 月一位群友说现在有 prompt 屎山、skill 屎山、rules 屎山、claude.md 屎山，模型迭代快加上 eval 没跟上，旧规则没人敢删〔2026-08-11-daily#7〕。
-- **旧规则反噬新模型**：9 月有群友抱怨 GPT-6 Astra 自己加活，一位群友诊断是项目里积累的 skill、instruction 和 memory 在暗处加活，另一位检查后确认旧 memory 和共享 workflow 里留着更宽的要求；诊断的那位还说为旧模型（如 Sonnet）设计的 context 用在 Astra 上会放大过度工程，建议把 Astra 会过度设计的地方枚举出来写进 coding guideline〔2026-09-15-daily#1〕〔2026-09-20-daily#1〕。
-- **随模型升级瘦身**：5 月有群友转述 Anthropic 内部每逢新模型通读 system prompt、删掉模型已经会的部分，他自己也清了不少 skill，还发现 CLAUDE.md 里留着在 Claude Code 里完全不触发的 Cursor 语法〔2026-05-28-daily#8〕。
+- **旧规则反噬新模型**：9 月有群友抱怨 [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 自己加活，一位群友诊断是项目里积累的 skill、instruction 和 memory 在暗处加活，另一位检查后确认旧 memory 和共享 workflow 里留着更宽的要求；诊断的那位还说为旧模型（如 Sonnet）设计的 context 用在 Astra 上会放大过度工程，建议把 Astra 会过度设计的地方枚举出来写进 coding guideline〔2026-09-15-daily#1〕〔2026-09-20-daily#1〕。
+- **随模型升级瘦身**：5 月有群友转述 [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) 内部每逢新模型通读 system prompt、删掉模型已经会的部分，他自己也清了不少 skill，还发现 CLAUDE.md 里留着在 Claude Code 里完全不触发的 [Cursor]({{ '/wiki/cursor/' | relative_url }}) 语法〔2026-05-28-daily#8〕。
 
 ## 不同实现
 
@@ -95,7 +95,7 @@ permalink: /wiki/context-infrastructure/
 |---|---|---|
 | [老鸭汤]({{ '/wiki/lao-ya-tang/' | relative_url }}) | 大文件夹：必读文件、skill、工具，定时任务更新记忆 | 全面，但被嫌重、启动慢〔2026-10-24-daily#1〕〔2026-11-09-daily#6〕 |
 | 一行指针 | claude.md 只写一句：去读 context repo 的 agents.md | 最轻，依赖模型肯去读〔2026-05-27-daily#5〕 |
-| 只用 agents.md | 不装 skill 和 MCP，每个文件夹的 agents.md 控制工具范围 | 精细，但要逐目录写〔2026-09-09-daily#12〕 |
+| 只用 agents.md | 不装 skill 和 [MCP]({{ '/wiki/mcp/' | relative_url }})，每个文件夹的 agents.md 控制工具范围 | 精细，但要逐目录写〔2026-09-09-daily#12〕 |
 | core + INDEX | SOUL.md、USER.md、COMMUNICATION.md，rules 和 axioms 各带索引 | 被另一位群友质疑 Claude 根本不读〔2026-08-31-daily#6〕 |
 | 群鸭 | routing.md + 100 多个专家 design doc | 每个 agent 一锅，总体系只管哲学〔2026-07-19-daily#11〕 |
 | Project Brain | 6 个根页面入 Git，分可重写的共识层和只增不改的时间线 | 有群友反驳「AI 写代码是 0 了，擦 AI 屁股可不是」〔2026-06-28-daily#6〕 |
@@ -126,7 +126,7 @@ permalink: /wiki/context-infrastructure/
 
 ### 入口文件和规则还要不要
 
-- **要删的一方**：9 月有群友根据 Opus 5.5 的体验说新模型需要方向不需要具体指令，可以删掉 AGENTS.md 让模型自己探索〔2026-09-23-daily#9〕；10 月另一位说弃用 AGENTS.md 后没有任何影响〔2026-10-18-daily#5〕。
+- **要删的一方**：9 月有群友根据 [Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }}) 的体验说新模型需要方向不需要具体指令，可以删掉 AGENTS.md 让模型自己探索〔2026-09-23-daily#9〕；10 月另一位说弃用 AGENTS.md 后没有任何影响〔2026-10-18-daily#5〕。
 - **要留的一方**：一位群友反对，认为 AGENTS.md 作为文档目录仍然有用，他让 Codex 任务自动 rebase 的规则就写在里面〔2026-09-23-daily#9〕。
 
 ### 能不能直接用别人的体系
@@ -143,7 +143,7 @@ permalink: /wiki/context-infrastructure/
 ### 上下文归谁
 
 - **数据要能带走**：一篇 OpenAI Presence 解读文章提醒，失败记录和回归集若不能导出，企业带不走付过代价的教训〔2026-07-22-daily#1〕；11 月一篇转发长文认为 agent 下一步卡在「你的东西归谁、在哪、谁能读写」，建议选工具前先问数据最后留在哪〔2026-11-09-daily#14〕。
-- **云端产品接不上本地体系**：10 月一位群友因 Grok Bot 的记忆和 skill 接不上老鸭汤、工作流成了两条线而弃用；另一位也卡在这里：每个 bot 各有记忆，不可能每个都分发一份，他改让 Chief of Staff bot 自己去招人〔2026-10-24-daily#1〕。
+- **云端产品接不上本地体系**：10 月一位群友因 [Grok]({{ '/wiki/grok/' | relative_url }}) Bot 的记忆和 skill 接不上老鸭汤、工作流成了两条线而弃用；另一位也卡在这里：每个 bot 各有记忆，不可能每个都分发一份，他改让 Chief of Staff bot 自己去招人〔2026-10-24-daily#1〕。
 - **安全顾虑**：团队版里类似 Claude Tag 的玩法因 security risk 被封〔2026-07-25-daily#14〕；纯 Markdown 方案的作者把它扩展到非代码目录，有群友回了句「害怕敏感信息泄露」〔2026-11-29-daily#5〕。
 
 ### 决策的 why 存在哪
@@ -157,7 +157,7 @@ permalink: /wiki/context-infrastructure/
 - **只写模型看不出来的**：模型自己会读 CI 脚本和 workflow，instruction 写「什么时候该用」和不明显的约束〔2026-06-12-daily#9〕。
 - **单次经验先记 observation**：反复出现再升为规则，避免过度泛化〔2026-08-09-daily#5〕。
 - **全局只放公理，细节放项目**：技术细节存项目级文件，全局层不放项目细节，否则容易 bloat〔2026-09-16-daily#1〕〔2026-07-19-daily#11〕。
-- **沉淀用自然语言触发**：说一句「把当前 session 沉淀一下」，或交给定时任务；slash command 不是所有 harness 都支持〔2026-09-11-daily#12〕。
+- **沉淀用自然语言触发**：说一句「把当前 session 沉淀一下」，或交给定时任务；slash command 不是所有 [harness]({{ '/wiki/harness/' | relative_url }}) 都支持〔2026-09-11-daily#12〕。
 - **关键原则强制加载**：动态发现不稳时，把原则 append 到 session 开头；或用确定性扫描器事后检查违规、通过 stdout 注入规则让 AI 修正，代价是先跑完一遍推理〔2026-08-07-daily#2〕。
 - **换模型先删规则**：逐条问「这条现在还在解决什么问题」；写 eval 太难时，任务不满意就拿掉一两个 skill 看效果〔2026-05-28-daily#8〕〔2026-09-23-daily#9〕。
 - **让 AI 按聊天记录体检**：定期让 AI 根据近几个月的 session 提出 skill 和公理的修改建议〔2026-09-06-daily#5〕。

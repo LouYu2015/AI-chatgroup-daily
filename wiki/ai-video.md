@@ -7,14 +7,14 @@ updated: 2026-11-26
 permalink: /wiki/ai-video/
 ---
 
-群里说的「AI 视频」有三条路：视频模型直接生成画面、让 LLM 写代码渲染动画、让 agent 找素材再剪辑，这是一位群友在 2026 年 9 月的归纳〔2026-09-26-daily#7〕。日报从 2026 年 4 月就有讨论，4–5 月已有群友用 Seedance 2、Kling、Google Flow 试做短片〔2026-04-21-daily#9〕〔2026-04-22-daily#13〕〔2026-05-24-daily#9〕；8 月 Seedance 2.5 和开源的 MiniMax H3 接连发布后，群友开始本地跑模型、算成本〔2026-08-03-daily#5〕〔2026-08-04-daily#1〕〔2026-08-05-daily#4〕；9 月下旬 Opus 5.5 用代码做宣传片走红，群里掀起一轮实测〔2026-09-24-daily#1〕。截至 2026 年 11 月，日报里的作品有两类：一类由 Opus 5.5 或 Manus 编排、调用 Seedance、H3、Grok CLI 等模型出镜头〔2026-10-01-daily#2〕〔2026-11-02-daily#1〕〔2026-11-05-daily#5〕；另一类是用代码做演示视频（如视频 PRD），或让 Opus 包办剪辑〔2026-11-02-daily#2〕〔2026-11-05-daily#6〕。agent 剪辑已有群友实测，一位群友的结论是镜头衔接还不行〔2026-11-25-daily#3〕。
+群里说的「AI 视频」有三条路：视频模型直接生成画面、让 LLM 写代码渲染动画、让 agent 找素材再剪辑，这是一位群友在 2026 年 9 月的归纳〔2026-09-26-daily#7〕。日报从 2026 年 4 月就有讨论，4–5 月已有群友用 Seedance 2、Kling、Google Flow 试做短片〔2026-04-21-daily#9〕〔2026-04-22-daily#13〕〔2026-05-24-daily#9〕；8 月 Seedance 2.5 和开源的 MiniMax H3 接连发布后，群友开始本地跑模型、算成本〔2026-08-03-daily#5〕〔2026-08-04-daily#1〕〔2026-08-05-daily#4〕；9 月下旬 [Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }}) 用代码做宣传片走红，群里掀起一轮实测〔2026-09-24-daily#1〕。截至 2026 年 11 月，日报里的作品有两类：一类由 Opus 5.5 或 Manus 编排、调用 Seedance、H3、[Grok]({{ '/wiki/grok/' | relative_url }}) CLI 等模型出镜头〔2026-10-01-daily#2〕〔2026-11-02-daily#1〕〔2026-11-05-daily#5〕；另一类是用代码做演示视频（如视频 PRD），或让 Opus 包办剪辑〔2026-11-02-daily#2〕〔2026-11-05-daily#6〕。agent 剪辑已有群友实测，一位群友的结论是镜头衔接还不行〔2026-11-25-daily#3〕。
 
 | 项目 | 内容 |
 |---|---|
 | 画质第一档 | 8 月一次群内盲测：Seedance 2.5 明显领先，H3 约追平 Seedance 2.0〔2026-08-04-daily#1〕 |
 | 真人形象 | 一位群友实测 H3 能做真人形象，Seedance 2.5 拒做；另一位说 Seedance 用简单技巧就能绕过〔2026-11-02-daily#1〕 |
-| 省钱路线 | 走订阅而非 API：Grok CLI 出图和视频，Gemini 订阅附 Veo 额度和 Colab GPU〔2026-10-11-daily#12〕〔2026-10-19-daily#8〕 |
-| 代码路线 | 一位群友用一条 prompt 让 Astra 统筹、Opus 5.5 做动画配乐，出带配乐的宣传片，两个模型合计约 5,000 万 token〔2026-09-24-daily#1〕 |
+| 省钱路线 | 走订阅而非 API：Grok CLI 出图和视频，[Gemini]({{ '/wiki/gemini/' | relative_url }}) 订阅附 Veo 额度和 Colab GPU〔2026-10-11-daily#12〕〔2026-10-19-daily#8〕 |
+| 代码路线 | 一位群友用一条 prompt 让 [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 统筹、Opus 5.5 做动画配乐，出带配乐的宣传片，两个模型合计约 5,000 万 token〔2026-09-24-daily#1〕 |
 | 主要坑 | 跨镜头人物一致性、平台审核、抽卡成本〔2026-05-24-daily#9〕〔2026-08-23-daily#2〕 |
 | 主要分歧 | 视频模型还要抽多少次卡〔2026-10-08-daily#12〕；纯 AI 出品够不够专业〔2026-09-24-daily#1〕；该不该用数字人代替自己〔2026-11-03-daily#12〕 |
 
@@ -28,7 +28,7 @@ permalink: /wiki/ai-video/
 |---|---|---|
 | Seedance 2（4 月） | 用群友海报直接生成动态版，反响热烈，已开放 API〔2026-04-21-daily#9〕 | — |
 | Seedance 2.5（8 月起） | 原生 30 秒、白模参考〔2026-08-03-daily#5〕；盲测第一档〔2026-08-04-daily#1〕；不做真人形象〔2026-11-02-daily#1〕 | 火山方舟 API〔2026-10-01-daily#4〕 |
-| HappyHorse-1.0（5 月） | 阿里淘天出品，登顶 Video Arena；有群友说「以为只有 Seedance 才有这么好，发现现在千问也上来了，Veo 感觉落后了」〔2026-05-08-daily#9〕 | 720p $0.14/秒，1080p $0.28/秒〔2026-05-08-daily#9〕 |
+| HappyHorse-1.0（5 月） | 阿里淘天出品，登顶 Video Arena；有群友说「以为只有 Seedance 才有这么好，发现现在[千问]({{ '/wiki/qwen/' | relative_url }})也上来了，Veo 感觉落后了」〔2026-05-08-daily#9〕 | 720p $0.14/秒，1080p $0.28/秒〔2026-05-08-daily#9〕 |
 | Google Flow（5 月） | 每段最多 10 秒，跨段人物一致性差，审核约 30% 概率报错〔2026-05-24-daily#9〕 | — |
 | Gemini Omni Flash（6 月） | 官方称三项 SOTA，API 当时尚未开放；有群友泛泛吐槽「每次发布都是 SoTA，每次一用就骂娘」〔2026-06-11-daily#12〕 | — |
 | MiniMax H3（8 月开源） | 有群友说「做的这么烂，只能开源」，但有 NSFW 就另说；同日盲测约追平 Seedance 2.0〔2026-08-04-daily#1〕；几乎无内容审查〔2026-08-23-daily#7〕；手部物理正确〔2026-08-04-daily#1〕 | 本地最低 2×4090/5090 + 384GB 内存〔2026-08-04-daily#1〕 |
@@ -51,8 +51,8 @@ permalink: /wiki/ai-video/
 |---|---|
 | Opus 5.5（9 月起） | 写代码逐帧渲染画面、MIDI 配乐〔2026-09-26-daily#7〕；或规划剧本后调度生成模型和 TTS，有群友称它是「第一个完全合格当执行导演的」〔2026-09-29-daily#9〕 |
 | Manus 2.0（10 月起） | 一句话出 MV，自己挑模型，Seedance 拒绝时自动切 MiniMax〔2026-10-01-daily#2〕 |
-| Remotion | 4 月就有群友推荐配 Claude Code 做照片过渡效果〔2026-04-20-daily#18〕；9 月有群友用它做公司宣传片〔2026-09-24-daily#1〕 |
-| Blender | 白模给视频模型定姿态〔2026-11-05-daily#4〕、做运镜参考〔2026-08-03-daily#5〕〔2026-09-13-daily#3〕；Fable 5.2 写 Python 控制 Blender 从零出片〔2026-11-10-daily#2〕 |
+| Remotion | 4 月就有群友推荐配 [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) 做照片过渡效果〔2026-04-20-daily#18〕；9 月有群友用它做公司宣传片〔2026-09-24-daily#1〕 |
+| Blender | 白模给视频模型定姿态〔2026-11-05-daily#4〕、做运镜参考〔2026-08-03-daily#5〕〔2026-09-13-daily#3〕；[Fable 5.2]({{ '/wiki/fable-5/' | relative_url }}) 写 Python 控制 Blender 从零出片〔2026-11-10-daily#2〕 |
 | Manim | 有群友做过 demo 级的数学视频生成工具〔2026-09-28-daily#9〕 |
 
 ## 关键数字
@@ -74,8 +74,8 @@ permalink: /wiki/ai-video/
 以下各为一位群友的做法，不代表通行流程。
 
 - **代码宣传片（9 月）**：睡前给 Astra 一条 prompt，Astra 统筹取材验收、Opus 5.5 做动画配乐，醒来得到 53 秒成片〔2026-09-24-daily#1〕。
-- **个人网站介绍片（9 月）**：两个社区 Skill 跑通，Opus 5.5 渲染 1,717 帧，Gemini 3.8 Flash 克隆声音做旁白，MIDI 配乐跟旁白时间线〔2026-09-27-daily#5〕。
-- **AI 音乐视频（9 月）**：Suno 出歌 → 本地模型出 SRT 歌词 → storyboard → Grok CLI 图生视频（一支常需 50–100 段）→ Blender 白模做运镜参考 → OmniHuman 对口型 → 超分 → Computer Use 上传〔2026-09-13-daily#3〕。
+- **个人网站介绍片（9 月）**：两个社区 [Skill]({{ '/wiki/skill/' | relative_url }}) 跑通，Opus 5.5 渲染 1,717 帧，Gemini 3.8 Flash 克隆声音做旁白，MIDI 配乐跟旁白时间线〔2026-09-27-daily#5〕。
+- **AI 音乐视频（9 月）**：Suno 出歌 → [本地模型]({{ '/wiki/local-inference/' | relative_url }})出 SRT 歌词 → storyboard → Grok CLI 图生视频（一支常需 50–100 段）→ Blender 白模做运镜参考 → OmniHuman 对口型 → 超分 → [Computer Use]({{ '/wiki/computer-use/' | relative_url }}) 上传〔2026-09-13-daily#3〕。
 - **4 分钟 MV（11 月）**：Suno v6 作曲、Opus 5.5 统筹、Grok CLI 出图和视频、LTX 2.5 对口型、ByteDance Video Upscaler 超分，作者说就是「对着 cli 口喷了几个版本」〔2026-11-05-daily#5〕。
 - **仿知识博主（11 月）**：两句提示词让 Manus 学「小Lin说」的风格、H3 出人物，约一小时出 10 分钟视频，三位老粉看完都说吓人〔2026-11-02-daily#1〕。
 - **只念口播，其余交给 Opus（11 月）**：@今天群内信息量极大 露脸念稿，剪辑、配乐、字幕、动画、投稿都由 Opus 完成，用的是他自己整理的视频 skill〔2026-11-05-daily#6〕。
@@ -83,7 +83,7 @@ permalink: /wiki/ai-video/
 
 ## AI 剪辑
 
-几位群友的建议是让 agent 直接调 ffmpeg 剪，不必接剪辑软件的 MCP；一位实测过的群友认为「从哪切、镜头是否连贯」还做不好〔2026-11-25-daily#3〕。
+几位群友的建议是让 agent 直接调 ffmpeg 剪，不必接剪辑软件的 [MCP]({{ '/wiki/mcp/' | relative_url }})；一位实测过的群友认为「从哪切、镜头是否连贯」还做不好〔2026-11-25-daily#3〕。
 
 - **不用 MCP 和 YOLO**：有群友指出模型能自己看图，剪辑软件底层也是 ffmpeg，把素材和思路交给 agent 即可〔2026-11-25-daily#3〕〔2026-09-27-daily#5〕。
 - **剪辑吃叙事能力**：有群友说按同一套 skill 框架剪，Opus 5.5 比 GPT-6 剪得好；另一位群友解释剪辑「本质上是导演」〔2026-10-13-daily#11〕。
@@ -96,7 +96,7 @@ permalink: /wiki/ai-video/
 ### 视频模型还要抽多少次卡
 
 - **认为抽卡已经不多的一方**：一位群友说 2.5 或 H3 不至于抽 100 遍；另一位说资产固定的工业管道里基本 5 抽 1〔2026-10-08-daily#12〕。
-- **认为仍要高频抽卡的一方**：一位群友转述纪录片里视频模型做短剧「每个镜头抽 100 遍」，并强调这针对更严的细节一致性要求〔2026-10-08-daily#12〕；8 月有群友说中剧 token 费到十几万，关键就是生图和视频反复抽卡〔2026-08-23-daily#2〕。
+- **认为仍要高频抽卡的一方**：一位群友转述纪录片里视频模型做短剧「每个镜头抽 100 遍」，并强调这针对更严的细节一致性要求〔2026-10-08-daily#12〕；8 月有群友说中剧 token 费到十几万，关键就是[生图]({{ '/wiki/image-generation/' | relative_url }})和视频反复抽卡〔2026-08-23-daily#2〕。
 
 ### 纯 AI 出品够不够
 

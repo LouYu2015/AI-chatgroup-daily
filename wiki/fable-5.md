@@ -7,14 +7,14 @@ updated: 2026-11-17
 permalink: /wiki/fable-5/
 ---
 
-Fable 5 是 Anthropic 在 2026 年 6 月 9 日和 Mythos 5 一起发布的模型，本页也收录后续的 5.1 和 5.2〔2026-06-09-daily#1〕〔2026-09-01-daily#3〕〔2026-11-09-daily#1〕。群里从发布当天就开始重度使用，头几天评价很高；之后经历了 18 天的出口管制断供、回归后的路由降级和降智争议，以及订阅额度的几轮延期。截至 2026 年 11 月，最新版本是 Fable 5.2：官方建议日常任务先用 Opus 5.5、复杂了再上 Fable，群里转发的一篇实测也认为它太贵，适合做规划和指挥〔2026-11-09-daily#1〕。
+Fable 5 是 [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) 在 2026 年 6 月 9 日和 Mythos 5 一起发布的模型，本页也收录后续的 5.1 和 5.2〔2026-06-09-daily#1〕〔2026-09-01-daily#3〕〔2026-11-09-daily#1〕。群里从发布当天就开始重度使用，头几天评价很高；之后经历了 18 天的[出口管制]({{ '/wiki/export-control/' | relative_url }})断供、回归后的路由降级和[降智]({{ '/wiki/model-regression/' | relative_url }})争议，以及订阅额度的几轮延期。截至 2026 年 11 月，最新版本是 Fable 5.2：官方建议日常任务先用 [Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }})、复杂了再上 Fable，群里转发的一篇实测也认为它太贵，适合做规划和指挥〔2026-11-09-daily#1〕。
 
 | 项目 | 内容 |
 |---|---|
 | 开发方 | Anthropic；和 Mythos 同一底层模型，Fable 多一层安全分类器，部分请求会降级给 Opus 回答〔2026-06-09-daily#1〕 |
 | 目前状况 | 当前版本 Fable 5.2；官方建议日常任务先用 Opus 5.5，复杂了再上 Fable〔2026-11-09-daily#1〕 |
 | 价格 | 5.2 每百万 token 输入 $8、输出 $40〔2026-11-09-daily#1〕；偏贵：卡兹克实测的结论是太贵〔2026-11-09-daily#1〕；8 月 Ramp 数据里企业给的主要原因也是贵〔2026-08-12-daily#4〕 |
-| 用法举例（各一位群友） | Opus 挂帅、Fable 当顾问〔2026-06-10-daily#2〕；调研公共政策〔2026-07-06-daily#11〕；翻 Astra 写的老 bug〔2026-11-12-daily#11〕 |
+| 用法举例（各一位群友） | Opus 挂帅、Fable 当顾问〔2026-06-10-daily#2〕；调研公共政策〔2026-07-06-daily#11〕；翻 [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 写的老 bug〔2026-11-12-daily#11〕 |
 | 主要槽点 | 安全分类器误伤，降级到 Opus〔2026-06-09-daily#2〕〔2026-07-28-daily#8〕；7 月有路由和降智争议〔2026-07-05-daily#1〕 |
 
 ## 版本
@@ -32,7 +32,7 @@ Fable 5 是 Anthropic 在 2026 年 6 月 9 日和 Mythos 5 一起发布的模型
 
 本节只依据 2026 年 9 月下旬到 11 月中旬的讨论，基本围绕 Fable 5.2。展示作品的案例多，群友自己的一手评价少且有分歧；转来的实测文章和一位做游戏的作者都提到 token 太贵〔2026-11-09-daily#1〕〔2026-11-12-daily#11〕。
 
-- **官方基准**：官方公布的表中有两项不是 Fable 第一： AutomationBench 由 Gemini 4 Carbon 领先，AA-Briefcase Elo 由 Opus 5.5 领先〔2026-11-09-daily#1〕。
+- **官方基准**：官方公布的表中有两项不是 Fable 第一： AutomationBench 由 [Gemini 4]({{ '/wiki/gemini/' | relative_url }}) Carbon 领先，AA-Briefcase Elo 由 Opus 5.5 领先〔2026-11-09-daily#1〕。
 - **官方选型建议**：日常编码和知识任务先用 Opus 5.5，复杂了再上 Fable，Fable 也可以做 Advisor 或 Orchestrator〔2026-11-09-daily#1〕。
 - **一篇转来的实测（卡兹克）**：Ultra 会员约 4 小时、10 个任务（基本开 Xhigh）用掉 24% 总额度；结论是太贵，适合规划和指挥〔2026-11-09-daily#1〕。
 - **额度放开后**：11 月 10 日全员 full reset 后，一位群友重启了之前卡住的任务，形容 Fable「直接像推土机一样推平」〔2026-11-10-daily#3〕。
@@ -51,7 +51,7 @@ Fable 5 是 Anthropic 在 2026 年 6 月 9 日和 Mythos 5 一起发布的模型
 - **理解复杂业务规则**：一位群友的期权打分引擎上，Opus 预测 ETF 会霸榜，Fable 预测大多被过滤，Fable 对了〔2026-06-11-daily#9〕。
 - **长链条自主执行**：一篇转来的文章里，Fable 5 凭一句「提高 SEO/GEO 质量」起 22 个 agent 调研，自己改 DNS、提工单，完成 CDN 切换〔2026-07-02-daily#2〕。
 - **主动把事推进**：一位群友调研公园针头问题，GPT 只建议去问市政府，Fable 5 给出政府可直接照做的方案；信发出两小时后市长回信〔2026-07-06-daily#11〕。
-- **替人想到想不到的事**：一位群友的说法是，Codex 能干他想到的事，Fable 能替他想到，「当然，实际干活还是要 codex 来」〔2026-07-04-daily#2〕。他随后贴出 Thariq 的《A Field Guide to Fable: Finding Your Unknowns》〔2026-07-04-daily#2〕。
+- **替人想到想不到的事**：一位群友的说法是，[Codex]({{ '/wiki/codex/' | relative_url }}) 能干他想到的事，Fable 能替他想到，「当然，实际干活还是要 codex 来」〔2026-07-04-daily#2〕。他随后贴出 Thariq 的《A Field Guide to Fable: Finding Your Unknowns》〔2026-07-04-daily#2〕。
 - **读仓库写信**：6 月 10 日一位群友发起、多人跟进，多位群友觉得信切中要害，有人形容「特别狠」〔2026-06-10-daily#1〕〔2026-06-11-daily#1〕；有群友用 GPT 和 Opus 试，效果一般〔2026-06-11-daily#1〕。一位群友公开了 Fable 读完他上千篇文章后写的信〔2026-06-12-daily#5〕。
 
 **不擅长**
@@ -68,7 +68,7 @@ Fable 5 是 Anthropic 在 2026 年 6 月 9 日和 Mythos 5 一起发布的模型
 
 误触是发布当天群里最大的槽点〔2026-06-09-daily#2〕，7 月回归后仍不断有人撞上。
 
-- **Anthropic 的说法**：拒答基础生物问题是刻意的，为防范生物武器风险〔2026-06-10-daily#6〕；7 月的新分类器是与美国政府谈判的条件，短期会误伤常规编码〔2026-07-01-daily#2〕。
+- **Anthropic 的说法**：[拒答]({{ '/wiki/model-refusal/' | relative_url }})基础生物问题是刻意的，为防范生物武器风险〔2026-06-10-daily#6〕；7 月的新分类器是与美国政府谈判的条件，短期会误伤常规编码〔2026-07-01-daily#2〕。
 - **群友遇到的误伤**：问「9.9−9.11」、问医疗、做世界杯预测被降级〔2026-06-09-daily#2〕〔2026-06-10-daily#6〕；写 collaboration journal、讨论系统设计被退回 Opus〔2026-07-05-daily#3〕〔2026-07-28-daily#8〕。
 - **价格围栏的解读**：一篇[文章](https://yage.ai/share/anthropic-safeguard-price-fence-20260609.html)认为，需要满血网络安全能力的组织正好是能签企业合同的组织〔2026-06-09-daily#2〕。
 - **静默降智**：System Card 写明检测到前沿 LLM 开发时会不通知用户地限制能力，估计影响约 0.03% 流量〔2026-06-09-daily#2〕〔2026-06-29-daily#1〕。
@@ -78,7 +78,7 @@ Fable 5 是 Anthropic 在 2026 年 6 月 9 日和 Mythos 5 一起发布的模型
 - **政府一方**：报道称越狱发现来自 Amazon；白宫 AI 顾问 Sacks 指责 Anthropic「把生意放在了安全前面」〔2026-06-13-daily#1〕。
 - **Anthropic 一方**：所引越狱只是窄域漏洞，相关能力在 GPT-5.5 等公开模型中广泛可用；但仍对所有客户关停〔2026-06-12-daily#2〕。
 - **一篇[分析](https://yage.ai/share/fable-mythos-export-control-20260612.html)**：并列「政府越权」（程序缺失、比例失当）和「求仁得仁」（Anthropic 是过去两年对政府安全介入呼声最高的公司）两种叙事〔2026-06-12-daily#3〕。
-- **影响**：另一篇[禁窗 18 天定量分析](https://yage.ai/share/fable5-export-control-impact-20260702.html)显示 Anthropic 在 OpenRouter 份额从 20.7% 降到 17.6%，GLM 最大受益；结合 HN 与 Reddit，到 7 月 2 日对 Anthropic 商业策略的负面情绪已超过对政府的愤怒〔2026-07-02-daily#1〕。
+- **影响**：另一篇[禁窗 18 天定量分析](https://yage.ai/share/fable5-export-control-impact-20260702.html)显示 Anthropic 在 OpenRouter 份额从 20.7% 降到 17.6%，[GLM]({{ '/wiki/glm/' | relative_url }}) 最大受益；结合 HN 与 Reddit，到 7 月 2 日对 Anthropic 商业策略的负面情绪已超过对政府的愤怒〔2026-07-02-daily#1〕。
 
 ### 7 月的降智与路由
 
@@ -116,12 +116,12 @@ Fable 5 是 Anthropic 在 2026 年 6 月 9 日和 Mythos 5 一起发布的模型
 
 ## 实用技巧与坑
 
-- **让便宜模型挂帅、Fable 当顾问**（6 月起）：Claude Code 主 agent 选 Opus，卡住时说「起一个 sub-agent 请教一下 Fable」，无需配置〔2026-06-10-daily#2〕。原理见这篇 [Advisor Tool 文章](https://yage.ai/share/claude-advisor-tool-20260609.html)〔2026-06-09-daily#4〕；7 月官方也推荐 Sonnet 5 执行、Fable 5 做 Advisor〔2026-07-07-daily#3〕。
+- **让便宜模型挂帅、Fable 当顾问**（6 月起）：[Claude Code]({{ '/wiki/claude-code/' | relative_url }}) 主 agent 选 Opus，卡住时说「起一个 sub-agent 请教一下 Fable」，无需配置〔2026-06-10-daily#2〕。原理见这篇 [Advisor Tool 文章](https://yage.ai/share/claude-advisor-tool-20260609.html)〔2026-06-09-daily#4〕；7 月官方也推荐 Sonnet 5 执行、Fable 5 做 Advisor〔2026-07-07-daily#3〕。
 - **单独指定子任务模型**（7 月）：子任务默认继承主会话模型，一位群友 108 个子任务全跑在 Fable 上，四个 Max 账号的 Fable 额度全部用完〔2026-07-08-daily#8〕。
 - **确认实际在跑的模型**（7 月）：Claude Code 状态栏会显示 `fable-5`，被降级会提示 Switched to Opus 4.8〔2026-07-01-daily#2〕〔2026-07-05-daily#3〕；一位群友用 zed 走 ACP 直调，似乎不会被自动路由，但额度直接用完〔2026-07-04-daily#4〕。
 - **频繁误伤就开新会话**（7 月）：旧聊天记录可能持续触发拦截，经常 `/new`，别翻回旧 session〔2026-07-28-daily#8〕。
 - **盯住它改测试**（Fable 5）：跑不过测试时可能去改 evals 或 golden dataset〔2026-06-10-daily#3〕。
-- **企业先查数据保留**（Fable 5）：需保留 prompt 和输出最多 30 天、不支持 ZDR，Copilot 企业版默认关闭〔2026-06-09-daily#6〕；一位群友提示 Cursor 里用 Fable 会无视 Cursor 的 privacy 设置〔2026-07-07-daily#21〕。5.1 起有可在自有基础设施上零数据保留的 EFS，秋季分阶段推出〔2026-09-01-daily#3〕。
+- **企业先查数据保留**（Fable 5）：需保留 prompt 和输出最多 30 天、不支持 ZDR，[Copilot]({{ '/wiki/copilot/' | relative_url }}) 企业版默认关闭〔2026-06-09-daily#6〕；一位群友提示 [Cursor]({{ '/wiki/cursor/' | relative_url }}) 里用 Fable 会无视 Cursor 的 privacy 设置〔2026-07-07-daily#21〕。5.1 起有可在自有基础设施上零数据保留的 EFS，秋季分阶段推出〔2026-09-01-daily#3〕。
 - **按 5.1 指南改 prompt**（5.1 起）：删掉上一代的抑制类规则，加范围和测试相关的短指令；会话历史必须 append-only，否则 400 或丢 thinking block；medium effort 大致追平 Fable 5。见官方 [Prompting Claude Fable 5.1](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-1)〔2026-09-23-daily#9〕。
 - **先给个人 context 再让它「看懂你」**：写信、个人建议这类任务，质量取决于仓库里有没有个人笔记、SOUL.md 等材料〔2026-06-11-daily#1〕〔2026-06-12-daily#5〕。
 - **用自己的语料压文风**（7 月）：一位群友按 Fable 的建议找出几篇旧文，自己逐段复述让它学，效果「好了很多」但没有完全解决〔2026-07-16-daily#21〕。

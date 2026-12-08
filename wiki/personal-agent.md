@@ -7,7 +7,7 @@ updated: 2026-11-27
 permalink: /wiki/personal-agent/
 ---
 
-群里说的个人 Agent（也叫 PA、个人助理、「董秘」），指替一个人打理邮件、日程、出行、购物、记账、健康数据这类日常事务的 agent，既包括群友用 Codex、Claude Code、OpenCode 自己搭的，也包括 Muse、dots、Instinct、Grok Bot、Claude Duet 这类现成产品。4 月日报里，一位群友认为小龙虾让 agent 第一次变成「可占有」的私有物；另一位补充说它安装不简单、摩擦也多，但确实有一部分非程序员能用上，且有定时任务和主动推送〔2026-04-29-daily#2〕。8 月起 Instinct、Muse、dots、Claude Duet 等产品陆续进入讨论〔2026-08-31-daily#9〕〔2026-09-22-daily#15〕〔2026-09-29-daily#3〕〔2026-10-22-daily#1〕，话题从「能做什么」转向「自建还是用产品」和「主动性怎么拿捏」。9 月底到 10 月初，几位自建的群友觉得现成产品没给自己带来新用法〔2026-09-30-daily#10〕〔2026-10-01-daily#6〕；到 11 月，有群友改用 Grok Bot 当「董秘」给本机 agent 派活〔2026-11-03-daily#1〕。截至 2026 年 11 月，调教一个会主动派活的董秘仍是难题：要么不主动，要么通知多到被忽略〔2026-11-18-daily#7〕〔2026-11-27-daily#5〕。
+群里说的个人 Agent（也叫 PA、个人助理、「董秘」），指替一个人打理邮件、日程、出行、购物、记账、健康数据这类日常事务的 agent，既包括群友用 [Codex]({{ '/wiki/codex/' | relative_url }})、[Claude Code]({{ '/wiki/claude-code/' | relative_url }})、[OpenCode]({{ '/wiki/opencode/' | relative_url }}) 自己搭的，也包括 Muse、dots、Instinct、[Grok]({{ '/wiki/grok/' | relative_url }}) Bot、Claude Duet 这类现成产品。4 月日报里，一位群友认为小龙虾让 agent 第一次变成「可占有」的私有物；另一位补充说它安装不简单、摩擦也多，但确实有一部分非程序员能用上，且有定时任务和主动推送〔2026-04-29-daily#2〕。8 月起 Instinct、Muse、dots、Claude Duet 等产品陆续进入讨论〔2026-08-31-daily#9〕〔2026-09-22-daily#15〕〔2026-09-29-daily#3〕〔2026-10-22-daily#1〕，话题从「能做什么」转向「自建还是用产品」和「主动性怎么拿捏」。9 月底到 10 月初，几位自建的群友觉得现成产品没给自己带来新用法〔2026-09-30-daily#10〕〔2026-10-01-daily#6〕；到 11 月，有群友改用 Grok Bot 当「董秘」给本机 agent 派活〔2026-11-03-daily#1〕。截至 2026 年 11 月，调教一个会主动派活的董秘仍是难题：要么不主动，要么通知多到被忽略〔2026-11-18-daily#7〕〔2026-11-27-daily#5〕。
 
 | 项目 | 内容 |
 |---|---|
@@ -27,15 +27,15 @@ permalink: /wiki/personal-agent/
 |---|---|---|
 | 处理通知邮件 | 用户协议变更邮件让 AI 调研、写草稿、存进 Outlook，自己点发送；比半年前用 Manus 手动粘贴省事〔2026-06-01-daily#20〕 | 未说明 |
 | 健康 × 日程 | 可穿戴设备数据和 Google Calendar 打通，每天自动抓取、出日报周报，分析哪些日程带来生理压力；连接只花了五分钟〔2026-06-14-daily#6〕 | Garmin 数据 + [老鸭汤]({{ '/wiki/lao-ya-tang/' | relative_url }}) |
-| 旅行巡检 | 行程写在文件夹里，临近出发每天甚至每半天全量扫描；曾提前发现台风并找到航司改签政策〔2026-08-14-daily#9〕 | OpenCode skill + 后台进程管理 skill |
+| 旅行巡检 | 行程写在文件夹里，临近出发每天甚至每半天全量扫描；曾提前发现台风并找到航司改签政策〔2026-08-14-daily#9〕 | OpenCode [skill]({{ '/wiki/skill/' | relative_url }}) + 后台进程管理 skill |
 | 炒股、收邮件、买衣服 | Codex 是主要入口；写 skill 让 Claude Code 搜当季衣服整理成 HTML〔2026-09-09-daily#8〕 | Codex、Claude Code |
 | 记账、出门 | Claude Code 自动下载银行账单录入记账 app；heartbeat 附带下一个日程的路况和餐厅推荐，代价是电脑常开〔2026-09-09-daily#8〕 | Claude Code + Google Maps API |
 | 比价捡漏 | 让 Muse 翻遍各大电商找打折整机，打算再挂定时任务继续捡〔2026-10-07-daily#6〕 | Muse |
 | 捞漏掉的邮件 | dot 从垃圾箱里捞出一封真实客户售后邮件并提醒处理〔2026-10-08-daily#3〕 | dots |
 | 每日待办 | 一天 10 项定时任务：视觉日记、健康简报、AI 新闻研究发邮件、等他点头的提醒邮件等，日报也由它写〔2026-10-24-daily#2〕 | OpenCode + 后台进程管理 skill |
-| 派活给编程 agent | Grok Bot 只接活分活，子 agent 绑本机 CLI 和仓库目录干活〔2026-11-03-daily#1〕 | Grok Bot + Codex / Cursor / Gemini / Opus |
+| 派活给编程 agent | Grok Bot 只接活分活，子 agent 绑本机 CLI 和仓库目录干活〔2026-11-03-daily#1〕 | Grok Bot + Codex / [Cursor]({{ '/wiki/cursor/' | relative_url }}) / [Gemini]({{ '/wiki/gemini/' | relative_url }}) / [Opus]({{ '/wiki/claude-opus/' | relative_url }}) |
 
-写作类任务是例外：一位群友说 Codex 塞了太多工具 context，文风偏技术腔，写完还要丢回 ChatGPT 润色〔2026-09-09-daily#8〕。
+写作类任务是例外：一位群友说 Codex 塞了太多工具 context，文风偏技术腔，写完还要丢回 [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) 润色〔2026-09-09-daily#8〕。
 
 ### 自建还是用现成产品
 
@@ -50,7 +50,7 @@ permalink: /wiki/personal-agent/
 | 产品 | 群里的评价 | 时间 |
 |---|---|---|
 | Muse | 体验丝滑、权限高、能加 skills、送免费 VPS，但控制权不如自建〔2026-10-01-daily#6〕〔2026-10-07-daily#6〕 | 10 月 |
-| dots（OpenAI） | 语音中文表现好；只能挂一台电脑、云端电脑连不上微信〔2026-09-29-daily#3〕；多位群友嫌完成度低，两位直说最差〔2026-09-30-daily#10〕〔2026-10-01-daily#6〕 | 9 月底–10 月 |
+| dots（[OpenAI]({{ '/wiki/openai/' | relative_url }})） | 语音中文表现好；只能挂一台电脑、云端电脑连不上微信〔2026-09-29-daily#3〕；多位群友嫌完成度低，两位直说最差〔2026-09-30-daily#10〕〔2026-10-01-daily#6〕 | 9 月底–10 月 |
 | Instinct | 纯日程场景能处理复杂事务、能查出 double-booking；过于敏感，一笔转账就追问〔2026-09-05-daily#12〕 | 9 月 |
 | Grok Bot | 当董秘好用〔2026-11-03-daily#1〕；有群友提醒非常烧 token〔2026-11-18-daily#7〕 | 11 月 |
 | Claude Duet | 10 月下旬新发布，还在 waitlist；群里第一反应是怕封号〔2026-10-22-daily#1〕 | 10 月 |

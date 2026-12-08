@@ -7,11 +7,11 @@ updated: 2026-07-30
 permalink: /wiki/alpha-beta/
 ---
 
-Alpha 和 Beta 本是投资术语：Alpha 是跑赢大盘的超额收益，Beta 是跟随大盘就能拿到的收益。2026 年 5 月底，@沉稳的仓鼠 把这对概念搬到用 AI 上：只用最先进的现成工具是 Beta，魔改、研究 prompt、搞 MCP 都是 Alpha，而多数人折腾出来的效果还不如等官方工具升级〔2026-05-30-daily#1〕。这个说法在群里引出了几天的讨论，几位群友给出了互不相同的 Alpha 定义〔2026-06-01-daily#1〕〔2026-06-01-daily#3〕，日报还介绍了一篇把追 Alpha 分成两类的文章〔2026-06-01-daily#4〕。6 月底它又和「怎么把行业 know-how 交给 AI」的讨论交汇〔2026-06-27-daily#9〕。截至 2026 年 7 月，群里对 Alpha 没有统一定义，对该不该追 Alpha 也各执一词。
+Alpha 和 Beta 本是投资术语：Alpha 是跑赢大盘的超额收益，Beta 是跟随大盘就能拿到的收益。2026 年 5 月底，@沉稳的仓鼠 把这对概念搬到用 AI 上：只用最先进的现成工具是 Beta，魔改、研究 prompt、搞 [MCP]({{ '/wiki/mcp/' | relative_url }}) 都是 Alpha，而多数人折腾出来的效果还不如等官方工具升级〔2026-05-30-daily#1〕。这个说法在群里引出了几天的讨论，几位群友给出了互不相同的 Alpha 定义〔2026-06-01-daily#1〕〔2026-06-01-daily#3〕，日报还介绍了一篇把追 Alpha 分成两类的文章〔2026-06-01-daily#4〕。6 月底它又和「怎么把行业 know-how 交给 AI」的讨论交汇〔2026-06-27-daily#9〕。截至 2026 年 7 月，群里对 Alpha 没有统一定义，对该不该追 Alpha 也各执一词。
 
 | 项目 | 内容 |
 |---|---|
-| 用到 AI 上指什么 | Beta：直接用 Codex、Claude Code 这类开箱即用的工具；Alpha：自己魔改、调 prompt、搭外挂〔2026-05-30-daily#1〕 |
+| 用到 AI 上指什么 | Beta：直接用 [Codex]({{ '/wiki/codex/' | relative_url }})、[Claude Code]({{ '/wiki/claude-code/' | relative_url }}) 这类开箱即用的工具；Alpha：自己魔改、调 prompt、搭外挂〔2026-05-30-daily#1〕 |
 | 核心主张 | 追 Alpha 的多数人实际收益低于 Beta〔2026-05-30-daily#1〕 |
 | 主要分歧 | Alpha 是技能、运气还是「做出不同的东西」；Beta 是随大流还是坚持简单的 best practice |
 | 相关话题 | [Know-how 蒸馏]({{ '/wiki/know-how-distillation/' | relative_url }})、[AI 与职业]({{ '/wiki/ai-career/' | relative_url }}) |
@@ -23,7 +23,7 @@ Alpha 和 Beta 本是投资术语：Alpha 是跑赢大盘的超额收益，Beta 
 结论：原始主张是不追，等工具升级；反方认为多数人努力得太少，稍做一点就有 Alpha〔2026-05-30-daily#1〕。
 
 - **Beta 哲学**：5 月 30 日 @沉稳的仓鼠 说自己从不参与魔改工具的讨论，「只是默默地等着 CC 或者 Codex 升级」。他把同样的逻辑用到信用卡上：2% 返现零年费是 Beta，办一堆年费卡薅羊毛是 Alpha，「最后都是被信用卡来反薅」〔2026-05-30-daily#1〕。
-- **一个现成的例子**：同一天 @细心的白鹭 说本想折腾一个写 slides 的 skill，看了 ChatGPT 新近大幅提升的 slides 能力后就没动力了〔2026-05-30-daily#1〕。
+- **一个现成的例子**：同一天 @细心的白鹭 说本想折腾一个写 slides 的 [skill]({{ '/wiki/skill/' | relative_url }})，看了 [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) 新近大幅提升的 slides 能力后就没动力了〔2026-05-30-daily#1〕。
 - **程序员自评**：6 月 19 日 @沉稳的仓鼠 自称「beta 程序员——只会用开箱即用的东西，开箱不好用我就跑了」；@我要成为灵能高手 照格式复刻，只是把范围放宽到「在工具的 documented 接口上做扩展」；@细心的熊猫 回了一句「我是 sigma 程序员」〔2026-06-19-daily#17〕。
 
 ### Alpha 到底是什么
@@ -32,7 +32,7 @@ Alpha 和 Beta 本是投资术语：Alpha 是跑赢大盘的超额收益，Beta 
 
 | 定义 | 谁、什么时候 |
 |---|---|
-| 那个时代最缺什么，什么就是 Alpha；例子是前几年买英伟达、特斯拉，去年买 SanDisk、MU | @谨慎的灰熊，5 月 30 日〔2026-05-30-daily#1〕 |
+| 那个时代最缺什么，什么就是 Alpha；例子是前几年买[英伟达]({{ '/wiki/nvidia/' | relative_url }})、特斯拉，去年买 SanDisk、MU | @谨慎的灰熊，5 月 30 日〔2026-05-30-daily#1〕 |
 | 「Alpha is skill. Alpha is effort.」也是零和的，要打败做同一件事的多数人 | @风趣的犀牛，6 月 1 日〔2026-06-01-daily#1〕 |
 | Alpha 很多时候是运气，选错赛道做得再好也赚不到这个时代的 Alpha；当下最强的 Alpha 是模型研究员和 infra 专家 | @谨慎的灰熊，6 月 1 日〔2026-06-01-daily#1〕 |
 | 工作里跟别人做同一件事、卷来卷去是 Beta；做出根本不同的东西才是 Alpha，前提是看得到结构 | 课代表立正，6 月 1 日〔2026-06-01-daily#3〕 |

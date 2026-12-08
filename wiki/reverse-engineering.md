@@ -14,21 +14,21 @@ permalink: /wiki/reverse-engineering/
 | 做成的案例 | 带对拍验证的老游戏复刻〔2026-10-10-daily#5〕；人指路后 AI 一小时完成的 App 密钥提取〔2026-08-04-daily#5〕 |
 | 没做成的案例 | 一位群友逆向 GPU 驱动失败〔2026-10-17-daily#6〕；一篇 Switch 2 越狱文章里，交给 Codex 的核心目标没完成〔2026-10-22-daily#7〕 |
 | 拆 AI 工具的发现 | 第三方逆向分析称 Claude Code 会检测中国用户并做隐写标记（未经官方确认）〔2026-06-30-daily#1〕〔2026-10-24-daily#7〕 |
-| 常用工具链 | Frida、Ghidra、Hopper、IDA，经 skill 包或 MCP 接进 agent〔2026-08-03-daily#9〕〔2026-10-22-daily#6〕 |
+| 常用工具链 | Frida、Ghidra、Hopper、IDA，经 [skill]({{ '/wiki/skill/' | relative_url }}) 包或 [MCP]({{ '/wiki/mcp/' | relative_url }}) 接进 agent〔2026-08-03-daily#9〕〔2026-10-22-daily#6〕 |
 | 主要分歧 | 客户端加密有没有用；数据工具与反爬破解的合规边界 |
 
 ## 核心问题
 
 ### AI 能把逆向推进到哪一步
 
-结论：日报里的成功案例大多带着人给的方向或现成的参照；模型代际差异只有一位群友报告过一次（Opus 4.7 → 4.8）。
+结论：日报里的成功案例大多带着人给的方向或现成的参照；模型代际差异只有一位群友报告过一次（[Opus 4.7]({{ '/wiki/claude-opus/' | relative_url }}) → 4.8）。
 
 | 案例 | 时间 | 结果 |
 |---|---|---|
 | 一个此前在 Opus 4.7 上反复失败的逆向任务 | 5 月底 | Opus 4.8 推翻了多轮对话积累的错误假设，自己设计实验跑通〔2026-05-29-daily#2〕 |
-| 微信换数据库加密（网友实录） | 7 月下旬群里转发 | 用 Grok 和 Claude 搞了两天只解出一个库〔2026-07-24-daily#10〕 |
+| 微信换数据库加密（网友实录） | 7 月下旬群里转发 | 用 [Grok]({{ '/wiki/grok/' | relative_url }}) 和 Claude 搞了两天只解出一个库〔2026-07-24-daily#10〕 |
 | 微信 4.1.8 macOS 密钥提取（公开笔记） | 8 月初群里分享（笔记写于 4 月） | 人指路参考另一个项目后，AI 一小时完成原本要数天的闭环〔2026-08-04-daily#5〕 |
-| 某网站反爬组件 | 8 月中 | 据 @细心的熊猫 说，本地 Qwen 3.8-27B 花约 1 亿 token 攻破，Claude 从未成功〔2026-08-19-daily#3〕 |
+| 某网站反爬组件 | 8 月中 | 据 @细心的熊猫 说，本地 [Qwen 3.8]({{ '/wiki/qwen/' | relative_url }})-27B 花约 1 亿 token 攻破，Claude 从未成功〔2026-08-19-daily#3〕 |
 | 自用设备的安卓 App | 8 月 | 一位群友用 reverse-skill 逆向一个 Flutter App，初步效果不错，复杂场景待验证〔2026-08-03-daily#9〕 |
 | Switch 2 越狱（公开文章） | 10 月 | 交给 [Codex]({{ '/wiki/codex/' | relative_url }}) 的代码执行目标没成功，越狱本身约两周；一天内 vibe coded 的是游戏 mod〔2026-10-22-daily#7〕 |
 | 老游戏《阿玛迪斯战记》重写进 Unity | 11 月 14–15 日 | [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 半小时做出可通关的第一章，但动画叠加和音频对不上〔2026-11-15-daily#4〕 |
@@ -59,7 +59,7 @@ permalink: /wiki/reverse-engineering/
 | Claude Code（后台机制） | 一篇 4 月初基于泄露源码的分析：每轮结束后 fork agent 预测用户下一句，并在隔离层里推测执行，文中称当时只对内部用户开放；fork 必须共享 cache key〔2026-11-09-daily#7〕 | 11 月群里贴出 |
 | Claude Design 插件 | 设计工作拆成六份独立 SKILL.md，前端插件只有 42 行 prompt，先定概念方向再展开细节〔2026-06-07-daily#3〕 | 6 月 |
 | Grok Bot 0.18 | 打包时没关 source maps，被还原成可读 TypeScript，系统提示词、工具定义、模型路由全部可读；新版已去掉〔2026-08-24-daily#6〕 | 8 月 |
-| Orca（多 agent 编排器） | 注册表为 25 种 agent 声明检测、启动和提词注入方式，状态探针 Claude、OpenCode、Codex 各一套；早期复刻 Codex 的私有 hash 算法，因发版漂移坏了三次〔2026-08-20-daily#2〕 | 8 月 |
+| Orca（[多 agent]({{ '/wiki/multi-agent/' | relative_url }}) 编排器） | 注册表为 25 种 agent 声明检测、启动和提词注入方式，状态探针 Claude、[OpenCode]({{ '/wiki/opencode/' | relative_url }})、Codex 各一套；早期复刻 Codex 的私有 hash 算法，因发版漂移坏了三次〔2026-08-20-daily#2〕 | 8 月 |
 | 闭源模型的隐藏推理链 | 8 月的一项研究称，加密返回的推理过程能被跨模型泄露，厂商隐藏推理的隔离效果有限〔2026-08-11-daily#1〕 | 8 月 |
 
 对这套中国用户检测，日报引述的分析文章认为，真正的问题是客户端有文件系统和 Shell 权限，却能偷偷改 prompt、藏检测逻辑，「信任边界就已经被打破了」〔2026-06-30-daily#1〕。这部分的封号背景见 [Claude 封号]({{ '/wiki/claude-ban/' | relative_url }})。@飘逸的浣熊 对推测执行的解读是「预测下一句」，不是根据输入框里没发出的内容改方向，不过后续版本可能更激进〔2026-11-09-daily#7〕。
@@ -69,9 +69,9 @@ permalink: /wiki/reverse-engineering/
 8 月起群里陆续转来专门给 agent 用的逆向工具，有 skill 包，也有 MCP server。
 
 - **reverse-skill**（群里转来时 GitHub 已有 10.8k 星）：本质不是新工具，而是把现有工具链的调用顺序和领域知识注入给 agent；二十多条场景路线，覆盖 APK、iOS、二进制、.NET、JS、恶意软件分析、CTF 等，调用 jadx、Frida、Ghidra〔2026-08-03-daily#9〕。
-- **[REA](https://github.com/morluto/rea)**：本地 MCP server，复用已有的 Hopper、Ghidra 或 IDA，让 Claude Code、Codex、Cursor 等检查二进制、Electron、.NET 程序；分析在本地跑，商业工具授权自备〔2026-10-22-daily#6〕。@热情的狮子 刚出来就用它逆向了几个 Chrome 插件〔2026-10-23-daily#11〕。
+- **[REA](https://github.com/morluto/rea)**：本地 MCP server，复用已有的 Hopper、Ghidra 或 IDA，让 Claude Code、Codex、[Cursor]({{ '/wiki/cursor/' | relative_url }}) 等检查二进制、Electron、.NET 程序；分析在本地跑，商业工具授权自备〔2026-10-22-daily#6〕。@热情的狮子 刚出来就用它逆向了几个 Chrome 插件〔2026-10-23-daily#11〕。
 - **配合 Astra**：《阿玛迪斯战记》里藏在 EXE 里的行为（伤害、关卡触发），Astra 用群友给的 RE skill 配合 Ghidra 或 Hopper 去查〔2026-11-15-daily#4〕。
-- **分析代码用什么模型**：一位群友拆 Orca 源码时先用 Grok，觉得输出不说人话，换 GLM 重写后得到详细的架构分析〔2026-08-20-daily#2〕。
+- **分析代码用什么模型**：一位群友拆 Orca 源码时先用 Grok，觉得输出不说人话，换 [GLM]({{ '/wiki/glm/' | relative_url }}) 重写后得到详细的架构分析〔2026-08-20-daily#2〕。
 
 ### 接口逆向与反代
 
@@ -79,7 +79,7 @@ permalink: /wiki/reverse-engineering/
 
 | 案例 | 时间 | 群里的说法 |
 |---|---|---|
-| 自写 ChatGPT 反代，程序化调用 Pro 模型做数学 | 7 月 | 有群友提醒用户协议明令禁止、容易被封；作者当晚做通〔2026-07-08-daily#9〕 |
+| 自写 [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) 反代，程序化调用 Pro 模型做数学 | 7 月 | 有群友提醒用户协议明令禁止、容易被封；作者当晚做通〔2026-07-08-daily#9〕 |
 | 免费提供 Fable 5 反代 API 的公益站 | 8 月 | 有传言是大厂拿来蒸馏；一位群友不敢用，因为不知道对面接的是什么模型〔2026-08-22-daily#8〕 |
 | 把几家 AI 编程工具的登录凭据聚合成本地 API | 10 月 | 项目自己写明上游是非公开逆向接口、无稳定承诺，管理端点不鉴权〔2026-10-19-daily#6〕 |
 | 游戏内 AI 助手和客服被反代出来按量卖 | 10 月底 | 标价按 token 计，号称「官渠稳定」〔2026-10-31-daily#10〕 |

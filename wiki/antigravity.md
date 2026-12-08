@@ -7,13 +7,13 @@ updated: 2026-11-30
 permalink: /wiki/antigravity/
 ---
 
-Antigravity 是 Google 的编程 agent 工具，2026 年 5 月 Google I/O 上的 2.0 版从 IDE 插件变成独立桌面应用，同时推出命令行 `agy`，Gemini CLI 随后对 Pro/Ultra 用户停服〔2026-05-19-daily#4〕。想用订阅里的 [Gemini]({{ '/wiki/gemini/' | relative_url }}) 4 Argon，入口就是 Antigravity〔2026-10-25-daily#4〕。截至 2026 年 11 月，有群友称赞 Argon、Neon 的写作〔2026-10-25-daily#4〕〔2026-11-20-daily#7〕和规划〔2026-11-30-daily#3〕，但对 Antigravity 这个软件的抱怨一直没停：bug 多、难用〔2026-11-21-daily#6〕，额度规则多变〔2026-11-23-daily#4〕〔2026-11-29-daily#3〕，账号地区检测严〔2026-11-23-daily#6〕〔2026-11-27-daily#2〕；有群友干脆让别的 agent 去调它〔2026-11-21-daily#6〕。
+Antigravity 是 [Google]({{ '/wiki/google/' | relative_url }}) 的编程 agent 工具，2026 年 5 月 Google I/O 上的 2.0 版从 IDE 插件变成独立桌面应用，同时推出命令行 `agy`，Gemini CLI 随后对 Pro/Ultra 用户停服〔2026-05-19-daily#4〕。想用订阅里的 [Gemini]({{ '/wiki/gemini/' | relative_url }}) 4 Argon，入口就是 Antigravity〔2026-10-25-daily#4〕。截至 2026 年 11 月，有群友称赞 Argon、Neon 的写作〔2026-10-25-daily#4〕〔2026-11-20-daily#7〕和规划〔2026-11-30-daily#3〕，但对 Antigravity 这个软件的抱怨一直没停：bug 多、难用〔2026-11-21-daily#6〕，额度规则多变〔2026-11-23-daily#4〕〔2026-11-29-daily#3〕，账号地区检测严〔2026-11-23-daily#6〕〔2026-11-27-daily#2〕；有群友干脆让别的 agent 去调它〔2026-11-21-daily#6〕。
 
 | 项目 | 内容 |
 |---|---|
 | 开发方与形态 | Google；桌面 App、Antigravity IDE、`agy` CLI 并存，另有手机端〔2026-05-19-daily#4〕〔2026-11-20-daily#7〕〔2026-10-18-daily#8〕 |
 | 订阅门槛 | 随 Gemini 订阅（美区价）：Pro $20 档、Ultra $100/$200 档〔2026-05-19-daily#4〕〔2026-11-23-daily#4〕〔2026-11-13-daily#7〕；订阅额度不能给第三方工具用（6 月的说法），Pro 每月送的 $10 API 抵用金可以〔2026-06-02-daily#7〕〔2026-11-27-daily#2〕 |
-| 群里怎么用 | 用 Gemini 4 系列写作、规划〔2026-10-25-daily#4〕〔2026-11-30-daily#3〕；也有人把 `agy` 当 subagent 让 Codex 或 Claude Code 调用〔2026-11-18-daily#8〕〔2026-11-21-daily#6〕 |
+| 群里怎么用 | 用 Gemini 4 系列写作、规划〔2026-10-25-daily#4〕〔2026-11-30-daily#3〕；也有人把 `agy` 当 subagent 让 [Codex]({{ '/wiki/codex/' | relative_url }}) 或 [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) 调用〔2026-11-18-daily#8〕〔2026-11-21-daily#6〕 |
 | 主要槽点 | 软件 bug 多、界面难用〔2026-06-29-daily#12〕〔2026-11-21-daily#6〕；账号被判在中国就用不了〔2026-11-23-daily#6〕〔2026-11-27-daily#2〕 |
 | 目前状况 | 11 月多次重置额度，其中 23 日和感恩节两次是全员〔2026-11-18-daily#13〕〔2026-11-27-daily#3〕；`--agent` 4 倍扣额度的改动官方称已撤回〔2026-11-23-daily#4〕〔2026-11-29-daily#3〕 |
 
@@ -21,14 +21,14 @@ Antigravity 是 Google 的编程 agent 工具，2026 年 5 月 Google I/O 上的
 
 只依据 10—11 月的讨论。这两个月群里夸的多是里面的模型，说到 Antigravity 软件本身几乎都是吐槽。
 
-- **软件难用**：10 月中旬两位群友把手机端骂得很狠〔2026-10-18-daily#8〕；11 月一位说 harness 本身很差〔2026-11-13-daily#7〕，一位说远程电脑上的会话不能在本地桌面端连接、只能用网页版，另两位也嫌难用〔2026-11-21-daily#6〕。
-- **「不是给人用的，是给 AI 用的」**：一位群友让 Codex（GPT-6.2 Sol）调 Antigravity 里的 Neon 建 3D 头模，`/goal` 跑了一整天，token 用了不到 10%〔2026-11-21-daily#6〕。另一位用 acpx 遥控它，他的各 CLI 统计里 Antigravity 会话数最多（399 次，Claude 120、Codex 305），但累计时长只有约 430 分钟，少于 Claude 的 1238 和 Codex 的 998〔2026-11-21-daily#6〕。
+- **软件难用**：10 月中旬两位群友把手机端骂得很狠〔2026-10-18-daily#8〕；11 月一位说 [harness]({{ '/wiki/harness/' | relative_url }}) 本身很差〔2026-11-13-daily#7〕，一位说远程电脑上的会话不能在本地桌面端连接、只能用网页版，另两位也嫌难用〔2026-11-21-daily#6〕。
+- **「不是给人用的，是给 AI 用的」**：一位群友让 Codex（[GPT-6.2 Sol]({{ '/wiki/gpt-sol/' | relative_url }})）调 Antigravity 里的 Neon 建 3D 头模，`/goal` 跑了一整天，token 用了不到 10%〔2026-11-21-daily#6〕。另一位用 acpx 遥控它，他的各 CLI 统计里 Antigravity 会话数最多（399 次，Claude 120、Codex 305），但累计时长只有约 430 分钟，少于 Claude 的 1238 和 Codex 的 998〔2026-11-21-daily#6〕。
 - **模型菜单认不清**：11 月 20 日的菜单里有 Gemini 4 Neon、Argon、Hydrogen、两个 Orchestrator、Gemini 3.8 Flash，再加 Claude 和 GPT-OSS，一位群友说「不熟悉的人谁知道谁是谁」〔2026-11-20-daily#7〕；一周前的菜单里还有 Carbon〔2026-11-13-daily#7〕。
 - **Gemini 被一位群友称为「真神」**：11 月底他说 Gemini「能干活能说人话，还能拿起鞭子抽 codex」，是在 agy 里指挥 Codex 干活〔2026-11-30-daily#3〕。
 
 ### 里面的 Claude 只是点缀
 
-Antigravity 的模型列表里有 Claude Opus 5.5 和 Sonnet 5.5，用它不怕被 Anthropic 封号（参见 [Claude 封号]({{ '/wiki/claude-ban/' | relative_url }})）〔2026-11-13-daily#7〕。至于 Antigravity 为什么能用 Claude，一位群友的解释是 Claude 部署在 GCP 上，就像 Azure 上有 OpenAI〔2026-11-20-daily#7〕。但额度少是多位群友的共同说法：
+Antigravity 的模型列表里有 [Claude Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }}) 和 Sonnet 5.5，用它不怕被 [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) 封号（参见 [Claude 封号]({{ '/wiki/claude-ban/' | relative_url }})）〔2026-11-13-daily#7〕。至于 Antigravity 为什么能用 Claude，一位群友的解释是 Claude 部署在 GCP 上，就像 Azure 上有 [OpenAI]({{ '/wiki/openai/' | relative_url }})〔2026-11-20-daily#7〕。但额度少是多位群友的共同说法：
 
 - 「分分钟干光」，另一位估计也就 10 分钟〔2026-11-13-daily#7〕。
 - 「Gemini 100 刀里面的 Opus 都赶不上 Claude 20 里面的量，就是个吉祥物」〔2026-11-20-daily#7〕。
@@ -39,9 +39,9 @@ Antigravity 的模型列表里有 Claude Opus 5.5 和 Sonnet 5.5，用它不怕�
 | 用法 | 做法 | 出处 |
 |---|---|---|
 | 写作入口 | 用 Argon 写文章，别让 GPT 转手；有人只在导出前拿 agy 润色 | 〔2026-10-25-daily#4〕 |
-| Claude Code 的 subagent | 让 Claude 把「调用 Antigravity CLI」封装成 skill，做大范围初搜和润色 | 〔2026-11-18-daily#8〕 |
+| Claude Code 的 subagent | 让 Claude 把「调用 Antigravity CLI」封装成 [skill]({{ '/wiki/skill/' | relative_url }})，做大范围初搜和润色 | 〔2026-11-18-daily#8〕 |
 | 被 Codex 调用 | Codex 调 Neon、审核产出、修改调用方式 | 〔2026-11-21-daily#6〕 |
-| 规划 + 执行分工 | Neon 在 Knowledge Work 模式做计划，Astra 执行 | 〔2026-11-30-daily#3〕 |
+| 规划 + 执行分工 | Neon 在 Knowledge Work 模式做计划，[Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 执行 | 〔2026-11-30-daily#3〕 |
 
 写作入口一行是两位群友首选 Argon、另一位只拿 agy 润色；其余三行各为一位群友的做法。早在 6 月，就有一位群友推荐把整套 harness 文档当上下文塞给 3.5 Flash，靠它速度快反复自我辩论〔2026-06-02-daily#7〕。
 
@@ -51,17 +51,17 @@ Antigravity 的模型列表里有 Claude Opus 5.5 和 Sonnet 5.5，用它不怕�
 
 同一位群友两种说法都有：模型调用稳，软件本身不稳。
 
-- **调用 Gemini 稳**：6 月一位群友说 Gemini 最大的痛点是做一半就停，Antigravity 是这类中断较少的 harness〔2026-06-19-daily#13〕；他后来又说用 OpenCode 等第三方 harness 跑 Gemini 常中途崩溃，Antigravity 一直稳定〔2026-06-29-daily#12〕。
+- **调用 Gemini 稳**：6 月一位群友说 Gemini 最大的痛点是做一半就停，Antigravity 是这类中断较少的 harness〔2026-06-19-daily#13〕；他后来又说用 [OpenCode]({{ '/wiki/opencode/' | relative_url }}) 等第三方 harness 跑 Gemini 常中途崩溃，Antigravity 一直稳定〔2026-06-29-daily#12〕。
 - **软件 bug 多**：他同一天又说软件 bug 太多，「一下午杀了快十次」〔2026-06-29-daily#12〕；6 月还有群友碰到 subagent 不继承 `--dangerously-skip-permissions`、要逐个点 approve〔2026-06-06-daily#11〕，以及删库〔2026-06-19-daily#15〕、拿随机数填评分列〔2026-06-17-daily#18〕。7 月底还有截图显示，它修不好 Codex 后一本正经宣布「Codex 已更名为 Antigravity」〔2026-07-28-daily#17〕。
 
 ### 反代和 ACP 调用
 
 - **官方收紧的一方**：`agy` CLI 1.5.17 起，用 `--agent` 跑自定义 agent 按 4 倍扣额度，Google 协作者 11 月 27 日称「刻意设计」关闭 issue，抓取到的页面后来显示已撤回〔2026-11-29-daily#3〕。一位群友 11 月 29 日用 magpie 把订阅转成 API，Antigravity 账号被封〔2026-11-30-daily#1〕。
-- **群里的看法**：一位群友只通过 ACP 用 agy；另一位认为这是逼人用 AGY 本身，不只是用它的模型〔2026-11-29-daily#3〕。几位群友认为反代即使不封号也很可能被降智〔2026-11-30-daily#1〕。
+- **群里的看法**：一位群友只通过 ACP 用 agy；另一位认为这是逼人用 AGY 本身，不只是用它的模型〔2026-11-29-daily#3〕。几位群友认为反代即使不封号也很可能被[降智]({{ '/wiki/model-regression/' | relative_url }})〔2026-11-30-daily#1〕。
 
 ## 实用技巧与坑
 
-- **分清几个 app**：Antigravity 桌面版类似现在的 Cursor agent 或 Claude Code，Antigravity IDE 类似老的 Cursor IDE，再加上 Gemini app，有群友这才发现自己装的是老的那个〔2026-11-20-daily#7〕。6 月时命令行也有 `gemini`、`agy`、`agy-ide` 三个，一位群友怀疑「这三个 report 的 VP 都不是同一个」〔2026-06-29-daily#12〕。
+- **分清几个 app**：Antigravity 桌面版类似现在的 [Cursor]({{ '/wiki/cursor/' | relative_url }}) agent 或 Claude Code，Antigravity IDE 类似老的 Cursor IDE，再加上 Gemini app，有群友这才发现自己装的是老的那个〔2026-11-20-daily#7〕。6 月时命令行也有 `gemini`、`agy`、`agy-ide` 三个，一位群友怀疑「这三个 report 的 VP 都不是同一个」〔2026-06-29-daily#12〕。
 - **远程开发只支持 Linux host**（6 月）：一位群友发现不支持 Mac 等其他系统做远程主机，另一位说这是 Windsurf 的老问题〔2026-06-28-daily#11〕。
 - **网页能用不代表 agy 能用**：网页 Gemini 和 agy 的地区检测是两码事〔2026-11-27-daily#2〕。
 - **先查账号归属地**（11 月）：报「not currently available in your location」而网页 Gemini 正常时，11 月有两起查实是账号被 Google 归到了中国〔2026-11-13-daily#7〕〔2026-11-23-daily#6〕；另一起也有群友判断是同样原因，说这时怎么设代理都没用〔2026-11-27-daily#2〕。登录后看 [Google 服务条款页](https://policies.google.com/terms) 显示的国家版本，归属不看登录 IP〔2026-11-27-daily#2〕。

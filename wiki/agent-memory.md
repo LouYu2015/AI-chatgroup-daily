@@ -7,7 +7,7 @@ updated: 2026-11-18
 permalink: /wiki/agent-memory/
 ---
 
-群里说的 Agent 记忆，指 agent 跨会话保留的东西：工具自带的 memory 功能（Claude Code auto memory、ChatGPT 记忆、Codex Chronicle），自己维护的 Markdown 文件和仓库，以及基于数据库或向量检索的记忆层。它被反复讨论，是因为自带 memory 经常记错、记偏，而自己维护又要花精力整理、分层和防止膨胀。截至 2026 年 11 月，日报里有几条并行的线：6–7 月至少四位群友关掉了工具自带的 memory，也有群友坚持开着、定期清理；另有多位群友用 Markdown 文件加 grep 或语义搜索管理记忆；写入端该不该从严（只记纠正、反复出现才升规则）各有个人做法；争议集中在让 agent 自己决定记什么到什么程度。记忆背后的整套文件体系见 [Context Infrastructure]({{ '/wiki/context-infrastructure/' | relative_url }}) 和 [老鸭汤]({{ '/wiki/lao-ya-tang/' | relative_url }})，会话内的压缩和换窗见 [上下文工程]({{ '/wiki/context-engineering/' | relative_url }})。
+群里说的 Agent 记忆，指 agent 跨会话保留的东西：工具自带的 memory 功能（[Claude Code]({{ '/wiki/claude-code/' | relative_url }}) auto memory、[ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) 记忆、[Codex]({{ '/wiki/codex/' | relative_url }}) Chronicle），自己维护的 Markdown 文件和仓库，以及基于数据库或向量检索的记忆层。它被反复讨论，是因为自带 memory 经常记错、记偏，而自己维护又要花精力整理、分层和防止膨胀。截至 2026 年 11 月，日报里有几条并行的线：6–7 月至少四位群友关掉了工具自带的 memory，也有群友坚持开着、定期清理；另有多位群友用 Markdown 文件加 grep 或语义搜索管理记忆；写入端该不该从严（只记纠正、反复出现才升规则）各有个人做法；争议集中在让 agent 自己决定记什么到什么程度。记忆背后的整套文件体系见 [Context Infrastructure]({{ '/wiki/context-infrastructure/' | relative_url }}) 和 [老鸭汤]({{ '/wiki/lao-ya-tang/' | relative_url }})，会话内的压缩和换窗见 [上下文工程]({{ '/wiki/context-engineering/' | relative_url }})。
 
 | 项目 | 内容 |
 |---|---|
@@ -15,7 +15,7 @@ permalink: /wiki/agent-memory/
 | 多位群友的做法 | Markdown 文件 + grep/语义搜索，会话导出存档〔2026-08-21-daily#2〕〔2026-09-16-daily#1〕 |
 | 自带 memory 的处境 | 6–7 月至少四位群友关闭；一位坚持开着，要定期手动检查〔2026-06-15-daily#17〕〔2026-07-17-daily#20〕 |
 | 主要分歧 | 让 agent 自己判断写什么（含隐私）还是人来把关〔2026-11-18-daily#6〕 |
-| 参考研究 | 11 月群里分享的 Anthropic agent 记忆研究：说明记忆的用途，别规定怎么记〔2026-11-08-daily#7〕 |
+| 参考研究 | 11 月群里分享的 [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) agent 记忆研究：说明记忆的用途，别规定怎么记〔2026-11-08-daily#7〕 |
 
 ## 核心问题
 
@@ -26,7 +26,7 @@ permalink: /wiki/agent-memory/
 - **乱写、记偏**：6 月有群友说 Claude 自带的 `.claude/projects/*/memory/*` 会乱写导致频繁出错〔2026-06-15-daily#17〕；另一位一直没管 CC 的 memory，「现在经常莫名其妙给我做一些奇怪的决定」〔2026-06-17-daily#10〕。
 - **多人关闭**：一位群友在新电脑上第一件事就是关 memory，「只会添乱」〔2026-06-15-daily#17〕。7 月中，一位群友关掉 CC memory 后「体验好多了」，吐槽它「很容易记偏，然后偷偷藏在你的context里面」；另有群友关了 Codex/ChatGPT 的 memory，还有一位全部关掉；坚持开着的一位需要定期手动检查，总有莫名其妙的 leftover〔2026-07-17-daily#20〕。
 - **注入有上限**：Claude Code auto memory 只把 `MEMORY.md` 的前 200 行或前 25 KB 注入每个 session〔2026-11-08-daily#7〕。一位群友对比自己的 L2 + L3 记忆有 39.1 KB，结论是「太大了」〔2026-11-13-daily#10〕。
-- **厂商在加码**：Anthropic Managed Agents 5 月推出 Dreaming，后台定时回顾历史 session 更新记忆库〔2026-05-06-daily#2〕；OpenAI 6 月发布 ChatGPT 的 Dreaming V3，自动整合用户信息，取代依赖手动保存的旧版记忆〔2026-06-06-daily#6〕；腾讯混元 10 月开源记忆模型、框架和 MemHub〔2026-10-16-daily#15〕。
+- **厂商在加码**：Anthropic Managed Agents 5 月推出 Dreaming，后台定时回顾历史 session 更新记忆库〔2026-05-06-daily#2〕；[OpenAI]({{ '/wiki/openai/' | relative_url }}) 6 月发布 ChatGPT 的 Dreaming V3，自动整合用户信息，取代依赖手动保存的旧版记忆〔2026-06-06-daily#6〕；腾讯混元 10 月开源记忆模型、框架和 MemHub〔2026-10-16-daily#15〕。
 - **为什么厂商强调**：一位群友认为 auto memory 对用户粘性极重要，所以每家都在强调〔2026-07-24-daily#7〕。
 
 ### 文件、数据库还是向量检索
@@ -39,10 +39,10 @@ permalink: /wiki/agent-memory/
 | 会话导出 + 语义搜索 | 一位群友导出半年 session，先检索再解决问题，「一般会把之前的做法找出来」〔2026-09-16-daily#1〕 |
 | 公司 RAG 知识库 | 一位群友说系统极复杂，效果与直接用 markdown 差不多，还叠加了全文搜索两套成本〔2026-08-21-daily#2〕 |
 | SAG2（BM25 + LLM 判断） | 两位群友认为本质还是 RAG；推荐者说它针对会议、群消息等混乱材料〔2026-11-10-daily#8〕 |
-| Stash（Postgres + pgvector + MCP） | 9 阶段整合管线；有人问与 Mem0 的区别，没展开〔2026-08-29-daily#9〕 |
-| SQLite FTS5 + 人工主干 | 一位群友让 Gemini 重做文献库，换掉重叠目录文件〔2026-11-14-daily#12〕 |
+| Stash（Postgres + pgvector + [MCP]({{ '/wiki/mcp/' | relative_url }})） | 9 阶段整合管线；有人问与 Mem0 的区别，没展开〔2026-08-29-daily#9〕 |
+| SQLite FTS5 + 人工主干 | 一位群友让 [Gemini]({{ '/wiki/gemini/' | relative_url }}) 重做文献库，换掉重叠目录文件〔2026-11-14-daily#12〕 |
 
-文件方案的另一个理由是可迁移：7 月一位群友把 Anthropic 员工谈 context engineering 的文章喂给自己的老鸭汤，贴出的甄别结论是不建议把文件记忆换成自动记忆，因为文件记忆跨 harness 可迁移、可审计、可纠错；可以改的只是不自动加载全文、按索引和任务信号按需取回〔2026-07-24-daily#7〕。
+文件方案的另一个理由是可迁移：7 月一位群友把 Anthropic 员工谈 context engineering 的文章喂给自己的老鸭汤，贴出的甄别结论是不建议把文件记忆换成自动记忆，因为文件记忆跨 [harness]({{ '/wiki/harness/' | relative_url }}) 可迁移、可审计、可纠错；可以改的只是不自动加载全文、按索引和任务信号按需取回〔2026-07-24-daily#7〕。
 
 ### 该记什么、什么时候升格
 
@@ -59,11 +59,11 @@ permalink: /wiki/agent-memory/
 
 结论：常见思路是分层存放，项目细节和全局原则分开；coding agent 是否该有跨项目记忆，回答偏向「不该」。
 
-- **落到 design doc，不进工具 memory**：一位群友要求 CC 把 memory 写进 design doc 和 skill，「不允许留在 memory」〔2026-06-17-daily#10〕；7 月他展示了 routing.md + index_tool.md 加 100 多个专家 design doc 的结构，新记忆直接落到对应的 doc〔2026-07-19-daily#11〕。另一位群友据此修正自己的理解：不是整个系统一锅，而是每个长程 agent 自带一锅，「所以是群鸭」〔2026-07-19-daily#11〕。
+- **落到 design doc，不进工具 memory**：一位群友要求 CC 把 memory 写进 design doc 和 [skill]({{ '/wiki/skill/' | relative_url }})，「不允许留在 memory」〔2026-06-17-daily#10〕；7 月他展示了 routing.md + index_tool.md 加 100 多个专家 design doc 的结构，新记忆直接落到对应的 doc〔2026-07-19-daily#11〕。另一位群友据此修正自己的理解：不是整个系统一锅，而是每个长程 agent 自带一锅，「所以是群鸭」〔2026-07-19-daily#11〕。
 - **按时效分三层**：时效强的派活时一起发、中等时效用 scheduled job 双向 rsync、长期记忆用 git〔2026-05-18-daily#10〕。
 - **细节和公理分开**：9 月一位做技术调查的群友想复用的是细节，与跨域打通的理念冲突；折中是技术细节存项目级文件、全局只留公理，否则容易 bloat〔2026-09-16-daily#1〕。
 - **跨项目隔离**：两个技术栈相似的相机项目会不会串记忆？有群友认为 coding agent 不该有跨项目记忆（个人助理除外），需要时手动指过去；另一位说 context 能力没突破前，长期记忆更像负面副作用；还有一位群友建议一个平台两个子 project，用 design doc 和 skill routing 隔开〔2026-09-19-daily#9〕。
-- **多工具汇总**：一位群友的 harness 底层接 Codex、OpenCode、Claude Code，三者各自往 memory 乱写，他用 reverse symlink 把所有 memory 汇入 monorepo 再定期清理〔2026-06-17-daily#10〕。
+- **多工具汇总**：一位群友的 harness 底层接 Codex、[OpenCode]({{ '/wiki/opencode/' | relative_url }})、Claude Code，三者各自往 memory 乱写，他用 reverse symlink 把所有 memory 汇入 monorepo 再定期清理〔2026-06-17-daily#10〕。
 
 ### 记忆归谁、能不能带走
 
@@ -80,7 +80,7 @@ permalink: /wiki/agent-memory/
 
 - 4 月 Codex 的 Chronicle 录屏当记忆，有群友担心「有双眼睛一直在看你的一切」，另一位补充被起诉时可能被搜出来当证据〔2026-04-21-daily#3〕。
 - Chronicle 推出 48 小时被开源复刻；群友质疑截图获取 context 的效率和准确度，有人觉得需要时直接用 UIA 更好，也有人说「有啥sop我让claude code看眼写下来不得了」〔2026-04-25-daily#3〕。
-- 一个持续截屏的桌面精灵项目在仓库里强调会把屏幕内容全部上传给模型，建议只连本地模型〔2026-10-06-daily#9〕。
+- 一个持续截屏的桌面精灵项目在仓库里强调会把屏幕内容全部上传给模型，建议只连[本地模型]({{ '/wiki/local-inference/' | relative_url }})〔2026-10-06-daily#9〕。
 
 ## 关键数字
 
@@ -89,8 +89,8 @@ permalink: /wiki/agent-memory/
 | 200 行 / 25 KB | CC auto memory 每个 session 注入上限 | 2026-11 分享 | 〔2026-11-08-daily#7〕 |
 | 13% → 48% | Anthropic 测试 dreaming 从 2 扩到 128 个 session | 2026-11 分享 | 〔2026-11-08-daily#7〕 |
 | 61% vs 53% | wiki + 搜索 vs 只有搜索，前者每题省约 2 万 token | 2026-11 分享 | 〔2026-11-08-daily#7〕 |
-| 413 文件 vs 9 文件 | 宝可梦测试：Sonnet 3.7 得 1 徽章，Fable 5 得 4 个 | 2026-11 分享 | 〔2026-11-08-daily#7〕 |
-| 57 → 41 条 | 多 agent 并发写同一张表，事实被覆盖 | 2026-11 分享 | 〔2026-11-08-daily#7〕 |
+| 413 文件 vs 9 文件 | 宝可梦测试：Sonnet 3.7 得 1 徽章，[Fable 5]({{ '/wiki/fable-5/' | relative_url }}) 得 4 个 | 2026-11 分享 | 〔2026-11-08-daily#7〕 |
+| 57 → 41 条 | [多 agent]({{ '/wiki/multi-agent/' | relative_url }}) 并发写同一张表，事实被覆盖 | 2026-11 分享 | 〔2026-11-08-daily#7〕 |
 | 96% / 52% | ChatGPT 记忆由系统创建 / 含心理推断的比例 | 2026-07 | 〔2026-07-17-daily#20〕 |
 | 一万多 → 224 条 | Mem0 案例 32 天积累，人工清理后保留 | 2026-07 | 〔2026-07-17-daily#20〕 |
 | 77.7 KB ≈ 1.9 万 token | 一位群友记忆 + AGENTS.md + 指南完整包 | 2026-11 | 〔2026-11-13-daily#10〕 |
@@ -126,9 +126,9 @@ permalink: /wiki/agent-memory/
 - **先关掉或定期清理自带 memory**：不打算管它就关掉；开着就定期 scrub〔2026-06-15-daily#17〕〔2026-07-17-daily#20〕。
 - **每天导出会话，用 grep 或语义搜索取回**：一位群友说「光grep就很有价值」；另一位照做后检索半年 session，「一般会把之前的做法找出来」〔2026-08-21-daily#2〕〔2026-09-16-daily#1〕。
 - **只写纠正，反复出现才升规则**：一位群友只存需要他指正才做对的事〔2026-06-15-daily#17〕；另一位群友的老鸭汤把单次经验存为 observation，跨三次情境才升 axiom〔2026-08-09-daily#5〕。
-- **失败也留档**：一位群友让 AI 发现方向不对时先写检讨、commit 失败代码再换思路；Astra 有时会主动去档案里翻自己之前的尝试，绕开 compact 的问题，「十几个小时一直干下去」〔2026-10-13-daily#7〕。
+- **失败也留档**：一位群友让 AI 发现方向不对时先写检讨、commit 失败代码再换思路；[Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 有时会主动去档案里翻自己之前的尝试，绕开 compact 的问题，「十几个小时一直干下去」〔2026-10-13-daily#7〕。
 - **compact 前先提取**：一位群友在需要 compact 时先跑一遍上下文提取，再新开 session 加载；不过提取结果他自己基本不看〔2026-10-18-daily#2〕。
-- **告诉模型记忆干什么用，不定死规则**：Anthropic 研究里，给 Opus 5 和 Opus 4.7 定「只记录失败」这类规则，增益大部分消失；老模型才需要提示「回答前先读记忆」〔2026-11-08-daily#7〕。11 月一位群友整理杂乱记忆时被建议照这篇研究做一遍，动手前先备份〔2026-11-10-daily#8〕。
+- **告诉模型记忆干什么用，不定死规则**：Anthropic 研究里，给 [Opus 5]({{ '/wiki/claude-opus/' | relative_url }}) 和 Opus 4.7 定「只记录失败」这类规则，增益大部分消失；老模型才需要提示「回答前先读记忆」〔2026-11-08-daily#7〕。11 月一位群友整理杂乱记忆时被建议照这篇研究做一遍，动手前先备份〔2026-11-10-daily#8〕。
 - **并发写入分开**：多 agent 写同一份记忆会互相覆盖，改成每份对象一页、单个 agent 写〔2026-11-08-daily#7〕。
 - **注意记忆的形状，不只是大小**：一位群友晒体积时的图注说明，CC 的 MEMORY.md 是指向其他文件的索引，他的 L2、L3 则是内容本身，整份加载，所以形状差别比大小更重要〔2026-11-13-daily#10〕。
 - **常用事实要注入，不要每次查**：一位群友说一句「固件发到 nas 上」，agent 跑了十来步 bash 才找到 NAS 在哪〔2026-11-14-daily#12〕。

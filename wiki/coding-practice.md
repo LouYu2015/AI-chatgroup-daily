@@ -14,8 +14,8 @@ permalink: /wiki/coding-practice/
 | 主题 | 群里的核心问题 | 主要结论/做法 | 目前状况 |
 |---|---|---|---|
 | [Vibe Coding]({{ '/wiki/vibe-coding/' | relative_url }}) | 只描述需求、不读代码能走多远 | 工程派先搭测试和架构再放手〔2026-05-07-daily#6〕 | 11 月焦点转到上架、理解债和值不值钱〔2026-11-11-daily#8〕〔2026-11-21-daily#2〕 |
-| [代码审查]({{ '/wiki/code-review/' | relative_url }}) | 代码量暴涨，谁来审、怎么审 | 跨模型互审要分级、要 triage〔2026-08-31-daily#5〕 | Anthropic 公开 AI 审查流水线，又发布 Claude Ship（beta）〔2026-10-23-daily#4〕〔2026-11-24-daily#2〕 |
-| [测试]({{ '/wiki/testing/' | relative_url }}) | 怎么用测试约束 agent、防它糊弄 | 测试让 agent 能自动跑、自动改；一位群友说主要目标是帮 AI 自主迭代〔2026-05-07-daily#6〕〔2026-06-07-daily#4〕 | 10–11 月一位群友的 Astra 测试写得太多太慢〔2026-10-23-daily#4〕〔2026-11-05-daily#2〕 |
+| [代码审查]({{ '/wiki/code-review/' | relative_url }}) | 代码量暴涨，谁来审、怎么审 | 跨模型互审要分级、要 triage〔2026-08-31-daily#5〕 | [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) 公开 AI 审查流水线，又发布 Claude Ship（beta）〔2026-10-23-daily#4〕〔2026-11-24-daily#2〕 |
+| [测试]({{ '/wiki/testing/' | relative_url }}) | 怎么用测试约束 agent、防它糊弄 | 测试让 agent 能自动跑、自动改；一位群友说主要目标是帮 AI 自主迭代〔2026-05-07-daily#6〕〔2026-06-07-daily#4〕 | 10–11 月一位群友的 [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 测试写得太多太慢〔2026-10-23-daily#4〕〔2026-11-05-daily#2〕 |
 | [提示词工程]({{ '/wiki/prompt-engineering/' | relative_url }}) | 指令写多细、换模型怎么改 | 写清目标、范围和验收〔2026-09-23-daily#9〕〔2026-11-05-daily#1〕 | 7 月起争强模型还要不要写步骤，9 月争 AGENTS.md 删不删〔2026-07-12-daily#13〕〔2026-09-23-daily#9〕 |
 | [逆向工程]({{ '/wiki/reverse-engineering/' | relative_url }}) | AI 拆二进制、App、游戏能走多远 | 10 月一次讨论把成败归到有没有可靠反馈〔2026-10-17-daily#6〕 | 11 月 Astra 半小时重写出可通关的老游戏第一章，动画和音频对不上〔2026-11-15-daily#4〕 |
 | [AI 游戏开发]({{ '/wiki/game-dev/' | relative_url }}) | agent 能不能做出好玩的游戏 | 代码能写，好不好玩得人判断〔2026-05-05-daily#1〕 | 3D 角色、骨骼和动作仍是主要坑〔2026-11-05-daily#3〕 |
@@ -26,7 +26,7 @@ permalink: /wiki/coding-practice/
 
 | 环节 | 群里的做法 | 分歧或坑 |
 |---|---|---|
-| 需求与规划 | 先让模型出 plan 再执行（8 月，一位）〔2026-08-24-daily#2〕；网页版 Pro 经只读 MCP 规划、Codex 执行（9 月，一篇文章和两位群友）〔2026-09-16-daily#2〕 | AI 容易把简单问题做复杂：6 月一位群友的排查花了几个小时、一百多美元没解决，自己手动两轮就搞定〔2026-06-16-daily#1〕 |
+| 需求与规划 | 先让模型出 plan 再执行（8 月，一位）〔2026-08-24-daily#2〕；网页版 Pro 经只读 MCP 规划、[Codex]({{ '/wiki/codex/' | relative_url }}) 执行（9 月，一篇文章和两位群友）〔2026-09-16-daily#2〕 | AI 容易把简单问题做复杂：6 月一位群友的排查花了几个小时、一百多美元没解决，自己手动两轮就搞定〔2026-06-16-daily#1〕 |
 | 提示 | 写清目标、scope、验收；换代时先删给旧模型写的规则（9 月一篇迁移文章和 Anthropic 的提示词指南，文章作者 11 月又重申）〔2026-09-22-daily#9〕〔2026-09-23-daily#9〕〔2026-11-05-daily#1〕 | AGENTS.md 该删还是留（9 月）〔2026-09-23-daily#9〕 |
 | 写码 | 长任务丢到云端或服务器跑，5 月几位群友各有方案〔2026-05-17-daily#13〕；一位用手机遥控异步 agent〔2026-05-09-daily#16〕；一位很久没打开 IDE〔2026-06-19-daily#16〕 | AI 爱写 hotfix、不碰根因（5 月，一位群友两次提到）〔2026-05-04-daily#1〕〔2026-05-11-daily#10〕 |
 | 测试 | 先写能挂的测试再实现（4 月、11 月各一位）〔2026-04-19-daily#7〕〔2026-11-20-daily#6〕；用正交设计减少用例（8 月，一位）〔2026-08-30-daily#10〕 | TDD 还算不算主验证手段（5 月起）〔2026-05-08-daily#1〕；测试太多太慢（10–11 月）〔2026-10-23-daily#4〕〔2026-11-05-daily#2〕 |
@@ -52,7 +52,7 @@ permalink: /wiki/coding-practice/
 
 这里没有两派对立，群里的说法多是分层的：脚手架类的配置会被模型进步抹掉，问题拆解和评测类的积累会留下。
 
-- **5 月的一篇文章**：从 prompt engineering 到 harness engineering，每一代技术框架都随模型变强被拆掉，拉开差距的是 context、skills、evals 和认知框架；同一讨论里有群友贴出 Boris Cherny 的判断，harness 的重要性会持续下降〔2026-05-05-daily#3〕。
+- **5 月的一篇文章**：从 prompt engineering 到 [harness]({{ '/wiki/harness/' | relative_url }}) engineering，每一代技术框架都随模型变强被拆掉，拉开差距的是 context、skills、evals 和认知框架；同一讨论里有群友贴出 Boris Cherny 的判断，harness 的重要性会持续下降〔2026-05-05-daily#3〕。
 - **10–11 月同一位群友**：10 月他转了 dax 的推文，大意是模型进步比折腾的人快，自定义工作流解决的往往是已经不存在的问题，并总结「只要学得慢，就不用学了」〔2026-10-07-daily#11〕；11 月他又认为，把问题理清、拆清、加上量化指标是别人难以复制的积累，另一位群友称之为「外化」〔2026-11-04-daily#1〕。
 - **另一种批评是旧概念换名字**：7 月 Loop/Graph Engineering 的热度被几位群友评为「重新发明轮子」〔2026-07-22-daily#9〕。
 
@@ -71,8 +71,8 @@ permalink: /wiki/coding-practice/
 |---|---|
 | 2026-05 | 有群友分享测试做好后无人值守开发〔2026-05-07-daily#6〕；「TDD 不是 AI 时代答案」一文引发长讨论〔2026-05-08-daily#1〕 |
 | 2026-06 | 「规则→AI→人」分层和确定性校正的说法出现〔2026-06-19-daily#7〕〔2026-06-20-daily#8〕 |
-| 2026-07 | Opus 5 时 Claude Code 系统提示删约 80%〔2026-07-25-daily#1〕；有群友把 MCP 全换成 Skill〔2026-07-31-daily#13〕 |
+| 2026-07 | [Opus 5]({{ '/wiki/claude-opus/' | relative_url }}) 时 [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) 系统提示删约 80%〔2026-07-25-daily#1〕；有群友把 MCP 全换成 [Skill]({{ '/wiki/skill/' | relative_url }})〔2026-07-31-daily#13〕 |
 | 2026-08 | 长跑 agent「987 个测试全绿却跑不起来」，讨论转向非 agentic 验收和跨模型互审〔2026-08-24-daily#11〕〔2026-08-25-daily#8〕〔2026-08-31-daily#5〕 |
-| 2026-09 | 迁移 GPT-6 的文章和 Fable 5.1 指南都主张换代删规则〔2026-09-22-daily#9〕〔2026-09-23-daily#9〕；「不读代码的工程债」成为话题〔2026-09-22-daily#10〕 |
+| 2026-09 | 迁移 GPT-6 的文章和 [Fable 5.1]({{ '/wiki/fable-5/' | relative_url }}) 指南都主张换代删规则〔2026-09-22-daily#9〕〔2026-09-23-daily#9〕；「不读代码的工程债」成为话题〔2026-09-22-daily#10〕 |
 | 2026-10 | Anthropic 披露多数审查交给 AI 的内部流水线；一位群友的 Astra 测试从 2800 个砍到 300〔2026-10-23-daily#4〕 |
 | 2026-11 | Claude Ship（beta）发布〔2026-11-24-daily#2〕；讨论转向上架和「能 vibe 的为什么要买」〔2026-11-11-daily#8〕；一家公司全面禁止 AI 直接生成代码〔2026-11-19-daily#9〕 |

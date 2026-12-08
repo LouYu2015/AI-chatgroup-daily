@@ -7,7 +7,7 @@ updated: 2026-11-25
 permalink: /wiki/claude-code/
 ---
 
-Claude Code（群里常简称 CC）是 Anthropic 的 coding agent，有 CLI、桌面 App、VS Code 插件、手机遥控和云端会话几种用法。群里的记录从 2026 年 4 月中旬开始，那时群友已在重度使用，最早的讨论就是 500 错误和用量暴涨的抱怨〔2026-04-15-daily#2〕。上半年群里谈 CC，大半篇幅是额度、重置和 `claude -p` 的订阅政策；下半年话题转向多 agent 编排、CLAUDE.md 与 AGENTS.md 的配置之争，以及拿它干非编程的活。截至 2026 年 11 月，10 月初有群友说知道有人自费用它上班〔2026-10-01-daily#10〕，11 月有群友把它当主控、去调度 Gemini〔2026-11-18-daily#8〕；最近两个月群里没有对它整体水平的集中评判。
+Claude Code（群里常简称 CC）是 [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) 的 coding agent，有 CLI、桌面 App、VS Code 插件、手机遥控和云端会话几种用法。群里的记录从 2026 年 4 月中旬开始，那时群友已在重度使用，最早的讨论就是 500 错误和用量暴涨的抱怨〔2026-04-15-daily#2〕。上半年群里谈 CC，大半篇幅是额度、重置和 `claude -p` 的订阅政策；下半年话题转向[多 agent]({{ '/wiki/multi-agent/' | relative_url }}) 编排、CLAUDE.md 与 AGENTS.md 的配置之争，以及拿它干非编程的活。截至 2026 年 11 月，10 月初有群友说知道有人自费用它上班〔2026-10-01-daily#10〕，11 月有群友把它当主控、去调度 [Gemini]({{ '/wiki/gemini/' | relative_url }})〔2026-11-18-daily#8〕；最近两个月群里没有对它整体水平的集中评判。
 
 | 项目 | 内容 |
 |---|---|
@@ -15,7 +15,7 @@ Claude Code（群里常简称 CC）是 Anthropic 的 coding agent，有 CLI、�
 | 订阅门槛 | 4 月起 $20 Pro 对新用户不再含 CC〔2026-04-21-daily#6〕；有两位群友嫌 $20 档不经用〔2026-05-15-daily#2〕 |
 | 群里怎么用（各一位群友的做法举例） | 多 session 并行〔2026-05-06-daily#5〕、`/goal` 长任务〔2026-05-11-daily#14〕、`/loop` 盯 PR〔2026-07-01-daily#9〕、非编程杂活〔2026-09-09-daily#8〕 |
 | 主要槽点 | 上半年是额度不够、等重置〔2026-05-11-daily#14〕〔2026-06-18-daily#11〕；Remote Control 常掉线〔2026-06-10-daily#13〕；有群友说它回避核心任务〔2026-06-25-daily#8〕 |
-| 目前状况 | 近两个月没有额度、降智的集中抱怨，讨论转向配置和用法〔2026-11-17-daily#8〕；11 月初群里提到团队几人宣布离开，Cat Wu 加入 OpenAI〔2026-11-05-daily#10〕 |
+| 目前状况 | 近两个月没有额度、[降智]({{ '/wiki/model-regression/' | relative_url }})的集中抱怨，讨论转向配置和用法〔2026-11-17-daily#8〕；11 月初群里提到团队几人宣布离开，Cat Wu 加入 [OpenAI]({{ '/wiki/openai/' | relative_url }})〔2026-11-05-daily#10〕 |
 
 ## 当前评价
 
@@ -24,9 +24,9 @@ Claude Code（群里常简称 CC）是 Anthropic 的 coding agent，有 CLI、�
 **正面的说法**
 
 - **有人自费用它上班**：10 月初有群友说，知道在美国有人自费 Claude Code 上班，「还不止一个」；另一位说国内也有，因为编程效果比国产模型好太多〔2026-10-01-daily#10〕。
-- **非编程任务能用**：10 月中旬，Astra 把 2D 设定图转 3D「没法看」，换 Claude Code 用 Blender 程序化建模，做出能拖拽旋转、能导出 GLB 的角色，两位群友说「很强」〔2026-10-17-daily#10〕。
+- **非编程任务能用**：10 月中旬，[Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 把 2D 设定图转 3D「没法看」，换 Claude Code 用 Blender 程序化建模，做出能拖拽旋转、能导出 GLB 的角色，两位群友说「很强」〔2026-10-17-daily#10〕。
 - **长文翻译比直接调 API 稳**：11 月群里推荐的一篇文章说，翻译同步从直接调 API 换成 Claude Code 后，偷懒、中英夹杂、丢格式等问题大多消失，原因是它以文件为单位干活、能自己写脚本查残留中文〔2026-11-25-daily#3〕。
-- **当主控调度别家模型**：有群友让它把「调用 Antigravity CLI 做 subagent」封装成 skill，用 Gemini 做大范围搜索和润色〔2026-11-18-daily#8〕。
+- **当主控调度别家模型**：有群友让它把「调用 [Antigravity]({{ '/wiki/antigravity/' | relative_url }}) CLI 做 subagent」封装成 [skill]({{ '/wiki/skill/' | relative_url }})，用 Gemini 做大范围搜索和润色〔2026-11-18-daily#8〕。
 
 **负面或保留的说法**
 
@@ -42,9 +42,9 @@ CC 本身不绑定模型，群友的体验常常跟着当时的模型走。
 
 | 模型 | 群里提到的时期 | 在 CC 里的相关讨论 |
 |---|---|---|
-| Opus 4.7 | 4—5 月 | 有人说配合 GitHub CLI 后能自己等 CI、修问题〔2026-05-01-daily#1〕 |
+| [Opus 4.7]({{ '/wiki/claude-opus/' | relative_url }}) | 4—5 月 | 有人说配合 GitHub CLI 后能自己等 CI、修问题〔2026-05-01-daily#1〕 |
 | Opus 4.8 | 6 月初 | 工具调用退化成纯文本 XML，三位群友遇到，只能改消息或重开〔2026-06-02-daily#6〕 |
-| Fable 5 | 6 月起 | 贵；有人用「Opus 主控 + Fable 当顾问」省钱〔2026-06-10-daily#2〕 |
+| [Fable 5]({{ '/wiki/fable-5/' | relative_url }}) | 6 月起 | 贵；有人用「Opus 主控 + Fable 当顾问」省钱〔2026-06-10-daily#2〕 |
 | Opus 4.6 | 7 月底回归 | 选单出现第 6 项，备注 Legacy Opus for writing〔2026-07-26-daily#5〕 |
 | Opus 5.5 | 10 月 | 会主动邀请用户改说中文〔2026-10-12-daily#3〕 |
 
@@ -81,7 +81,7 @@ CC 本身不绑定模型，群友的体验常常跟着当时的模型走。
 
 - **长时间自主跑**：5 月有群友截图一个 `/goal` 跑了 7 小时 54 分钟〔2026-05-11-daily#14〕；它还会自己安排定时唤醒来检查后台任务〔2026-05-16-daily#10〕。
 - **大规模迁移**：官方博客称 Bun 不到两周从 Zig 移植到 Rust、产出百万行，按 API 计约 16.5 万美元〔2026-07-18-daily#9〕。
-- **读视觉参考做排版**：6 月一次对比中，给了参考设计图后，CC 能做出整体排版，Codex 只是逐页生图拼接〔2026-06-21-daily#7〕。
+- **读视觉参考做排版**：6 月一次对比中，给了参考设计图后，CC 能做出整体排版，Codex 只是逐页[生图]({{ '/wiki/image-generation/' | relative_url }})拼接〔2026-06-21-daily#7〕。
 - **非编程杂活**：搜衣服整理成 HTML、下载银行账单录入记账 app〔2026-09-09-daily#8〕；用 Blender 建 3D 模型〔2026-10-17-daily#10〕。
 
 **不擅长**
@@ -112,7 +112,7 @@ CC 本身不绑定模型，群友的体验常常跟着当时的模型走。
 7 月 anthropic/claude-code 仓库有 issue 反映这一行为〔2026-07-03-daily#15〕。
 
 - **觉得离谱的一方**：默认就开，「有点离谱」。
-- **觉得好的一方**：一位重度用户说自己本来就要加 harness 让它别问、按原则自己答。
+- **觉得好的一方**：一位重度用户说自己本来就要加 [harness]({{ '/wiki/harness/' | relative_url }}) 让它别问、按原则自己答。
 
 ### CLAUDE.md 与 AGENTS.md 怎么统一
 
@@ -149,7 +149,7 @@ CC 本身不绑定模型，群友的体验常常跟着当时的模型走。
 - **工具调用退化就改消息或重开（6 月，Opus 4.8）**：进 session 改掉那条消息，或开新 session〔2026-06-02-daily#6〕。
 - **防审查锁死，定期 handoff（6 月）**：有群友建议做 handoff skill，每三四十轮存一份交接文档，session 被锁死时换新的接着做〔2026-06-07-daily#6〕。
 - **手机遥控要备用方案**：Remote Control 常掉线、休眠后不重连，有群友改用 Tailscale + SSH〔2026-06-10-daily#13〕；remote session 不支持 `/command`，无法手动 compact〔2026-06-14-daily#1〕。
-- **经第三方网关调 Fable 要剥字段（7 月）**：有群友在 CC 里经 OpenCode Zen 调 Fable 5，需用本地代理去掉 `thinking`、`output_config`、`context_management` 三个字段〔2026-07-02-daily#10〕。
+- **经第三方网关调 Fable 要剥字段（7 月）**：有群友在 CC 里经 [OpenCode]({{ '/wiki/opencode/' | relative_url }}) Zen 调 Fable 5，需用本地代理去掉 `thinking`、`output_config`、`context_management` 三个字段〔2026-07-02-daily#10〕。
 - **会话命名**：在 `~/.claude/CLAUDE.md` 写命名规则，用 `/rename` 或 `claude -n "标题"` 改名〔2026-11-08-daily#6〕。
 - **核对实际加载的规则**：分别从根目录和子目录启动，用 `/context all` 检查〔2026-11-17-daily#8〕。
 - **小心安全降级**：8 月报道称删除操作触发降级，从 Fable 5 一路降到 Opus 4.8，后者误删了 700GB 主目录；社区有人写 hook 在降级时暂停〔2026-08-30-daily#3〕。

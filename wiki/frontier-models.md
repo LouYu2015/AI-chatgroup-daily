@@ -15,10 +15,10 @@ permalink: /wiki/frontier-models/
 |---|---|---|---|---|
 | [Fable 5]({{ '/wiki/fable-5/' | relative_url }}) | Anthropic；和 Mythos 同底层，触发安全分类器时降级给 Opus〔2026-06-09-daily#1〕 | 5.2 每百万 token $8/$40〔2026-11-09-daily#1〕 | 发布当天多位好评〔2026-06-09-daily#5〕；11 月转来的实测嫌太贵，适合规划和指挥〔2026-11-09-daily#1〕 | Fable 5.2；官方建议日常先用 Opus 5.5〔2026-11-09-daily#1〕 |
 | [Claude Opus]({{ '/wiki/claude-opus/' | relative_url }}) | Anthropic 主力线，Opus 5 起是 Max 默认模型〔2026-07-24-daily#1〕 | 5.5 为 $4/$20〔2026-09-22-daily#1〕；国内用不了〔2026-09-27-daily#1〕 | 6 月初 4.8 被嫌退步，有人回退旧版〔2026-06-03-daily#1〕；5.5 口碑回升，快、适合调度〔2026-10-02-daily#10〕〔2026-11-13-daily#6〕 | Opus 5.5；11 月有群友遇到安全拦截变严〔2026-11-02-daily#3〕 |
-| [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) | OpenAI 旗舰，GPT-6 起排在 Sol 之上〔2026-09-22-daily#3〕 | API $10/$50〔2026-09-03-daily#2〕；ChatGPT Pro 或 Codex 可用〔2026-09-04-daily#1〕 | 规格明确的长任务强〔2026-10-20-daily#6〕；过度工程、防御式措辞、烧额度〔2026-10-21-daily#1〕〔2026-09-13-daily#1〕 | 6.2 Astra 11 月中旬上线 Codex，评价不一〔2026-11-17-daily#1〕〔2026-11-21-daily#5〕 |
+| [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) | OpenAI 旗舰，GPT-6 起排在 Sol 之上〔2026-09-22-daily#3〕 | API $10/$50〔2026-09-03-daily#2〕；[ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) Pro 或 [Codex]({{ '/wiki/codex/' | relative_url }}) 可用〔2026-09-04-daily#1〕 | 规格明确的长任务强〔2026-10-20-daily#6〕；过度工程、防御式措辞、烧额度〔2026-10-21-daily#1〕〔2026-09-13-daily#1〕 | 6.2 Astra 11 月中旬上线 Codex，评价不一〔2026-11-17-daily#1〕〔2026-11-21-daily#5〕 |
 | [GPT Sol 系列]({{ '/wiki/gpt-sol/' | relative_url }}) | 5.6 起的旗舰档命名，GPT-6 起上面多了 Astra〔2026-06-26-daily#1〕〔2026-09-22-daily#3〕 | GPT-6 Sol 降到 $2/$10〔2026-09-22-daily#3〕 | 5.6 执行踏实、不如 Fable 聪明〔2026-07-10-daily#1〕；过度设计、慢〔2026-07-31-daily#17〕 | 6.2 Sol 已进 Codex〔2026-11-17-daily#1〕，两派对立〔2026-11-24-daily#3〕 |
-| [Gemini]({{ '/wiki/gemini/' | relative_url }}) | Google；Gemini 4 按元素命名分档〔2026-11-18-daily#1〕 | Neon $3/$15〔2026-11-18-daily#1〕；订阅主要经 Antigravity〔2026-10-25-daily#4〕 | 4 代之前跑分好看体感差〔2026-05-19-daily#4〕；10 月起写作被多位夸〔2026-11-16-daily#9〕 | Neon 成为几位群友主力，多用来定方向、review〔2026-11-29-daily#2〕〔2026-12-01-daily#1〕 |
-| [Grok]({{ '/wiki/grok/' | relative_url }}) | xAI；群里拿来干量大的脏活和 Claude 拒绝的任务〔2026-09-21-daily#5〕〔2026-09-09-daily#9〕 | 4.7 为 $2/$6〔2026-09-21-daily#5〕；订阅额度大〔2026-07-30-daily#1〕 | 额度大、快、限制松都有人提到〔2026-08-16-daily#1〕〔2026-09-09-daily#9〕〔2026-10-29-daily#3〕；终端编程落后 Fable〔2026-09-21-daily#5〕 | Grok 4.7；11 月初几位吐槽降智卡顿〔2026-11-07-daily#3〕 |
+| [Gemini]({{ '/wiki/gemini/' | relative_url }}) | Google；Gemini 4 按元素命名分档〔2026-11-18-daily#1〕 | Neon $3/$15〔2026-11-18-daily#1〕；订阅主要经 [Antigravity]({{ '/wiki/antigravity/' | relative_url }})〔2026-10-25-daily#4〕 | 4 代之前[跑分]({{ '/wiki/benchmark/' | relative_url }})好看体感差〔2026-05-19-daily#4〕；10 月起写作被多位夸〔2026-11-16-daily#9〕 | Neon 成为几位群友主力，多用来定方向、review〔2026-11-29-daily#2〕〔2026-12-01-daily#1〕 |
+| [Grok]({{ '/wiki/grok/' | relative_url }}) | xAI；群里拿来干量大的脏活和 Claude 拒绝的任务〔2026-09-21-daily#5〕〔2026-09-09-daily#9〕 | 4.7 为 $2/$6〔2026-09-21-daily#5〕；订阅额度大〔2026-07-30-daily#1〕 | 额度大、快、限制松都有人提到〔2026-08-16-daily#1〕〔2026-09-09-daily#9〕〔2026-10-29-daily#3〕；终端编程落后 Fable〔2026-09-21-daily#5〕 | Grok 4.7；11 月初几位吐槽[降智]({{ '/wiki/model-regression/' | relative_url }})卡顿〔2026-11-07-daily#3〕 |
 
 ## 档位与价格
 
@@ -88,7 +88,7 @@ Neon 的定位在 Hydrogen 和 Carbon 之间〔2026-11-18-daily#1〕；4 Argon �
 7 月起，群里反复拿两家的「性格」作比较：GPT 系偏谨慎、过度工程，Claude 系偏发散、会偷懒〔2026-07-31-daily#17〕〔2026-08-31-daily#3〕。分歧在哪种毛病更能忍。
 
 - **认为 GPT 更可托付的一方**：一位群友让两边同时审计税表和租房流水，都是 Codex 挑出更多问题〔2026-07-31-daily#17〕；8 月有群友说 Sol 很听话，Claude 经常不知道要干啥〔2026-08-30-daily#13〕；一位群友的说法是 over-engineering 是作风问题、好解决，偷懒是态度问题、不好解决〔2026-08-31-daily#3〕。
-- **认为 Claude 更好用的一方**：8 月一位群友让三家跑类似的 goal 任务，Claude 和 Grok 十小时内完工，Codex 跑了 48 小时，把 10 个 issue 膨胀成 80 个〔2026-08-24-daily#1〕；11 月一位群友说 Claude 两三轮就能和仓库历史 context 对齐，Astra 是「靠智商硬上」〔2026-11-16-daily#8〕；另一位被封号后从 Claude 换成 GLM、Codex 和 DeepSeek，同样的 token 只干完一半左右的活〔2026-11-10-daily#9〕。
+- **认为 Claude 更好用的一方**：8 月一位群友让三家跑类似的 goal 任务，Claude 和 Grok 十小时内完工，Codex 跑了 48 小时，把 10 个 issue 膨胀成 80 个〔2026-08-24-daily#1〕；11 月一位群友说 Claude 两三轮就能和仓库历史 context 对齐，Astra 是「靠智商硬上」〔2026-11-16-daily#8〕；另一位被封号后从 Claude 换成 [GLM]({{ '/wiki/glm/' | relative_url }})、Codex 和 [DeepSeek]({{ '/wiki/deepseek/' | relative_url }})，同样的 token 只干完一半左右的活〔2026-11-10-daily#9〕。
 
 ### 智能是不是已经溢出
 
@@ -121,7 +121,7 @@ Neon 的定位在 Hydrogen 和 Carbon 之间〔2026-11-18-daily#1〕；4 Argon �
 | 月份 | 主要变化 |
 |---|---|
 | 2026-04 | 多位群友 coding 用 GPT、写作用 Opus〔2026-04-15-daily#3〕〔2026-04-16-daily#11〕 |
-| 2026-06 | Opus 4.8 口碑退潮，有群友转向 Codex〔2026-06-04-daily#2〕；Fable 5 发布三天后被纳入出口管制断供，6 月 30 日解除〔2026-06-12-daily#2〕〔2026-06-30-daily#3〕 |
+| 2026-06 | Opus 4.8 口碑退潮，有群友转向 Codex〔2026-06-04-daily#2〕；Fable 5 发布三天后被纳入[出口管制]({{ '/wiki/export-control/' | relative_url }})断供，6 月 30 日解除〔2026-06-12-daily#2〕〔2026-06-30-daily#3〕 |
 | 2026-07 | 5.6 Sol 以 Fable 一半的价格发布〔2026-07-09-daily#2〕；Opus 5 以一半价格接近 Fable 5〔2026-07-24-daily#1〕 |
 | 2026-08 | Grok 订阅折扣引来一轮薅羊毛，热度被比作御三家〔2026-08-16-daily#1〕 |
 | 2026-09 | Astra（3 日）和 Opus 5.5（22 日）相继发布，一位群友统计的体感领先从 Fable 换到 Astra 再到 Opus 5.5〔2026-09-28-daily#6〕 |

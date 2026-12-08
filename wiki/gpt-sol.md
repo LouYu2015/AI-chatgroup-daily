@@ -7,7 +7,7 @@ updated: 2026-11-25
 permalink: /wiki/gpt-sol/
 ---
 
-Sol 是 OpenAI 从 GPT-5.6 开始使用的旗舰档命名，同代还有 Terra、Luna 两个更便宜的档位〔2026-06-26-daily#1〕。群里主要在 [Codex]({{ '/wiki/codex/' | relative_url }}) 里用它写代码、跑长任务。GPT-5.6 Sol 7 月发布头几天，多位群友觉得它执行踏实、但不如 Fable 聪明〔2026-07-10-daily#1〕；7 月底起过度工程的吐槽增多，8 月下旬又有多人说降智〔2026-07-31-daily#17〕〔2026-08-29-daily#4〕。GPT-6 出了更贵的 [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 之后，有群友把 Sol 当作省额度的替补〔2026-09-12-daily#1〕。截至 2026 年 11 月，最新的 GPT-6.2 Sol 评价分成两派：一派说有 Astra 就不必用它，一派觉得干活还行〔2026-11-24-daily#3〕。
+Sol 是 [OpenAI]({{ '/wiki/openai/' | relative_url }}) 从 GPT-5.6 开始使用的旗舰档命名，同代还有 Terra、Luna 两个更便宜的档位〔2026-06-26-daily#1〕。群里主要在 [Codex]({{ '/wiki/codex/' | relative_url }}) 里用它写代码、跑长任务。GPT-5.6 Sol 7 月发布头几天，多位群友觉得它执行踏实、但不如 Fable 聪明〔2026-07-10-daily#1〕；7 月底起过度工程的吐槽增多，8 月下旬又有多人说[降智]({{ '/wiki/model-regression/' | relative_url }})〔2026-07-31-daily#17〕〔2026-08-29-daily#4〕。GPT-6 出了更贵的 [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 之后，有群友把 Sol 当作省额度的替补〔2026-09-12-daily#1〕。截至 2026 年 11 月，最新的 GPT-6.2 Sol 评价分成两派：一派说有 Astra 就不必用它，一派觉得干活还行〔2026-11-24-daily#3〕。
 
 | 项目 | 内容 |
 |---|---|
@@ -21,28 +21,28 @@ Sol 是 OpenAI 从 GPT-5.6 开始使用的旗舰档命名，同代还有 Terra�
 
 | 版本 | 时间 | 定位/变化 | 群里的评价 |
 |---|---|---|---|
-| GPT-5.6 Sol | 6 月 26 日预览〔2026-06-26-daily#1〕，7 月 9 日公开〔2026-07-07-daily#2〕 | 新增 max、Ultra 档〔2026-07-09-daily#3〕 | 发布头几天：执行稳，不如 Fable 聪明〔2026-07-10-daily#1〕；一周内也有人改口说比 Opus 好用〔2026-07-14-daily#8〕；8 月下旬多人说降智〔2026-08-29-daily#4〕 |
+| GPT-5.6 Sol | 6 月 26 日预览〔2026-06-26-daily#1〕，7 月 9 日公开〔2026-07-07-daily#2〕 | 新增 max、Ultra 档〔2026-07-09-daily#3〕 | 发布头几天：执行稳，不如 Fable 聪明〔2026-07-10-daily#1〕；一周内也有人改口说比 [Opus]({{ '/wiki/claude-opus/' | relative_url }}) 好用〔2026-07-14-daily#8〕；8 月下旬多人说降智〔2026-08-29-daily#4〕 |
 | GPT-6 Sol | 9 月 22 日 | 降价，AA 智能指数 47〔2026-09-22-daily#3〕 | 有群友说和 5.6 区别不大，也有人嫌慢〔2026-09-24-daily#7〕 |
 | GPT-6.1 Sol | 9 月底 DevDay | 推出 Ultrafast 推理〔2026-09-29-daily#2〕 | 有人说耐用，有人说慢、爱整花活〔2026-09-29-daily#2〕〔2026-09-30-daily#9〕 |
 | GPT-6.2 Sol | 11 月上旬灰度〔2026-11-09-daily#3〕，11 月 17 日进 Codex | AA 指数 57，单题 $1.01〔2026-11-17-daily#1〕 | 两派对立，见下文〔2026-11-24-daily#3〕 |
 
 ## 当前评价
 
-9 月底以来群里讨论的是 6.1 和 6.2 Sol，反馈好坏参半。6.1 时期群友多拿它和 Opus 5.5 比〔2026-09-30-daily#9〕，6.2 时期则多和同家的 Astra、Gemini Neon 比〔2026-11-24-daily#3〕。
+9 月底以来群里讨论的是 6.1 和 6.2 Sol，反馈好坏参半。6.1 时期群友多拿它和 Opus 5.5 比〔2026-09-30-daily#9〕，6.2 时期则多和同家的 Astra、[Gemini]({{ '/wiki/gemini/' | relative_url }}) Neon 比〔2026-11-24-daily#3〕。
 
 **GPT-6.1 Sol（9 月底至 10 月）**
 
 - **速度和耐用度说法相反**：一位群友用 6.1 Sol 带 5 个 subagent 干了半天只用掉 20x 订阅额度的 5%；另两位说它慢了不少、活干得拖泥带水，或者和 6 Sol 用不出区别〔2026-09-29-daily#2〕。
 - **Codex 里变慢**：两位群友说 Codex 跑 6.1 Sol 比之前慢，压缩上下文要好几分钟〔2026-09-30-daily#9〕。
 - **Max 档口碑差**：一位群友用两天 Max 后退回 xhigh，说它「善于外插，还经常插不对」；另一位嫌 Max 太慢，还有一位说频繁卡断〔2026-10-01-daily#8〕。
-- **打分看裁判**：一位群友拿 Astra 当裁判时 6.1 Sol 综合 8.8 分排第一，换 GLM-5.3 当裁判后 Opus 5.5 第一〔2026-09-30-daily#9〕。
+- **打分看裁判**：一位群友拿 Astra 当裁判时 6.1 Sol 综合 8.8 分排第一，换 [GLM-5.3]({{ '/wiki/glm/' | relative_url }}) 当裁判后 Opus 5.5 第一〔2026-09-30-daily#9〕。
 
 **GPT-6.2 Sol（11 月中旬起）**
 
 - **有 Astra 就不用它**：有群友说 Sol 能力强但要花力气驾驭，「在有 Astra 的时候一点用 Sol 的理由也没有」；另一位给 6.2 打负分，认为它适合做下游，不适合直接跟人打交道〔2026-11-24-daily#3〕。
 - **干活还可以**：有群友觉得它和 6.1 Sol 区别不大、完成得更快；另一位 11 月 19 日说 Codex 里的 6.2 Sol「终于可用，也经得起使用了」，同天有人说它「有点经用过头了」〔2026-11-24-daily#3〕〔2026-11-19-daily#11〕。那时正赶上计费 bug 错误打折，耐用感有一部分来自这个 bug；说「终于可用」的这位 11 月 25 日已表示全面转向 Gemini〔2026-11-25-daily#1〕。
 - **刚切换时被当成降智**：一位群友觉得 Codex 突然变笨，分不清内置浏览器和 Browser Use，后来发现选中的模型已变成 6.2 Sol〔2026-11-17-daily#1〕。
-- **别家分流**：有群友全面转向 Gemini Neon，也有人嫌 ChatGPT 里的 6.2 没有 Pro 版〔2026-11-24-daily#3〕。
+- **别家分流**：有群友全面转向 Gemini Neon，也有人嫌 [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) 里的 6.2 没有 Pro 版〔2026-11-24-daily#3〕。
 
 ## 档位、速度与额度
 
@@ -52,7 +52,7 @@ Sol 的选项多，群里光是弄清各档位的含义就花了好几天。下�
 |---|---|---|
 | max / Ultra | 5.6 在 xhigh 上新增的两档；Ultra 会自动派 subagent | 〔2026-07-09-daily#3〕 |
 | Ultra | 产品层的多智能体编排，API 开不了 | 〔2026-07-11-daily#2〕 |
-| Pro | 7 月 11 日抓包判断是 `reasoning.mode: "pro"`，官网说是并行 test time compute；7 月 13 日查明 OpenCode 抓到的只是它「以为」发出的请求，mode 半路被丢 | 〔2026-07-11-daily#2〕〔2026-07-13-daily#8〕 |
+| Pro | 7 月 11 日抓包判断是 `reasoning.mode: "pro"`，官网说是并行 test time compute；7 月 13 日查明 [OpenCode]({{ '/wiki/opencode/' | relative_url }}) 抓到的只是它「以为」发出的请求，mode 半路被丢 | 〔2026-07-11-daily#2〕〔2026-07-13-daily#8〕 |
 | Fast | 同次抓包看到是 `service_tier: "priority"`，可与 effort 组合 | 〔2026-07-11-daily#2〕 |
 
 速度和额度的数字随版本变化很大：
@@ -102,13 +102,13 @@ Sol 的选项多，群里光是弄清各档位的含义就花了好几天。下�
 | 7 月 | Fable 做 plan，5.6 Sol Ultra 执行 | 〔2026-07-10-daily#1〕 |
 | 7 月 | 5.6 只做规划和验收，中间干活交给用其他模型的 subagent | 〔2026-07-10-daily#2〕 |
 | 7 月 | Sol 写 plan，丢给 Fable 切磋几轮，再交回 Sol 执行 | 〔2026-07-18-daily#17〕 |
-| 8 月 | 在 Cursor 里 Sol 配 Grok 4.5 Fast | 〔2026-08-05-daily#6〕 |
+| 8 月 | 在 [Cursor]({{ '/wiki/cursor/' | relative_url }}) 里 Sol 配 [Grok 4.5]({{ '/wiki/grok/' | relative_url }}) Fast | 〔2026-08-05-daily#6〕 |
 | 8 月 | 简单活给 Grok fast、Gemini 3.7 Flash，大活才上 Sol xhigh 以上 | 〔2026-08-22-daily#7〕 |
 | 9 月 | 平时用 Astra，嫌它太耗额度，不复杂的任务切回 Sol | 〔2026-09-12-daily#1〕 |
 
 - 7 月有群友说 5.6 写 review 太较真，挑出的问题不一定是真问题，有些 5.5 自己就能消歧〔2026-07-10-daily#1〕。
 - 8 月有群友让 Opus 5 管一群 Sol agent，一天后 Opus 忘了目标，带着 Sol 一起写契约算哈希〔2026-08-12-daily#14〕。
-- 也有人把 Sol 接到办公系统里当秘书：用微软 365 的 MCP 让它代回 Teams 消息、汇报进度〔2026-09-01-daily#6〕。
+- 也有人把 Sol 接到办公系统里当秘书：用微软 365 的 [MCP]({{ '/wiki/mcp/' | relative_url }}) 让它代回 Teams 消息、汇报进度〔2026-09-01-daily#6〕。
 
 ## 争议与分歧
 
@@ -126,7 +126,7 @@ Sol 的选项多，群里光是弄清各档位的含义就花了好几天。下�
 ### DeepSeek V4 Flash 是否碾压 Sol（9 月初）
 
 - **认为碾压的一方**：一位群友说经过两个多月对比，V4 Flash 用起来更舒服，Sol「乍一眼看上去很高大上，但是不能细看」；另一位举例说 Sol 坚持用 Rust + Tauri，光准备工具链就花了几小时〔2026-09-01-daily#1〕。
-- **不认同的一方**：有群友自己跑 coding bench，V4 Flash 准确率还是差一点；还有人提出可能是 harness 差异，举 Rust + Tauri 例子的那位回应，各用各的最优 harness 才是实际生产对比〔2026-09-01-daily#1〕。
+- **不认同的一方**：有群友自己跑 coding bench，V4 Flash 准确率还是差一点；还有人提出可能是 [harness]({{ '/wiki/harness/' | relative_url }}) 差异，举 Rust + Tauri 例子的那位回应，各用各的最优 harness 才是实际生产对比〔2026-09-01-daily#1〕。
 
 ### 有了 Astra 还用不用 Sol（GPT-6 起）
 

@@ -7,68 +7,86 @@
 # - members（集合页用）：成员页 id，集合页据此写对比表并链过去
 # - cites（可选）：还可以引用这些页面的素材（不算成员，首页分组不显示）
 # - tags：素材标签，命中任意一个的小节都算；front matter 带这些标签的实测文章也整篇收进来
+# - link_names（可选）：正文里出现这些名字时，scripts/wiki_autolink.py 在每页第一次出现处链到本页；
+#   只列不会认错的名字（产品名、专有名词），「测试」「成本」这类普通词不列
+#   个别误链在文件末尾 autolink_skip 里按「页面 id: [目标 id]」排除
 # - keywords（可选）：标题或正文含任一关键词的小节也算，给没有专门标签的话题用
 
 pages:
   - id: fable-5
     title: Fable 5
+    link_names: [Fable 5]
     kind: model
     tags: [fable-5]
   - id: deepseek
     title: DeepSeek
+    link_names: [DeepSeek]
     kind: model
     tags: [deepseek, deepseek-v4, deepseek-v4-pro, deepseek-flash, deepseek-outage]
   - id: codex
     title: Codex
+    link_names: [Codex]
     kind: tool
     tags: [codex, codex-quota, codex-reset, codex-goal, codex-app, codex-outage, codex-composer]
   - id: gpt-6-astra
     title: GPT-6 Astra
+    link_names: [GPT-6 Astra, Astra]
     kind: model
     tags: [gpt-6-astra, astra-cost]
   - id: claude-code
     title: Claude Code
+    link_names: [Claude Code]
     kind: tool
     tags: [claude-code]
   - id: token-economics
     title: Token 经济学
+    link_names: [Token 经济学]
     kind: concept
     tags: [token-economics]
   # ── 第一批批量（2026-12-01）──
   - id: gpt-sol
     title: GPT Sol 系列
+    link_names: [GPT Sol, Sol]
     kind: model
     tags: [sol, gpt-5-6]
   - id: claude-opus
     title: Claude Opus
+    link_names: [Claude Opus, Opus]
     kind: model
     tags: [opus-5, opus-5-5, opus-4-8, opus-4-7, opus-4-6, opus-degradation]
   - id: gemini
     title: Gemini
+    link_names: [Gemini]
     kind: model
     tags: [gemini, neon, gemini-flash, gemini-3-5-flash]
   - id: qwen
     title: 通义千问
+    link_names: [通义千问, Qwen, 千问]
     kind: model
     tags: [qwen, qwen-3-8-27b]
   - id: kimi
     title: Kimi
+    link_names: [Kimi]
     kind: model
     tags: [kimi-k3, kimi]
   - id: glm
     title: GLM
+    link_names: [GLM]
     kind: model
     tags: [glm, glm-5-2, glm-5-3-flash]
   - id: antigravity
     title: Antigravity
+    link_names: [Antigravity]
     kind: tool
     tags: [antigravity]
   - id: opencode
     title: OpenCode
+    link_names: [OpenCode]
     kind: tool
     tags: [opencode]
   - id: claude-ban
     title: Claude 封号
+    link_names: [Claude 封号]
     kind: concept
     tags: [claude-ban]
   - id: subscription
@@ -77,90 +95,111 @@ pages:
     tags: [subscription, rate-limit, reset, reset-card, banked-reset, coding-plan]
   - id: local-inference
     title: 本地模型与推理
+    link_names: [本地模型, 本地推理]
     kind: concept
     tags: [local-inference, "5090", gpu-pricing, gpu, qwen-3-8-27b, quantization, kv-cache, sglang]
     keywords: [MLX, llama.cpp, vLLM, SGLang, GGUF, Ollama, LM Studio, 本地模型, 本地跑]
   - id: skill
     title: Skill
+    link_names: [Skill, skill]
     kind: concept
     tags: [skill]
   - id: multi-agent
     title: 多 Agent 与编排
+    link_names: [多 Agent, 多 agent]
     kind: concept
     tags: [multi-agent, agent-orchestration, subagent]
   - id: context-engineering
     title: 上下文工程
+    link_names: [上下文工程]
     kind: concept
     tags: [context-infrastructure, context-management, context-engineering]
   - id: benchmark
     title: 评测与跑分
+    link_names: [跑分]
     kind: concept
     tags: [benchmark, model-evaluation]
   - id: harness
     title: Harness
+    link_names: [Harness, harness]
     kind: concept
     tags: [harness]
   - id: ai-writing
     title: AI 写作
+    link_names: [AI 写作]
     kind: concept
     tags: [ai-writing, chinese-writing]
   - id: ai-math
     title: AI 数学
+    link_names: [AI 数学]
     kind: concept
     tags: [ai-math, formal-math, lean, math-harness]
   - id: lao-ya-tang
     title: 老鸭汤
+    link_names: [老鸭汤]
     kind: tool
     tags: []
     keywords: [老鸭汤, grapeot/context-infrastructure]
   - id: context-infrastructure
     title: Context Infrastructure
+    link_names: [Context Infrastructure, context infrastructure]
     kind: concept
     tags: [context-infrastructure]
     keywords: [context infrastructure]
   # ── 第二批（2026-12-01 夜）──
   - id: voice-input
     title: 语音输入
+    link_names: [语音输入]
     kind: concept
     tags: [voice-input, speech-recognition, voiceflow]
   - id: vibe-coding
     title: Vibe Coding
+    link_names: [Vibe Coding, vibe coding]
     kind: concept
     tags: [vibe-coding]
   - id: ai-video
     title: AI 视频
+    link_names: [AI 视频]
     kind: concept
     tags: [ai-video, product-video]
   - id: image-generation
     title: 图像生成
+    link_names: [图像生成, 生图]
     kind: concept
     tags: [image-generation, gpt-image-2]
   - id: agent-memory
     title: Agent 记忆
+    link_names: [Agent 记忆]
     kind: concept
     tags: [agent-memory]
   - id: computer-use
     title: Computer Use
+    link_names: [Computer Use, computer use]
     kind: concept
     tags: [computer-use]
   - id: export-control
     title: 出口管制
+    link_names: [出口管制]
     kind: concept
     tags: [export-control]
   - id: copilot
     title: Copilot
+    link_names: [Copilot]
     kind: tool
     tags: [copilot]
   - id: cursor
     title: Cursor
+    link_names: [Cursor]
     kind: tool
     tags: [cursor]
   - id: grok
     title: Grok
+    link_names: [Grok]
     kind: model
     tags: [grok, grok-cli, grok-4-6, grok-4-5, supergrok-heavy]
   - id: anthropic-ipo
     title: Anthropic IPO
+    link_names: [Anthropic IPO]
     kind: concept
     tags: [anthropic-ipo]
   - id: ai-career
@@ -192,34 +231,42 @@ pages:
   # ── 自选页面（2026-12-01 夜，用户授权自选；待用户逐页决定去留）──
   - id: personal-agent
     title: 个人 Agent
+    link_names: [个人 Agent, 个人 agent]
     kind: concept
     tags: [personal-agent]
   - id: nvidia
     title: NVIDIA
+    link_names: [NVIDIA, Nvidia, 英伟达]
     kind: concept
     tags: [nvidia]
   - id: chatgpt
     title: ChatGPT
+    link_names: [ChatGPT]
     kind: tool
     tags: [chatgpt, gpt-pro, chatgpt-ads]
   - id: ai-education
     title: AI 教育
+    link_names: [AI 教育]
     kind: concept
     tags: [ai-education]
   - id: game-dev
     title: AI 游戏开发
+    link_names: [游戏开发]
     kind: concept
     tags: [game-dev]
   - id: reverse-engineering
     title: 逆向工程
+    link_names: [逆向工程]
     kind: concept
     tags: [reverse-engineering]
   - id: opc
     title: 一人公司
+    link_names: [一人公司]
     kind: concept
     tags: [opc]
   - id: code-review
     title: 代码审查
+    link_names: [代码审查]
     kind: concept
     tags: [code-review]
   - id: testing
@@ -228,28 +275,34 @@ pages:
     tags: [testing]
   - id: prompt-engineering
     title: 提示词工程
+    link_names: [提示词工程]
     kind: concept
     tags: [prompt-engineering]
   - id: mcp
     title: MCP
+    link_names: [MCP]
     kind: concept
     tags: [mcp]
   - id: model-refusal
     title: 模型拒答
+    link_names: [拒答]
     kind: concept
     tags: [model-refusal]
   # ── 第三批（2026-12-01，用户批准）──
   - id: model-regression
     title: 模型降智
+    link_names: [降智]
     kind: concept
     tags: [model-regression, opus-degradation]
     keywords: [降智]
   - id: ai-security
     title: AI 安全与 Agent 安全
+    link_names: [Agent 安全]
     kind: concept
     tags: [security, ai-safety, agent-safety, post-quantum-crypto, watermark]
   - id: business-model
     title: AI 商业模式与创业
+    link_names: [商业模式]
     kind: concept
     tags: [business-model, saas]
   - id: enterprise-ai
@@ -258,39 +311,47 @@ pages:
     tags: [enterprise]
   - id: fde
     title: FDE
+    link_names: [FDE]
     kind: concept
     tags: [fde]
     keywords: [FDE, forward deployed]
   - id: tokenmaxxing
     title: Tokenmaxxing
+    link_names: [Tokenmaxxing, tokenmaxxing]
     kind: concept
     tags: [tokenmaxxing]
     keywords: [tokenmaxxing]
   - id: cognitive-offloading
     title: 认知卸载
+    link_names: [认知卸载]
     kind: concept
     tags: [cognitive-offloading]
   - id: distillation
     title: 模型蒸馏
+    link_names: [模型蒸馏, 反蒸馏]
     kind: concept
     tags: [distillation]
     keywords: [反蒸馏, 蒸馏指控]
   - id: know-how-distillation
     title: Know-how 蒸馏
+    link_names: [Know-how 蒸馏, know-how 蒸馏]
     kind: concept
     tags: [know-how, distillation]
   - id: dsh
     title: DSH（DeepSeek Harness）
+    link_names: [DSH, DeepSeek Harness]
     kind: tool
     tags: [dsh]
     keywords: [DSH, DeepSeek Harness]
   - id: jev
     title: Jev 与决策模型
+    link_names: [Jev]
     kind: model
     tags: [jev, decision-model]
     keywords: [Jev, Kev-27B, Kev 1.0, Decision-1, 决策模型]
   - id: anthropic
     title: Anthropic
+    link_names: [Anthropic]
     kind: hub
     company: true
     members: [fable-5, claude-opus, claude-code, claude-ban, anthropic-ipo, subscription]
@@ -298,6 +359,7 @@ pages:
     keywords: [Sonnet, Haiku, Opus 4.5, Opus 4.6, Opus 5.6]
   - id: openai
     title: OpenAI
+    link_names: [OpenAI]
     kind: hub
     company: true
     members: [gpt-sol, gpt-6-astra, codex, chatgpt, image-generation]
@@ -305,6 +367,7 @@ pages:
     keywords: [DeployCo, HF 入侵, 攻击 Hugging Face, 德语维基, OpenAI 窃听案, Terra, Luna, Spark, GPT-5.5, 5.5 Pro, 5.5-Codex]
   - id: google
     title: Google
+    link_names: [Google, 谷歌]
     kind: hub
     company: true
     members: [gemini, antigravity, image-generation]
@@ -312,11 +375,13 @@ pages:
     keywords: [Google, 谷歌, DeepMind, TPU, Demis]
   - id: alpha-beta
     title: Alpha/Beta 理论
+    link_names: [Alpha/Beta]
     kind: concept
     tags: [alpha-beta]
     keywords: [Beta 哲学, Alpha/Beta, Alpha-Beta]
   - id: fake-work
     title: Fake Work
+    link_names: [Fake Work, fake work, 假工作]
     kind: concept
     tags: [fake-work]
     keywords: [fake work, 假工作]
@@ -325,6 +390,7 @@ pages:
     title: 编程实践
     kind: hub
     members: [vibe-coding, code-review, testing, prompt-engineering, reverse-engineering, game-dev]
+    cites: [mcp]
     tags: [developer-experience, methodology]
   - id: cost
     title: 额度与成本
@@ -346,3 +412,7 @@ pages:
     kind: hub
     members: [voice-input, ai-video, image-generation, ai-writing, ai-math, computer-use, personal-agent, chatgpt]
     tags: [automation]
+
+# wiki_autolink.py 不在这些页面里自动链到这些目标（个别误匹配）
+autolink_skip:
+  voice-input: [skill]   # 「会把 skill 听成 scale」说的是语音识别听错词

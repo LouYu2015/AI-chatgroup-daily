@@ -7,7 +7,7 @@ updated: 2026-11-24
 permalink: /wiki/code-review/
 ---
 
-群里说的代码审查（code review），主要指 AI 写代码以后谁来审、怎么审：人审 AI 的代码，AI 审 AI 的代码，以及让不同模型互相挑错。它反复被讨论，是因为 AI 让代码量涨得太快，人逐行审不过来，而 AI 审查早期又噪音大、容易越审越复杂。截至 2026 年 11 月，Anthropic 公开了「多 agent 找 bug、投票降噪、按风险等级配人工审批」的内部流水线〔2026-10-23-daily#4〕，11 月下旬又发布了 Claude Ship（beta），把 PR 提交后的评审、修复、批准交给 Claude〔2026-11-24-daily#2〕。群里多位群友把重心放在先建测试和验收手段上〔2026-08-13-daily#13〕〔2026-08-25-daily#8〕〔2026-11-20-daily#6〕；看代码仍有人在做，11 月有群友在 Astra 写得不错时坚持 review，仍抓到问题〔2026-11-11-daily#5〕〔2026-11-14-daily#10〕。
+群里说的代码审查（code review），主要指 AI 写代码以后谁来审、怎么审：人审 AI 的代码，AI 审 AI 的代码，以及让不同模型互相挑错。它反复被讨论，是因为 AI 让代码量涨得太快，人逐行审不过来，而 AI 审查早期又噪音大、容易越审越复杂。截至 2026 年 11 月，[Anthropic]({{ '/wiki/anthropic/' | relative_url }}) 公开了「[多 agent]({{ '/wiki/multi-agent/' | relative_url }}) 找 bug、投票降噪、按风险等级配人工审批」的内部流水线〔2026-10-23-daily#4〕，11 月下旬又发布了 Claude Ship（beta），把 PR 提交后的评审、修复、批准交给 Claude〔2026-11-24-daily#2〕。群里多位群友把重心放在先建测试和验收手段上〔2026-08-13-daily#13〕〔2026-08-25-daily#8〕〔2026-11-20-daily#6〕；看代码仍有人在做，11 月有群友在 Astra 写得不错时坚持 review，仍抓到问题〔2026-11-11-daily#5〕〔2026-11-14-daily#10〕。
 
 | 项目 | 内容 |
 |---|---|
@@ -25,17 +25,17 @@ permalink: /wiki/code-review/
 
 | 做法 | 工具 / 模型 | 时间 | 效果 |
 |---|---|---|---|
-| harness 里设 plan review 和 code review 两道关 | 未注明 | 4 月 | 之前反复找茬返工，某次更新后一轮过，token 反而少了〔2026-04-24-daily#17〕 |
+| [harness]({{ '/wiki/harness/' | relative_url }}) 里设 plan review 和 code review 两道关 | 未注明 | 4 月 | 之前反复找茬返工，某次更新后一轮过，token 反而少了〔2026-04-24-daily#17〕 |
 | 开 Codex 自带的 review | [Codex]({{ '/wiki/codex/' | relative_url }})，5.6 sol 时期 | 7 月 | 不停 flag 无关的边界情况，加 guard rail 也压不住〔2026-07-28-daily#11〕 |
-| 复杂任务执行前先让 AI review | Sol Ultra | 8 月 | 设计者称一年多来第一次出现有价值的 comment〔2026-08-06-daily#7〕 |
+| 复杂任务执行前先让 AI review | [Sol]({{ '/wiki/gpt-sol/' | relative_url }}) Ultra | 8 月 | 设计者称一年多来第一次出现有价值的 comment〔2026-08-06-daily#7〕 |
 | 实现→评审→修复循环 | Sol | 8 月 | 一个功能跑了 21 轮盲评、13 小时 34 分钟仍未结束〔2026-08-06-daily#10〕 |
 | PR 自动审查 | [Copilot]({{ '/wiki/copilot/' | relative_url }}) | 8 月 | 标出十几个「严重问题」，可能建立在错误假设上，照改会改坏代码〔2026-08-13-daily#13〕 |
-| 跨模型互审 | GPT-5.5 审 Opus 5 | 8 月底 | 有群友称效果不错，另一位确认强模型的代码也能被别的模型挑出问题〔2026-08-31-daily#5〕 |
+| 跨模型互审 | GPT-5.5 审 [Opus 5]({{ '/wiki/claude-opus/' | relative_url }}) | 8 月底 | 有群友称效果不错，另一位确认强模型的代码也能被别的模型挑出问题〔2026-08-31-daily#5〕 |
 | 两个 Claude session 互审 | Claude | 9 月 | 越聊越 high，over-engineering 停不下来〔2026-09-24-daily#12〕 |
 | 全仓文件与引用审查 | Astra High | 9 月 | 27 分钟完成清理，测试通过，副作用当时未知〔2026-09-08-daily#9〕 |
 | 多 agent 找 bug + 投票 | Anthropic 内部 | 10 月披露 | 见下文「公司和官方的做法」〔2026-10-23-daily#4〕 |
 
-另一类用法是让 AI 审文档而不是代码：9 月有群友报告 [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 跑 doc skill 的产出全部一遍通过独立 reviewer 审核，此前从未有过〔2026-09-05-daily#2〕。
+另一类用法是让 AI 审文档而不是代码：9 月有群友报告 [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 跑 doc [skill]({{ '/wiki/skill/' | relative_url }}) 的产出全部一遍通过独立 reviewer 审核，此前从未有过〔2026-09-05-daily#2〕。
 
 ### AI 审查的坑：噪音、错误前提、互相加活
 
@@ -79,9 +79,9 @@ permalink: /wiki/code-review/
 | 来源 | 做法 | 时间 |
 |---|---|---|
 | Anthropic 工程副总裁 Fiona Fung 的演讲（经一篇文章转述） | 人审意图，AI 审实现〔2026-05-21-daily#7〕 | 5 月 |
-| Shopify CTO（经一篇文章转述） | PR review 必须用 GPT-5.5 或 Gemini 3.1 级旗舰模型深度审查〔2026-05-27-daily#11〕 | 5 月 |
+| Shopify CTO（经一篇文章转述） | PR review 必须用 GPT-5.5 或 [Gemini 3.1]({{ '/wiki/gemini/' | relative_url }}) 级旗舰模型深度审查〔2026-05-27-daily#11〕 | 5 月 |
 | 某大厂内部会议（群友转述） | 领导层反思「AI slop」泛滥，表扬「看不懂就 reject」；会后有人提议用 AI 检测 PR 的 slop 比例〔2026-05-20-daily#2〕 | 5 月 |
-| Cursor 工程师 Lauren Tan | 先给 agent 建完整验证能力，sub-agent 交叉评分，最终允许 agent 自动合并 PR〔2026-08-26-daily#12〕 | 8 月 |
+| [Cursor]({{ '/wiki/cursor/' | relative_url }}) 工程师 Lauren Tan | 先给 agent 建完整验证能力，sub-agent 交叉评分，最终允许 agent 自动合并 PR〔2026-08-26-daily#12〕 | 8 月 |
 | 某大厂（群友转述） | 不 review PR 违反公司 policy；部分部门要求对 AI 写的 PR 和自己写的一样熟〔2026-10-05-daily#7〕 | 10 月 |
 | Anthropic [Solving code review at Anthropic](https://claude.dev/blog/solving-code-review-at-anthropic/) | 见下表〔2026-10-23-daily#4〕 | 10 月 |
 | Anthropic [Claude Ship](https://claude.com/resources/articles/introducing-claude-ship) | PR 提交后的评审、修复、批准交给 Claude，团队写策略决定哪些可自动通过〔2026-11-24-daily#2〕 | 11 月 |

@@ -7,15 +7,15 @@ updated: 2026-11-30
 permalink: /wiki/subscription/
 ---
 
-群里说的「订阅与额度」，指 Claude、ChatGPT/Codex、Gemini、Grok 和国产 Coding Plan 这类包月套餐的档位、限额和重置规则。群里的重度用户主要靠订阅干活：同样的用量按 API 牌价算要贵得多，所以每次限额调整、全员重置都会引出一轮讨论〔2026-06-22-daily#8〕〔2026-09-26-daily#3〕。截至 2026 年 11 月，OpenAI 的 Pro 各档和 Claude Ultra（分批）都已撤掉 5 小时限制，周额度成了主要约束〔2026-10-30-daily#1〕〔2026-11-08-daily#1〕。「重置」从偶尔的补偿变成了几家厂商常用的运营手段〔2026-07-15-daily#1〕〔2026-11-26-daily#2〕。国产 Coding Plan 便宜，但难抢，限额也在收紧〔2026-06-26-daily#2〕〔2026-07-10-daily#14〕。
+群里说的「订阅与额度」，指 Claude、[ChatGPT]({{ '/wiki/chatgpt/' | relative_url }})/Codex、[Gemini]({{ '/wiki/gemini/' | relative_url }})、[Grok]({{ '/wiki/grok/' | relative_url }}) 和国产 Coding Plan 这类包月套餐的档位、限额和重置规则。群里的重度用户主要靠订阅干活：同样的用量按 API 牌价算要贵得多，所以每次限额调整、全员重置都会引出一轮讨论〔2026-06-22-daily#8〕〔2026-09-26-daily#3〕。截至 2026 年 11 月，[OpenAI]({{ '/wiki/openai/' | relative_url }}) 的 Pro 各档和 Claude Ultra（分批）都已撤掉 5 小时限制，周额度成了主要约束〔2026-10-30-daily#1〕〔2026-11-08-daily#1〕。「重置」从偶尔的补偿变成了几家厂商常用的运营手段〔2026-07-15-daily#1〕〔2026-11-26-daily#2〕。国产 Coding Plan 便宜，但难抢，限额也在收紧〔2026-06-26-daily#2〕〔2026-07-10-daily#14〕。
 
 | 项目 | 内容 |
 |---|---|
 | 群里的主力订阅 | Claude 和 OpenAI；一篇 Coding Plan 排名文章里，一线只认这两家的 $200 档〔2026-07-17-daily#22〕 |
 | 限额形态 | 5 小时窗口加周额度两道闸；Claude Ultra 10 月 30 日起分批取消 5 小时，11 月 7 日 OpenAI 澄清所有 Pro 档都没有 5 小时〔2026-10-30-daily#1〕〔2026-11-08-daily#1〕 |
-| 重置 | 7–10 月 OpenAI 频繁全员重置、发重置卡，Anthropic、xAI、Google 都跟过〔2026-07-15-daily#1〕〔2026-07-15-daily#3〕〔2026-11-23-daily#4〕 |
+| 重置 | 7–10 月 OpenAI 频繁全员重置、发重置卡，[Anthropic]({{ '/wiki/anthropic/' | relative_url }})、xAI、[Google]({{ '/wiki/google/' | relative_url }}) 都跟过〔2026-07-15-daily#1〕〔2026-07-15-daily#3〕〔2026-11-23-daily#4〕 |
 | 谁更耐用 | 10 月一份转发的测算称 $200 档 Claude 的 API 等价约为同价 Codex 的 2 倍，多位群友转投 Claude〔2026-10-05-daily#3〕 |
-| 国产 Coding Plan | GLM 4 月加周限额、6 月起售罄难抢；Kimi K3 上线后一度暂停新订阅〔2026-04-22-daily#3〕〔2026-06-13-daily#6〕〔2026-07-19-daily#5〕 |
+| 国产 Coding Plan | [GLM]({{ '/wiki/glm/' | relative_url }}) 4 月加周限额、6 月起售罄难抢；[Kimi]({{ '/wiki/kimi/' | relative_url }}) K3 上线后一度暂停新订阅〔2026-04-22-daily#3〕〔2026-06-13-daily#6〕〔2026-07-19-daily#5〕 |
 | 主要分歧 | 要不要 5 小时限制；直接重置还是发卡；订阅补贴还能撑多久 |
 
 Codex 的额度和重置细节见 [Codex]({{ '/wiki/codex/' | relative_url }})，订阅和 API 的差价见 [Token 经济学]({{ '/wiki/token-economics/' | relative_url }})，本页只写结论和跨厂商的对比。
@@ -30,11 +30,11 @@ Codex 的额度和重置细节见 [Codex]({{ '/wiki/codex/' | relative_url }})�
 
 | 时间 | 变化 |
 |---|---|
-| 4 月 21 日 | 群友转发的消息：$20 Pro 不再含 Claude Code（针对新用户）〔2026-04-21-daily#6〕 |
-| 4 月 27 日 | 一位群友称 Pro 不能再用 Opus，要升 Max〔2026-04-27-daily#1〕 |
+| 4 月 21 日 | 群友转发的消息：$20 Pro 不再含 [Claude Code]({{ '/wiki/claude-code/' | relative_url }})（针对新用户）〔2026-04-21-daily#6〕 |
+| 4 月 27 日 | 一位群友称 Pro 不能再用 [Opus]({{ '/wiki/claude-opus/' | relative_url }})，要升 Max〔2026-04-27-daily#1〕 |
 | 5 月 6 日 | Claude Code 5 小时上限翻倍（Pro/Max/Team/Enterprise），取消高峰折减；周总量没变〔2026-05-06-daily#1〕 |
 | 5 月 13 日—7 月 19 日 | 周额度上浮 50%，原定到 7 月 13 日，后续到 7 月 19 日〔2026-05-13-daily#1〕〔2026-07-12-daily#1〕〔2026-07-18-daily#1〕 |
-| 7 月 20 日起 | Fable 5 并入 Max 和 Team Premium，可用限额的 50%；Pro 和 Team Standard 走 usage credits，一次性送 $100〔2026-07-17-daily#1〕 |
+| 7 月 20 日起 | [Fable 5]({{ '/wiki/fable-5/' | relative_url }}) 并入 Max 和 Team Premium，可用限额的 50%；Pro 和 Team Standard 走 usage credits，一次性送 $100〔2026-07-17-daily#1〕 |
 | 10 月 30 日 | Max 5x 改名 Max（$100），Max 20x 改名 Ultra（$200）；价格和周额度不变，Ultra 分批取消 5 小时限制〔2026-10-30-daily#1〕 |
 
 改名邮件里解释，原来的「20x」指 5 小时额度，2025 年 8 月加入的周额度是 Pro 的 10 倍〔2026-10-30-daily#1〕。9 月底一位群友说，Claude $200 档的周 token 总量等于两个 $100，差别只在 5 小时倍率〔2026-09-30-daily#2〕。
@@ -44,7 +44,7 @@ Codex 的额度和重置细节见 [Codex]({{ '/wiki/codex/' | relative_url }})�
 | 时间 | 档位与倍数（相对 Plus） |
 |---|---|
 | 5 月 | $200 Pro 的 Codex 5 小时用量促销为 25x，5 月 31 日到期，回到 20x〔2026-05-30-daily#11〕〔2026-06-01-daily#11〕 |
-| 9 月 10 日 | GPT-6 Astra 需求太大，暂停 $200 Pro 新订阅和升级；13 日有群友说新号似乎又能开了〔2026-09-10-daily#4〕〔2026-09-13-daily#1〕 |
+| 9 月 10 日 | [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 需求太大，暂停 $200 Pro 新订阅和升级；13 日有群友说新号似乎又能开了〔2026-09-10-daily#4〕〔2026-09-13-daily#1〕 |
 | 9 月 29 日 | DevDay：Plus 1x、Pro 100 5x、Pro 200 10x、Pro 500 25x，每 $20 换一份 Plus 用量〔2026-09-29-daily#1〕 |
 | 9 月 30 日 | 补偿邮件：旧 Pro 200 保留 20x 到 10 月 29 日，另送 62,500 credits，12 月 31 日到期〔2026-09-30-daily#2〕 |
 | 11 月 7 日 | Tibo 澄清：Pro 100 10x、Pro 200 20x、Pro 500 50x，所有 Pro 档都没有 5 小时限制〔2026-11-08-daily#1〕 |
@@ -59,7 +59,7 @@ DevDay 改成线性定价，旧 Pro 200 那种「10 倍月费换 20 倍用量」
 | GLM Coding Plan | 4 月 | 一位群友说月付从 30 涨到 72 | 老套餐停止续费，新套餐有周限额〔2026-04-22-daily#3〕 |
 | GLM Coding Plan | 6 月 | 国区 Max ¥375/月，美区 Max 年费 $1,920 | 国区售罄，一位群友实测 Max 约 0.8–1B token/周〔2026-06-13-daily#6〕 |
 | Kimi | 7 月 | ¥199、¥699 等档 | K3 上线后暂停新订阅，次日复售；¥699 独占 1M 上下文〔2026-07-19-daily#5〕〔2026-07-20-daily#3〕 |
-| 阿里云百炼 | 7 月 | Token Plan，Credits 统一计量 | 可在 Claude Code、Cursor 里用；原 Coding Plan 进入退场通道〔2026-07-18-daily#6〕 |
+| 阿里云百炼 | 7 月 | Token Plan，Credits 统一计量 | 可在 Claude Code、[Cursor]({{ '/wiki/cursor/' | relative_url }}) 里用；原 Coding Plan 进入退场通道〔2026-07-18-daily#6〕 |
 | 豆包 | 6 月 | 高级套餐包月 500 元 | 额度为标准套餐 10 倍〔2026-06-24-daily#4〕 |
 | Grok | 7–10 月 | SuperGrok Heavy $300（前三月 $99）；10 月 $30/$100/$200 三档 | 10 月三档标为 Plus 的 4x/15x/50x〔2026-07-30-daily#1〕〔2026-10-12-daily#2〕 |
 | Google AI | 10–11 月 | 10 月一位群友提到 Ultra 有 $100、$200 两档；11 月 $20 Pro 没有 Carbon，要上约 $99 那档 | 11 月 23 日起 $20 Pro 也能用 Carbon〔2026-10-28-daily#2〕〔2026-11-21-daily#10〕〔2026-11-23-daily#4〕 |
@@ -95,7 +95,7 @@ Claude 的全员或大范围重置：
 
 OpenAI 那边的节奏，结论如下（细节见 [Codex]({{ '/wiki/codex/' | relative_url }})）：6 月出现可存的重置卡〔2026-06-17-daily#4〕；7 月借用户数里程碑连番重置，一位群友数过 6 天 8 次〔2026-07-15-daily#1〕；8 月 18 日起可以付费即时重置，$200 档 $80、$20 档 $8〔2026-08-18-daily#2〕；10 月的日报统计，Codex 当月平均 2.6 天重置一次〔2026-10-22-daily#2〕；11 月负责人换人后，一位群友说 Codex 好久没重置了〔2026-11-08-daily#1〕。
 
-其他家：xAI 7 月开源 Grok Build 时重置所有用户用量〔2026-07-15-daily#3〕；Kimi 10 月为 K3.1 的限流和不必要的额度消耗致歉，补月度额度的 25%〔2026-10-25-daily#3〕；Google 的 Antigravity 11 月 18 日、23 日、25 日连续重置 Gemini 额度〔2026-11-26-daily#2〕。一位群友说本来不想续 GPT，看到手里还有三张重置卡就留下了〔2026-09-09-daily#18〕。
+其他家：xAI 7 月开源 Grok Build 时重置所有用户用量〔2026-07-15-daily#3〕；Kimi 10 月为 K3.1 的限流和不必要的额度消耗致歉，补月度额度的 25%〔2026-10-25-daily#3〕；Google 的 [Antigravity]({{ '/wiki/antigravity/' | relative_url }}) 11 月 18 日、23 日、25 日连续重置 Gemini 额度〔2026-11-26-daily#2〕。一位群友说本来不想续 GPT，看到手里还有三张重置卡就留下了〔2026-09-09-daily#18〕。
 
 重置规则各家不同，用之前要看清：
 
@@ -114,14 +114,14 @@ OpenAI 那边的节奏，结论如下（细节见 [Codex]({{ '/wiki/codex/' | re
 | 10 月初 | 转发的测算：$200 Claude 约 $3,400/周，$200 Codex 约 $1,700/周（API 等价）〔2026-10-05-daily#3〕 |
 | 10 月 10 日 | 一位群友在 Claude Code 里只换模型，也觉得 Codex 订阅更不经用〔2026-10-10-daily#1〕 |
 | 11 月 20 日 | 一位群友说 Gemini $100 档里的 Opus 还不如 Claude $20 档多〔2026-11-20-daily#7〕 |
-| 11 月 25 日 | GPT-6.2 上线后计费打错折，修正后 Astra 快 40%、Sol 快 25% 触顶〔2026-11-25-daily#1〕 |
+| 11 月 25 日 | GPT-6.2 上线后计费打错折，修正后 Astra 快 40%、[Sol]({{ '/wiki/gpt-sol/' | relative_url }}) 快 25% 触顶〔2026-11-25-daily#1〕 |
 
 ### 第三方工具、多号与中转
 
 结论：各家都想把订阅额度限定在官方客户端里用。Anthropic 剥离 `claude -p` 的计划最后撤回了；GLM 有群友试图绕过客户端检查被封 IP，Antigravity 有群友把订阅转成 API 被封号；多号轮换在群里很常见，但也有人劝退。
 
 - **`claude -p` 风波**：5 月 13 日的邮件说，6 月 15 日起 Max 5x 每月拿 $100 Agent SDK credit，`-p` 和第三方工具用完转 extra usage，订阅额度只留给交互式使用〔2026-05-13-daily#2〕；6 月 15 日 Anthropic 发邮件取消，一切照旧〔2026-06-15-daily#8〕。当天有一篇 [PTY 模拟和 ACP 两条绕法的对比](https://yage.ai/share/claude-p-subscription-workarounds-20260615.html)〔2026-06-15-daily#8〕。
-- **国产 plan 查客户端**：一位群友的 GLM Coding Plan 用 curl 正常，接 OpenCode 报 429，让 ZCode 分析绕法后 IP 被封；另一位解释说，这类 plan 会检查 system prompt〔2026-06-23-daily#10〕。
+- **国产 plan 查客户端**：一位群友的 GLM Coding Plan 用 curl 正常，接 [OpenCode]({{ '/wiki/opencode/' | relative_url }}) 报 429，让 ZCode 分析绕法后 IP 被封；另一位解释说，这类 plan 会检查 system prompt〔2026-06-23-daily#10〕。
 - **OpenAI 从宽到严**：6 月一位群友说 Codex 最宽松，只要别转卖〔2026-06-23-daily#10〕；10 月另一位说 GPT 对中转检测得好，「搭上去直接限流」〔2026-10-12-daily#2〕；11 月起个人档限制设备数，多开 Plus 绕额度的路被堵〔2026-11-01-daily#2〕。
 - **Google 收紧**：Antigravity CLI 1.5.17 起加 `--agent` 会按 4 倍扣额度，官方先说是故意的，后又称已撤回〔2026-11-29-daily#3〕；一位群友用 magpie 把订阅转成 API 后被封号〔2026-11-30-daily#1〕。
 - **多号轮换**：有群友自己写了 credential pool，到量自动换号续跑〔2026-06-22-daily#8〕〔2026-07-03-daily#14〕；也有群友开源了菜单栏轮换工具，开源的还有 codex-subscription-router〔2026-07-08-daily#7〕〔2026-08-23-daily#5〕。那篇 Coding Plan 排名文章则劝退多开账号和中转站，认为拿代码安全和稳定性去换不值〔2026-07-17-daily#22〕。
@@ -197,7 +197,7 @@ OpenAI 那边的节奏，结论如下（细节见 [Codex]({{ '/wiki/codex/' | re
 
 | 月份 | 主要变化 |
 |---|---|
-| 2026-04 | 智谱停售老套餐、加周限额〔2026-04-22-daily#3〕；Copilot 宣布改按 token 计费〔2026-04-27-daily#1〕 |
+| 2026-04 | 智谱停售老套餐、加周限额〔2026-04-22-daily#3〕；[Copilot]({{ '/wiki/copilot/' | relative_url }}) 宣布改按 token 计费〔2026-04-27-daily#1〕 |
 | 2026-05 | Anthropic 与 SpaceX 合作后放量；同月宣布 Agent SDK 单独计费〔2026-05-06-daily#1〕〔2026-05-13-daily#2〕 |
 | 2026-06 | `-p` 剥离在生效当天取消〔2026-06-15-daily#8〕；GLM-5.2 带动 Coding Plan 全平台缺货〔2026-06-26-daily#2〕 |
 | 2026-07 | OpenAI 借 GPT-5.6 发布和用户数里程碑连番全员重置，Anthropic 跟进〔2026-07-09-daily#4〕〔2026-07-15-daily#1〕 |

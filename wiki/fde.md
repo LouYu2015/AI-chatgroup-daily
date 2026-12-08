@@ -7,7 +7,7 @@ updated: 2026-11-24
 permalink: /wiki/fde/
 ---
 
-FDE（Forward Deployed Engineer，驻场工程师）指派到客户现场、把技术直接落到客户业务里的工程师，常被拿来当原型的是 Palantir〔2026-05-28-daily#16〕〔2026-07-23-daily#14〕。日报从 2026 年 5 月起反复讨论它：先是一篇「AI 最大的机会是卖服务」的文章，接着 Anthropic、OpenAI 前后一周宣布做企业部署的 PE 合资公司，Google Cloud 扩招 FDE〔2026-05-03-daily#1〕〔2026-05-11-daily#1〕〔2026-05-14-daily#1〕〔2026-05-12-daily#9〕。7 月 FDE 在群里两度刷屏，看好和质疑的声音都有〔2026-07-18-daily#19〕〔2026-07-22-daily#2〕。10 月起出现了一个新问题：agent 这么强，为什么还要人驻场；那次讨论的回答大多落在组织和人的问题上〔2026-10-17-daily#7〕。企业内部怎么推 AI 见 [企业里的 AI]({{ '/wiki/enterprise-ai/' | relative_url }})，模型公司怎么赚钱见 [AI 商业模式与创业]({{ '/wiki/business-model/' | relative_url }})。
+FDE（Forward Deployed Engineer，驻场工程师）指派到客户现场、把技术直接落到客户业务里的工程师，常被拿来当原型的是 Palantir〔2026-05-28-daily#16〕〔2026-07-23-daily#14〕。日报从 2026 年 5 月起反复讨论它：先是一篇「AI 最大的机会是卖服务」的文章，接着 [Anthropic]({{ '/wiki/anthropic/' | relative_url }})、[OpenAI]({{ '/wiki/openai/' | relative_url }}) 前后一周宣布做企业部署的 PE 合资公司，Google Cloud 扩招 FDE〔2026-05-03-daily#1〕〔2026-05-11-daily#1〕〔2026-05-14-daily#1〕〔2026-05-12-daily#9〕。7 月 FDE 在群里两度刷屏，看好和质疑的声音都有〔2026-07-18-daily#19〕〔2026-07-22-daily#2〕。10 月起出现了一个新问题：agent 这么强，为什么还要人驻场；那次讨论的回答大多落在组织和人的问题上〔2026-10-17-daily#7〕。企业内部怎么推 AI 见 [企业里的 AI]({{ '/wiki/enterprise-ai/' | relative_url }})，模型公司怎么赚钱见 [AI 商业模式与创业]({{ '/wiki/business-model/' | relative_url }})。
 
 | 项目 | 内容 |
 |---|---|
@@ -55,14 +55,14 @@ FDE（Forward Deployed Engineer，驻场工程师）指派到客户现场、把�
 | Cresta | 其 FDE 负责人两次接受访谈，介绍这个角色 | 2026-05、2026-07〔2026-05-04-daily#11〕〔2026-07-22-daily#2〕 |
 | OpenAI（产品） | 发布 Presence，有分析认为它把 FDE 现场的「捕获—修正—回流」闭环做进了产品 | 2026-07-22〔2026-07-22-daily#1〕 |
 
-另有零星一线见闻：5 月有群友说 OpenAI 的 FDE 在他们公司推 Codex App 集成〔2026-05-27-daily#8〕；10 月有群友问 A 社和 O 社为什么还在养 FDE〔2026-10-17-daily#7〕。
+另有零星一线见闻：5 月有群友说 OpenAI 的 FDE 在他们公司推 [Codex]({{ '/wiki/codex/' | relative_url }}) App 集成〔2026-05-27-daily#8〕；10 月有群友问 A 社和 O 社为什么还在养 FDE〔2026-10-17-daily#7〕。
 
 ### 两家 JV 的赌法
 
 两家前后一周宣布、方向相反（据一篇分析文章）〔2026-05-11-daily#1〕。群里对此有人评价「卖不出去了只能上人」〔2026-05-11-daily#1〕。文章的拆解：
 
 - **OpenAI DeployCo**：JV 是高价租来的获客管道，渠道是成本、模型是核心产品；风险是模型商品化后 17.5% 保底回报成为沉重成本。
-- **Anthropic JV**：后端跑 Claude 还是 Gemini 看场景；风险是 GPT 持续拉开差距时中立管道失去卖点。
+- **Anthropic JV**：后端跑 Claude 还是 [Gemini]({{ '/wiki/gemini/' | relative_url }}) 看场景；风险是 GPT 持续拉开差距时中立管道失去卖点。
 - **共同风险**：两边的 agent 进入同一市场后互相压价，把利润吃到零。
 
 ## 关键数字
@@ -93,7 +93,7 @@ FDE（Forward Deployed Engineer，驻场工程师）指派到客户现场、把�
 
 ### agent 强了，还要不要人
 
-- **还要人**：10 月的讨论里几种回答都落在「人」上：FDE 解决人的问题，最终看一把手；一把手想推也不一定推得动〔2026-10-17-daily#7〕。提问者自己也猜测，就算给每个小流程写一个 skill、攒出几千个 skill 文件，企业够复杂时执行还得靠人的 taste 和 knowledge〔2026-10-17-daily#7〕。
+- **还要人**：10 月的讨论里几种回答都落在「人」上：FDE 解决人的问题，最终看一把手；一把手想推也不一定推得动〔2026-10-17-daily#7〕。提问者自己也猜测，就算给每个小流程写一个 [skill]({{ '/wiki/skill/' | relative_url }})、攒出几千个 skill 文件，企业够复杂时执行还得靠人的 taste 和 knowledge〔2026-10-17-daily#7〕。
 - **人也不一定划算**：11 月有群友补充，「大多数行业」的人没训练过，发挥不出来，和 API 价格比起来，这笔账不一定划算〔2026-11-24-daily#3〕。
 - **产品化替代**：Presence 被解读为把 FDE 经验做进产品；@80-HD 的评价是「本质就是把 jsonl 存起来」〔2026-07-22-daily#1〕。10 月有群友提到市面上的 FDE agent 也没跑通〔2026-10-17-daily#7〕。
 

@@ -15,14 +15,14 @@ permalink: /wiki/ai-apps/
 
 | 方向 | 群里主要用什么 | 做到什么程度（截至最新） | 主要短板 |
 |---|---|---|---|
-| [语音输入]({{ '/wiki/voice-input/' | relative_url }}) | 10–11 月多位群友转向免费的微信输入法〔2026-10-30-daily#9〕〔2026-11-02-daily#5〕；本地识别多用 Qwen3-ASR〔2026-10-10-daily#8〕 | 10 月一位群友说微信输入法中文和中英混杂都准〔2026-10-30-daily#9〕；同月有群友贴出本地说话人分离加识别的转写 skill〔2026-10-10-daily#8〕 | 11 月仍有群友被旁人的话串进识别〔2026-11-22-daily#10〕；7、9 月有群友说在办公室开不了口〔2026-07-22-daily#12〕〔2026-09-23-daily#4〕 |
-| [AI 视频]({{ '/wiki/ai-video/' | relative_url }}) | 11 月出片多提 Seedance、MiniMax H3、Grok CLI〔2026-11-02-daily#1〕〔2026-11-05-daily#5〕；代码路线 9 月起用 Opus 5.5〔2026-09-24-daily#1〕 | 11 月一位群友约一小时出一期 10 分钟的仿知识博主视频〔2026-11-02-daily#1〕 | 5、8 月：跨镜头人物一致性和抽卡成本〔2026-05-24-daily#9〕〔2026-08-23-daily#2〕；11 月一位群友实测 agent 剪辑切点差〔2026-11-25-daily#3〕 |
+| [语音输入]({{ '/wiki/voice-input/' | relative_url }}) | 10–11 月多位群友转向免费的微信输入法〔2026-10-30-daily#9〕〔2026-11-02-daily#5〕；本地识别多用 [Qwen]({{ '/wiki/qwen/' | relative_url }})3-ASR〔2026-10-10-daily#8〕 | 10 月一位群友说微信输入法中文和中英混杂都准〔2026-10-30-daily#9〕；同月有群友贴出本地说话人分离加识别的转写 [skill]({{ '/wiki/skill/' | relative_url }})〔2026-10-10-daily#8〕 | 11 月仍有群友被旁人的话串进识别〔2026-11-22-daily#10〕；7、9 月有群友说在办公室开不了口〔2026-07-22-daily#12〕〔2026-09-23-daily#4〕 |
+| [AI 视频]({{ '/wiki/ai-video/' | relative_url }}) | 11 月出片多提 Seedance、MiniMax H3、[Grok]({{ '/wiki/grok/' | relative_url }}) CLI〔2026-11-02-daily#1〕〔2026-11-05-daily#5〕；代码路线 9 月起用 [Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }})〔2026-09-24-daily#1〕 | 11 月一位群友约一小时出一期 10 分钟的仿知识博主视频〔2026-11-02-daily#1〕 | 5、8 月：跨镜头人物一致性和抽卡成本〔2026-05-24-daily#9〕〔2026-08-23-daily#2〕；11 月一位群友实测 agent 剪辑切点差〔2026-11-25-daily#3〕 |
 | [图像生成]({{ '/wiki/image-generation/' | relative_url }}) | GPT Image 系是默认（4 月 Image-2，9 月 2.5）〔2026-04-21-daily#4〕〔2026-09-08-daily#6〕；5 月要绕开审核时有群友用 Grok〔2026-05-14-daily#10〕 | 精细编辑听指令，5 月起有群友拿它在开发前出视觉稿〔2026-04-22-daily#1〕〔2026-05-25-daily#9〕 | 10 月：换场景、换动作后人物不像，空间结构画不对〔2026-10-28-daily#7〕〔2026-10-08-daily#13〕 |
-| [AI 写作]({{ '/wiki/ai-writing/' | relative_url }}) | 10 月起两位重度用户写文章首选 Gemini 4 Argon〔2026-10-25-daily#4〕 | 11 月一次换模型重写的实验，读者说「几乎闻不到」AI 味〔2026-11-03-daily#7〕 | 11 月一套公开的去 AI 味工具认为，规则和 prompt 只能压住口头禅〔2026-11-03-daily#8〕 |
-| [AI 数学]({{ '/wiki/ai-math/' | relative_url }}) | 7 月一位研究者用 GPT-5.6 Sol ultra 搜证明、Fable 5 验证〔2026-07-18-daily#15〕 | 11 月 Alpöge 与 Claude 宣布证明黎曼猜想，据报道 Lean 检查通过〔2026-11-20-daily#1〕〔2026-11-29-daily#7〕 | 群里多数证明没人读得懂，只能看 Lean 陈述是否忠实（10–11 月）〔2026-10-06-daily#2〕〔2026-11-20-daily#2〕 |
-| [Computer Use]({{ '/wiki/computer-use/' | relative_url }}) | Codex Computer Use，5 月底加了 Windows〔2026-05-29-daily#5〕 | 7–11 月多位群友拿它下会议纪要、代上培训课、回微信〔2026-07-22-daily#8〕〔2026-09-12-daily#14〕〔2026-11-17-daily#10〕 | 6 月：慢，token 消耗高〔2026-06-19-daily#11〕〔2026-06-23-daily#11〕；微信等平台拦自动化（6 月）〔2026-06-11-daily#15〕 |
-| [个人 Agent]({{ '/wiki/personal-agent/' | relative_url }}) | 9–10 月自建（常开的电脑加 Codex / Claude Code / OpenCode 和定时任务）和现成产品（dots、Muse）都有人用〔2026-09-30-daily#10〕〔2026-10-24-daily#2〕〔2026-10-01-daily#6〕；11 月有群友用 Grok Bot 当董秘〔2026-11-03-daily#1〕 | 盯行程、记账、捞漏掉的邮件，人只做最后一步（8–10 月）〔2026-08-14-daily#9〕〔2026-09-09-daily#8〕〔2026-10-08-daily#3〕 | 11 月：要么不主动，要么通知多到被忽略〔2026-11-18-daily#7〕〔2026-11-27-daily#5〕 |
-| [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) | 5 月起网页版 Pro 做调研，11 月拿来审方案；7 月两位群友用语音练口语〔2026-05-09-daily#4〕〔2026-11-15-daily#2〕〔2026-07-11-daily#18〕 | 11 月一位群友说网页版 Pro 比 Codex 里的 Astra 强不少，另一位拿它审本地 agent 写的 plan〔2026-11-15-daily#2〕 | 10 月入口混乱〔2026-10-07-daily#1〕；Pro 被换成 mini，7–8 月反馈增多〔2026-07-28-daily#7〕〔2026-08-07-daily#8〕 |
+| [AI 写作]({{ '/wiki/ai-writing/' | relative_url }}) | 10 月起两位重度用户写文章首选 [Gemini 4]({{ '/wiki/gemini/' | relative_url }}) Argon〔2026-10-25-daily#4〕 | 11 月一次换模型重写的实验，读者说「几乎闻不到」AI 味〔2026-11-03-daily#7〕 | 11 月一套公开的去 AI 味工具认为，规则和 prompt 只能压住口头禅〔2026-11-03-daily#8〕 |
+| [AI 数学]({{ '/wiki/ai-math/' | relative_url }}) | 7 月一位研究者用 [GPT-5.6 Sol]({{ '/wiki/gpt-sol/' | relative_url }}) ultra 搜证明、[Fable 5]({{ '/wiki/fable-5/' | relative_url }}) 验证〔2026-07-18-daily#15〕 | 11 月 Alpöge 与 Claude 宣布证明黎曼猜想，据报道 Lean 检查通过〔2026-11-20-daily#1〕〔2026-11-29-daily#7〕 | 群里多数证明没人读得懂，只能看 Lean 陈述是否忠实（10–11 月）〔2026-10-06-daily#2〕〔2026-11-20-daily#2〕 |
+| [Computer Use]({{ '/wiki/computer-use/' | relative_url }}) | [Codex]({{ '/wiki/codex/' | relative_url }}) Computer Use，5 月底加了 Windows〔2026-05-29-daily#5〕 | 7–11 月多位群友拿它下会议纪要、代上培训课、回微信〔2026-07-22-daily#8〕〔2026-09-12-daily#14〕〔2026-11-17-daily#10〕 | 6 月：慢，token 消耗高〔2026-06-19-daily#11〕〔2026-06-23-daily#11〕；微信等平台拦自动化（6 月）〔2026-06-11-daily#15〕 |
+| [个人 Agent]({{ '/wiki/personal-agent/' | relative_url }}) | 9–10 月自建（常开的电脑加 Codex / [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) / [OpenCode]({{ '/wiki/opencode/' | relative_url }}) 和定时任务）和现成产品（dots、Muse）都有人用〔2026-09-30-daily#10〕〔2026-10-24-daily#2〕〔2026-10-01-daily#6〕；11 月有群友用 Grok Bot 当董秘〔2026-11-03-daily#1〕 | 盯行程、记账、捞漏掉的邮件，人只做最后一步（8–10 月）〔2026-08-14-daily#9〕〔2026-09-09-daily#8〕〔2026-10-08-daily#3〕 | 11 月：要么不主动，要么通知多到被忽略〔2026-11-18-daily#7〕〔2026-11-27-daily#5〕 |
+| [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) | 5 月起网页版 Pro 做调研，11 月拿来审方案；7 月两位群友用语音练口语〔2026-05-09-daily#4〕〔2026-11-15-daily#2〕〔2026-07-11-daily#18〕 | 11 月一位群友说网页版 Pro 比 Codex 里的 [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 强不少，另一位拿它审本地 agent 写的 plan〔2026-11-15-daily#2〕 | 10 月入口混乱〔2026-10-07-daily#1〕；Pro 被换成 mini，7–8 月反馈增多〔2026-07-28-daily#7〕〔2026-08-07-daily#8〕 |
 
 ## 群友怎么把这些串起来用
 
@@ -74,7 +74,7 @@ permalink: /wiki/ai-apps/
 结论：群友很少只用一个模型完成作品，常见的是「逻辑强的模型统筹，专门模型出素材，agent 收尾」。
 
 - **写作**：逻辑强的模型调研、定提纲，文风好的模型落笔，最后人改；6–7 月几位群友晒过各自的流水线〔2026-06-16-daily#3〕〔2026-07-11-daily#5〕，10 月一位群友的落笔换成了 Gemini 4 Argon，并提醒别让 GPT 二次加工〔2026-10-25-daily#4〕。
-- **图像接开发**：9 月有群友推荐 image gen 出设计稿、computer use 截图实现、标注差异反复迭代〔2026-09-09-daily#10〕；11 月一位群友在 Cursor 里给网文逐张配插图〔2026-11-07-daily#4〕。
+- **图像接开发**：9 月有群友推荐 image gen 出设计稿、computer use 截图实现、标注差异反复迭代〔2026-09-09-daily#10〕；11 月一位群友在 [Cursor]({{ '/wiki/cursor/' | relative_url }}) 里给网文逐张配插图〔2026-11-07-daily#4〕。
 - **视频**：9 月一位群友用一条 prompt 让 Astra 统筹、Opus 5.5 做动画配乐〔2026-09-24-daily#1〕；另一位的 MV 流程是 Suno 出歌、Grok CLI 图生视频、Blender 白模做运镜参考、OmniHuman 对口型，最后 Computer Use 上传〔2026-09-13-daily#3〕。
 - **剪辑**：7 月一位群友口述需求，Codex 干了 29 分钟，用 47 个切点剪掉语气词，流程写成了 skill〔2026-07-20-daily#11〕；10 月转发的一篇实践文章里，作者让 Codex 直接用 FFmpeg 剪了两个半月 105 条短视频，最不稳的环节是上传〔2026-10-31-daily#2〕。
 
@@ -104,6 +104,6 @@ permalink: /wiki/ai-apps/
 | 2026-05 | 有群友用语音指挥 Claude、Codex 写自动化小工具〔2026-05-18-daily#12〕 |
 | 2026-07 | Codex 并入 ChatGPT 应用，聊天产品和 agent 合流〔2026-07-09-daily#1〕；ChatGPT 桌面 Voice 能遥控电脑〔2026-07-31-daily#12〕 |
 | 2026-08 | 语音成为 agent 的编排入口：语音 session 当 orchestrator、按键录音开 session〔2026-08-08-daily#3〕〔2026-08-03-daily#8〕 |
-| 2026-09 | Opus 5.5 用代码做宣传片走红，编程模型进入视频〔2026-09-24-daily#1〕；OpenAI 发布 dots〔2026-09-29-daily#3〕 |
+| 2026-09 | Opus 5.5 用代码做宣传片走红，编程模型进入视频〔2026-09-24-daily#1〕；[OpenAI]({{ '/wiki/openai/' | relative_url }}) 发布 dots〔2026-09-29-daily#3〕 |
 | 2026-10 | 微信自动化路线集中讨论：视觉、真机镜像、无障碍树〔2026-10-17-daily#5〕〔2026-10-20-daily#3〕〔2026-10-20-daily#4〕；agent 全自动剪辑并上传短视频的实践〔2026-10-31-daily#2〕 |
 | 2026-11 | 有群友用 Grok Bot 当董秘，把活派给本机子 agent〔2026-11-03-daily#1〕 |

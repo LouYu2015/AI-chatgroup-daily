@@ -7,7 +7,7 @@ updated: 2026-11-15
 permalink: /wiki/image-generation/
 ---
 
-群里说的「图像生成」，主要是用 GPT Image、Gemini 图像模型（Nano Banana）、Grok Imagine、Seedream、Qwen-Image 等模型出图、改图，以及把生图接进 Codex、Cursor 这类 agent 工具。讨论从 2026 年 4 月 21 日 GPT-Image-2 全量上线和 API 发布开始集中出现〔2026-04-21-daily#4〕〔2026-04-22-daily#1〕，之后日报里提到最多的是 GPT 系，9 月出了 GPT Image 2.5〔2026-09-08-daily#6〕。截至 2026 年 11 月，近两个月日报里谈到的有人物一致性〔2026-10-28-daily#7〕、开源模型本地跑〔2026-10-28-daily#8〕〔2026-11-10-daily#10〕，以及生图在 agent 工作流里的用法〔2026-11-07-daily#4〕〔2026-11-15-daily#6〕。视频生成另见 [AI 视频]({{ '/wiki/ai-video/' | relative_url }})。
+群里说的「图像生成」，主要是用 GPT Image、[Gemini]({{ '/wiki/gemini/' | relative_url }}) 图像模型（Nano Banana）、[Grok]({{ '/wiki/grok/' | relative_url }}) Imagine、Seedream、Qwen-Image 等模型出图、改图，以及把生图接进 [Codex]({{ '/wiki/codex/' | relative_url }})、[Cursor]({{ '/wiki/cursor/' | relative_url }}) 这类 agent 工具。讨论从 2026 年 4 月 21 日 GPT-Image-2 全量上线和 API 发布开始集中出现〔2026-04-21-daily#4〕〔2026-04-22-daily#1〕，之后日报里提到最多的是 GPT 系，9 月出了 GPT Image 2.5〔2026-09-08-daily#6〕。截至 2026 年 11 月，近两个月日报里谈到的有人物一致性〔2026-10-28-daily#7〕、开源模型本地跑〔2026-10-28-daily#8〕〔2026-11-10-daily#10〕，以及生图在 agent 工作流里的用法〔2026-11-07-daily#4〕〔2026-11-15-daily#6〕。视频生成另见 [AI 视频]({{ '/wiki/ai-video/' | relative_url }})。
 
 | 项目 | 内容 |
 |---|---|
@@ -35,7 +35,7 @@ permalink: /wiki/image-generation/
 | Grok | 10 月 | 一位群友试固定人物换装觉得不行〔2026-10-28-daily#7〕 |
 | Seedream 5.0 Pro | 7 月 | 主打图层分离、坐标和色号控制；播报者自评「好像有点 nb」〔2026-07-08-daily#5〕 |
 | Qwen-Image-2.1（开源） | 9–11 月 | 可本地跑；一则社区对比里更适合当放大精修工具〔2026-09-20-daily#11〕〔2026-10-28-daily#8〕〔2026-11-10-daily#10〕 |
-| MiniMax H3-Image | 11 月 | 预告「10 秒出 4K」；社区对比中角色一致性编辑胜过 Qwen〔2026-11-10-daily#10〕 |
+| MiniMax H3-Image | 11 月 | 预告「10 秒出 4K」；社区对比中角色一致性编辑胜过 [Qwen]({{ '/wiki/qwen/' | relative_url }})〔2026-11-10-daily#10〕 |
 
 ## 核心问题
 
@@ -70,9 +70,9 @@ permalink: /wiki/image-generation/
 结论：群友把生图当「先画后做」的设计稿工具，而不只是出插画。
 
 - **开发前先 mock 视觉稿**：5 月一位群友说这是他最常用的 GPT Image 2 用法，组件细节改好了再开始写代码〔2026-05-25-daily#9〕。
-- **设计稿驱动 UI**：9 月有群友推荐的流程是 image gen 出设计稿 → computer use 截图实现 → 标注差异反复迭代〔2026-09-09-daily#10〕。
-- **agent 里直接出图**：Codex 的 imagegen skill、Cursor 2.4 的 GenerateImage 工具都能在任务中出图，详见下方「实用做法」〔2026-04-26-daily#9〕〔2026-11-07-daily#4〕。
-- **生图 vs 纯文字**：11 月「把这个房间填满」的玩法里，GPT 调独立生图模型交出效果图，Claude chat（Fable 5.2）画了五分钟交出扁平标签墙，有群友指出它明显没调图像模型〔2026-11-15-daily#6〕。
+- **设计稿驱动 UI**：9 月有群友推荐的流程是 image gen 出设计稿 → [computer use]({{ '/wiki/computer-use/' | relative_url }}) 截图实现 → 标注差异反复迭代〔2026-09-09-daily#10〕。
+- **agent 里直接出图**：Codex 的 imagegen [skill]({{ '/wiki/skill/' | relative_url }})、Cursor 2.4 的 GenerateImage 工具都能在任务中出图，详见下方「实用做法」〔2026-04-26-daily#9〕〔2026-11-07-daily#4〕。
+- **生图 vs 纯文字**：11 月「把这个房间填满」的玩法里，GPT 调独立生图模型交出效果图，Claude chat（[Fable 5.2]({{ '/wiki/fable-5/' | relative_url }})）画了五分钟交出扁平标签墙，有群友指出它明显没调图像模型〔2026-11-15-daily#6〕。
 
 ## 关键数字
 
@@ -118,7 +118,7 @@ permalink: /wiki/image-generation/
 
 ## 实用做法
 
-- **避开「油画海报感」**：4 月有群友指出 OpenAI 生图一直有油画海报感，另一位建议让它生成手机拍摄风格的图（GPT-Image-2）〔2026-04-21-daily#4〕。
+- **避开「油画海报感」**：4 月有群友指出 [OpenAI]({{ '/wiki/openai/' | relative_url }}) 生图一直有油画海报感，另一位建议让它生成手机拍摄风格的图（GPT-Image-2）〔2026-04-21-daily#4〕。
 - **反推 prompt 改字**：让 AI 根据已生成的图反向写出 prompt，在里面改几个字再重新生成，可以准确改某几个字（5 月，GPT Image 2）〔2026-05-25-daily#9〕。
 - **换装一次只改一样**：单改衣服最稳，多条修改指令同发最容易跑偏（10 月）〔2026-10-28-daily#7〕。
 - **Codex 里用 imagegen skill**：官方 skill 在 `~/.codex/skills/.system/` 下，套餐内不额外收费，一张 2–5 分钟（4 月）〔2026-04-26-daily#9〕。GPT Image 2.5 刚发布时 Codex 还用不上新能力，要走网页版〔2026-09-08-daily#6〕。

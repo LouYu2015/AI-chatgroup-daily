@@ -24,9 +24,9 @@ permalink: /wiki/know-how-distillation/
 结论：单个 session 多是噪音，批量看用户怎么纠正 AI，才能蒸出通用规律〔2026-07-23-daily#16〕。
 
 - **每日 session + 每周反思**：5 月 @冷静的麋鹿 分享的节奏是每天做 session 一级沉淀、每周做反思蒸馏，AI 的输出「味儿越来越正」。他还发现，知道 session 会成为蒸馏的出发点，自己推进任务时会多往前推一步，后面的任务能享受这次纠正的复利〔2026-05-04-daily#2〕。
-- **让 AI 定时自动蒸**：同一天有群友问怎么系统化蒸馏自己的 Slack、GitHub 活动和所有 coding agent 对话，@冷静的麋鹿 建议参考 [Context Infrastructure]({{ '/wiki/context-infrastructure/' | relative_url }}) 项目，写脚本设每日/每周任务让 AI 自动做；@淡定的雪豹 补充 Opus 会把所有 work 扫一遍，但轮数太多时也会敷衍〔2026-05-04-daily#2〕。
+- **让 AI 定时自动蒸**：同一天有群友问怎么系统化蒸馏自己的 Slack、GitHub 活动和所有 coding agent 对话，@冷静的麋鹿 建议参考 [Context Infrastructure]({{ '/wiki/context-infrastructure/' | relative_url }}) 项目，写脚本设每日/每周任务让 AI 自动做；@淡定的雪豹 补充 [Opus]({{ '/wiki/claude-opus/' | relative_url }}) 会把所有 work 扫一遍，但轮数太多时也会敷衍〔2026-05-04-daily#2〕。
 - **长 session 蒸出「正确的废话」**：7 月 @坦荡的灰熊 说从长 session 里蒸出的往往是正确的废话，也不反映过程。@80-HD 认为真正有价值的是跑坏的 session，但要人工蒸。另一位群友的答法是先把 session 的保存、导出、parse、index 做好，再让 AI 批量找 consistent failure pattern，看用户是怎么 correct 的，并认为这可以自动化〔2026-07-23-daily#16〕。
-- **纠正记录里有偏好**：9 月有群友介绍了把 Claude Code、Cursor、DSH、Codex、OpenCode 的交互历史导出成 MD 的 skill，认为主观偏好和价值观很大程度上藏在对 AI 的纠正里：什么时候骂、什么时候满意、给了什么 feedback；让 AI 读几千条历史纠正记录，能从中总结出写作 Skill，而且有统计规律可循〔2026-09-05-daily#10〕。
+- **纠正记录里有偏好**：9 月有群友介绍了把 [Claude Code]({{ '/wiki/claude-code/' | relative_url }})、[Cursor]({{ '/wiki/cursor/' | relative_url }})、[DSH]({{ '/wiki/dsh/' | relative_url }})、[Codex]({{ '/wiki/codex/' | relative_url }})、[OpenCode]({{ '/wiki/opencode/' | relative_url }}) 的交互历史导出成 MD 的 skill，认为主观偏好和价值观很大程度上藏在对 AI 的纠正里：什么时候骂、什么时候满意、给了什么 feedback；让 AI 读几千条历史纠正记录，能从中总结出写作 Skill，而且有统计规律可循〔2026-09-05-daily#10〕。
 
 ### 蒸行业 know-how：能出框架，出不了判断
 
@@ -82,7 +82,7 @@ permalink: /wiki/know-how-distillation/
 
 ### 案例：中间加一层「判断 + 成立条件」
 
-10 月初一位群友复盘了自己上线的一个问答产品：用 DeepSeek V4 Flash 加自己的 context，在给建议上经常胜过 Claude 和 GPT 最新的 Pro 模型（作者自述）〔2026-10-05-daily#5〕。做法几乎不靠 system prompt，关键有两样：每篇材料都带日期和出处；中间一层蒸馏把反复讲的判断提炼出来，并写清成立条件，否则 AI 看原话会觉得作者自相矛盾〔2026-10-05-daily#5〕。
+10 月初一位群友复盘了自己上线的一个问答产品：用 [DeepSeek]({{ '/wiki/deepseek/' | relative_url }}) V4 Flash 加自己的 context，在给建议上经常胜过 Claude 和 GPT 最新的 Pro 模型（作者自述）〔2026-10-05-daily#5〕。做法几乎不靠 system prompt，关键有两样：每篇材料都带日期和出处；中间一层蒸馏把反复讲的判断提炼出来，并写清成立条件，否则 AI 看原话会觉得作者自相矛盾〔2026-10-05-daily#5〕。
 
 ## 关键数字
 
@@ -142,7 +142,7 @@ permalink: /wiki/know-how-distillation/
 - **让模型从 review 里自己攒规则**：一位群友的 Coding Convention 一部分是模型从 review comment 中自行总结的〔2026-08-24-daily#3〕。
 - **索引前多花人工**：@专注的剑鱼 的经验是，即使是自己的 know-how 库，索引前那一步也要投入很重的人工，后面 agent 才好检索〔2026-07-17-daily#17〕。
 - **蒸聊天记录列清单**：@活泼的羊驼 给出的提炼清单是前瞻判断与 mindset、具体实践与失败模式、具体技巧〔2026-07-27-daily#23〕。
-- **口述再写**：@冷静的麋鹿 的经验是泛泛写出来的东西没法看，先用语音输入跟 AI 唠叨十分钟再写，就有血有肉〔2026-05-08-daily#12〕。
+- **口述再写**：@冷静的麋鹿 的经验是泛泛写出来的东西没法看，先用[语音输入]({{ '/wiki/voice-input/' | relative_url }})跟 AI 唠叨十分钟再写，就有血有肉〔2026-05-08-daily#12〕。
 - **拿行业经验去对外时加护栏**：设想用蒸出的 agent 去和供应商谈价的群友提醒，对方未必愿意跟 AI 谈，文风要去 AI 化，还要界定什么时候必须真人介入，「你也不想 AI 谈着谈着就帮你下了个 5M 的订单吧」〔2026-10-17-daily#7〕。
 
 ## 大事记
@@ -151,7 +151,7 @@ permalink: /wiki/know-how-distillation/
 |---|---|
 | 2026-04 | 讨论团队怎么共享 Skill，把原则写成 axiom 放进 context〔2026-04-23-daily#10〕 |
 | 2026-05 | 每日 session + 每周反思的节奏被分享〔2026-05-04-daily#2〕；「知识诅咒」讨论〔2026-05-26-daily#2〕 |
-| 2026-06 | 行业 know-how 蒸馏被评 junior，Alpha/Beta 框架提出〔2026-06-27-daily#9〕；24 条餐饮判断发布〔2026-06-28-daily#1〕 |
+| 2026-06 | 行业 know-how 蒸馏被评 junior，[Alpha/Beta]({{ '/wiki/alpha-beta/' | relative_url }}) 框架提出〔2026-06-27-daily#9〕；24 条餐饮判断发布〔2026-06-28-daily#1〕 |
 | 2026-07 | 纳德拉「反向信息悖论」〔2026-07-12-daily#12〕；有群友提出批量找 session 里的失败模式来蒸馏〔2026-07-23-daily#16〕 |
 | 2026-09 | 从几千条纠正记录蒸 Writing Skill 的做法被介绍〔2026-09-05-daily#10〕；个人沉淀会变好还是变偏之争〔2026-09-16-daily#1〕 |
 | 2026-10 | 「判断 + 成立条件」的中间层做法〔2026-10-05-daily#5〕；一线经验护城河之争〔2026-10-11-daily#10〕；FDE 蒸领域专家〔2026-10-17-daily#7〕 |

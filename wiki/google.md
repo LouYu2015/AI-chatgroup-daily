@@ -7,7 +7,7 @@ updated: 2026-12-03
 permalink: /wiki/google/
 ---
 
-Google 在群里主要以三样东西出现：[Gemini]({{ '/wiki/gemini/' | relative_url }}) 模型、编程工具 [Antigravity]({{ '/wiki/antigravity/' | relative_url }})，以及捆绑两者的 Google AI 订阅。截至 2026 年 12 月初，群里对它的评价经历了一次反转：5 月就有群友说 Gemini「数值一直很好看，体感很垃圾」，3.5 Flash 发布后集体差评〔2026-05-19-daily#4〕〔2026-05-20-daily#11〕，6 月还得了「美国豆包」的外号〔2026-06-17-daily#12〕，9 月底一张流传的社区 Tier List 把 Google 全线放在最底部〔2026-09-27-daily#1〕；10 月 Gemini 4 Argon 起写作口碑上来，11 月 Carbon、Neon 上线后，几位群友把主力从 Opus 换成了 Neon〔2026-10-15-daily#4〕〔2026-11-29-daily#2〕，11 月 29 日 OpenRouter 上用户花在 Google 模型上的钱今年首次超过 Anthropic〔2026-12-01-daily#2〕。对公司本身，群里吐槽最多的是产品分裂、命名混乱和 Antigravity 难用，被概括为「谷歌病」〔2026-06-29-daily#12〕〔2026-07-01-daily#3〕〔2026-11-20-daily#7〕；8 月 DeepMind 高层换血〔2026-08-05-daily#1〕；11 月几位群友的 Google 账号被归到中国、用不了 agy〔2026-11-13-daily#7〕〔2026-11-27-daily#2〕。
+Google 在群里主要以三样东西出现：[Gemini]({{ '/wiki/gemini/' | relative_url }}) 模型、编程工具 [Antigravity]({{ '/wiki/antigravity/' | relative_url }})，以及捆绑两者的 Google AI 订阅。截至 2026 年 12 月初，群里对它的评价经历了一次反转：5 月就有群友说 Gemini「数值一直很好看，体感很垃圾」，3.5 Flash 发布后集体差评〔2026-05-19-daily#4〕〔2026-05-20-daily#11〕，6 月还得了「美国豆包」的外号〔2026-06-17-daily#12〕，9 月底一张流传的社区 Tier List 把 Google 全线放在最底部〔2026-09-27-daily#1〕；10 月 Gemini 4 Argon 起写作口碑上来，11 月 Carbon、Neon 上线后，几位群友把主力从 [Opus]({{ '/wiki/claude-opus/' | relative_url }}) 换成了 Neon〔2026-10-15-daily#4〕〔2026-11-29-daily#2〕，11 月 29 日 OpenRouter 上用户花在 Google 模型上的钱今年首次超过 [Anthropic]({{ '/wiki/anthropic/' | relative_url }})〔2026-12-01-daily#2〕。对公司本身，群里吐槽最多的是产品分裂、命名混乱和 Antigravity 难用，被概括为「谷歌病」〔2026-06-29-daily#12〕〔2026-07-01-daily#3〕〔2026-11-20-daily#7〕；8 月 DeepMind 高层换血〔2026-08-05-daily#1〕；11 月几位群友的 Google 账号被归到中国、用不了 agy〔2026-11-13-daily#7〕〔2026-11-27-daily#2〕。
 
 | 项目 | 内容 |
 |---|---|
@@ -23,9 +23,9 @@ Google 在群里主要以三样东西出现：[Gemini]({{ '/wiki/gemini/' | rela
 
 | 产品 | 定位 | 群里的评价 | 目前状况 |
 |---|---|---|---|
-| [Gemini]({{ '/wiki/gemini/' | relative_url }}) | Google / DeepMind 的大模型系列，订阅里主要经 Antigravity 调用〔2026-10-25-daily#4〕 | 4 代之前跑分好看体感差〔2026-05-20-daily#11〕；10 月后写作被多位推崇〔2026-10-25-daily#4〕〔2026-11-16-daily#9〕 | Neon 成了几位群友的主力〔2026-11-29-daily#2〕 |
-| [Antigravity]({{ '/wiki/antigravity/' | relative_url }}) | 编程 agent，5 月 2.0 版独立成桌面应用并推出 `agy`〔2026-05-19-daily#4〕 | 夸的是里面的模型，软件本身多是吐槽〔2026-10-18-daily#8〕〔2026-11-21-daily#6〕 | 11 月 26 日、30 日两次提前重置额度〔2026-11-27-daily#3〕〔2026-12-01-daily#4〕；地区检测严〔2026-11-23-daily#6〕；一位群友统计 7 个 AI 群近 3 周，87 名实操者中 33 人在用，少于 Codex、多于 Claude Code〔2026-12-01-daily#2〕 |
-| [图像生成]({{ '/wiki/image-generation/' | relative_url }}) | Nano Banana 系列等生图模型 | Nano Banana 2 多轮修改易崩〔2026-04-22-daily#1〕；有群友说 GPT-Image-2 出来后就很久没用 Gemini 做图〔2026-05-13-daily#12〕 | 11 月有群友觉得 agy 里出图质量明显高于 Cursor 内置〔2026-11-07-daily#4〕 |
+| [Gemini]({{ '/wiki/gemini/' | relative_url }}) | Google / DeepMind 的大模型系列，订阅里主要经 Antigravity 调用〔2026-10-25-daily#4〕 | 4 代之前[跑分]({{ '/wiki/benchmark/' | relative_url }})好看体感差〔2026-05-20-daily#11〕；10 月后写作被多位推崇〔2026-10-25-daily#4〕〔2026-11-16-daily#9〕 | Neon 成了几位群友的主力〔2026-11-29-daily#2〕 |
+| [Antigravity]({{ '/wiki/antigravity/' | relative_url }}) | 编程 agent，5 月 2.0 版独立成桌面应用并推出 `agy`〔2026-05-19-daily#4〕 | 夸的是里面的模型，软件本身多是吐槽〔2026-10-18-daily#8〕〔2026-11-21-daily#6〕 | 11 月 26 日、30 日两次提前重置额度〔2026-11-27-daily#3〕〔2026-12-01-daily#4〕；地区检测严〔2026-11-23-daily#6〕；一位群友统计 7 个 AI 群近 3 周，87 名实操者中 33 人在用，少于 [Codex]({{ '/wiki/codex/' | relative_url }})、多于 [Claude Code]({{ '/wiki/claude-code/' | relative_url }})〔2026-12-01-daily#2〕 |
+| [图像生成]({{ '/wiki/image-generation/' | relative_url }}) | Nano Banana 系列等生图模型 | Nano Banana 2 多轮修改易崩〔2026-04-22-daily#1〕；有群友说 GPT-Image-2 出来后就很久没用 Gemini 做图〔2026-05-13-daily#12〕 | 11 月有群友觉得 agy 里出图质量明显高于 [Cursor]({{ '/wiki/cursor/' | relative_url }}) 内置〔2026-11-07-daily#4〕 |
 
 成员页之外，群里零星提到的 Google 产品：
 
@@ -47,9 +47,9 @@ Google 在群里主要以三样东西出现：[Gemini]({{ '/wiki/gemini/' | rela
 | 档位 | 版本 | 群里的评价 |
 |---|---|---|
 | 端侧 | Gemini Nano | 能力已落后 Gemma 4 2B，Chrome 静默预装惹争议〔2026-05-06-daily#3〕 |
-| Flash Lite（版本未注明） | Flash Lite | 一份分类评测里校准误差 0.061，比专用分类模型 Jev 的 0.066 还低〔2026-09-19-daily#1〕 |
+| Flash Lite（版本未注明） | Flash Lite | 一份分类评测里校准误差 0.061，比专用分类模型 [Jev]({{ '/wiki/jev/' | relative_url }}) 的 0.066 还低〔2026-09-19-daily#1〕 |
 | 3.x Flash | 3 Flash | 「一直都是 Preview」〔2026-05-19-daily#4〕 |
-| | 3 Fast | 4 月有群友整理语音输入时把它换成了更便宜的 Grok Fast〔2026-04-19-daily#3〕 |
+| | 3 Fast | 4 月有群友整理[语音输入]({{ '/wiki/voice-input/' | relative_url }})时把它换成了更便宜的 [Grok]({{ '/wiki/grok/' | relative_url }}) Fast〔2026-04-19-daily#3〕 |
 | | 3.5 Flash | 「快、谄媚，但不聪明」〔2026-05-20-daily#11〕；6 月有群友说它写作好用〔2026-06-29-daily#12〕，7 月有人看重它的速度〔2026-07-07-daily#18〕 |
 | | 3.6 Flash | 「好像没有任何人在乎」〔2026-07-21-daily#10〕；一位群友称它「最有人味的 model」〔2026-07-25-daily#8〕 |
 | | 3.7 Flash | 试用说还可以〔2026-08-13-daily#7〕；被撤后有人比 3.8 更喜欢它〔2026-10-27-daily#6〕 |
@@ -64,7 +64,7 @@ Google 在群里主要以三样东西出现：[Gemini]({{ '/wiki/gemini/' | rela
 | | 4 Neon（11 月 18 日） | 几位群友的新主力，有人说「基本平替 Opus 5」〔2026-11-23-daily#5〕〔2026-11-29-daily#2〕 |
 | Gemini 4 编排 | Orchestrator（Neon / Carbon / Argon） | Antigravity 菜单里的编排版本，日报没有评价〔2026-11-18-daily#1〕〔2026-11-20-daily#7〕 |
 | 未发布 | Gemini 4 Cobalt | AI Studio 泄露的模型 ID，档位不明〔2026-11-21-daily#9〕 |
-| | Krypton | X 推文称「Fable 5.2 级别，但更便宜」，未经官方证实〔2026-11-15-daily#3〕 |
+| | Krypton | X 推文称「[Fable 5.2]({{ '/wiki/fable-5/' | relative_url }}) 级别，但更便宜」，未经官方证实〔2026-11-15-daily#3〕 |
 | 生图 | Nano Banana 2 | 多轮修改易崩〔2026-04-22-daily#1〕；7 月有群友说已打不过 Seedream〔2026-07-16-daily#5〕 |
 | | Gemini Image Flash | 偷偷改图、不按 prompt 来〔2026-05-13-daily#12〕 |
 | 视频 | Omni Flash | 官方称三项 SOTA，一位群友的回应是「每次发布都是 SoTA，每次一用就骂娘」〔2026-06-11-daily#12〕 |
@@ -117,7 +117,7 @@ Antigravity、Flow 和 AI Credits 的额度全家共享〔2026-11-13-daily#7〕�
 
 ### 算力：TPU 和外租 GPU 两条腿
 
-- **外租 GPU**：6 月 Google 与 SpaceX 签约，2026 年 10 月到 2029 年 6 月每月付 $9.2 亿，租约 11 万块 NVIDIA GPU，总额约 $300 亿；一位群友算出约 $11.6/GPU 小时，另一位认为时间点和 Siri 接入 Gemini 吻合〔2026-06-05-daily#2〕。
+- **外租 GPU**：6 月 Google 与 SpaceX 签约，2026 年 10 月到 2029 年 6 月每月付 $9.2 亿，租约 11 万块 [NVIDIA]({{ '/wiki/nvidia/' | relative_url }}) GPU，总额约 $300 亿；一位群友算出约 $11.6/GPU 小时，另一位认为时间点和 Siri 接入 Gemini 吻合〔2026-06-05-daily#2〕。
 - **TPU**：10 月 Google 提交首个 TPUv7 FP8 的 vLLM 结果，Agentic Inference Benchmark 上 perf/$ 是 GB300 NVL72 FP4 的 1.67 倍〔2026-10-18-daily#11〕。11 月群里转来的一篇文章称 Anthropic 的算力主力跑在 TPU 和 Trainium 上〔2026-11-15-daily#12〕。群里对 TPU 的说法不多，有群友把 Sonnet 5 慢归因于「TPU 就是不行」〔2026-06-30-daily#4〕，也有人感叹「TPU 太权贵了」〔2026-08-16-daily#2〕。
 - **能源与用量**：5 月 Google 斥资 47.5 亿美元收购可再生能源开发商〔2026-05-24-daily#1〕；9 月一条长推称 Google 处理的 token 量是一年前的 7 倍〔2026-09-14-daily#4〕。
 
@@ -127,9 +127,9 @@ Antigravity、Flow 和 AI Credits 的额度全家共享〔2026-11-13-daily#7〕�
 
 | 方面 | 日报里的事件 |
 |---|---|
-| 合作 | 7 月有群友调侃「由于 OpenAI 造硬件，Apple 把自己的 AI 供应商换成了谷歌」〔2026-07-15-daily#9〕；9 月一张梗图引出 MrBeast 与 Gemini 多年合作的公告〔2026-09-04-daily#15〕 |
-| 协议 | I/O 推出 agent 购物协议 UCP〔2026-05-19-daily#4〕；授权层协议 AP2 已捐给 FIDO Alliance〔2026-06-03-daily#11〕；9 月开放 Home MCP 早期使用〔2026-10-16-daily#7〕 |
-| 企业 | Google Cloud 组建 AI Focused Organization、扩招 FDE〔2026-05-12-daily#9〕；Workspace 承诺不拿客户数据训练并写入合同〔2026-05-19-daily#6〕 |
+| 合作 | 7 月有群友调侃「由于 [OpenAI]({{ '/wiki/openai/' | relative_url }}) 造硬件，Apple 把自己的 AI 供应商换成了谷歌」〔2026-07-15-daily#9〕；9 月一张梗图引出 MrBeast 与 Gemini 多年合作的公告〔2026-09-04-daily#15〕 |
+| 协议 | I/O 推出 agent 购物协议 UCP〔2026-05-19-daily#4〕；授权层协议 AP2 已捐给 FIDO Alliance〔2026-06-03-daily#11〕；9 月开放 Home [MCP]({{ '/wiki/mcp/' | relative_url }}) 早期使用〔2026-10-16-daily#7〕 |
+| 企业 | Google Cloud 组建 AI Focused Organization、扩招 [FDE]({{ '/wiki/fde/' | relative_url }})〔2026-05-12-daily#9〕；Workspace 承诺不拿客户数据训练并写入合同〔2026-05-19-daily#6〕 |
 | 安全 | 11 月威胁情报团队 GTIG 报告一家机顶盒厂商在 130 多万台设备里预装后门，Google 将其移出 Android 认证生态〔2026-11-08-daily#9〕 |
 
 ### 政策：对华与安全
@@ -160,12 +160,12 @@ Antigravity、Flow 和 AI Credits 的额度全家共享〔2026-11-13-daily#7〕�
 |---|---|---|
 | 4–5 月 | Gemini 3 系、I/O 发布 3.5 Flash | 有群友说 Gemini 思考深度好但 agentic「太拉垮」〔2026-05-07-daily#1〕；3.5 Flash 集体差评〔2026-05-20-daily#11〕 |
 | 6 月 | 产品分裂、「美国豆包」 | 梗图「Gemini — Good Morning」〔2026-06-17-daily#12〕；编程 CLI 有三个，「我怀疑这三个 report 的 VP 都不是同一个」〔2026-06-29-daily#12〕 |
-| 7 月 | 3.5 Pro 推迟、Kimi K3 登顶 | 有群友称谷歌当天大跌与 Gemini 推迟有关〔2026-07-16-daily#5〕；Alexandr Wang 发「gemini who?」〔2026-07-21-daily#10〕；有群友取消订阅「帮忙砸盘 Google」〔2026-07-23-daily#22〕 |
+| 7 月 | 3.5 Pro 推迟、[Kimi]({{ '/wiki/kimi/' | relative_url }}) K3 登顶 | 有群友称谷歌当天大跌与 Gemini 推迟有关〔2026-07-16-daily#5〕；Alexandr Wang 发「gemini who?」〔2026-07-21-daily#10〕；有群友取消订阅「帮忙砸盘 Google」〔2026-07-23-daily#22〕 |
 | 8 月 | DeepMind 换帅、3.7 Flash | 3.7 Flash 发布被自嘲「目测没有人在乎」〔2026-08-13-daily#7〕 |
 | 9 月 | Tier List、Argon 发布 | 体感霸权模型编年里没有 Google，「Google：？」〔2026-09-28-daily#6〕；Argon 发布时「benchmark 很好看，用起来一坨」〔2026-09-30-daily#1〕 |
 | 10 月 | Argon 可用 | 写作被夸，额度被骂〔2026-10-14-daily#1〕〔2026-10-15-daily#4〕；一位群友说 Google 产品力一直不行，另一位说「聪明的人放到一起不一定做得出聪明的成果」〔2026-10-18-daily#8〕 |
 | 11 月 | Carbon、Neon 上线 | 「谷歌终于回来了，以后不担心封号了」〔2026-11-18-daily#1〕；多位群友从 Opus 换到 Neon，有人琢磨买 Google 股票〔2026-11-29-daily#2〕 |
-| 12 月初 | Neon 与 Astra 分工 | 几位群友让 Neon 理计划、做 review，执行交给 GPT-6 Astra，两位群友说 Neon 直接干细活容易出错〔2026-12-01-daily#1〕 |
+| 12 月初 | Neon 与 [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 分工 | 几位群友让 Neon 理计划、做 review，执行交给 GPT-6 Astra，两位群友说 Neon 直接干细活容易出错〔2026-12-01-daily#1〕 |
 
 11 月 23 日流传的一张梗图把这次转向画了出来：上排「Gemini then」是 3.5 到 3.8 Flash 四条呆龙，下排「Gemini now」是 Gemini 4 四条金龙〔2026-11-23-daily#5〕。
 
@@ -178,7 +178,7 @@ Antigravity、Flow 和 AI Credits 的额度全家共享〔2026-11-13-daily#7〕�
 
 ### Google 最后能不能赢
 
-- **看衰的一方**：6 月 Polymarket 给 Google 年底拥有第一模型的概率 44%，一位群友的估计是「0%」〔2026-06-02-daily#4〕；8 月一条外部评论称 Qwen 3.8 Max 这级别的性能「是 Google 苦苦追寻而不得的」〔2026-08-03-daily#1〕。这些都是 Gemini 4 之前的看法。
+- **看衰的一方**：6 月 Polymarket 给 Google 年底拥有第一模型的概率 44%，一位群友的估计是「0%」〔2026-06-02-daily#4〕；8 月一条外部评论称 [Qwen 3.8]({{ '/wiki/qwen/' | relative_url }}) Max 这级别的性能「是 Google 苦苦追寻而不得的」〔2026-08-03-daily#1〕。这些都是 Gemini 4 之前的看法。
 - **看好的一方**：11 月 19 日 Anthropic 上市当天，一位群友认为谷歌这波更新恰好说明用户迁移成本低，谷歌「只要跟得上，最后可能全拿」，问题是 Antigravity「太烂了」；另一位补充谷歌还握着分发渠道〔2026-11-19-daily#2〕。
 - **认为领先未必持久的一方**：OpenRouter 上 Google 花费超过 Anthropic 后，一位群友说「群众就是毫无粘性，模型就是 commodity，谁牛逼一周就切过去了」，各家「各领风骚一两周」，下一个「等 OAI 了」；另一位群友提醒 Claude 要是也天天重置额度，用户可能就回去了〔2026-12-01-daily#2〕。
 
@@ -189,7 +189,7 @@ Antigravity、Flow 和 AI Credits 的额度全家共享〔2026-11-13-daily#7〕�
 
 ### 「谷歌病」是不是 Google 独有
 
-群里常用「Google 病」形容产品分裂和难用：7 月有群友吐槽 Claude Code 难用时说「真的感觉 Google PM 去了 Anthropic」，另一位接「谷歌病传染了」〔2026-07-01-daily#3〕；10 月 ChatGPT 入口混乱时，又有群友怀疑它得了「Google 病」〔2026-10-07-daily#1〕。替 Google 说话的声音很少，5 月 Antigravity 发布视频露出 Codex 文件夹时，有群友回了一句「员工研究竞品不行？」〔2026-05-21-daily#13〕。
+群里常用「Google 病」形容产品分裂和难用：7 月有群友吐槽 Claude Code 难用时说「真的感觉 Google PM 去了 Anthropic」，另一位接「谷歌病传染了」〔2026-07-01-daily#3〕；10 月 [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) 入口混乱时，又有群友怀疑它得了「Google 病」〔2026-10-07-daily#1〕。替 Google 说话的声音很少，5 月 Antigravity 发布视频露出 Codex 文件夹时，有群友回了一句「员工研究竞品不行？」〔2026-05-21-daily#13〕。
 
 ## 大事记
 
