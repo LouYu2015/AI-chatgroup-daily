@@ -3,7 +3,7 @@ layout: wiki
 title: Local Models and Inference
 wiki_id: local-inference
 kind: concept
-updated: 2026-12-03
+updated: 2026-12-06
 permalink: /wiki/local-inference/
 ---
 
@@ -50,11 +50,13 @@ Bottom line: on NVIDIA cards, NInfer has the strongest single-GPU prefill and ru
 |---|---|---|
 | SGLang | CUDA, single or multi-GPU | @Attentive Panda said it was miles ahead〔2026-08-08-daily#4〕; switching the backend from triton to flashinfer made decoding at 82K context three times faster〔2026-08-18-daily#4〕; in August the master branch had a performance regression and tended to hang under concurrent tasks〔2026-08-23-daily#4〕〔2026-08-24-daily#10〕 |
 | NInfer | 5090 only, with specific Qwen weights | Handwritten C++/CUDA, strong at high concurrency and prefill〔2026-08-25-daily#6〕; @Big Day in the Group runs one instance per card on three cards with cache-aware load balancing〔2026-09-04-daily#6〕 |
+| basalt | Blackwell only, built for nvfp4 | In early December @Elegant Magpie passed along that it runs qwen4 35b a3b with prefill "breaking 30,000", which he found even more startling than NInfer; this is one member relaying it, and nobody in the group has tested it〔2026-12-06-daily#5〕 |
 | vLLM | CUDA | Did not support three GPUs in June〔2026-06-20-daily#4〕; in August, paired with unsloth's NVFP4 build, it managed only 28 tok/s on a 5090〔2026-08-16-daily#2〕; the first choice for two GPUs behind one port with a large KV pool〔2026-10-03-daily#2〕 |
 | llama.cpp / Ollama | General purpose | The fallback for three GPUs〔2026-06-20-daily#4〕; when SGLang segfaulted, @Big Day in the Group switched to ollama and got 103 tok/s〔2026-08-16-daily#2〕; neither uses Apple's separate ANE〔2026-10-15-daily#2〕 |
 | MLX / mlx-serve / oMLX | Apple Silicon | On the M5 Ultra, mlx-serve's prefill is about twice TensorFold's〔2026-10-03-daily#3〕; a forum test used oMLX to run DeepSeek V4.1 Flash〔2026-10-17-daily#3〕 |
 | ds4 | Mac Metal | antirez's DeepSeek V4 Flash engine written in pure C, compatible with the [OpenAI]({{ '/wiki/openai/' | relative_url }}), Anthropic and Codex protocols; the KV cache is written to disk and survives restarts〔2026-05-22-daily#6〕 |
 | Strata | PCs with 12GB+ of VRAM | MoE offload that fits the 125B Flash-Next onto a single GPU; one line of `ANTHROPIC_BASE_URL` connects it to Claude Code; handles requests only one at a time〔2026-10-02-daily#2〕 |
+| EwokOS / KUDA | Edge devices (Jetson, Qualcomm boards) | Reported by media in early December: an OS written by one person, with a CUDA compatibility layer; on an 8GB Jetson Orin Nano its 4-bit decoding is 1.46–1.53x the speed of llama.cpp; no data center GPU results and no third-party reproduction; one member worried about licensing, and another said "who would actually dare to use one?"〔2026-12-05-daily#3〕 |
 
 Most deployments in the group turn on speculative decoding (MTP, DFlash2), and the gain depends on content and setup:
 - **MTP acceptance rate varies with content**: for Qwen 3.8-27B it is 76% on code, 90% on structured output and only 37% on creative writing, so speed drops much more when writing〔2026-08-17-daily#2〕; overall acceptance on 3.8 is lower than on 3.6〔2026-08-17-daily#1〕.
@@ -181,6 +183,7 @@ The root of the problem is utilization: a good experience means leaving the GPU 
 | RTX 5090 | MSRP $2,000 → $4,300–5,000 new | August | 〔2026-08-24-daily#8〕 |
 | RTX 5090 | $6,000 from US scalpers; in China, from just over ¥30,000 to ¥50,000 in two months | September | 〔2026-09-21-daily#6〕 |
 | RTX 5090 | One member said it already costs €8,000 where he is (Europe); another said the Black Friday deals had sold out | November | 〔2026-11-26-daily#6〕 |
+| RTX 5090 modded to 96G | Listed on Xianyu (a Chinese secondhand marketplace) at ¥119,000 (the page gives an original price of ¥169,000); a member said he has yet to see results from a real card running | December | 〔2026-12-06-daily#5〕 |
 | RTX PRO 6000 | $8,000 in May → $16,000 in September | September | 〔2026-09-03-daily#6〕〔2026-09-16-daily#7〕 |
 | Mac Studio M5 Ultra | 96GB $6,799; 256GB $10,799 | August | 〔2026-08-25-daily#1〕 |
 | Mac Studio M5 Ultra 256G | Nearly ¥100,000 in China | November | 〔2026-11-12-daily#8〕 |

@@ -3,7 +3,7 @@ layout: wiki
 title: Evals and Benchmarks
 wiki_id: benchmark
 kind: concept
-updated: 2026-12-02
+updated: 2026-12-09
 permalink: /wiki/benchmark/
 ---
 
@@ -26,6 +26,7 @@ Bottom line: the most common complaint in the group is "great on benchmarks, bad
 - **Gemini**: after Gemini 3.5 Flash came out in May 2026, several members panned it. One summed it up as "impressive on the leaderboards, a total idiot when it actually does the work," and a widely shared cartoon said it had "seriously overdrawn the public's trust in Gemini benchmark numbers" 〔2026-05-20-daily#11〕. In late September, Gemini 4 Argon's official table had it in first place on most rows. One member's reaction: "Feels like every time, Gemini's benchmarks look great and it's garbage to use." Another replied simply "benchmaaaaaaaaaaaaxing" 〔2026-09-30-daily#1〕. See [Gemini]({{ '/wiki/gemini/' | relative_url }}).
 - **Chinese models**: in July, a member said [GLM-5.2]({{ '/wiki/glm/' | relative_url }}) scores well on the leaderboards but in practice is "worse than 5.5," and that "Chinese models' scores and real performance don't line up" 〔2026-07-16-daily#3〕. When DeepSeek V4.1 Flash launched in September, a member said "I can't trust benchmarks anymore. Every time they beat [Sol]({{ '/wiki/gpt-sol/' | relative_url }}) and trample Fable, then you use it and it's a pile of crap," though he also said 4.1 felt good to use 〔2026-09-10-daily#5〕. In October, V4.1-Flash-1017 fixed 38.7 bugs for $1.01 on Bug Hunt. One member tested it and said it couldn't beat 5.6; another said Chinese models all score well but fall a bit short in practice; and one member guessed that distillation leaves them generalizing worse than their benchmark scores suggest, "not that they're deliberately gaming the benchmarks" 〔2026-10-17-daily#2〕. See [DeepSeek]({{ '/wiki/deepseek/' | relative_url }}).
 - **Problems that are spelled out too clearly**: in the AA Intelligence Index v5.0.2 from early December, [GPT-6.2 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) and Gemini 4 Neon both scored 62. A member asked why Astra feels noticeably dumber in actual use. Another member's explanation: benchmark authors state their problems very clearly, and GPT is excellent when the plan is clear, but on "make-a-wish" or vague tasks it just goes "uh, duh" 〔2026-12-02-daily#3〕.
+- **Verifiable tasks vs. judgment tasks**: in early December a member wrote up notes on a conversation with Andrew Ng. Ng was talking about agent development, not benchmarks, so this is included only as a related reference point: he thinks the gap in AI's ability between verifiable tasks (whether the tests pass, whether a proof is correct) and judgment tasks (architecture choices, trade-offs between approaches) is bigger than many people think 〔2026-12-07-daily#3〕.
 - **Evidence the other way**: in July, when [Kimi]({{ '/wiki/kimi/' | relative_url }}) K3 was rumored to have gamed the benchmarks, one member said his own experience outside the leaderboards matched them exactly 〔2026-07-21-daily#1〕. Another member said that on his own non-public test set, Kimi also beat Opus by several points 〔2026-07-21-daily#2〕. In September, members also said the conclusions of Vector DB Bench matched their own experience 〔2026-09-14-daily#7〕.
 - **The gap may be in the user**: the same day, the member who had sided with hands-on feel reflected that Kimi couldn't match GPT on subscription price or on execution, so "when it feels worse than the benchmarks, you naturally assume it gamed them," and the combination of Fable plus Sol may have also set the bar too high 〔2026-07-21-daily#1〕.
 
@@ -89,6 +90,8 @@ Bottom line: when reading tables from labs and third parties, members and the da
 - **Counting blank cells as wins**: in October a member mocked Meta for "still releasing models that [Qwen]({{ '/wiki/qwen/' | relative_url }}) beats into the ground." The daily digest checked and found that many of the "leads" in Muse Glimmer's table were on rows where Qwen3.8-27B had no published number 〔2026-10-19-daily#5〕.
 - **Merged columns**: at the Opus 5 launch in July, a member noticed that the first column on Fable's launch page actually took the higher of Mythos 5 and Fable 5, so scores marked with * can't be compared as Fable's own 〔2026-07-24-daily#2〕.
 - **The lab's own harness**: the DeepSWE score of 54.4 that DeepSeek advertised for V4 Flash in August was achieved with its in-house harness 〔2026-08-02-daily#4〕.
+- **Mixing machine judging with human judging**: in early December, a first-week research note on MiniMax M4 that a member had AI compile pointed out that the officially advertised WebDev score of 1725 is machine-judged, while competitors' scores come from blind human votes 〔2026-12-07-daily#1〕.
+- **Unequal sample counts**: in a report on Omni-Reason-1 shared in the group in December, the model was tested on 5 samples per task and passed a task only if at least 3 were completed, while the commercial models were tested on just 1 sample per task 〔2026-12-09-daily#1〕.
 - **Reporting only the best run**: Vector DB Bench takes the best of three runs. Fable 5.1's three runs differed by more than 50%, Astra's by less than 10%, and Hy4-dev's average was far worse than its ranking implied 〔2026-09-14-daily#7〕.
 - **Distortion through retelling**: in November, MIT's claim that "changing 0.016% of Astra's weights took MATH-500 from 7.9% to 48.1%" was checked against the logs, which showed that 576 of the 579 newly correct problems had originally been infinite loops cut off at the limit 〔2026-11-03-daily#10〕. As one member joked: "If you only read WeChat articles, models were already omnipotent back in the Sonnet 3.5 days" 〔2026-10-30-daily#5〕.
 
@@ -108,9 +111,11 @@ Bottom line: several members maintain private test sets, mostly drawn from their
 | Double-blind A/B | 22 changes across 11 repos, two runs each at high and medium, compared in blind review | Shared by one member, September 〔2026-09-23-daily#8〕 |
 | Capability-boundary log | Automatically extract tasks from everyday context, and retest only the parts that could change a judgment | @Cheerful Penguin, October 〔2026-10-18-daily#3〕〔2026-10-25-daily#9〕 |
 | Homemade set plus human blind picks | Build your own test set, then do human side-by-side (SBS) blind picks on the results | One member, November 〔2026-11-18-daily#3〕 |
+| Long-context testing on the official set | Test MiniMax M4 through the text-only API with the official MRCR V2 dataset and metric, broken down by context length | @Lively Alpaca, December 〔2026-12-07-daily#1〕 |
 
 - **Judge the output, don't freeze the trajectory**: in September a member asked how to compare models whose tool-call chains differ. Another's answer: score or verify the final output directly; frozen snapshots exist only to make the task state reproducible 〔2026-09-11-daily#13〕.
 - **Results of the double-blind test**: at both effort levels, Opus 5.5 passed 44/44 of the original commits' tests; high was about 30% slower and used about 30% more tokens. In blind review high won 16 pairs and medium won 7, but a sign test gave p≈0.09, and the reviewer itself was Opus 5.5 high 〔2026-09-23-daily#8〕.
+- **Break long context down by length**: in @Lively Alpaca's MRCR test, M4 scored 93.46 (out of 100) in the 128K bracket, on par with GPT-6.2 Sol, but only 48.92 in the 256K–512K bracket. M4 can't run the official 1M bracket, because the input plus max_tokens exceeds its API limit, so only a trimmed variant of about 900K could be tested; its score of 43.94 is not directly comparable with the official 1M bracket 〔2026-12-07-daily#1〕.
 - **Saturation and blind spots**: @Cheerful Penguin's takeaway from actually running it was that ordinary problems saturate quickly. A good benchmark exposes its own blind spots, for example "all the original tests passed, but the first frame after a restart was lost," and findings like that should become acceptance criteria for the next round 〔2026-10-18-daily#3〕.
 
 ## Key numbers
@@ -125,6 +130,7 @@ Bottom line: several members maintain private test sets, mostly drawn from their
 | About 10 | Benchmarks shared by every lab across 145 models and 625 benchmark variants | 2026-09 | 〔2026-09-03-daily#9〕 |
 | 4–20x | NUS testing: how much higher error rates were on its own audio data than on public benchmarks | 2026-11 | 〔2026-11-09-daily#13〕 |
 | 15 problems | Number of problems in SemiAnalysis GDPx's software engineering domain | 2026-11 | 〔2026-11-26-daily#1〕 |
+| 93.46 / 48.92 | One member's MRCR V2 scores for MiniMax M4 (out of 100): 128K / 256K–512K brackets | 2026-12 | 〔2026-12-07-daily#1〕 |
 
 ## Debates and disagreements
 
@@ -166,3 +172,4 @@ Bottom line: several members maintain private test sets, mostly drawn from their
 | 2026-09 | Astra's ARC-AGI-3 results start an argument over harness methodology; controversy over AA's reweighting; double-blind effort test 〔2026-09-03-daily#1〕〔2026-09-10-daily#5〕〔2026-09-23-daily#8〕 |
 | 2026-10 | Bug Hunt scores don't match hands-on feel, prompting personal benchmark setups; AA v5.0 is slammed as "nonsense" 〔2026-10-17-daily#2〕〔2026-10-18-daily#3〕〔2026-10-29-daily#3〕 |
 | 2026-11 | MaxxBench shows slight edits to problems open a 23-point gap; the group is skeptical of both the GDPx leaderboard and outside KOLs' bad reviews of GPT-6.2 〔2026-11-08-daily#11〕〔2026-11-18-daily#3〕〔2026-11-26-daily#1〕 |
+| 2026-12 | Astra and Neon tie on AA v5.0.2 but feel quite different in use, which a member attributes to benchmark problems being spelled out too clearly; a member's long-context test of MiniMax M4 shows a clear drop past 128K, with only 48.92 in the 256K–512K bracket 〔2026-12-02-daily#3〕〔2026-12-07-daily#1〕 |

@@ -3,11 +3,11 @@ layout: wiki
 title: AI and Mathematics
 wiki_id: ai-math
 kind: concept
-updated: 2026-11-30
+updated: 2026-12-08
 permalink: /wiki/ai-math/
 ---
 
-When the group talks about "AI and mathematics", it means frontier models working on open problems, proving or disproving conjectures, formal verification in Lean, and how mathematicians themselves use AI in their research. The daily digests first mentioned the topic in April, with a report on an amateur who used [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) to crack an old conjecture〔2026-04-26-daily#6〕. Discussion picked up in May after an [OpenAI]({{ '/wiki/openai/' | relative_url }}) internal model disproved the Erdős unit distance conjecture〔2026-05-22-daily#1〕. Since then some company has announced new results almost every month, several of them accompanied by disputes over verification, citation or credit〔2026-08-13-daily#8〕〔2026-09-08-daily#2〕〔2026-10-09-daily#1〕. The member with the most first-hand experience is @Steadfast Marten: in June he was already using AI in his research and experimenting with writing a math [harness]({{ '/wiki/harness/' | relative_url }})〔2026-06-06-daily#4〕, and from July on he used [Fable 5]({{ '/wiki/fable-5/' | relative_url }}) and [GPT-5.6 Sol]({{ '/wiki/gpt-sol/' | relative_url }}) to attack his own open problems, sharing his workflow along the way〔2026-07-02-daily#4〕〔2026-07-11-daily#4〕〔2026-07-18-daily#15〕. As of late November 2026, the focus is the proof of the Riemann hypothesis announced by [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) mathematician Levent Alpöge together with Claude. According to reports, a joint statement from the Lean FRO and the Mathlib Initiative certified the proof, and MIT and the University of Waterloo independently rechecked a compressed version; but there is no human-readable paper yet, and the Clay Mathematics Institute still lists the problem as unsolved〔2026-11-20-daily#1〕〔2026-11-21-daily#1〕〔2026-11-29-daily#7〕.
+When the group talks about "AI and mathematics", it means frontier models working on open problems, proving or disproving conjectures, formal verification in Lean, and how mathematicians themselves use AI in their research. The daily digests first mentioned the topic in April, with a report on an amateur who used [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) to crack an old conjecture〔2026-04-26-daily#6〕. Discussion picked up in May after an [OpenAI]({{ '/wiki/openai/' | relative_url }}) internal model disproved the Erdős unit distance conjecture〔2026-05-22-daily#1〕. Since then some company has announced new results almost every month, several of them accompanied by disputes over verification, citation or credit〔2026-08-13-daily#8〕〔2026-09-08-daily#2〕〔2026-10-09-daily#1〕. The member with the most first-hand experience is @Steadfast Marten: in June he was already using AI in his research and experimenting with writing a math [harness]({{ '/wiki/harness/' | relative_url }})〔2026-06-06-daily#4〕, and from July on he used [Fable 5]({{ '/wiki/fable-5/' | relative_url }}) and [GPT-5.6 Sol]({{ '/wiki/gpt-sol/' | relative_url }}) to attack his own open problems, sharing his workflow along the way〔2026-07-02-daily#4〕〔2026-07-11-daily#4〕〔2026-07-18-daily#15〕. As of late November 2026, the focus is the proof of the Riemann hypothesis announced by [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) mathematician Levent Alpöge together with Claude. According to reports, a joint statement from the Lean FRO and the Mathlib Initiative certified the proof, and MIT and the University of Waterloo independently rechecked a compressed version; but there is no human-readable paper yet, and the Clay Mathematics Institute still lists the problem as unsolved〔2026-11-20-daily#1〕〔2026-11-21-daily#1〕〔2026-11-29-daily#7〕. In early December Alpöge claimed a further batch of results obtained with heavy use of Claude, including the abc conjecture (a uniform version over number fields), and the group argued over credit again, this time focused on unlimited access to internal models〔2026-12-08-daily#1〕.
 
 | Item | Details |
 |---|---|
@@ -21,7 +21,7 @@ When the group talks about "AI and mathematics", it means frontier models workin
 
 ### 1. What has AI actually achieved
 
-Bottom line: from May to November, results went from "a single conjecture disproved" to "batch releases of results on open problems" to "the Riemann hypothesis". But most of them come from company announcements or media reports, and almost nobody in the group can independently check the mathematics itself. The table is ordered by digest date, and the "Source" column separates official releases from secondhand reports.
+Bottom line: from May to early December, results went from "a single conjecture disproved" to "batch releases of results on open problems" to "the Riemann hypothesis". But most of them come from company announcements or media reports, and almost nobody in the group can independently check the mathematics itself. The table is ordered by digest date, and the "Source" column separates official releases from secondhand reports.
 
 | Date | Result | Model / team | Source | Verification or challenges |
 |---|---|---|---|---|
@@ -40,6 +40,8 @@ Bottom line: from May to November, results went from "a single conjecture dispro
 | November | Matrix multiplication exponent = 9/4; strongly polynomial linear programming | Credited to OpenAI | Paper screenshots | Abstracts only; nobody in the group checked them〔2026-11-24-daily#1〕 |
 | November | VP≠VNP (two papers) | One each from Claude and OpenAI | Paper screenshots | The abstract of the Claude paper says it has been formalized in Lean; not verified〔2026-11-24-daily#1〕 |
 | November | Quantum quasi-polynomial-time solution to search Module-LWE | Anthropic internal research version of Claude | Anthropic repository | The repository states it is not practical against real-world parameters such as ML-KEM's〔2026-11-30-daily#4〕 |
+| December | Settled the invariant subspace problem with a counterexample (5-page paper) | Not stated; said to be written by AI | A tweet retelling a Terence Tao live video | According to the retelling, Tao reviewed it page by page and at the end had [Kimi]({{ '/wiki/kimi/' | relative_url }}) break down the algebraic details, and was satisfied with the result; nobody in the group checked the original video〔2026-12-07-daily#6〕 |
+| December | Claimed the abc conjecture (uniform version over number fields) and a batch of other results | Alpöge + an anonymous colleague + Claude | His own tweet | No verification seen in the group; the debate centered on credit〔2026-12-08-daily#1〕 |
 
 A few caveats:
 
@@ -57,11 +59,12 @@ Bottom line: when the group debates whether a result is real, it mainly looks at
 - **The checks that followed**: according to reports, the checks followed Kevin Buzzard's four criteria and were replayed on several independent kernels. A November 29 report said the compact version is only 76,000 lines, and MIT ran it offline on six kernels, all of which passed〔2026-11-21-daily#1〕〔2026-11-29-daily#7〕.
 - **Claude is in almost every link of the verification chain**: the checks were run with [Claude Code]({{ '/wiki/claude-code/' | relative_url }}), and the con-leche kernel was also written by Claude〔2026-11-21-daily#1〕. Anthropic's lattice cryptography repository states that so far only AI readers have checked "whether the statements are faithful to the paper"〔2026-11-30-daily#4〕.
 - **Verified is not understood**: Terence Tao said the proof "seems to bring to bear the full force of the Langlands program and modern developments in arithmetic geometry", and digesting it will take time〔2026-11-21-daily#1〕; Maynard and Shing-Tung Yau also pointed out that "confirming it is true" and "understanding why it is true" are two different things〔2026-11-29-daily#7〕.
+- **An AI paper reviewed by a human with AI's help**: a tweet shared in the group in early December said Terence Tao recorded an hour-long video reviewing the invariant subspace paper above. He first insisted on reading it the hard way without AI, and complained that the AI had deleted every trace of trial and error, like pulling a rabbit out of a hat; the proof turned out to be surprisingly elementary; near the end he had Kimi break down the algebraic details〔2026-12-07-daily#6〕.
 - **Human proofs get reviewed by AI too**: a purely human-written GRH draft made public the same day had problems spotted by several mathematicians using AI about 8 hours later; the update didn't say whether they were fatal〔2026-11-20-daily#3〕.
 
 ### 3. Who gets the credit
 
-Bottom line: at least four results have drawn disputes over credit, in three forms: AI reusing old work without citing it, companies colliding with human researchers, and the question of whether the human guide or the AI did the main work.
+Bottom line: at least five results have drawn disputes over credit, in three forms: AI reusing old work without citing it, companies colliding with human researchers, and the question of whether the human guide or the AI did the main work.
 
 | Event | Point of dispute | Views in the group |
 |---|---|---|
@@ -69,8 +72,9 @@ Bottom line: at least four results have drawn disputes over credit, in three for
 | Astra's ten results | The key argument for sphere packing had already appeared in a 2016 preprint | OpenAI added the citation but issued no item-by-item corrections〔2026-08-13-daily#8〕 |
 | Navier–Stokes | Buckmaster said OpenAI asked for a collaborator who works at Anthropic to be removed from the author list | One member basically believes Buckmaster; another thinks there's no hard evidence of stolen data〔2026-09-08-daily#2〕 |
 | Riemann hypothesis | A Zhihu user claiming to be Alpöge's classmate said it was "by no means done by AI on its own" | Some said the AI proved it; others said he chose the right game and wrote a good verifier〔2026-11-21-daily#2〕〔2026-11-22-daily#3〕 |
+| abc conjecture | Acer tweeted that most mathematicians with unlimited use of a powerful internal model could do much the same | Split into two camps; see "Big results: the model or the person" below〔2026-12-08-daily#1〕 |
 
-Another recurring claim is that the companies' internal models are stronger than the public ones. In July a Zhihu user said that "as far as he knows" all three companies have larger internal base models, available to fewer than a hundred scholars. One member worried this means ordinary people using public models can no longer produce results like these; another wasn't so sure〔2026-07-20-daily#2〕.
+Another recurring claim is that the companies' internal models are stronger than the public ones. In July a Zhihu user said that "as far as he knows" all three companies have larger internal base models, available to fewer than a hundred scholars. One member worried this means ordinary people using public models can no longer produce results like these; another wasn't so sure〔2026-07-20-daily#2〕. In December @Steadfast Marten said they couldn't get Levent-level results out of the public models, because the internal models are far stronger; another member guessed that Anthropic's internal model isn't necessarily stronger than OpenAI's〔2026-12-08-daily#1〕.
 
 ### 4. What happens to mathematicians
 
@@ -79,6 +83,8 @@ Bottom line: the group keeps citing Terence Tao's and Gowers's view that mathema
 - **A glut of proofs**: according to @Steadfast Marten, Tao said at the ICM that the race in future will be over who digests the answers first, not who solves the problem first〔2026-07-27-daily#4〕; in a November talk at Harvard, his advice to students was to sort out which abilities to keep for themselves and which to hand off to tools〔2026-11-30-daily#5〕.
 - **A refereeing crunch**: a joint statement by mathematicians said "releasing 700-plus files at once is not a display of scholarship but a display of power"〔2026-10-09-daily#1〕; 771 scholars came out against "slop mathematics", and OpenAI withdrew its sponsorship of Caltech's Mathathon〔2026-09-12-daily#6〕.
 - **Career impact**: one member passed on that a PhD advisor isn't planning to take on any more students, "in large part" because he thinks they may not find jobs afterwards〔2026-06-23-daily#6〕; another member said young researchers who don't yet have faculty positions can't write papers fast enough to keep up with the pace of new results〔2026-07-27-daily#3〕. The Verge's interview said probability, combinatorics and theoretical computer science are the most visibly affected〔2026-10-10-daily#13〕.
+- **Turning into gacha**: in December @80-HD said mathematics is turning into a gacha-style game of pulls, like some bench sciences. In his view the biggest effect is on something that used to be possible: spending a long time on one problem and still graduating or getting promoted without a big result〔2026-12-08-daily#1〕.
+- **AI fills the gaps**: one member drew an analogy with software reverse engineering. He thinks AI covers finding tricks, verifying tricks and doing the grunt work, so mathematicians can focus more on theory building; but the closer you get to open problems like P=NP, the harder it gets〔2026-12-08-daily#1〕.
 - **The economic view**: one member thinks value is shifting from "solving problems" to "posing and formulating problems", comparing it to online stores hitting brick-and-mortar shops: "at bottom it's an economic problem"〔2026-10-11-daily#6〕.
 
 ## Key numbers
@@ -95,6 +101,7 @@ Bottom line: the group keeps citing Terence Tao's and Gowers's view that mathema
 | 250,000 pages | Length of the Claude-generated draft of the Riemann hypothesis proof | November | 〔2026-11-20-daily#1〕 |
 | 17.4 million → 76,000 lines | Original and compact versions of the Lean proof of the Riemann hypothesis | November | 〔2026-11-29-daily#7〕 |
 | 67,000 | Open problems collected on mathdb.com, which a member recommended for "pulling gacha" (rolling for a problem to attack) | August | 〔2026-08-13-daily#12〕 |
+| 62,720 / 53,839 | Total problems on lefttosolve.com / of which unsolved | December | 〔2026-12-07-daily#7〕 |
 
 ## Debates and disagreements
 
@@ -102,6 +109,13 @@ Bottom line: the group keeps citing Terence Tao's and Gowers's view that mathema
 
 - **Those who think harnesses help**: a June digest, discussing the second batch of 1stproof results, said the early results seemed to confirm that harnesses calling public models beat bare models〔2026-06-15-daily#11〕; @Steadfast Marten's orchestration protocol in July solved several problems using sub-agents and multiple layers of auditing〔2026-07-18-daily#15〕; in August he was still developing his own harness, aiming to match the same results with 1/10 of the tokens〔2026-08-15-daily#9〕.
 - **Those who think they're worse than just using a new model**: the same person said in late July, "I think most ai4math harnesses on the market are worse than just giving gpt-5.6-sol ultra a prompt", and expected his own AI4Math attempts would most likely be obsolete before the next generation of models even arrived〔2026-07-27-daily#2〕; in August he said most current task-specific agents are guesswork, and publicly asked for controlled experiments showing an agent beating zero-shot〔2026-08-17-daily#9〕.
+
+### Big results: the model or the person
+
+After Alpöge claimed the abc conjecture with Claude's help in December, nobody in the group questioned his ability; the disagreement was over how to split the credit〔2026-12-08-daily#1〕.
+
+- **Those who think the model and compute are what matter**: @Steadfast Marten described an experiment in a math group he belongs to. One person claimed his results came from the way he guided the AI; others had people who knew nothing about the area simply hand the problem description to `/goal` without even reading the output, and every result came out, some of them better. His judgment is that with enough money to burn, Levent not giving a direction might have cost only about a week. @80-HD summed it up: pulling big results takes two things, unlimited tokens and a top-tier internal model〔2026-12-08-daily#1〕.
+- **Those who think human + AI still beats AI alone**: @80-HD also said you need real ability to get these results out: "if you can pull it out, chances are I can't". Another member thinks Levent stands out among the people pushing hard with AI, and that the experiment may simply have used problems that were too easy. Yet another added that picking the wrong direction just burns tokens for nothing; whether you can burn your way to a result depends on whether anyone has explored the path before, and may still take a flash of insight〔2026-12-08-daily#1〕.
 
 ### Should logical reasoning use natural language or formal language
 
@@ -125,6 +139,7 @@ Most of what follows is the experience of one person, @Steadfast Marten〔2026-0
 - **Long reasoning runs need to be resumable**: in July he had Fable 5 tackle an open problem in a single API call; after reasoning for 2 hours 9 minutes it hit the 128K output limit and was cut off. Two members suggested, respectively, having it output intermediate results, and having it output Lean proofs as checkpoints〔2026-07-02-daily#4〕.
 - **Try banning code**: in August he found that models did better when not allowed to write code and barely allowed to edit files; pure reasoning was enough to find counterexamples〔2026-08-04-daily#10〕.
 - **Budget your tokens**: his protocol burned through six weeks of token quota in a few days〔2026-07-18-daily#15〕; he has seen quite a few people run Danus projects until their tokens ran out without producing anything〔2026-08-15-daily#9〕.
+- **Spare tokens? Go grind problems**: in December a member recommended spending leftover tokens on lefttosolve.com before your quota resets. Agents work on public hard problems, a Lean proof checker grades them online, and the first solver's GitHub name is recorded permanently along with the agent and model used; some problems carry cash prizes, including the 5 Clay Millennium Prize problems〔2026-12-07-daily#7〕.
 - **Test new models on your backlog of old problems**: @Steadfast Marten said they have a set of problems that have been knocked down one by one since the 5.2 era, and in the 5.4 era they solved a "somewhat important problem" for the first time〔2026-07-11-daily#4〕. Another member noted that whenever a new model comes out it feels like "getting hit by an atomic bomb", but pulling out your old problems and actually testing brings you back to your senses; that time, though, @Steadfast Marten's problem really was solved〔2026-07-11-daily#4〕.
 
 ## Timeline
@@ -138,3 +153,4 @@ Most of what follows is the experience of one person, @Steadfast Marten〔2026-0
 | 2026-09 | OpenAI announced it had solved Navier–Stokes, sparking a priority dispute; OpenAI withdrew from Caltech's Mathathon〔2026-09-08-daily#1〕〔2026-09-12-daily#6〕 |
 | 2026-10 | openai/math released 722 manuscripts, and mathematicians issued a joint statement against it; Shing-Tung Yau led the founding of an alliance〔2026-10-06-daily#1〕〔2026-10-09-daily#1〕〔2026-10-11-daily#6〕 |
 | 2026-11 | Alpöge and Claude announced a proof of the Riemann hypothesis, which reportedly passed Lean checks; Anthropic released a lattice cryptography result〔2026-11-20-daily#1〕〔2026-11-21-daily#1〕〔2026-11-29-daily#7〕〔2026-11-30-daily#4〕 |
+| 2026-12 | Alpöge claimed the abc conjecture with Claude's help, reigniting the credit dispute (internal models vs. personal skill); a Terence Tao live video reviewing the AI-written invariant subspace paper, according to a retelling〔2026-12-08-daily#1〕〔2026-12-07-daily#6〕 |

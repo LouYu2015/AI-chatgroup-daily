@@ -3,11 +3,11 @@ layout: wiki
 title: GPT-6 Astra
 wiki_id: gpt-6-astra
 kind: model
-updated: 2026-11-25
+updated: 2026-12-11
 permalink: /wiki/gpt-6-astra/
 ---
 
-GPT-6 Astra is [OpenAI]({{ '/wiki/openai/' | relative_url }})'s flagship model. It first showed up in early August through its math results, was officially released on September 3, 2026, and opened to [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) Pro and [Codex]({{ '/wiki/codex/' | relative_url }}) users the next day. GPT-6.2 Astra arrived in Codex on November 17〔2026-08-01-daily#3〕〔2026-09-04-daily#1〕〔2026-11-17-daily#1〕. The group started testing it the day it opened, and the most common uses have been long-running coding tasks in Codex, 3D modeling in Blender, and 3D printing〔2026-09-04-daily#2〕〔2026-09-05-daily#1〕〔2026-09-05-daily#2〕〔2026-09-25-daily#10〕. As of November 2026, the rough consensus in the group is that it does very well on tasks with detailed specs and clear goals, and one member's view is that nothing but Astra will do for hard problems. Over-engineering, defensive wording and quota burn have been the constant complaints. After 6.2 came out, some members said it uses less quota, holds up better, and is better at games and 3D, while others felt it got no smarter, or even got dumber〔2026-10-20-daily#6〕〔2026-11-05-daily#1〕〔2026-11-24-daily#3〕〔2026-11-18-daily#3〕〔2026-11-18-daily#4〕〔2026-11-21-daily#5〕.
+GPT-6 Astra is [OpenAI]({{ '/wiki/openai/' | relative_url }})'s flagship model. It first showed up in early August through its math results, was officially released on September 3, 2026, and opened to [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) Pro and [Codex]({{ '/wiki/codex/' | relative_url }}) users the next day. GPT-6.2 Astra arrived in Codex on November 17, and GPT-6.3 Astra was released on December 11〔2026-08-01-daily#3〕〔2026-09-04-daily#1〕〔2026-11-17-daily#1〕〔2026-12-11-daily#1〕. The group started testing it the day it opened, and the most common uses have been long-running coding tasks in Codex, 3D modeling in Blender, and 3D printing〔2026-09-04-daily#2〕〔2026-09-05-daily#1〕〔2026-09-05-daily#2〕〔2026-09-25-daily#10〕. As of December 2026, the rough consensus in the group is that it does very well on tasks with detailed specs and clear goals, and one member's view is that nothing but Astra will do for hard problems. Over-engineering, defensive wording and quota burn have been the constant complaints. After 6.2 came out, some members said it uses less quota, holds up better, and is better at games and 3D, while others felt it got no smarter, or even got dumber〔2026-10-20-daily#6〕〔2026-11-05-daily#1〕〔2026-11-24-daily#3〕〔2026-11-18-daily#3〕〔2026-11-18-daily#4〕〔2026-11-21-daily#5〕. On 6.3's first day, several members said it is better at understanding complex requirements and can catch bugs left by 6.2, and that each run costs about a third as much subscription quota as 6.2; its hard-to-follow way of talking still drew complaints〔2026-12-11-daily#1〕〔2026-12-11-daily#2〕.
 
 | Item | Details |
 |---|---|
@@ -15,7 +15,7 @@ GPT-6 Astra is [OpenAI]({{ '/wiki/openai/' | relative_url }})'s flagship model. 
 | How to get it | ChatGPT Pro (called "6 Pro" in the web app) or Codex; the $100 tier also has access〔2026-09-04-daily#1〕 |
 | What the group uses it for | Long-running coding tasks〔2026-09-05-daily#2〕〔2026-10-20-daily#6〕, writing plans for cheaper models to execute〔2026-09-16-daily#3〕, Blender modeling〔2026-09-05-daily#1〕, 3D printing〔2026-09-25-daily#10〕 |
 | Main complaints | Over-engineering, defensive wording〔2026-09-15-daily#1〕〔2026-10-21-daily#1〕〔2026-11-05-daily#1〕; burns through quota fast〔2026-09-13-daily#1〕〔2026-10-03-daily#7〕 |
-| Current status | The latest is GPT-6.2 Astra, with a reported 20% API price cut〔2026-11-17-daily#1〕〔2026-11-18-daily#3〕; opinions in the group are mixed, and one member plans to switch back to 6〔2026-11-25-daily#1〕 |
+| Current status | The latest is GPT-6.3 Astra (December 11), with the same API prices as 6.2 (6.2 reportedly cut prices by 20%) and 3x 6.2's usage on subscriptions〔2026-11-18-daily#3〕〔2026-12-11-daily#1〕; first-day praise focused on understanding requirements, 3D, and finding 6.2's bugs, with complaints that it still doesn't talk like a person〔2026-12-11-daily#2〕. Opinions on 6.2 were mixed, and one member planned to switch back to 6〔2026-11-25-daily#1〕 |
 
 ## Versions
 
@@ -25,10 +25,11 @@ GPT-6 Astra is [OpenAI]({{ '/wiki/openai/' | relative_url }})'s flagship model. 
 | Gray-release test version | 2026-08-30 | Codename mozaik-alpha-fdm; leaked 3D and front-end demos〔2026-08-30-daily#1〕 | One member predicted [Fable 5.1]({{ '/wiki/fable-5/' | relative_url }}) wouldn't be able to compete〔2026-08-30-daily#1〕 |
 | GPT-6 Astra | 2026-09-03 | Large lead on [benchmarks]({{ '/wiki/benchmark/' | relative_url }}) (the ARC-AGI-3 score depends on the [harness]({{ '/wiki/harness/' | relative_url }})); rated Critical for cybersecurity capability〔2026-09-01-daily#4〕〔2026-09-03-daily#1〕 | Mixed praise and complaints in the first two weeks: standout cases in 3D and long tasks, complaints about quota burn, over-engineering and slowness〔2026-09-05-daily#2〕〔2026-09-05-daily#4〕〔2026-09-05-daily#5〕〔2026-09-13-daily#1〕〔2026-09-15-daily#1〕 |
 | GPT-6.2 Astra | 2026-11-17 | Artificial Analysis (AA) index score of 62, $4 per task, and about a quarter of Fable 5.2's run time〔2026-11-17-daily#1〕 | Lots of negative outside reviews; in the group, some said it uses less quota and is better at games and 3D, others said the intelligence gain isn't noticeable〔2026-11-18-daily#3〕〔2026-11-18-daily#4〕 |
+| GPT-6.3 Astra | 2026-12-11 | Native audio and video processing; a single task can run continuously for up to 24 hours in Codex and the Responses API; 67.3% on Terminal-Bench 4.1 at $4.40 per task〔2026-12-11-daily#1〕 | First-day praise focused on understanding complex requirements, 3D scenes, and finding 6.2's bugs; still criticized for not talking like a person〔2026-12-11-daily#2〕 |
 
 ## Current reviews
 
-This section is based only on discussion from late September through November 25, 2026. Positive reviews center on long tasks with clear specs; negative reviews center on defensive writing and over-engineering. After 6.2 came out there was another round of version comparisons and talk of it being "[dumbed down]({{ '/wiki/model-regression/' | relative_url }})".
+This section is based only on discussion from late September through December 11, 2026. Positive reviews center on long tasks with clear specs; negative reviews center on defensive writing and over-engineering. After 6.2 came out there was another round of version comparisons and talk of it being "[dumbed down]({{ '/wiki/model-regression/' | relative_url }})". 6.3 launched on December 11; first-day feedback is at the end of this section.
 
 **Firsthand positive cases**
 
@@ -36,12 +37,15 @@ This section is based only on discussion from late September through November 25
 - **Porting a large project**: One member's open-source project was ported to WASM "entirely by Astra"; the human only decided the function names for the cross-boundary API and the output paths〔2026-10-02-daily#11〕.
 - **Reproducing an upstream bug**: It helped a member reduce a build crash in an upstream framework to a dependency-free minimal repro and traced the internal cause, which later led to an official fix〔2026-10-20-daily#7〕.
 - **Lower review cost**: One member said Astra needs only a few review comments, is faster than a human overall, and holding it to strict standards isn't mentally draining〔2026-10-15-daily#6〕〔2026-10-26-daily#6〕.
+- **Performance tuning through sheer diligence**: In early December one member said its performance tuning is a bit short-sighted, but he could keep having it try different approaches, and in the end it made a regex engine 30% faster while also adding features〔2026-12-04-daily#3〕.
 
 **Firsthand negative cases**
 
 - **Defensive writing**: Its reports are full of sentences that hedge, and it is slow to commit to a conclusion; one member estimated that "at least 50%" of the sentences are like this〔2026-10-21-daily#1〕.
 - **Defensive code**: After it built one feature, performance dropped 37%, because a function checked everything from its parameters to its return value〔2026-10-21-daily#1〕.
 - **Unusable**: In late October one member said they could no longer develop with Astra, calling it "a brute-force and dumb model"〔2026-10-24-daily#5〕; another member's experience was that after two days of Astra working flat out, a look with [Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }}) turned up a pile of bugs〔2026-10-24-daily#5〕.
+- **Over-abstraction**: In early December a member asked it to refactor, and it wrote several layers of wrappers; it took three rounds of rework to get it right〔2026-12-04-daily#3〕.
+- **Computing sha256 for no reason**: In December one member said that when it generates JSON it likes to fill in sha256 hashes by hand as checksums; in the worst case, 60% of a file was hashes, wasting a lot of tokens〔2026-12-08-daily#3〕. The group disagreed on how common this is; see below.
 
 **GPT-6.2 Astra (from November 17)**
 
@@ -54,8 +58,22 @@ This section is based only on discussion from late September through November 25
 | "Dumbed down" | On 11-21 three members separately reported it getting dumber: it no longer opens remote sessions on its own, requests get routed to 5.6 Luna, and quality decays over long sessions〔2026-11-21-daily#5〕 |
 | C++ | One member thinks it is no better than 6 and plans to switch back〔2026-11-25-daily#1〕 |
 | Quota | In the first week members found the quota lasted a long time〔2026-11-17-daily#1〕〔2026-11-18-daily#3〕; Tibo later explained this was a billing error. After the fix it still lasts longer than 6 Astra〔2026-11-25-daily#1〕 |
+| Refusals and dawdling | In December one member wanted to flash Google Nest firmware; 6.2 refused, so he switched back to an older Astra. Two others found 6.2 fussy and slow to get on with the work〔2026-12-11-daily#2〕 |
 
 Outside reviews were worse than the group's: Matt Shumer, Theo Browne and Ethan Mollick all gave negative reviews, and one article cited the AA coding agent index to say 6.2 Astra is level with the previous generation〔2026-11-18-daily#3〕. A member in the group pointed out that the influencers tested the early-access version, and "you still have to try it yourself on real tasks"〔2026-11-18-daily#3〕.
+
+**GPT-6.3 Astra (December 11, launch day)**
+
+| Aspect | What the group said |
+|---|---|
+| Understanding requirements | One member said it finally understood his description of the performance metrics for his parser generator; an idea 6.2 couldn't develop, 6.3 pulled off, cutting backtracking on one kind of input from over 5,000 to about 200〔2026-12-11-daily#2〕 |
+| Finding 6.2's bugs | One member had it review slices of work done by 6.2 and it found many problems; another passed on a similar report〔2026-12-11-daily#2〕 |
+| Reviewing and organizing | One member had 6.3 Ultra review a web page's visuals; in about 18 minutes it returned a revised design with switchable views, and he said "the suggestions really are spot on". Another had it reorganize his knowledge base, and it recovered many links that had been missed〔2026-12-11-daily#2〕 |
+| 3D | One member had it recreate an aquascaped fish tank in Three.js (32 minutes), then a playable game map where you can fight monsters (about 30 minutes), each delivered as a single HTML file without calling Blender; another had it drive Blender to render a promo video〔2026-12-11-daily#2〕 |
+| Hearing | One member said it can now listen to a song and write out the sheet music directly〔2026-12-11-daily#2〕 |
+| Talking like a person | Two members said it still doesn't talk like a person〔2026-12-11-daily#2〕; another thinks this doesn't matter, but admitted 6.2 was much worse than 6 on this point〔2026-12-11-daily#2〕 |
+| Video | A video one member made with it was called rough by two others, with copy that had "a GPT flavor"〔2026-12-11-daily#2〕 |
+| Quota | Members measured each run at about a third of 6.2's cost; running 8 or more subagents used only 2% of the quota. One said "they're letting you enjoy it for a few days first"〔2026-12-11-daily#1〕 |
 
 ## Strengths and weaknesses
 
@@ -67,6 +85,7 @@ Time periods are noted below; for differences between 6 and 6.2, see the previou
 - **Pushing back on flawed requests**: In September several members found that it doesn't force its way through but comes back to ask first, whereas Sol would satisfy the request in strange ways〔2026-09-10-daily#11〕.
 - **High quality when given context**: In an empty C++ repo it wrote "a mess", but after importing project context built up from code review experience, it "visibly ascended"; after reading agents.md it could write a home-made DSL with very little training data〔2026-09-14-daily#9〕.
 - **Scene modeling and 3D printing**: There are successful cases in architecture, product exploded views and STL design; it can run watertightness checks on its own and call Bambu Studio to slice〔2026-09-05-daily#1〕〔2026-09-25-daily#10〕.
+- **Implementation work that takes repeated trial and error** (early December): One member's view is that 95% of coding is implementation and quality management, and handing that to it "saves an absurd amount of time"; adding features is fine too, as long as the human knows what to add〔2026-12-04-daily#3〕〔2026-12-07-daily#4〕.
 - **Planning and breaking down tasks**: In September a member had it write a plan and handed it to Terra xHigh, which could follow it for more than ten hours〔2026-09-16-daily#3〕; another used it for planning with Luna executing, and rendered a 3D model in Blender〔2026-09-24-daily#8〕.
 - **Design docs and UI**: In September one member said its game design docs had "suddenly gotten good"〔2026-09-06-daily#2〕; another said its UI taste is far better than 5.6's, especially the hierarchy in complex forms〔2026-09-14-daily#9〕.
 
@@ -77,6 +96,7 @@ Time periods are noted below; for differences between 6 and 6.2, see the previou
 - **Reviewing its own output**: In September a member used Astra xHigh as an outside reviewer and found its standards too lenient, so a separate Opus 5 xHigh review was needed to fill the gaps〔2026-09-10-daily#11〕.
 - **Vague tasks that need "mind reading"**: In October one member found that as soon as the guide gets loose, it "treats a chicken feather as a royal decree" (takes every passing remark as a hard order)〔2026-10-15-daily#6〕; its instruction following is very good, but "the moment any mind reading is needed, it blows up"〔2026-10-21-daily#1〕.
 - **Drawing conclusions in writing, writing plots**: In October a member had it analyze an experiment and summed it up as "a pile of analysis that says nothing"〔2026-10-21-daily#1〕; in November another had it write a song: it could build a fictional world, but the storyline still needed human editing〔2026-11-17-daily#12〕.
+- **Interface design and judgment calls** (early December): One member said its interface and data structure design is "still terrible"; when doing DRY it can't tell which duplication is fine to keep and needs a human to set the direction; for performance tuning, a human has to ask the key question first before it writes good code〔2026-12-04-daily#3〕〔2026-12-07-daily#4〕.
 - **2D SVG animation, reading circuit diagrams**: One member tested each early after launch; the first went badly, and the second was about on par with Sol〔2026-09-06-daily#2〕.
 
 ## Disputes and disagreements
@@ -102,6 +122,14 @@ Time periods are noted below; for differences between 6 and 6.2, see the previou
 - **Opus is better at focusing on what matters**: One member used the 80/20 rule: Opus spends 20% of the effort to get 80% of the work done, while Astra always wants to do everything〔2026-10-07-daily#4〕; someone else summed it up as "one piles up the spaghetti-code mountain, the other cleans it up"〔2026-10-24-daily#5〕.
 - **Astra is more rigorous**: With the same mechanical structure prompt, Opus 5.5 missed the "fine-adjustable" requirement, while 6.2 Astra left just two screws for fine adjustment〔2026-11-19-daily#6〕; another member said nobody can replace Astra's work, not even Claude〔2026-11-21-daily#5〕.
 
+### Is the sha256 habit a common problem
+
+On December 8, under a tweet about how prompting has changed over the year, someone added the line "Why do you need to compute a sha256 hash here?" Members' experiences varied widely〔2026-12-08-daily#3〕:
+
+- **Badly affected**: One member said he is tired of saying this to Astra; when it generates JSON it likes to fill in sha256 by hand, and even creates temp folders named after the hashes〔2026-12-08-daily#3〕.
+- **Rarely sees it**: Another had specifically watched for it and seldom saw it on his end, guessing it was because he often has it use git diff; he also didn't see why you would care which commands it runs〔2026-12-08-daily#3〕.
+- **Depends on the task and harness**: A third member agreed it is an Astra problem, but said it only compares obsessively when it thinks comparison is needed (such as incremental updates), and tracking outside git is a pain to begin with〔2026-12-08-daily#3〕.
+
 ### How much the math results are worth
 
 - **Before release**: The results on ten open problems were called math's "Lee Sedol moment" (after the Go champion AlphaGo beat in 2016)〔2026-08-01-daily#3〕, but Scientific American pointed out that at least two of them didn't properly cite prior literature〔2026-08-13-daily#8〕.
@@ -115,11 +143,13 @@ Time periods are noted below; for differences between 6 and 6.2, see the previou
 - **Spell out six things for every task**: what to do, the long-term purpose, scope and non-scope, roughly how to do it, rules that must be followed, and how to verify; put the fixed parts in agents.md〔2026-11-05-daily#1〕.
 - **Have it review your task request first**: check feasibility and ambiguous wording before it starts, instead of working while it reads; the places where it would need to "read your mind" are often the places you haven't thought through yourself〔2026-10-15-daily#6〕〔2026-10-21-daily#1〕.
 - **Short sessions, throw them away after use**: In September a member found its intelligence dropped after three or four rounds, so give the full task in the first request〔2026-09-13-daily#1〕; in November another found it steadily getting dumber after four or five requests in the same session〔2026-11-21-daily#5〕. After context compaction, have it reread the exec plan〔2026-09-10-daily#11〕.
+- **Write the feature first, then DRY, then optimize** (December, one member's workflow): After DRY, the unit tests flagged a 50% slowdown; optimizing brought it back, and it ended up faster than before. This assumes you have good enough ways to measure. He also thinks that if your subscription lasts less and less, the codebase is rotting〔2026-12-07-daily#4〕.
 - **Long context is slower**: Stats from 2990 turns showed median latency rising from 6.6s at 0–100K to 23.2s above 500K〔2026-10-26-daily#6〕.
 - **Astra plans, cheaper models execute**: Hand the plan to Sol, Terra or Luna to execute; this assumes the plan is thorough, and Luna's tasks need to be self-contained and go through the Responses API〔2026-09-16-daily#3〕〔2026-09-24-daily#8〕.
 - **Main thread only orchestrates**: One member has Astra xHigh do the top-level design and farms execution out to sub-threads, leaving more context for thinking〔2026-09-16-daily#3〕.
 - **Don't trust its "I tested it"** (6.2, one member's experience in November): While fixing a bug it counted two passing retries as a pass; after a debugger was attached and the cause found, the plan it offered was "raise the timeout"〔2026-11-21-daily#5〕.
 - **Give it a verification loop for 3D** (since September): One member thinks the key is to have the AI build a self-iterating feedback loop〔2026-09-05-daily#1〕, and another suggested rendering the model and comparing it region by region against reference photos〔2026-09-06-daily#1〕; for characters, generate the parts with Tripo P2, then have Astra assemble and rig them in Blender〔2026-11-18-daily#4〕. One member packaged this workflow as a public skill〔2026-09-05-daily#1〕.
+- **Update your client for 6.3** (December 11): In the ChatGPT app it appears after a restart; Codex needs a version upgrade. One member's brew update was so slow that he thought for a while it hadn't been released yet〔2026-12-11-daily#1〕.
 - **An audio pitfall when switching models** (November): A member was using 6.2 in a cloud project where a conversation had returned audio; after switching to Sol 6.2 it kept erroring with "audio input is not available", possibly because the client sent the earlier audio along with the history. Starting a new text-only conversation linked to the same repo works around it〔2026-11-18-daily#3〕.
 
 ## Quota and pricing
@@ -134,6 +164,8 @@ Time periods are noted below; for differences between 6 and 6.2, see the previou
 | $500 tier | One member said the main extra is ultra fast mode, which can use up 25% in 20 minutes〔2026-10-07-daily#4〕 | 2026-10-07 |
 | 6.2 AA cost per task | $4.00, versus $26.54 for Fable 5.2〔2026-11-17-daily#1〕 | 2026-11-17 |
 | 6.2 billing fix | Hits the limit 40% faster than the previous week, still lasts longer than 6 Astra〔2026-11-25-daily#1〕 | 2026-11-25 |
+| 6.3 API | $8 / $40, cached input $0.40, same as 6.2; 25% faster〔2026-12-11-daily#1〕 | 2026-12-11 |
+| 6.3 subscription | 3x 6.2's usage on the same plan; members measured each run at about 1/3〔2026-12-11-daily#1〕 | 2026-12-11 |
 
 Results for each effort level on two coding benchmarks (posted by a member on September 8):
 
@@ -147,7 +179,7 @@ Results for each effort level on two coding benchmarks (posted by a member on Se
 
 Source〔2026-09-08-daily#7〕. The same day, one member said they use High as the everyday level and switch to Max only for critical tasks〔2026-09-08-daily#7〕.
 
-OpenAI has handed out resets several times: at launch, paying users who didn't get access received one banked reset per day; after quality issues were fixed on September 11 everyone got a reset; and on November 25 another was issued because of the billing error〔2026-09-03-daily#2〕〔2026-09-11-daily#4〕〔2026-11-25-daily#1〕. One member thinks frequent surprise resets are unfriendly to ordinary users who don't follow Tibo〔2026-10-07-daily#4〕.
+OpenAI has handed out resets several times: at launch, paying users who didn't get access received one banked reset per day; after quality issues were fixed on September 11 everyone got a reset; and on November 25 another was issued because of the billing error; and on December 11, the day 6.3 launched, Tibo announced yet another reset〔2026-09-03-daily#2〕〔2026-09-11-daily#4〕〔2026-11-25-daily#1〕〔2026-12-11-daily#1〕. One member thinks frequent surprise resets are unfriendly to ordinary users who don't follow Tibo〔2026-10-07-daily#4〕.
 
 ## Timeline
 
@@ -156,3 +188,4 @@ OpenAI has handed out resets several times: at launch, paying users who didn't g
 | 2026-09 | In early September the Blender 3D workflow took off and quota burn caused anxiety; on September 8 Tibo said demand was outstripping capacity and new Pro subscriptions might be paused〔2026-09-05-daily#1〕〔2026-09-05-daily#4〕〔2026-09-09-daily#1〕. In mid-September Tibo fixed quality issues such as old skills being triggered by mistake, OpenAI published a guide to slimming down skills, and complaints about over-engineering and rumors of dumbing down peaked〔2026-09-11-daily#4〕〔2026-09-12-daily#3〕〔2026-09-15-daily#1〕〔2026-09-15-daily#2〕 |
 | 2026-10 | Early in the month several members reported that its quota use in Codex far exceeded other models, and one member compared it against Opus 5.5〔2026-10-03-daily#7〕; in the second half of the month defensive writing became the main complaint〔2026-10-21-daily#1〕 |
 | 2026-11 | On the 9th several members recommended the medium level, finding it less defensive〔2026-11-09-daily#3〕. After 6.2 launched, outside reviews were overwhelmingly negative while the group was more measured; on the 21st three members reported 6.2 getting dumber〔2026-11-18-daily#3〕〔2026-11-21-daily#5〕 |
+| 2026-12 | Early in the month the group discussed its over-abstraction, its habit of computing sha256 for no reason, and the human judgment calls around DRY and performance〔2026-12-04-daily#3〕〔2026-12-07-daily#4〕〔2026-12-08-daily#3〕; on the 11th GPT-6.3 Astra was released with 3x the subscription usage; first-day praise focused on understanding requirements, 3D, and finding 6.2's bugs, with complaints that it still doesn't talk like a person〔2026-12-11-daily#1〕〔2026-12-11-daily#2〕 |

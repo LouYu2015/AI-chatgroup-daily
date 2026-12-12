@@ -3,7 +3,7 @@ layout: wiki
 title: 本地模型与推理
 wiki_id: local-inference
 kind: concept
-updated: 2026-12-03
+updated: 2026-12-06
 permalink: /wiki/local-inference/
 ---
 
@@ -50,11 +50,13 @@ permalink: /wiki/local-inference/
 |---|---|---|
 | SGLang | CUDA，单卡/多卡 | @细心的熊猫 称它断层领先〔2026-08-08-daily#4〕；后端从 triton 换 flashinfer 后 82K 上下文解码快三倍〔2026-08-18-daily#4〕；8 月 master 分支出现负优化，多任务并发易卡死〔2026-08-23-daily#4〕〔2026-08-24-daily#10〕 |
 | NInfer | 仅 5090 + 指定 Qwen 权重 | 手写 C++/CUDA，优势在高并发和 prefill〔2026-08-25-daily#6〕；@今天群内信息量极大 三卡各跑一实例做 cache-aware 负载均衡〔2026-09-04-daily#6〕 |
+| basalt | Blackwell 专用，专攻 nvfp4 | 12 月初 @优雅的喜鹊 转述：跑 qwen4 35b a3b，prefill「破三万」，他觉得比 NInfer 更夸张；单人转述，群里无人实测〔2026-12-06-daily#5〕 |
 | vLLM | CUDA | 6 月不支持 3 卡〔2026-06-20-daily#4〕；8 月搭 unsloth NVFP4 在 5090 上只有 28 tok/s〔2026-08-16-daily#2〕；双卡单端口、大 KV 池时首选〔2026-10-03-daily#2〕 |
 | llama.cpp / Ollama | 通用 | 三卡时的替代〔2026-06-20-daily#4〕；@今天群内信息量极大 在 SGLang 段错误时改用 ollama 跑到 103 tok/s〔2026-08-16-daily#2〕；两者都不调用苹果独立 ANE〔2026-10-15-daily#2〕 |
 | MLX / mlx-serve / oMLX | Apple Silicon | M5 Ultra 上 mlx-serve 的 prefill 约是 TensorFold 的两倍〔2026-10-03-daily#3〕；论坛实测用 oMLX 跑 DeepSeek V4.1 Flash〔2026-10-17-daily#3〕 |
 | ds4 | Mac Metal | antirez 纯 C 写的 DeepSeek V4 Flash 引擎，兼容 [OpenAI]({{ '/wiki/openai/' | relative_url }})/Anthropic/Codex 协议，KV cache 落盘、重启可恢复〔2026-05-22-daily#6〕 |
 | Strata | 12GB 以上显存 PC | MoE offload，把 125B 的 Flash-Next 塞进单卡，改一行 `ANTHROPIC_BASE_URL` 接 Claude Code；只能串行处理请求〔2026-10-02-daily#2〕 |
+| EwokOS / KUDA | 边缘设备（Jetson、高通板） | 12 月初媒体报道：一人写的 OS 带 CUDA 兼容层，8GB Jetson Orin Nano 上 4-bit 解码为 llama.cpp 的 1.46–1.53 倍；无数据中心 GPU 结果、无第三方复现；一位群友担心授权，另一位说「实际上谁敢用呢」〔2026-12-05-daily#3〕 |
 
 群里的部署大多开了投机解码（MTP、DFlash2），收益看内容和配置：
 - **MTP 接受率随内容变**：Qwen 3.8-27B 代码 76%、结构化输出 90%、创意写作只有 37%，写作时速度掉得多〔2026-08-17-daily#2〕；3.8 的接受率整体低于 3.6〔2026-08-17-daily#1〕。
@@ -181,6 +183,7 @@ permalink: /wiki/local-inference/
 | RTX 5090 | MSRP $2,000 → 全新 $4,300–5,000 | 8 月 | 〔2026-08-24-daily#8〕 |
 | RTX 5090 | 美国黄牛 $6,000；国内两个月从三万多涨到五万 | 9 月 | 〔2026-09-21-daily#6〕 |
 | RTX 5090 | 一位群友说他那边（欧洲）已要 8,000 欧；另一位说黑五 deal 已 sold out | 11 月 | 〔2026-11-26-daily#6〕 |
+| RTX 5090 魔改 96G | 闲鱼标价 ¥119,000（页面写原价 ¥169,000）；群友称还没见过真卡上机结果 | 12 月 | 〔2026-12-06-daily#5〕 |
 | RTX PRO 6000 | 5 月 $8,000 → 9 月 $16,000 | 9 月 | 〔2026-09-03-daily#6〕〔2026-09-16-daily#7〕 |
 | Mac Studio M5 Ultra | 96GB $6,799；256GB $10,799 | 8 月 | 〔2026-08-25-daily#1〕 |
 | Mac Studio M5 Ultra 256G | 国内接近 10 万元 | 11 月 | 〔2026-11-12-daily#8〕 |

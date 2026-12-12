@@ -3,7 +3,7 @@ layout: wiki
 title: 安全与政策
 wiki_id: safety-policy
 kind: hub
-updated: 2026-12-03
+updated: 2026-12-10
 permalink: /wiki/safety-policy/
 ---
 
@@ -87,4 +87,4 @@ permalink: /wiki/safety-policy/
 | 2026-09 | Anthropic 点名七家中国实验室蒸馏；Trump 公开反击 Dario 的刹车论；据 11 月日报中的 AI 核查，「禁止超级智能法案」9 月提出〔2026-09-10-daily#2〕〔2026-09-14-daily#1〕〔2026-11-05-daily#9〕 |
 | 2026-10 | Anthropic 使用政策更新；美国国土安全部令联邦文职机构移除 DeepSeek；国办发文减缓 AI 就业替代〔2026-10-08-daily#7〕〔2026-10-19-daily#3〕〔2026-10-23-daily#7〕 |
 | 2026-11 | 据同一 AI 核查，民主党在中期选举拿下两院；16 日 BIS 发布远程访问先进芯片新规；一项公开实验称国产芯片相关任务 20 次被 Claude 拒 16 次〔2026-11-05-daily#9〕〔2026-11-16-daily#1〕〔2026-11-29-daily#1〕 |
-| 2026-12 | 3 日 Amazon、Anthropic、[Google]({{ '/wiki/google/' | relative_url }})、OpenAI 等八家公司联名呼吁尽快迁移到后量子密码标准，支持美国政府指引；群里争论是真危机还是噪音〔2026-12-03-daily#1〕〔2026-12-03-daily#2〕 |
+| 2026-12 | 3 日 Amazon、Anthropic、[Google]({{ '/wiki/google/' | relative_url }})、OpenAI 等八家公司联名呼吁尽快迁移到后量子密码标准，支持美国政府指引；群里争论是真危机还是噪音〔2026-12-03-daily#1〕〔2026-12-03-daily#2〕；5 日 Anthropic 与 OpenAI 联合声明，称测试未发布模型时发现现有部分加密的数学弱点〔2026-12-05-daily#1〕；10 日两党众议员提出 TRACE Act，要求 Hugging Face、GitHub 等平台对上传、下载「受关注国家」相关强模型的用户做身份核验〔2026-12-10-daily#8〕 |

@@ -3,7 +3,7 @@ layout: wiki
 title: Safety and Policy
 wiki_id: safety-policy
 kind: hub
-updated: 2026-12-03
+updated: 2026-12-10
 permalink: /wiki/safety-policy/
 ---
 
@@ -87,4 +87,4 @@ Chip restrictions and deterring distillation already sat side by side in Anthrop
 | 2026-09 | Anthropic named seven Chinese labs for distillation; Trump publicly hit back at Dario's brakes argument; according to an AI fact-check in a November digest, the "ban on superintelligence" bill was introduced in September〔2026-09-10-daily#2〕〔2026-09-14-daily#1〕〔2026-11-05-daily#9〕 |
 | 2026-10 | Anthropic's usage policy update; the US Department of Homeland Security ordered federal civilian agencies to remove DeepSeek; China's State Council General Office issued guidance on cushioning AI's displacement of jobs〔2026-10-08-daily#7〕〔2026-10-19-daily#3〕〔2026-10-23-daily#7〕 |
 | 2026-11 | According to the same AI fact-check, the Democrats won both chambers in the midterm elections; on the 16th the BIS issued a new rule on remote access to advanced chips; a public experiment reported that Claude refused 16 of 20 tasks related to Chinese chips〔2026-11-05-daily#9〕〔2026-11-16-daily#1〕〔2026-11-29-daily#1〕 |
-| 2026-12 | On the 3rd, eight companies including Amazon, Anthropic, [Google]({{ '/wiki/google/' | relative_url }}), and OpenAI jointly called for a fast migration to post-quantum cryptography standards, backing US government guidance; the group argued over whether it is a real crisis or noise〔2026-12-03-daily#1〕〔2026-12-03-daily#2〕 |
+| 2026-12 | On the 3rd, eight companies including Amazon, Anthropic, [Google]({{ '/wiki/google/' | relative_url }}), and OpenAI jointly called for a fast migration to post-quantum cryptography standards, backing US government guidance; the group argued over whether it is a real crisis or noise〔2026-12-03-daily#1〕〔2026-12-03-daily#2〕; on the 5th, Anthropic and OpenAI said in a joint statement that while testing unreleased models they had found mathematical weaknesses in some existing encryption〔2026-12-05-daily#1〕; on the 10th, a bipartisan group of House members introduced the TRACE Act, which would require platforms such as Hugging Face and GitHub to verify the identity of users who upload or download powerful models linked to "countries of concern"〔2026-12-10-daily#8〕 |

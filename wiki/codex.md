@@ -3,11 +3,11 @@ layout: wiki
 title: Codex
 wiki_id: codex
 kind: tool
-updated: 2026-12-03
+updated: 2026-12-11
 permalink: /wiki/codex/
 ---
 
-Codex 是 [OpenAI]({{ '/wiki/openai/' | relative_url }}) 的 coding agent，背后的模型从 GPT-5.5 一路换到 [GPT-6.1 Sol]({{ '/wiki/gpt-sol/' | relative_url }})，11 月下旬已有群友在用 GPT-6.2 Sol〔2026-11-21-daily#6〕。日报从 2026 年 4 月开始记录，那时已有群友把主力从 [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) 换到 Codex〔2026-04-23-daily#14〕。群里谈 Codex，额度和重置占了大半篇幅。截至 2026 年 12 月初，评价明显分化：一部分人嫌 GPT-6 系列过度工程、耗额度，转回 Claude；另一部分人拿它当主力，有人说的理由是 Pro 档没有 5 小时限制、[Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 听话。
+Codex 是 [OpenAI]({{ '/wiki/openai/' | relative_url }}) 的 coding agent，背后的模型从 GPT-5.5 一路换到 [GPT-6.1 Sol]({{ '/wiki/gpt-sol/' | relative_url }})，11 月下旬已有群友在用 GPT-6.2 Sol〔2026-11-21-daily#6〕，12 月 11 日又上了 GPT-6.3 Astra〔2026-12-11-daily#1〕。日报从 2026 年 4 月开始记录，那时已有群友把主力从 [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) 换到 Codex〔2026-04-23-daily#14〕。群里谈 Codex，额度和重置占了大半篇幅。截至 2026 年 12 月中旬，评价明显分化：一部分人嫌 GPT-6 系列过度工程、耗额度，转回 Claude；另一部分人拿它当主力，有人说的理由是 Pro 档没有 5 小时限制、[Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 听话。6.3 Astra 上线当天，几位群友实测额度几乎扣不动〔2026-12-11-daily#1〕。
 
 | 项目 | 内容 |
 |---|---|
@@ -15,11 +15,11 @@ Codex 是 [OpenAI]({{ '/wiki/openai/' | relative_url }}) 的 coding agent，背�
 | 订阅门槛 | Plus 有 5 小时限制；Pro 100/200/500 没有，这一点是有群友选 Codex 的理由〔2026-11-08-daily#1〕〔2026-11-16-daily#8〕 |
 | 群里怎么用 | 用法举例（各一位群友）：`/goal` 连跑数天〔2026-06-16-daily#13〕；一个 main thread 调度多个 worker〔2026-09-20-daily#3〕；[computer use]({{ '/wiki/computer-use/' | relative_url }}) 代办杂活〔2026-07-22-daily#8〕 |
 | 主要槽点 | 多位群友抱怨过度工程〔2026-08-04-daily#9〕〔2026-09-20-daily#1〕；重置时机不可预期，打乱用额度的节奏〔2026-06-03-daily#6〕〔2026-10-07-daily#4〕 |
-| 目前状况 | 评价分化：10 月多位群友按一份测算转投 Claude〔2026-10-05-daily#3〕，也有人拿它当主力几个月〔2026-11-16-daily#8〕；12 月初一份 7 个 AI 群的统计里，在 Codex、[Antigravity]({{ '/wiki/antigravity/' | relative_url }})、Claude Code 三者中实操人数最多〔2026-12-01-daily#2〕；12 月起与 ChatGPT 合用额度池〔2026-11-01-daily#2〕 |
+| 目前状况 | 评价分化：10 月多位群友按一份测算转投 Claude〔2026-10-05-daily#3〕，也有人拿它当主力几个月〔2026-11-16-daily#8〕；12 月初一份 7 个 AI 群的统计里，在 Codex、[Antigravity]({{ '/wiki/antigravity/' | relative_url }})、Claude Code 三者中实操人数最多〔2026-12-01-daily#2〕；12 月起与 ChatGPT 合用额度池〔2026-11-01-daily#2〕；12 月 11 日上线的 GPT-6.3 Astra，官方称 Plus/Pro/Business 同套餐可用量为 6.2 Astra 的 3 倍（API 价格不变），群友实测单次消耗约为 1/3〔2026-12-11-daily#1〕 |
 
 ## 当前评价
 
-只依据 10 月至 12 月初的讨论。10—11 月的焦点是 GPT-6 Astra 和 GPT-6.1 Sol 的性价比，群里没有形成一边倒的结论；12 月初的讨论集中在重置后变慢和桌面版。
+只依据 10 月至 12 月中旬的讨论。10—11 月的焦点是 GPT-6 Astra 和 GPT-6.1 Sol 的性价比，群里没有形成一边倒的结论；12 月初的讨论集中在重置后变慢和桌面版，12 月 11 日转到 GPT-6.3 Astra 的额度消耗。
 
 **偏向 Claude 的说法**
 
@@ -32,6 +32,7 @@ Codex 是 [OpenAI]({{ '/wiki/openai/' | relative_url }}) 的 coding agent，背�
 - **当主力用了几个月**：一位群友日常用 6.1 Sol high，审核和设计方案用 Astra，顺带提到没有 5 小时限额；另一位说这正是他最喜欢 Codex 的地方，并认为能自己定义什么是「好」的人用 Astra 更好〔2026-11-16-daily#8〕。
 - **听话**：有群友形容 Astra「能力又强又听话，模型自己没有 ego」〔2026-10-10-daily#2〕。
 - **有时并不费**：一位群友让 Astra max 跑 7 小时只用掉 $200 档 15%〔2026-10-09-daily#9〕；另一位用 GPT-6.2 Sol 跑了一整天 `/goal`，token 用了不到 10%〔2026-11-21-daily#6〕。
+- **6.3 Astra 上线当天扣得很慢**：一位群友重置后开了至少 8 个子代理，额度只掉 2%；另一位算出每次消耗约为 6.2 Astra 的 1/3，还有一位觉得已经和 Sol 差不多价。也有群友说「100% 跑了 20 分钟还是 100%」，又补了句「先让你爽几天」〔2026-12-11-daily#1〕。
 
 **这段时间反复出现的抱怨**
 
@@ -52,6 +53,7 @@ Codex 是 [OpenAI]({{ '/wiki/openai/' | relative_url }}) 的 coding agent，背�
 | GPT-6 Astra | 9 月 4 日起〔2026-09-04-daily#3〕 | 一位群友贴的图显示智能度领先 Sol、成本也更高〔2026-09-05-daily#4〕 | 有群友说审美比 Sol 好一大截〔2026-09-20-daily#3〕 | 一人说三四轮后变笨，另一人说一周额度两小时用完〔2026-09-13-daily#1〕；有 PR 三分之一是 gate 和 hash〔2026-09-20-daily#1〕 |
 | GPT-6.1 Sol | 10 月初起 | 上线初期负载过高，全员重置〔2026-10-02-daily#9〕；默认上下文提到 500k〔2026-10-12-daily#1〕 | 有人拿它做日常主力〔2026-11-16-daily#8〕 | 有人测到 20 t/s〔2026-10-23-daily#3〕 |
 | GPT-6.2 Sol | 11 月下旬已见 | 日报未记发布日期 | 一位群友用它跑一天 `/goal`，token 不到 10%〔2026-11-21-daily#6〕 | 群里暂无 |
+| GPT-6.3 Astra | 12 月 11 日起 | 官方称 Plus/Pro/Business 同套餐可用量为 6.2 Astra 的 3 倍（API 价格不变）；Codex 里单任务最长连续跑 24 小时〔2026-12-11-daily#1〕 | 上线当天几位群友说额度基本扣不动〔2026-12-11-daily#1〕 | 群里暂无 |
 
 几个时期的细节：
 
@@ -82,6 +84,7 @@ Codex 是 [OpenAI]({{ '/wiki/openai/' | relative_url }}) 的 coding agent，背�
 | 11 月初 | 个人档开始限制设备登录数；宣布 12 月起 ChatGPT 与 Codex 额度合池，按 token 计量〔2026-11-01-daily#2〕 |
 | 11 月初 | 有报道称 Tibo 调去管安全，之后有人说「好久没重置了」〔2026-11-06-daily#5〕〔2026-11-08-daily#1〕 |
 | 12-01 | 全员重置，Tibo 称次日还有一次（到 12-02 群聊结束无人确认到账）；有群友这个周期只用了 30%，原以为之后只会发 banked reset〔2026-12-02-daily#2〕 |
+| 12-11 | GPT-6.3 Astra 上线，Tibo 称用量 3 倍、「重置也狠 3 倍」，当天（太平洋时间晚 8 点前）再重置一次额度；一位 $100 档群友重置前没用完的额度随之作废〔2026-12-11-daily#1〕 |
 
 ### 档位（11 月 8 日口径）
 
@@ -179,6 +182,7 @@ Codex 是 [OpenAI]({{ '/wiki/openai/' | relative_url }}) 的 coding agent，背�
 - **公众号类站点改用 Playwright**：内置浏览器会拦截〔2026-09-05-daily#11〕。
 - **重置后变慢：开推送别干等（12 月）**：推理过程看不到、又没有进度条，有群友建议打开 Codex 到 ChatGPT 的推送通知，跑完再回来看；另一位说订阅本来比 API 慢，Ultrafast 会快不少〔2026-12-02-daily#2〕。
 - **手机开的对话到电脑上会乱码（12 月初）**：有群友发现手机端开始的对话换到电脑端继续，常把界面标记当文本吐出来，表格基本乱码〔2026-12-03-daily#8〕。
+- **新模型要升级客户端（12 月）**：6.3 Astra 上线时，ChatGPT App 重开一次就出现，Codex 要升级版本；有群友用 brew 装的更新慢，一度以为还没发布〔2026-12-11-daily#1〕。
 - **盯住 credit 扣费**：有人周额度用到 0% 后，一晚上都在扣 credit 而没发现，设置里有自动花 credit 的开关〔2026-11-01-daily#2〕〔2026-11-15-daily#2〕；据群友说 credit 不受 5 小时限制〔2026-11-12-daily#6〕。
 
 ## 大事记

@@ -3,11 +3,11 @@ layout: wiki
 title: OpenAI
 wiki_id: openai
 kind: hub
-updated: 2026-12-03
+updated: 2026-12-11
 permalink: /wiki/openai/
 ---
 
-As of early December 2026, the group judges OpenAI's products and OpenAI the company separately. Some members still use [Codex]({{ '/wiki/codex/' | relative_url }}) as their main tool〔2026-11-16-daily#8〕, members use the Pro web app as a reviewer, and one said the web app is a big reason they stay locked into GPT〔2026-11-15-daily#2〕. At the company level, constantly shifting quota rules, plan changes and the way OpenAI publishes its math results have drawn plenty of criticism. When GPT-5.6 Sol launched in July, some members switched over from Claude〔2026-07-14-daily#8〕; after DevDay changed the plans in late September and a durability estimate circulated in October, several members moved to Claude〔2026-09-29-daily#1〕〔2026-10-05-daily#3〕.
+As of mid-December 2026, the group judges OpenAI's products and OpenAI the company separately. Some members still use [Codex]({{ '/wiki/codex/' | relative_url }}) as their main tool〔2026-11-16-daily#8〕, members use the Pro web app as a reviewer, and one said the web app is a big reason they stay locked into GPT〔2026-11-15-daily#2〕. At the company level, constantly shifting quota rules, plan changes and the way OpenAI publishes its math results have drawn plenty of criticism. When GPT-5.6 Sol launched in July, some members switched over from Claude〔2026-07-14-daily#8〕; after DevDay changed the plans in late September and a durability estimate circulated in October, several members moved to Claude〔2026-09-29-daily#1〕〔2026-10-05-daily#3〕.
 
 | Item | Details |
 |---|---|
@@ -15,14 +15,14 @@ As of early December 2026, the group judges OpenAI's products and OpenAI the com
 | Subscriptions and pricing | After DevDay, linear pricing: every $20 buys one Plus-plan's worth of usage. On October 29 all Pro tiers were doubled; from December ChatGPT and Codex share one quota pool〔2026-09-29-daily#1〕〔2026-10-29-daily#1〕〔2026-11-01-daily#2〕 |
 | Revenue mix | According to a pie chart from August, individual subscriptions are about 60%, Business about 30% and the API about 10%〔2026-08-29-daily#2〕 |
 | Overall attitude in the group | Some use the products as their main tools〔2026-11-16-daily#8〕; criticism centers on quota rules, plan changes and how the math results are published〔2026-09-29-daily#1〕〔2026-10-09-daily#1〕 |
-| Current status | 6.2 Sol / 6.2 Astra launched November 17 to mixed reviews〔2026-11-17-daily#1〕〔2026-11-24-daily#3〕; a wave of account bans hit Chinese-speaking users in November〔2026-11-07-daily#1〕 |
+| Current status | 6.2 Sol / 6.2 Astra launched November 17 to mixed reviews〔2026-11-17-daily#1〕〔2026-11-24-daily#3〕; 6.3 Astra launched December 11 with unchanged API prices, and OpenAI says Plus/Pro/Business users get 3x the 6.2 Astra usage allowance on the same plan〔2026-12-11-daily#1〕; a wave of account bans hit Chinese-speaking users in November〔2026-11-07-daily#1〕 |
 
 ## Product line
 
 | Product | Positioning | What the group thinks | Current status |
 |---|---|---|---|
 | [GPT Sol]({{ '/wiki/gpt-sol/' | relative_url }}) | The flagship tier name from 5.6; from GPT-6 on, the tier below Astra〔2026-06-26-daily#1〕〔2026-09-22-daily#3〕 | In the 5.6 era: solid but slow at execution, prone to over-engineering〔2026-07-10-daily#1〕〔2026-07-31-daily#17〕 | 6.2 Sol splits the group: no need for it if you have Astra vs. it gets the job done〔2026-11-24-daily#3〕 |
-| [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) | Flagship model, released September 3〔2026-09-04-daily#1〕 | Very strong on long tasks with clear specs; criticized for defensive writing and burning through quota〔2026-10-20-daily#6〕〔2026-10-21-daily#1〕 | 6.2 gets many bad reviews outside; opinions in the group vary〔2026-11-18-daily#3〕〔2026-11-25-daily#1〕 |
+| [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) | Flagship model, released September 3〔2026-09-04-daily#1〕 | Very strong on long tasks with clear specs; criticized for defensive writing and burning through quota〔2026-10-20-daily#6〕〔2026-10-21-daily#1〕 | 6.2 gets many bad reviews outside; opinions in the group vary〔2026-11-18-daily#3〕〔2026-11-25-daily#1〕; 6.3 launched December 11, and first-day praise centered on understanding requirements, 3D work and finding bugs left by 6.2〔2026-12-11-daily#2〕 |
 | [Codex]({{ '/wiki/codex/' | relative_url }}) | Coding agent, CLI + desktop app〔2026-07-09-daily#1〕 | Quota and reset rules keep changing〔2026-10-07-daily#4〕〔2026-10-29-daily#1〕; several members complain about over-engineering〔2026-08-04-daily#9〕〔2026-09-20-daily#1〕 | Some have moved to Claude; others have used it as their main tool for months〔2026-10-05-daily#3〕〔2026-11-16-daily#8〕 |
 | [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) | Chat product on web, mobile and desktop〔2026-07-09-daily#1〕 | Some members still rate the Pro web app very highly; the entry points and UI are criticized as messy〔2026-11-15-daily#2〕〔2026-10-07-daily#1〕 | Individual plans limit the number of devices; shares a quota pool with Codex from December〔2026-11-01-daily#2〕 |
 | [GPT Image]({{ '/wiki/image-generation/' | relative_url }}) | Image generation model: Image-2 in April, 2.5 in September〔2026-04-21-daily#4〕〔2026-09-08-daily#6〕 | Edits follow instructions and text rendering is accurate〔2026-04-21-daily#4〕〔2026-04-22-daily#1〕; one member said they hadn't touched [Gemini]({{ '/wiki/gemini/' | relative_url }}) in a long time since Image-2 came out〔2026-05-13-daily#12〕 | Keeping a person consistent across scene changes is still a pain point〔2026-10-28-daily#7〕 |
@@ -54,6 +54,7 @@ The table is roughly ordered by positioning: models before 5.6 first, then Luna,
 | | GPT-6.2 Sol | Two camps: no need for it if you have Astra vs. it gets the job done〔2026-11-24-daily#3〕 |
 | Astra (flagship from GPT-6) | GPT-6 Astra | Very strong on long tasks with clear specs; over-engineering, defensive writing and burning through quota are the main complaints〔2026-10-20-daily#6〕〔2026-10-21-daily#1〕〔2026-09-13-daily#1〕 |
 | | GPT-6.2 Astra | Many bad reviews outside; the few members who used it said it uses less quota and holds up better under heavy use, with no obvious gain in intelligence〔2026-11-18-daily#3〕. In early December it tied Gemini 4 Neon at 62 on the AA Intelligence Index; one member asked why it then feels dumber in use, and another said it falls apart on tasks that aren't clearly specified〔2026-12-02-daily#3〕 |
+| | GPT-6.3 Astra | On launch day, praise centered on understanding complex requirements, 3D work and finding bugs left behind by 6.2; members' own tests put each request at roughly one third of 6.2's usage cost. Still criticized for not explaining things in plain language〔2026-12-11-daily#1〕〔2026-12-11-daily#2〕 |
 
 **Pro is a reasoning mode, not a model.** OpenAI's site describes it as parallel test-time compute, and one member compared it to Gemini's Deep Think. In July a member captured traffic and saw that "Sol Pro" requests in [OpenCode]({{ '/wiki/opencode/' | relative_url }}) were `model: gpt-5.6-sol` plus `reasoning.mode: "pro"`, freely combinable with effort and Fast〔2026-07-11-daily#2〕. 5.5 Pro cost the same as 5.4 Pro, from which one member guessed that the cost lies mainly in the Pro mechanism itself and has little to do with which generation of model is underneath〔2026-04-25-daily#1〕. The group's impressions of Pro across generations:
 
@@ -78,7 +79,8 @@ The API list prices recorded in the digests are below, ordered from the lowest t
 | GPT-6 Sol | $2 / $10 | Cached input $0.20; launch price on September 22〔2026-09-22-daily#3〕 |
 | GPT-6.1 Sol | Not recorded in the digests | A Hacker News discussion in late September said cache prices were halved, and someone worked out that every pricing line came to exactly half of [Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }})〔2026-09-29-daily#2〕 |
 | GPT-6 Astra | $10 / $50 | Cached input $1; Fast $20 / $100 at about 2x speed. In the API, requests over 272K are billed entirely at the higher rate; inside Codex there is no surcharge up to 1.05M〔2026-09-03-daily#2〕〔2026-09-22-daily#3〕〔2026-09-08-daily#7〕 |
-| GPT-6.2 Astra | Not recorded in the digests | According to one report, the API price dropped 20% (November)〔2026-11-18-daily#3〕 |
+| GPT-6.2 Astra | $8 / $40 | Cached input $0.40; not recorded directly in the digests, inferred from the December 6.3 announcement saying pricing is "the same as 6.2 Astra"〔2026-12-11-daily#1〕. According to a November report, the API price dropped 20%〔2026-11-18-daily#3〕 |
+| GPT-6.3 Astra | $8 / $40 | Cached input $0.40, same as 6.2; OpenAI says the API is 25% faster, and that Plus/Pro/Business users get 3x the 6.2 Astra usage allowance on the same plan; launch price as of December 11〔2026-12-11-daily#1〕 |
 
 The digests did not record API prices for 5.5 or the Pro mode, only that 5.5 cost more than 5.4 and 5.5 Pro cost the same as 5.4 Pro〔2026-04-25-daily#1〕. In July a member said Pro over the API is "just absurdly expensive" and they had never dared use it through the API for real work〔2026-07-11-daily#1〕. In November a member tried Pro with the API credit bundled with their subscription; one task cost $312.75, and they found the newest Pro in the API was only 5.5 Pro〔2026-11-24-daily#5〕.
 
@@ -194,3 +196,4 @@ One customer-support reply cited "suspected access from an unsupported country o
 | 2026-09 | Astra released, reaching Critical-level cybersecurity capability〔2026-09-01-daily#4〕; the NS proof and authorship controversy〔2026-09-08-daily#1〕〔2026-09-08-daily#2〕; IPO pushed to next year〔2026-09-12-daily#10〕; according to the timeline circulated in December, training of the strongest model was paused for 11 days from the 20th〔2026-12-01-daily#3〕; DevDay switched to linear pricing〔2026-09-29-daily#1〕 |
 | 2026-10 | 28 consecutive days of releases〔2026-10-04-daily#1〕; 722 manuscripts prompted a joint statement from mathematicians〔2026-10-09-daily#1〕; the eavesdropping case〔2026-10-13-daily#13〕; all Pro tiers doubled〔2026-10-29-daily#1〕 |
 | 2026-11 | Announced that ChatGPT and Codex would share a quota pool from December〔2026-11-01-daily#2〕; Cat Wu joined, Tibo moved to safety〔2026-11-05-daily#10〕〔2026-11-06-daily#5〕; wave of account bans among Chinese-speaking users〔2026-11-07-daily#1〕; 6.2 Sol / Astra launched〔2026-11-17-daily#1〕 |
+| 2026-12 | 6.3 Astra launched on the 11th with unchanged API prices and, per OpenAI, 3x the subscription usage allowance; Tibo announced another usage reset the same day〔2026-12-11-daily#1〕 |

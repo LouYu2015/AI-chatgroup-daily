@@ -3,11 +3,11 @@ layout: wiki
 title: Codex
 wiki_id: codex
 kind: tool
-updated: 2026-12-03
+updated: 2026-12-11
 permalink: /wiki/codex/
 ---
 
-Codex is [OpenAI]({{ '/wiki/openai/' | relative_url }})'s coding agent. The model behind it has moved from GPT-5.5 all the way to [GPT-6.1 Sol]({{ '/wiki/gpt-sol/' | relative_url }}), and by late November one group member was already using GPT-6.2 Sol〔2026-11-21-daily#6〕. The digests start in April 2026, and by then some members had already switched their main tool from [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) to Codex〔2026-04-23-daily#14〕. When the group talks about Codex, quotas and resets take up most of the conversation. As of early December 2026, opinion is clearly split: some members find the GPT-6 series over-engineers and burns through quota, and have gone back to Claude; others use it as their main tool, and one of the reasons given is that the Pro tiers have no 5-hour limit and that [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) does what it is told.
+Codex is [OpenAI]({{ '/wiki/openai/' | relative_url }})'s coding agent. The model behind it has moved from GPT-5.5 all the way to [GPT-6.1 Sol]({{ '/wiki/gpt-sol/' | relative_url }}), and by late November one group member was already using GPT-6.2 Sol〔2026-11-21-daily#6〕; on December 11 GPT-6.3 Astra arrived〔2026-12-11-daily#1〕. The digests start in April 2026, and by then some members had already switched their main tool from [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) to Codex〔2026-04-23-daily#14〕. When the group talks about Codex, quotas and resets take up most of the conversation. As of mid-December 2026, opinion is clearly split: some members find the GPT-6 series over-engineers and burns through quota, and have gone back to Claude; others use it as their main tool, and one of the reasons given is that the Pro tiers have no 5-hour limit and that [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) does what it is told. On the day 6.3 Astra launched, several members found it barely made a dent in their quota〔2026-12-11-daily#1〕.
 
 | Item | Details |
 |---|---|
@@ -15,11 +15,11 @@ Codex is [OpenAI]({{ '/wiki/openai/' | relative_url }})'s coding agent. The mode
 | Subscription tiers | Plus has a 5-hour limit; Pro 100/200/500 do not, which is one reason some members pick Codex〔2026-11-08-daily#1〕〔2026-11-16-daily#8〕 |
 | How the group uses it | Examples (one member each): running `/goal` for days on end〔2026-06-16-daily#13〕; one main thread dispatching several workers〔2026-09-20-daily#3〕; [computer use]({{ '/wiki/computer-use/' | relative_url }}) for odd jobs〔2026-07-22-daily#8〕 |
 | Main complaints | Several members complain about over-engineering〔2026-08-04-daily#9〕〔2026-09-20-daily#1〕; resets come at unpredictable times, which throws off how people pace their quota〔2026-06-03-daily#6〕〔2026-10-07-daily#4〕 |
-| Current status | Opinion is split: in October several members switched to Claude based on one cost estimate〔2026-10-05-daily#3〕, while others have used it as their main tool for months〔2026-11-16-daily#8〕; an early-December count across 7 AI group chats found it had the most hands-on users among Codex, [Antigravity]({{ '/wiki/antigravity/' | relative_url }}) and Claude Code〔2026-12-01-daily#2〕; from December it shares a quota pool with ChatGPT〔2026-11-01-daily#2〕 |
+| Current status | Opinion is split: in October several members switched to Claude based on one cost estimate〔2026-10-05-daily#3〕, while others have used it as their main tool for months〔2026-11-16-daily#8〕; an early-December count across 7 AI group chats found it had the most hands-on users among Codex, [Antigravity]({{ '/wiki/antigravity/' | relative_url }}) and Claude Code〔2026-12-01-daily#2〕; from December it shares a quota pool with ChatGPT〔2026-11-01-daily#2〕; for GPT-6.3 Astra, launched December 11, OpenAI says Plus/Pro/Business users get 3 times the usage allowance of 6.2 Astra on the same plan (API prices unchanged), and members measured each request costing about 1/3 as much as before〔2026-12-11-daily#1〕 |
 
 ## Current verdict
 
-Based only on discussions from October to early December. In October and November the focus was on the value for money of GPT-6 Astra and GPT-6.1 Sol, and the group did not reach a one-sided conclusion; in early December the talk centered on slowdowns after the reset and on the desktop app.
+Based only on discussions from October to mid-December. In October and November the focus was on the value for money of GPT-6 Astra and GPT-6.1 Sol, and the group did not reach a one-sided conclusion; in early December the talk centered on slowdowns after the reset and on the desktop app, and on December 11 it shifted to how much quota GPT-6.3 Astra consumes.
 
 **Views favoring Claude**
 
@@ -32,6 +32,7 @@ Based only on discussions from October to early December. In October and Novembe
 - **Main tool for months**: one member uses 6.1 Sol on high for daily work and Astra for reviews and design proposals, and mentioned in passing that there is no 5-hour limit; another said that is exactly what he likes most about Codex, and thinks people who can define for themselves what "good" looks like get more out of Astra〔2026-11-16-daily#8〕.
 - **Obedient**: one member described Astra as "highly capable and obedient, the model has no ego of its own"〔2026-10-10-daily#2〕.
 - **Not always expensive**: one member ran Astra on max for 7 hours and used only 15% of the $200 tier's quota〔2026-10-09-daily#9〕; another ran `/goal` with GPT-6.2 Sol for a whole day and used less than 10% of his tokens〔2026-11-21-daily#6〕.
+- **6.3 Astra barely drew down quota on launch day**: one member opened at least 8 subagents after the reset and lost only 2% of his quota; another worked out that each request costs about 1/3 of what it did on 6.2 Astra, and a third felt it was already about as cheap as Sol. Another member said "it ran for 20 minutes at 100% and it's still at 100%", then added "they're letting you enjoy it for a few days first"〔2026-12-11-daily#1〕.
 
 **Complaints that kept coming up in this period**
 
@@ -52,6 +53,7 @@ Opinion follows the underlying model. The "praise" and "criticism" columns below
 | GPT-6 Astra | from September 4〔2026-09-04-daily#3〕 | A chart posted by one member showed it ahead of Sol on intelligence, and also more expensive〔2026-09-05-daily#4〕 | One member said its sense of design was far better than Sol's〔2026-09-20-daily#3〕 | One said it got dumber after three or four rounds, another said a week's quota was gone in two hours〔2026-09-13-daily#1〕; one PR was a third gates and hashes〔2026-09-20-daily#1〕 |
 | GPT-6.1 Sol | from early October | Overloaded at launch, leading to a global reset〔2026-10-02-daily#9〕; default context raised to 500k〔2026-10-12-daily#1〕 | One member uses it as his daily main model〔2026-11-16-daily#8〕 | One member measured 20 tokens/s〔2026-10-23-daily#3〕 |
 | GPT-6.2 Sol | seen by late November | Release date not recorded in the digests | One member ran `/goal` with it for a day and used less than 10% of his tokens〔2026-11-21-daily#6〕 | None in the group yet |
+| GPT-6.3 Astra | from December 11 | OpenAI says Plus/Pro/Business users get 3 times the usage allowance of 6.2 Astra on the same plan (API prices unchanged); in Codex a single task can run continuously for up to 24 hours〔2026-12-11-daily#1〕 | On launch day several members said it barely drew down their quota〔2026-12-11-daily#1〕 | None in the group yet |
 
 Details from a few periods:
 
@@ -82,6 +84,7 @@ This is the most discussed topic in the group. The rules changed almost every mo
 | early November | Individual plans started limiting the number of logged-in devices; it was announced that from December ChatGPT and Codex quotas would share one pool, metered by tokens〔2026-11-01-daily#2〕 |
 | early November | Reports said Tibo had moved to work on safety, and afterwards someone said "it's been ages since a reset"〔2026-11-06-daily#5〕〔2026-11-08-daily#1〕 |
 | 12-01 | Global reset, and Tibo said another one would follow the next day (by the end of the 12-02 chat no one had confirmed receiving it); one member had used only 30% of this cycle, having assumed that from then on only banked resets would be handed out〔2026-12-02-daily#2〕 |
+| 12-11 | GPT-6.3 Astra launched; Tibo said 3 times the usage means "resets hit 3 times harder too", and quotas were reset once more that day (before 8 p.m. Pacific); one member on the $100 tier lost the quota he hadn't used before the reset〔2026-12-11-daily#1〕 |
 
 ### Tiers (as of November 8)
 
@@ -179,6 +182,7 @@ One member summed it up: people with multiple accounts lean toward the first opt
 - **Use Playwright for WeChat Official Account-type sites**: the built-in browser gets blocked〔2026-09-05-daily#11〕.
 - **Slow after the reset: turn on notifications instead of waiting (December)**: you can't see the reasoning and there's no progress bar, so one member suggested enabling push notifications from Codex to ChatGPT and coming back when it's done; another said subscriptions are slower than the API anyway, and Ultrafast is noticeably faster〔2026-12-02-daily#2〕.
 - **Conversations started on the phone get garbled on the computer (early December)**: one member found that when a conversation started on the phone is continued on the computer, it often spits out UI markup as text, and tables come out mostly garbled〔2026-12-03-daily#8〕.
+- **Update the client for new models (December)**: when 6.3 Astra launched, it appeared in the ChatGPT app after one restart, but Codex needed a version upgrade; one member who had installed it with brew got the update late and for a while thought the model hadn't been released yet〔2026-12-11-daily#1〕.
 - **Keep an eye on credit charges**: one member's weekly quota hit 0% and credits were being charged all night without him noticing; there is a setting that spends credits automatically〔2026-11-01-daily#2〕〔2026-11-15-daily#2〕; according to members, credits are not subject to the 5-hour limit〔2026-11-12-daily#6〕.
 
 ## Timeline

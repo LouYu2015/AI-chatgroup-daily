@@ -3,11 +3,11 @@ layout: wiki
 title: Vibe Coding
 wiki_id: vibe-coding
 kind: concept
-updated: 2026-11-30
+updated: 2026-12-09
 permalink: /wiki/vibe-coding/
 ---
 
-In the group, vibe coding means describing what you want, letting an agent write the code, and hardly reading the code yourself. One member calls it "wish-based programming"〔2026-07-06-daily#4〕〔2026-07-17-daily#25〕. It keeps coming up for two reasons: members keep showing off the websites, games and mini-programs they have vibed into existence, and the arguments around it never stop. Will your programming skills decay? Can the code be maintained over time? Who takes care of security? Is what you build still worth anything? As of November 2026, using it for personal tools and prototypes has become routine for members, and the fast ones finish in a few hours or a single evening〔2026-08-22-daily#4〕〔2026-11-05-daily#7〕. The focus has shifted to what happens after the build: one member found that getting into the app store took more time than writing the app〔2026-11-11-daily#8〕, another said they still hadn't digested the code AI had produced in bulk〔2026-11-21-daily#2〕, and another argued that "nobody is going to buy an app you can build with two sentences"〔2026-11-11-daily#8〕.
+In the group, vibe coding means describing what you want, letting an agent write the code, and hardly reading the code yourself. One member calls it "wish-based programming"〔2026-07-06-daily#4〕〔2026-07-17-daily#25〕. It keeps coming up for two reasons: members keep showing off the websites, games and mini-programs they have vibed into existence, and the arguments around it never stop. Will your programming skills decay? Can the code be maintained over time? Who takes care of security? Is what you build still worth anything? As of December 2026, using it for personal tools and prototypes has become routine for members, and the fast ones finish in a few hours or a single evening〔2026-08-22-daily#4〕〔2026-11-05-daily#7〕. The focus has shifted to what happens after the build: one member found that getting into the app store took more time than writing the app〔2026-11-11-daily#8〕, another said they still hadn't digested the code AI had produced in bulk〔2026-11-21-daily#2〕, and another argued that "nobody is going to buy an app you can build with two sentences"〔2026-11-11-daily#8〕.
 
 | Item | Details |
 |---|---|
@@ -55,6 +55,7 @@ Bottom line: members' own projects are mostly small websites, small games and mi
 | November | A wuxia (martial-arts fantasy) browser roguelike with online multiplayer〔2026-11-07-daily#6〕 | Not mentioned | Two days |
 | November | A shared-space app for couples on web, iOS and Android〔2026-11-11-daily#8〕 | Not mentioned | Not mentioned |
 | November | A native macOS canvas-style desktop tool〔2026-11-30-daily#6〕 | Mainly [Gemini]({{ '/wiki/gemini/' | relative_url }}), with Claude making two rounds of changes | A few dozen rounds of conversation |
+| December | A violin fingerboard practice tool for three tuning systems, later given score playback that highlights the matching note positions on the fingerboard in sync〔2026-12-09-daily#5〕 | Gemini | Not mentioned |
 
 Cases from outside the group also get passed around, mostly as news, retweets or secondhand accounts; members have not verified the details:
 
@@ -142,6 +143,11 @@ In November a tweet claimed that burning tokens on vibe coding is no different f
 - **Not anymore**: one member built a similar app but didn't release it, figuring everyone can vibe one; @Big Fat Blue Fish put it as "nobody is going to buy an app you can build with two sentences"〔2026-11-11-daily#8〕. Another member thinks the small, polished apps that used to make a comfortable living are "all dead now"〔2026-11-05-daily#7〕. In June a member was getting ready to pitch a service to a client, and the client said they had already vibed a version with Claude Code〔2026-06-12-daily#7〕.
 - **Overtaken by the platform**: a member built a Markdown preview for WeChat in Flutter, and later WeChat added support itself〔2026-11-11-daily#8〕.
 - **Other angles**: one member thinks that if everyone vibes the same app for themselves, total infra usage actually goes up〔2026-11-05-daily#7〕; another worries that if everyone writes the version that suits them, open-source contributions will drop〔2026-11-11-daily#8〕.
+
+### Is it addictive
+
+- **Those who get hooked**: in August a member admitted to vibing 10 hours a day, often until 2 a.m.〔2026-08-30-daily#12〕.
+- **Those who don't**: in early December someone shared an article in the group that put vibe coding alongside porn and gambling as an addiction. @Big Fat Blue Fish's experience was the opposite: writing code himself is what makes him lose track of time, while during vibe coding he forgets he is vibing at all and leaves the results sitting unread for a long time〔2026-12-06-daily#8〕.
 
 ## Practical tips
 

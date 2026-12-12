@@ -3,11 +3,11 @@ layout: wiki
 title: Frontier Models
 wiki_id: frontier-models
 kind: hub
-updated: 2026-12-03
+updated: 2026-12-11
 permalink: /wiki/frontier-models/
 ---
 
-This page compares the six closed frontier model lines the group uses most: Anthropic's Fable and Opus, OpenAI's GPT-6 Astra and Sol, Google's Gemini, and xAI's Grok. Over the period covered by the digest archive, one group member kept a tally of the model that "felt dominant" at any given time. It went from GPT-5.5 to Fable 5, then to GPT-6 Astra and Opus 5.5, and the shortest reigns lasted only a dozen or so days〔2026-09-28-daily#6〕. As of early December 2026, discussion of how to split work between models since September has mostly centered on Opus 5.5 and Astra. In late November Gemini 4 Neon became the new main model for several members, and in early December several members were using Neon to set direction and Astra to execute〔2026-10-13-daily#5〕〔2026-11-17-daily#2〕〔2026-11-29-daily#2〕〔2026-12-01-daily#1〕. Many members mix models from several vendors, and each splits the work differently〔2026-08-31-daily#3〕〔2026-10-13-daily#5〕〔2026-11-29-daily#2〕.
+This page compares the six closed frontier model lines the group uses most: Anthropic's Fable and Opus, OpenAI's GPT-6 Astra and Sol, Google's Gemini, and xAI's Grok. Over the period covered by the digest archive, one group member kept a tally of the model that "felt dominant" at any given time. It went from GPT-5.5 to Fable 5, then to GPT-6 Astra and Opus 5.5, and the shortest reigns lasted only a dozen or so days〔2026-09-28-daily#6〕. As of mid-December 2026, discussion of how to split work between models since September has mostly centered on Opus 5.5 and Astra. In late November Gemini 4 Neon became the new main model for several members, and in December several members were using Neon to set direction or act as the interface with the human, and Astra or GPT to execute〔2026-10-13-daily#5〕〔2026-11-17-daily#2〕〔2026-11-29-daily#2〕〔2026-12-01-daily#1〕〔2026-12-11-daily#3〕. Many members mix models from several vendors, and each splits the work differently〔2026-08-31-daily#3〕〔2026-10-13-daily#5〕〔2026-11-29-daily#2〕.
 
 ## Comparison
 
@@ -15,25 +15,25 @@ This page compares the six closed frontier model lines the group uses most: Anth
 |---|---|---|---|---|
 | [Fable 5]({{ '/wiki/fable-5/' | relative_url }}) | Anthropic; same base as Mythos, and requests that trip the safety classifier get downgraded to Opus〔2026-06-09-daily#1〕 | 5.2 costs $8/$40 per million tokens (input/output)〔2026-11-09-daily#1〕 | Several members praised it on launch day〔2026-06-09-daily#5〕; a hands-on review shared in November found it too expensive and best suited to planning and directing other models〔2026-11-09-daily#1〕 | Fable 5.2; Anthropic recommends starting with Opus 5.5 for everyday work〔2026-11-09-daily#1〕 |
 | [Claude Opus]({{ '/wiki/claude-opus/' | relative_url }}) | Anthropic's main workhorse line; from Opus 5 on, the default model on the Max plan〔2026-07-24-daily#1〕 | 5.5 costs $4/$20〔2026-09-22-daily#1〕; not available from mainland China〔2026-09-27-daily#1〕 | In early June 4.8 was seen as a step backwards, and some people rolled back to the older version〔2026-06-03-daily#1〕; 5.5 won back its reputation as fast and good at orchestrating other agents〔2026-10-02-daily#10〕〔2026-11-13-daily#6〕 | Opus 5.5; in November some members ran into stricter safety blocks〔2026-11-02-daily#3〕 |
-| [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) | OpenAI's flagship; from GPT-6 on it ranks above Sol〔2026-09-22-daily#3〕 | API $10/$50〔2026-09-03-daily#2〕; available through [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) Pro or [Codex]({{ '/wiki/codex/' | relative_url }})〔2026-09-04-daily#1〕 | Strong on long tasks with a clear spec〔2026-10-20-daily#6〕; over-engineers, hedges defensively, and burns through quota〔2026-10-21-daily#1〕〔2026-09-13-daily#1〕 | 6.2 Astra arrived in Codex in mid-November, with mixed reviews〔2026-11-17-daily#1〕〔2026-11-21-daily#5〕 |
+| [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) | OpenAI's flagship; from GPT-6 on it ranks above Sol〔2026-09-22-daily#3〕 | 6.3 API $8/$40〔2026-12-11-daily#1〕; available through [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) Pro or [Codex]({{ '/wiki/codex/' | relative_url }})〔2026-09-04-daily#1〕 | Strong on long tasks with a clear spec〔2026-10-20-daily#6〕; over-engineers, hedges defensively, and burns through quota〔2026-10-21-daily#1〕〔2026-09-13-daily#1〕 | 6.3 Astra was released on December 11. OpenAI says the same plan now gets 3x the usage allowance of 6.2 (members measured each run costing about 1/3 as much as on 6.2). First-day praise focused on understanding requirements, 3D, and finding 6.2's bugs; members still complain it doesn't talk like a person〔2026-12-11-daily#1〕〔2026-12-11-daily#2〕 |
 | [GPT Sol series]({{ '/wiki/gpt-sol/' | relative_url }}) | The flagship-tier name from 5.6 on; from GPT-6 on, Astra sits above it〔2026-06-26-daily#1〕〔2026-09-22-daily#3〕 | GPT-6 Sol dropped to $2/$10〔2026-09-22-daily#3〕 | 5.6 executes solidly but isn't as smart as Fable〔2026-07-10-daily#1〕; over-designs and is slow〔2026-07-31-daily#17〕 | 6.2 Sol is in Codex〔2026-11-17-daily#1〕; the group is split into two opposing camps〔2026-11-24-daily#3〕 |
 | [Gemini]({{ '/wiki/gemini/' | relative_url }}) | Google; Gemini 4 names its tiers after chemical elements〔2026-11-18-daily#1〕 | Neon $3/$15〔2026-11-18-daily#1〕; subscriptions mostly go through [Antigravity]({{ '/wiki/antigravity/' | relative_url }})〔2026-10-25-daily#4〕 | Before version 4, good [benchmark]({{ '/wiki/benchmark/' | relative_url }}) scores but disappointing in real use〔2026-05-19-daily#4〕; from October several members praised its writing〔2026-11-16-daily#9〕 | Neon became the main model for several members, mostly used to set direction and review〔2026-11-29-daily#2〕〔2026-12-01-daily#1〕 |
 | [Grok]({{ '/wiki/grok/' | relative_url }}) | xAI; the group uses it for high-volume grunt work and tasks Claude refuses〔2026-09-21-daily#5〕〔2026-09-09-daily#9〕 | 4.7 costs $2/$6〔2026-09-21-daily#5〕; generous subscription quota〔2026-07-30-daily#1〕 | Members have mentioned the big quota, the speed and the loose restrictions〔2026-08-16-daily#1〕〔2026-09-09-daily#9〕〔2026-10-29-daily#3〕; behind Fable at terminal coding〔2026-09-21-daily#5〕 | Grok 4.7; in early November several members complained it had been [dumbed down]({{ '/wiki/model-regression/' | relative_url }}) and was laggy〔2026-11-07-daily#3〕 |
 
 ## Tiers and Pricing
 
-All three vendors release models in tiers. The table below uses the versions current at the end of November 2026, lined up roughly from cheapest to most expensive. Each vendor draws its tiers and sets its prices differently, so the alignment is only approximate. OpenAI's Sol moved down to the second tier starting with GPT-6〔2026-09-22-daily#3〕. Google says Carbon is its most capable model〔2026-11-10-daily#11〕, so it goes in the flagship row, but it is priced the same as Opus 5.5, which leaves Google's cell in the main-model row empty.
+All three vendors release models in tiers. The table below uses the versions current in mid-December 2026, lined up roughly from cheapest to most expensive. Each vendor draws its tiers and sets its prices differently, so the alignment is only approximate. OpenAI's Sol moved down to the second tier starting with GPT-6〔2026-09-22-daily#3〕. Google says Carbon is its most capable model〔2026-11-10-daily#11〕, so it goes in the flagship row, but it is priced the same as Opus 5.5, which leaves Google's cell in the main-model row empty.
 
 | Tier | Anthropic | OpenAI | Google |
 |---|---|---|---|
 | Lightweight | Haiku 5.5〔2026-10-07-daily#3〕 | GPT-6 Luna〔2026-09-22-daily#3〕 | 4 Hydrogen〔2026-11-18-daily#1〕 |
 | Mid-range | Sonnet 5.5〔2026-09-28-daily#1〕 | GPT-6.1 Terra〔2026-10-26-daily#7〕 | 4 Neon〔2026-11-18-daily#1〕 |
 | Main model | Opus 5.5〔2026-09-22-daily#1〕 | GPT-6.2 Sol〔2026-11-24-daily#3〕 | — |
-| Flagship | Fable 5.2〔2026-11-09-daily#1〕 | GPT-6.2 Astra〔2026-11-18-daily#3〕 | 4 Carbon〔2026-11-10-daily#11〕 |
+| Flagship | Fable 5.2〔2026-11-09-daily#1〕 | GPT-6.3 Astra〔2026-12-11-daily#1〕 | 4 Carbon〔2026-11-10-daily#11〕 |
 
 Neon sits between Hydrogen and Carbon〔2026-11-18-daily#1〕. 4 Argon is left out because the group considers it sidelined or replaced by Carbon〔2026-11-18-daily#1〕.
 
-Current API list prices for the main-model and flagship tiers are below. The digests never recorded exact prices for OpenAI's current 6.2 Sol and 6.2 Astra, so the table gives their GPT-6 launch prices for reference.
+Current API list prices for the main-model and flagship tiers are below. The digests never recorded an exact price for OpenAI's current 6.2 Sol, so the table gives GPT-6 Sol's launch price for reference.
 
 | Model | Input / output ($ per million tokens) | In effect |
 |---|---|---|
@@ -41,7 +41,7 @@ Current API list prices for the main-model and flagship tiers are below. The dig
 | Fable 5.2 | $8 / $40 | Since 2026-11-09, 20% cheaper than 5.1〔2026-11-09-daily#1〕 |
 | GPT-6 Sol | $2 / $10 | Launch price on September 22〔2026-09-22-daily#3〕 |
 | GPT-6 Astra | $10 / $50 | Launch price in September〔2026-09-03-daily#2〕 |
-| GPT-6.2 Astra | Not recorded in the digests | One news report said it was cut by 20% (November)〔2026-11-18-daily#3〕 |
+| GPT-6.3 Astra | $8 / $40 | Since 2026-12-11, same as 6.2〔2026-12-11-daily#1〕 |
 | 4 Carbon | $4 / $20 | From November 30; $2 / $10 before that〔2026-11-10-daily#11〕〔2026-11-18-daily#1〕 |
 
 For each vendor's full lineup, older versions and price history, see the three company pages: [Anthropic]({{ '/wiki/anthropic/' | relative_url }}), [OpenAI]({{ '/wiki/openai/' | relative_url }}) and [Google]({{ '/wiki/google/' | relative_url }}).
@@ -59,7 +59,7 @@ The table below lists, by period, the ways group members have split work between
 | September | Astra writes the plan, Terra or Luna executes | Proposed by one member and endorsed by another〔2026-09-12-daily#1〕〔2026-09-16-daily#3〕〔2026-09-24-daily#8〕 |
 | September–October | Astra thinks and hands out tasks, Opus 5.5 does the work | Two members〔2026-09-30-daily#9〕〔2026-10-13-daily#5〕; another used Opus as middle management with Sonnet and Sol as the laborers〔2026-10-13-daily#5〕 |
 | October–November | Claude writes instructions or orchestrates, Gemini and Sol do the work | One member〔2026-10-16-daily#5〕〔2026-11-13-daily#6〕 |
-| November–early December | Neon plans, leads or reviews, Astra executes and breaks new ground; some add Claude as a third-party reviewer | Several members〔2026-11-29-daily#2〕〔2026-11-30-daily#3〕〔2026-12-01-daily#1〕 |
+| November–December | Neon plans, leads, acts as the interface with the human, or reviews; Astra or GPT executes and breaks new ground; some add Claude as a third-party reviewer | Several members〔2026-11-29-daily#2〕〔2026-11-30-daily#3〕〔2026-12-01-daily#1〕〔2026-12-11-daily#3〕 |
 
 Choices mentioned in the group, by use case (with period and number of people):
 

@@ -3,18 +3,18 @@ layout: wiki
 title: Harness
 wiki_id: harness
 kind: concept
-updated: 2026-11-29
+updated: 2026-12-10
 permalink: /wiki/harness/
 ---
 
-群里说的 harness，指包在模型外面的那层运行框架：怎么调用工具、怎么管理上下文、怎么跑循环、出错和[拒答]({{ '/wiki/model-refusal/' | relative_url }})怎么处理、哪些动作要审批。[Claude Code]({{ '/wiki/claude-code/' | relative_url }})、[Codex]({{ '/wiki/codex/' | relative_url }})、[OpenCode]({{ '/wiki/opencode/' | relative_url }})、Pi、[DSH]({{ '/wiki/dsh/' | relative_url }})（DeepSeek Harness）都是 harness。8 月群里转过一份综述，把它拆成执行、工具、上下文、生命周期、可观测、验证、治理七层，判断生产环境的可靠性更依赖这一层而不是模型本身〔2026-08-15-daily#7〕。4 月日报里它还是「火了三个月、没人定义得清楚」的词〔2026-04-20-daily#13〕；此后讨论的一条主线是：同一个模型换一个 harness，评测分数能差出一次模型迭代甚至更多〔2026-05-16-daily#5〕〔2026-09-03-daily#1〕。截至 2026 年 11 月，没有定论的问题主要有两个：模型变强后 harness 该加还是该减，通用 harness 还值不值得自己做〔2026-11-09-daily#13〕〔2026-11-12-daily#10〕。
+群里说的 harness，指包在模型外面的那层运行框架：怎么调用工具、怎么管理上下文、怎么跑循环、出错和[拒答]({{ '/wiki/model-refusal/' | relative_url }})怎么处理、哪些动作要审批。[Claude Code]({{ '/wiki/claude-code/' | relative_url }})、[Codex]({{ '/wiki/codex/' | relative_url }})、[OpenCode]({{ '/wiki/opencode/' | relative_url }})、Pi、[DSH]({{ '/wiki/dsh/' | relative_url }})（DeepSeek Harness）都是 harness。8 月群里转过一份综述，把它拆成执行、工具、上下文、生命周期、可观测、验证、治理七层，判断生产环境的可靠性更依赖这一层而不是模型本身〔2026-08-15-daily#7〕。4 月日报里它还是「火了三个月、没人定义得清楚」的词〔2026-04-20-daily#13〕；此后讨论的一条主线是：同一个模型换一个 harness，评测分数能差出一次模型迭代甚至更多〔2026-05-16-daily#5〕〔2026-09-03-daily#1〕。截至 2026 年 12 月，没有定论的问题主要有两个：模型变强后 harness 该加还是该减，通用 harness 还值不值得自己做〔2026-11-09-daily#13〕〔2026-11-12-daily#10〕。
 
 | 项目 | 内容 |
 |---|---|
 | 换 harness 差多少 | 同一 [Opus 4.7]({{ '/wiki/claude-opus/' | relative_url }}) 在 Cline 和 Claude Code 上差 4.8pp；同一 [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 在两种 ARC-AGI-3 harness 上 62.7% 对 99.9%〔2026-05-16-daily#5〕〔2026-09-03-daily#1〕 |
 | 差不大的地方 | 速度：9 月一次测试里，OpenCode 和 Pi 驱动同一模型，响应差不到 0.23 秒〔2026-09-26-daily#9〕 |
 | 11 月的开放榜单 | 有群友看 FrontierHarness Eval，Codex 暂时领先〔2026-11-12-daily#10〕 |
-| 自研 harness | 7 月有群友劝千万别搞；但也有群友动手做了数学 harness〔2026-07-30-daily#16〕〔2026-08-04-daily#10〕 |
+| 自研 harness | 7 月有群友劝千万别搞；但也有群友动手做了数学 harness，12 月还有群友为硬表面建模搭了专用 harness〔2026-07-30-daily#16〕〔2026-08-04-daily#10〕〔2026-12-10-daily#7〕 |
 | 主要分歧 | 加还是减；通用 harness 有没有未来；harness 有没有粘性 |
 
 ## 核心问题
@@ -54,7 +54,7 @@ permalink: /wiki/harness/
 几个补充：
 
 - **DSH 的结构性赌注**：8 月一篇逐行对照 Codex 的分析文章认为，DSH 唯一的结构性优势是 agent loop 本身是插件、能在运行时整体替换，但作者没找到 MD + CLI 解决不了而 DSH 能解决的日常场景〔2026-08-13-daily#2〕。另一位群友让 AI 读完 DSH、Codex、Claude Code 等源码后的结论是：DSH 在赌 agent 终局是常驻、多会话、会自己改自己的运行时，赌错了就是「纯复杂度税」〔2026-08-13-daily#3〕。
-- **上层编排器**：Orca、Databricks 的 Omnigent 架在多个 harness 之上统一调度〔2026-08-20-daily#2〕〔2026-07-06-daily#3〕。8 月有群友拆 Orca 源码：它用一张注册表为 25 种 agent 声明检测和启动命令、六种提词注入方式，状态探测则要往 Claude、OpenCode、Codex 进程里各装一套不同的探针，维护成本很高〔2026-08-20-daily#2〕；同月有群友试 Orca 几小时后因远程太慢转回 herdr，另一位因它安装时悄悄注入 Claude Code hooks 而卸载〔2026-08-20-daily#3〕。
+- **上层编排器**：Orca、Databricks 的 Omnigent 架在多个 harness 之上统一调度〔2026-08-20-daily#2〕〔2026-07-06-daily#3〕。8 月有群友拆 Orca 源码：它用一张注册表为 25 种 agent 声明检测和启动命令、六种提词注入方式，状态探测则要往 Claude、OpenCode、Codex 进程里各装一套不同的探针，维护成本很高〔2026-08-20-daily#2〕；同月有群友试 Orca 几小时后因远程太慢转回 herdr，另一位因它安装时悄悄注入 Claude Code hooks 而卸载〔2026-08-20-daily#3〕。12 月有群友转了桌面应用 OpenBot：把 Codex、Claude Code、Gemini、Grok 等 agent 放进同一个工作区，按团队方式互发消息、移交任务、互相 review，官网称额度用完或 provider 宕机时自动切备用模型，源码公开，但商用要另买许可〔2026-12-04-daily#2〕。一位在做同类系统的群友认为重点不在跨 harness，而在嵌进用户现有工作流、不用再学新界面，现在各家 harness 加进来的复杂度只是过渡形态〔2026-12-04-daily#2〕。
 - **第一方的优势**：5 月 OmO 指控 [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) 抄袭时，有群友指出模型厂能让模型配合自家 harness 微调，天花板高很多〔2026-05-29-daily#8〕。
 
 ### 模型变强后，harness 该加还是该减
@@ -75,11 +75,11 @@ permalink: /wiki/harness/
 
 ### 值不值得自己做 harness
 
-结论：7 月那场讨论里多位群友劝别从头做通用 harness；群里动手做的，有数学这类垂直场景，也有在现成 harness 上加 hook、脚本或编排层的。
+结论：7 月那场讨论里多位群友劝别从头做通用 harness；群里动手做的，有数学、3D 硬表面建模这类垂直场景，也有在现成 harness 上加 hook、脚本或编排层的。
 
 - **先用现成的**：5 月有群友给出顺序：先用现成工具跑通真实问题，写清验收标准，保留失败样本，失败模式重复后再做轻量机制，轻量机制成了瓶颈才平台化〔2026-05-08-daily#5〕。7 月有群友说非要自己搞 harness 没必要，应直接接 Codex 或 Claude Code〔2026-07-30-daily#9〕。
-- **别做给程序员的工具**：7 月一位群友想写自己的 harness，有人劝他别搞：「把铲子做得无比精美，但是不如旁边直接上手薅的快」；另一位总结这是红海〔2026-07-30-daily#16〕。
-- **垂直场景值得做**：同一位群友当晚还是决定手搓数学 harness，理由是数学 harness 和 coding harness 不一样〔2026-07-30-daily#16〕。他后来发现禁止 AI 写代码、只留少量工具和 subagent，模型反而更强〔2026-08-04-daily#10〕。
+- **别做给程序员的工具**：7 月一位群友想写自己的 harness，有人劝他别搞：「把铲子做得无比精美，但是不如旁边直接上手薅的快」；另一位总结这是红海〔2026-07-30-daily#16〕。12 月讨论跨 harness 编排时，「做铲子是个红海」的说法又被提起〔2026-12-04-daily#2〕。
+- **垂直场景值得做**：同一位群友当晚还是决定手搓数学 harness，理由是数学 harness 和 coding harness 不一样〔2026-07-30-daily#16〕。他后来发现禁止 AI 写代码、只留少量工具和 subagent，模型反而更强〔2026-08-04-daily#10〕。12 月有群友用「LLM harness + Nano Banana」做硬表面建模（建筑、舰船、机械这类对象），自评效果比 Tripo、Meshy 还好一点；他说这还不是纯 skill，而是专为硬表面建模做的 harness，让 Astra 操作起来更容易〔2026-12-10-daily#7〕。
 - **编排层要自己掌控**：7 月有群友嫌 Codex Ultra 调度太呆、没法定制；另一位群友据此认为 coding agent SDK 上的 harness 还是要自己做，免得被一家绑定〔2026-07-12-daily#8〕。
 
 ## 关键数字
@@ -128,6 +128,7 @@ permalink: /wiki/harness/
 - **为缓存设计**：稳定前缀、固定工具顺序、运行中不增删工具〔2026-05-02-daily#3〕；压缩时优先删尾部而不是头部，保住前缀命中〔2026-05-16-daily#5〕。
 - **拒答要透传**：子 agent 的拒答要原样报回主 agent，否则主 agent 可能缺着上下文交出错误结果〔2026-11-29-daily#1〕。
 - **接外部 CLI 别复刻私有算法**：Orca 自己复刻 Codex 的私有 hash 算法，因 Codex 发版漂移坏了三次，最后改成让 Codex 本体当 hash 权威；拆解它的群友由此建议用对方的官方 RPC〔2026-08-20-daily#2〕。
+- **门禁要测对维度**：12 月有群友用 Gemini 生成乐谱，8 道门禁全过，听着仍不对。他让 Opus 5.5 审流水线，结论是门禁只比音高分布、对小节内节奏不敏感，人声整体错位也能通过，实测钢琴起音匹配 F1 只有 0.41，和随机打乱的基线 0.39 差不多；给的改法是先有演奏数据，时间换算交给确定性代码，LLM 最后只做小修改，门禁换成测节奏的〔2026-12-10-daily#5〕。
 - **优化前先测量**：换 harness 之前先拆耗时，确认瓶颈是不是在 harness〔2026-09-26-daily#9〕。
 - **插件定期清理**：5 月有群友的 OMO 插件被 agent 误删后反而用得更爽，常用功能 OpenCode 原生已有；另有两位群友也卸了〔2026-05-29-daily#3〕。
 

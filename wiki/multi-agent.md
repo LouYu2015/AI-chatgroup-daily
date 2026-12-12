@@ -3,11 +3,11 @@ layout: wiki
 title: 多 Agent 与编排
 wiki_id: multi-agent
 kind: concept
-updated: 2026-12-03
+updated: 2026-12-11
 permalink: /wiki/multi-agent/
 ---
 
-群里说的「多 Agent 与编排」，指的是让不止一个 agent 一起干活的各种安排：主 agent 开 subagent、同时开多个 session 或 thread、一个调度者管一群执行者、强模型规划交给便宜模型执行，以及把这些串起来的控制台和 [harness]({{ '/wiki/harness/' | relative_url }})。日报存档从 2026 年 4 月中开始就有这类讨论，此后几乎每周都有人晒新做法，也有人踩坑，主要是额度烧穿、限流、上下文被污染和派出去的活没人验收〔2026-04-27-daily#4〕〔2026-06-03-daily#7〕〔2026-11-09-daily#5〕。截至 2026 年 12 月初，有群友认为对 [vibe coding]({{ '/wiki/vibe-coding/' | relative_url }}) 来说做编排已失去意义〔2026-11-28-daily#4〕，也有两位群友仍在搭自己的多 agent 系统，争的是瓶颈卡在哪〔2026-11-27-daily#6〕。10 月转进群里的一篇长文的结论是：多 agent 买不到更强的智能，能买到的是并行、上下文隔离和独立核验〔2026-10-18-daily#1〕。
+群里说的「多 Agent 与编排」，指的是让不止一个 agent 一起干活的各种安排：主 agent 开 subagent、同时开多个 session 或 thread、一个调度者管一群执行者、强模型规划交给便宜模型执行，以及把这些串起来的控制台和 [harness]({{ '/wiki/harness/' | relative_url }})。日报存档从 2026 年 4 月中开始就有这类讨论，此后几乎每周都有人晒新做法，也有人踩坑，主要是额度烧穿、限流、上下文被污染和派出去的活没人验收〔2026-04-27-daily#4〕〔2026-06-03-daily#7〕〔2026-11-09-daily#5〕。截至 2026 年 12 月中，有群友认为对 [vibe coding]({{ '/wiki/vibe-coding/' | relative_url }}) 来说做编排已失去意义〔2026-11-28-daily#4〕，也有两位群友仍在搭自己的多 agent 系统，争的是瓶颈卡在哪〔2026-11-27-daily#6〕。10 月转进群里的一篇长文的结论是：多 agent 买不到更强的智能，能买到的是并行、上下文隔离和独立核验〔2026-10-18-daily#1〕。
 
 | 项目 | 内容 |
 |---|---|
@@ -15,7 +15,7 @@ permalink: /wiki/multi-agent/
 | 代价 | 转来的文章（10 月那篇引 [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) 数据）：agent 约为聊天的 4 倍 token，多 agent 约 15 倍〔2026-05-25-daily#10〕〔2026-10-18-daily#1〕 |
 | 最大的坑 | 并发乘数烧额度、触发限流，子任务默认继承贵模型〔2026-06-03-daily#7〕〔2026-07-08-daily#8〕 |
 | 主要分歧 | 自己做编排还有没有用；agent 之间该不该直接对话；瓶颈在成本、人的审查还是单点决策 |
-| 目前状况 | 11 月 [Codex]({{ '/wiki/codex/' | relative_url }}) 里的 [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) max 动不动就开 subagent，有群友质疑质量是否更好〔2026-11-26-daily#3〕；11 月有群友用 [Grok]({{ '/wiki/grok/' | relative_url }}) Bot 当「董秘」式常驻调度者，几位群友反馈好用〔2026-11-03-daily#1〕〔2026-11-10-daily#5〕；12 月初群友反驳「Bot 不该写代码」，认为 Bot 是入口不是角色，并争论人格化分工有没有用〔2026-12-02-daily#1〕 |
+| 目前状况 | 11 月 [Codex]({{ '/wiki/codex/' | relative_url }}) 里的 [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) max 动不动就开 subagent，有群友质疑质量是否更好〔2026-11-26-daily#3〕；11 月有群友用 [Grok]({{ '/wiki/grok/' | relative_url }}) Bot 当「董秘」式常驻调度者，几位群友反馈好用〔2026-11-03-daily#1〕〔2026-11-10-daily#5〕；12 月初群友反驳「Bot 不该写代码」，认为 Bot 是入口不是角色，并争论人格化分工有没有用〔2026-12-02-daily#1〕；12 月两位群友让 Neon 做规划、调度或对接人，Astra、GPT 干活，另一位也认同 Neon 适合做 router〔2026-12-06-daily#3〕〔2026-12-11-daily#3〕 |
 
 ## 核心问题
 
@@ -74,6 +74,8 @@ session 之间也开始直接对话。7 月有群友在 Codex 里专门开一个
 - **Orca 的 Bot 不写代码？**（12 月初）：转来的一篇[文章](https://mp.weixin.qq.com/s/fKcflwrvNbYUjWCucMY5mA)认为 Bot 只适合值班、分诊、定时巡检，正经开发应在 Worktree 里直连 Claude Code、Codex 或 [Antigravity]({{ '/wiki/antigravity/' | relative_url }})；中间多架一层 Bot 当传话筒，token 翻倍，还产生垃圾会话。文章举的正面用法是用 orca-cli 拉三个隔离 Worktree，让 DeepSeek、[Qwen]({{ '/wiki/qwen/' | relative_url }})、Opus 同时做安全审计，挑最稳的一版提 PR〔2026-12-02-daily#1〕。
 - **Bot 是入口，不是角色**（12 月初）：一位群友不同意「Bot 不能写代码」，他把所有项目挂在一个 Bot 下，管几十个 repo、二三十个 agent 并发开发；@80-HD 把 Bot 比作公司里的一个 org，可以管一堆 agent 甚至别的 Bot，「也就是一/几个 md file」；另一位群友说它更像 chief of staff〔2026-12-02-daily#1〕。
 - **不用 Bot 的做法**（12 月初）：一位群友把 Google Doc 的 tab 当项目列表，comment 就是和 agent 交互的界面，agent 只在被 @ 到指定 tag 时才行动〔2026-12-02-daily#1〕。
+- **不用学新界面的 super agent**（12 月初）：一位群友在做的同类系统不强调跨 harness，而是嵌进用户已有的工作流，标准是「能让我妈上手就开始用」；他认为现在界面复杂是过渡形态〔2026-12-04-daily#2〕。
+- **一个主 session 挂几十个子 session**（12 月上旬）：另一位群友在 Claude 原生 App 里让一个主 session 管整个大项目，靠 prompt 派子 session 干活，已挂了几十个；每天把前一天的 session 蒸馏进一个 repo 做持久化。他发现 Claude 会自己找到并复用相关的已有 session，session 之间的沟通也比 opencode 好用得多〔2026-12-08-daily#2〕。
 - **验收没人管**：委派出去的会话做完不回来报告，秘书也常常不去验收，还会自己跑去干活〔2026-11-09-daily#5〕。提问的这位群友 10 月底就遇到过：他的本地秘书被上下文污染、开始瞎干活，他打算退回只催进度的 daemon〔2026-10-27-daily#2〕。
 
 ### 多模型分工：强模型想，弱模型干
@@ -92,6 +94,8 @@ session 之间也开始直接对话。7 月有群友在 Codex 里专门开一个
 | Claude 调 Codex | 10 月 | 一位群友：不省 token，两边一起扣；另一位用 ccswitch 接 Codex 模型效果更好〔2026-10-11-daily#4〕 |
 | Grok Bot 按任务派给 Astra、Grok fast、Gemini Argon、Opus 5.5 | 11 月 | 子 agent 按「机器-工具-模型-档位」命名〔2026-11-03-daily#1〕 |
 | Claude Code 把 Antigravity CLI 封成 subagent | 11 月 | 用 Gemini 做大范围初搜和润色〔2026-11-18-daily#8〕 |
+| Neon 规划、调度、汇报，Astra 干活 | 12 月 · Orca | 一位群友觉得效果不错〔2026-12-06-daily#3〕 |
+| Neon 对接人，Claude 审稿，GPT 干活 | 12 月 | 一位群友的通用做法，扒谱时三家各有短板；他的教材项目另写了一条多步流水线：Gemini 总架构兼人类接口、Claude 盲审、Codex/GPT 出代码和素材；另一位也说 Neon 适合做 router〔2026-12-11-daily#3〕 |
 
 省钱效果有具体数字：9 月一位群友让 Astra 调度子任务时显式用 Terra Medium，他说单位工作量的 token 降到原来的 5%〔2026-09-21-daily#11〕。但转来的文章也指出，能力路由跨不过主控模型的天花板，弱主控带一群便宜 worker 不如强模型单干〔2026-10-18-daily#1〕。8 月有两位群友说，让 Opus 5 管一群 Sol agent，一天后它忘了要干什么〔2026-08-12-daily#14〕。
 
@@ -163,6 +167,7 @@ session 之间也开始直接对话。7 月有群友在 Codex 里专门开一个
 - **回执不等于完成**（11 月）：一份 coordinator skill 把收到、执行完成、验收分开记录，主线程要读回实际落盘的产物〔2026-11-03-daily#2〕。
 - **把「做完找秘书」写进 skill**（11 月）：一位群友说管用，但会把秘书刷屏；另一位用定期巡检〔2026-11-09-daily#5〕。
 - **让 AI 直接调别家 CLI**（11 月）：几位群友说不必拘泥 subagent 形式，用一份 markdown 交代 CLI 用法就行〔2026-11-17-daily#7〕。
+- **跨引擎派活走 Orca CLI**（12 月）：一位群友查到 Orca + Antigravity 环境内置的 `invoke_subagent` 只能拉起同引擎子代理；跨引擎要用 `orca orchestration worker-start --agent …` 派任务并带回结果，或 `send --to bot:<name>` 交给已有 Bot，也可以直接 `claude -p`〔2026-12-06-daily#3〕。
 - **看住机器资源**（11 月）：并行 agent 先撑爆内存，清完轮到 CPU；有群友把无依赖的任务分到不同电脑上〔2026-11-14-daily#11〕。
 
 ### 工具一览
@@ -178,6 +183,7 @@ session 之间也开始直接对话。7 月有群友在 Codex 里专门开一个
 | Orca、Cindy | ADE，管多任务并行和跨模型接力 | 8 月 | Cindy 初版的 Codex 通道报 502〔2026-08-20-daily#1〕〔2026-08-20-daily#4〕 |
 | Grok Bot | 一句话拉起一组 bot | 10–11 月 | 一个 5 分钟 MV 吃掉 $100 套餐 30% 周额度〔2026-10-24-daily#1〕 |
 | OAR | 用同一套 API 驱动 claude、codex、grok、pi | 11 月 | 有群友推荐〔2026-11-18-daily#8〕 |
+| OpenBot | 桌面应用，把 Codex、Claude Code、Gemini、Grok 等放进同一工作区互发消息、移交任务、互审 | 12 月 | 一位群友说「这个概念开始炒起来了」；个人免费，商用要另买许可〔2026-12-04-daily#2〕 |
 | Orca Bot | 常驻 Bot；一篇文章和官方模板定位为值班、分诊、巡检 | 12 月 | 有群友反驳，一个 Bot 管几十个 repo 并发开发〔2026-12-02-daily#1〕 |
 
 ### 踩过的坑
@@ -192,6 +198,7 @@ session 之间也开始直接对话。7 月有群友在 Codex 里专门开一个
 | 父对子的指令加密，本地看不到 | Codex Multi-Agent V2 · 9 月 | 审计变难；跨厂商子 agent 退回 V1〔2026-09-05-daily#3〕 |
 | 主 agent 的说明和 skill 冲突时，builder 听主 agent | Opus · 10 月 | 主 agent 没指明版式示例，builder 自造了一套〔2026-10-30-daily#6〕 |
 | agent 在 Teams 上拉错人 | 9 月 | 给 agent 专用账号，或让消息加 `-agent` 后缀〔2026-09-01-daily#10〕 |
+| 用 prompt 压住的模型脾气，开子代理后回原形 | 12 月 | 一位群友的经验：单轮对话压得住，长程任务一开子代理就回到原有风格〔2026-12-11-daily#4〕 |
 
 ## 大事记
 
@@ -205,4 +212,4 @@ session 之间也开始直接对话。7 月有群友在 Codex 里专门开一个
 | 9 月 | 群里注意到 Codex 的跨会话通信，Astra 会主动用〔2026-09-05-daily#3〕；OpenAI 公告称用约一万个 agent 解出 Navier–Stokes〔2026-09-08-daily#1〕 |
 | 10 月 | 「多 agent 不是更聪明，是更贵」一文引发讨论〔2026-10-18-daily#1〕；DeepSeek 开源 Super-agent 原型〔2026-10-31-daily#1〕 |
 | 11 月 | 有群友用 Grok Bot 当「董秘」，群里讨论「刘亚楼模式」〔2026-11-03-daily#1〕〔2026-11-10-daily#5〕；有群友提出 orchestration「应该完全摒弃」〔2026-11-28-daily#4〕 |
-| 12 月 | 一篇文章主张 Orca 的 Bot 只做外围杂活，群友反驳说 Bot 是入口不是角色，并争论人格化分工有没有用〔2026-12-02-daily#1〕 |
+| 12 月 | 一篇文章主张 Orca 的 Bot 只做外围杂活，群友反驳说 Bot 是入口不是角色，并争论人格化分工有没有用〔2026-12-02-daily#1〕；两位群友让 Neon 规划调度或对接人、Astra 或 GPT 干活，另一位也认为 Neon 适合做 router〔2026-12-06-daily#3〕〔2026-12-11-daily#3〕 |

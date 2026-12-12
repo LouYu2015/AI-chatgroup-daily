@@ -3,11 +3,11 @@ layout: wiki
 title: Anthropic
 wiki_id: anthropic
 kind: hub
-updated: 2026-11-30
+updated: 2026-12-10
 permalink: /wiki/anthropic/
 ---
 
-As of November 2026, the group's view of Anthropic runs along two separate tracks. The products' reputation rises and falls with each release: Opus 4.7 in April and 4.8 in early June were both seen as regressions, and in June one longtime Claude loyalist switched to [Codex]({{ '/wiki/codex/' | relative_url }})〔2026-04-18-daily#5〕〔2026-06-03-daily#1〕〔2026-06-04-daily#2〕. Fable 5 drew praise from several members in its first few days in June, but it cost twice as much as Opus 4.8〔2026-06-09-daily#1〕〔2026-06-09-daily#5〕. Opinion recovered after Opus 5.5 in September, and in October several members moved over to Claude because its quota lasts longer〔2026-10-02-daily#10〕〔2026-10-05-daily#3〕. Views of the company itself were already sour in April and May, when subscription policies tightened〔2026-04-21-daily#6〕〔2026-05-13-daily#2〕, and criticism grew noticeably from June on, with the supply cutoff, the wave of account bans and the exposure of hidden steganographic markers〔2026-06-30-daily#2〕. In late July one member called out Dario Amodei by name over his stance on China〔2026-07-27-daily#10〕〔2026-07-28-daily#3〕. Very few comments defended the company. Around its IPO on November 19, the discussion turned to its moat and internal culture〔2026-11-19-daily#2〕〔2026-11-23-daily#3〕.
+As of December 2026, the group's view of Anthropic runs along two separate tracks. The products' reputation rises and falls with each release: Opus 4.7 in April and 4.8 in early June were both seen as regressions, and in June one longtime Claude loyalist switched to [Codex]({{ '/wiki/codex/' | relative_url }})〔2026-04-18-daily#5〕〔2026-06-03-daily#1〕〔2026-06-04-daily#2〕. Fable 5 drew praise from several members in its first few days in June, but it cost twice as much as Opus 4.8〔2026-06-09-daily#1〕〔2026-06-09-daily#5〕. Opinion recovered after Opus 5.5 in September, and in October several members moved over to Claude because its quota lasts longer〔2026-10-02-daily#10〕〔2026-10-05-daily#3〕. Views of the company itself were already sour in April and May, when subscription policies tightened〔2026-04-21-daily#6〕〔2026-05-13-daily#2〕, and criticism grew noticeably from June on, with the supply cutoff, the wave of account bans and the exposure of hidden steganographic markers〔2026-06-30-daily#2〕. In late July one member called out Dario Amodei by name over his stance on China〔2026-07-27-daily#10〕〔2026-07-28-daily#3〕. Very few comments defended the company. Around its IPO on November 19, the discussion turned to its moat and internal culture〔2026-11-19-daily#2〕〔2026-11-23-daily#3〕. In early December two more members complained that Opus 5.5 had been dumbed down〔2026-12-06-daily#2〕〔2026-12-10-daily#4〕, and when Dario was named *Time*'s Person of the Year, the reaction in the group was mostly critical〔2026-12-10-daily#1〕.
 
 | Item | Details |
 |---|---|
@@ -15,7 +15,7 @@ As of November 2026, the group's view of Anthropic runs along two separate track
 | Subscriptions and pricing | From October 30, Max is $100 and Ultra $200, with Ultra's 5-hour limit being removed in stages〔2026-10-30-daily#1〕; an estimate shared in October put the API-equivalent value of the $200 tier at about 2x that of Codex at the same price〔2026-10-05-daily#3〕 |
 | Overall attitude in the group | Product reputation tracks each release; in October several members switched to Claude〔2026-10-05-daily#3〕, while others moved to Codex or stopped using it〔2026-06-04-daily#2〕〔2026-11-16-daily#6〕; views of the company are mostly critical〔2026-05-13-daily#2〕〔2026-07-28-daily#3〕〔2026-10-14-daily#8〕, and some members say they have "voted with their feet" over risk controls and the regional policy〔2026-10-14-daily#8〕〔2026-11-16-daily#6〕 |
 | Toward Chinese users | From November 12, the regional policy is based on where the person is; on social media many people reported being banned after KYC, and members in the group have been getting verification prompts one after another〔2026-10-18-daily#7〕〔2026-11-12-daily#5〕 |
-| Current status | Listed on November 19 under the ticker ANT at an IPO price of $83〔2026-11-18-daily#11〕〔2026-11-19-daily#1〕; late in the month, unverified tweets claimed it had fallen below $80〔2026-11-26-daily#4〕 |
+| Current status | Listed on November 19 under the ticker ANT at an IPO price of $83〔2026-11-18-daily#11〕〔2026-11-19-daily#1〕; late in the month, unverified tweets claimed it had fallen below $80〔2026-11-26-daily#4〕; a comparison chart shared in the group in early December put its cumulative market-cap gain from the IPO price to the December 4 close at $574.8 billion〔2026-12-06-daily#7〕 |
 
 ## Product line
 
@@ -24,7 +24,7 @@ Details for each product are on its own page; this table gives only a one-line t
 | Product | Positioning | What the group thinks | Current status |
 |---|---|---|---|
 | [Fable 5]({{ '/wiki/fable-5/' | relative_url }}) | Top tier; same base model as Mythos plus an extra safety classifier〔2026-06-09-daily#1〕 | Several members praised it in the first few days〔2026-06-09-daily#5〕; a hands-on test shared in November found it too expensive〔2026-11-09-daily#1〕 | At 5.2; Anthropic officially recommends starting with Opus 5.5 for everyday work〔2026-11-09-daily#1〕 |
-| [Claude Opus]({{ '/wiki/claude-opus/' | relative_url }}) | The main line; from Opus 5 on, the default model on Max〔2026-07-24-daily#1〕 | 4.7 and 4.8 were seen as regressions〔2026-04-18-daily#5〕〔2026-06-03-daily#1〕; 5.5 won back goodwill〔2026-10-02-daily#10〕 | Opus 5.5〔2026-09-22-daily#1〕; in November a member ran into stricter blocking〔2026-11-02-daily#3〕 |
+| [Claude Opus]({{ '/wiki/claude-opus/' | relative_url }}) | The main line; from Opus 5 on, the default model on Max〔2026-07-24-daily#1〕 | 4.7 and 4.8 were seen as regressions〔2026-04-18-daily#5〕〔2026-06-03-daily#1〕; 5.5 won back goodwill〔2026-10-02-daily#10〕, though in early December two members felt it had been dumbed down〔2026-12-06-daily#2〕〔2026-12-10-daily#4〕 | Opus 5.5〔2026-09-22-daily#1〕; in November a member ran into stricter blocking〔2026-11-02-daily#3〕 |
 | [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) | Coding agent: CLI, desktop, plugins, phone remote control, cloud sessions〔2026-05-18-daily#13〕〔2026-06-10-daily#13〕〔2026-09-23-daily#2〕 | The main complaint in the first half of the year was not enough quota〔2026-05-11-daily#14〕; in October one member paid for it out of pocket to use at work〔2026-10-01-daily#10〕 | November discussion was mostly about configuration details〔2026-11-17-daily#8〕; Cat Wu and others left〔2026-11-05-daily#10〕 |
 | [Subscriptions and quota]({{ '/wiki/subscription/' | relative_url }}) | Three tiers: Pro / Max / Ultra〔2026-10-30-daily#1〕 | In May some found the $20 tier ran out too fast〔2026-05-15-daily#2〕; in October several switched to Claude〔2026-10-05-daily#3〕 | A full reset for all users on November 10〔2026-11-10-daily#3〕 |
 
@@ -50,7 +50,7 @@ From lowest to highest tier, Claude models go Haiku → Sonnet → Opus → Fabl
 | | Opus 4.7 | Seen as a regression: its Chinese had a "GPT flavor"〔2026-04-17-daily#3〕, and long-context performance dropped sharply〔2026-04-23-daily#2〕 |
 | | Opus 4.8 | Got praise on launch day, though some found its Chinese heavy with AI flavor〔2026-05-28-daily#5〕; in early June several members called it a regression and rolled back〔2026-06-03-daily#1〕 |
 | | Opus 5 | Positive for the first two days〔2026-07-25-daily#1〕, turned negative on day three: it would do one step and stop〔2026-07-27-daily#6〕 |
-| | Opus 5.5 | Reputation recovered; one member: "it's started talking like a human"〔2026-09-22-daily#1〕〔2026-10-02-daily#10〕 |
+| | Opus 5.5 | Reputation recovered; one member: "it's started talking like a human"〔2026-09-22-daily#1〕〔2026-10-02-daily#10〕; in early December two members felt it had been dumbed down〔2026-12-06-daily#2〕〔2026-12-10-daily#4〕 |
 | Fable | Fable 5 | Several members praised it in the first few days〔2026-06-09-daily#5〕; in mid-July two said it no longer felt that impressive〔2026-07-15-daily#6〕 |
 | | Fable 5.1 | One member thought it was essentially a new generation of Opus〔2026-09-01-daily#3〕 |
 | | Fable 5.2 | Split verdicts on launch day: one member found it good, another said it thinks too long〔2026-11-09-daily#1〕 |
@@ -144,7 +144,7 @@ Takeaway: the common thread in Anthropic's published internal data and research 
 
 ## How the group's attitude changed
 
-Takeaway: product reputation and goodwill toward the company are two separate tracks. Product reputation turned negative twice, in early June (4.8) and late July (day three after Opus 5's launch), and recovered after Opus 5.5 in September. On the company side, there was already discontent over subscription policy in April and May, criticism grew noticeably from June, there were concentrated rounds of criticism in late July and mid-October, and in November the topic moved from policy to the IPO and internal culture.
+Takeaway: product reputation and goodwill toward the company are two separate tracks. Product reputation turned negative twice, in early June (4.8) and late July (day three after Opus 5's launch), and recovered after Opus 5.5 in September. On the company side, there was already discontent over subscription policy in April and May, criticism grew noticeably from June, there were concentrated rounds of criticism in late July and mid-October, and in November the topic moved from policy to the IPO and internal culture. In December, on the product side, two members felt Opus 5.5 had been dumbed down; on the company side there were two rounds of criticism (a tweet alleging regulatory capture, and *Time*'s Person of the Year).
 
 | Period | Events | Attitude in the group |
 |---|---|---|
@@ -155,6 +155,7 @@ Takeaway: product reputation and goodwill toward the company are two separate tr
 | September | Trump names Dario; Opus 5.5 launches | One member guessed Dario had "accidentally stirred up big trouble"〔2026-09-14-daily#1〕; one member said 5.5 had "started talking like a human"〔2026-09-22-daily#1〕 |
 | October | Quota estimates; a Simplified Chinese interface〔2026-10-06-daily#7〕; the "barbed hook" dispute | Several members switched to Claude〔2026-10-05-daily#3〕; two members called the Simplified Chinese interface "fishing with a straight hook" and "a trap in plain sight"〔2026-10-06-daily#7〕; at the same time some members said they had already "voted with their feet" and stopped using Claude〔2026-10-14-daily#8〕 |
 | November | Regional policy takes effect, IPO, reports on internal culture | On IPO day there was debate over whether it has a moat〔2026-11-19-daily#2〕; one member's verdict on the internal culture: "they don't mind if you're technically good, they mind if you play ideology"〔2026-11-23-daily#3〕 |
+| December | A shared tweet read Sam McCandlish's remarks on training compute as a play for regulatory capture (no one checked the original post against this account); *Time*'s Person of the Year | All three members who commented on the tweet came down on the critical side〔2026-12-05-daily#2〕; two called Dario a hypocrite who preaches virtue while cashing in, two others were also critical, and only one argued that people who do big things are outliers by nature〔2026-12-10-daily#1〕 |
 
 The two October trends coexisted: those switching to Claude cited its longer-lasting quota, those leaving cited bans and risk controls, and they were different members.
 
@@ -192,3 +193,4 @@ In October one member compared planting "barbed hooks" (hidden detection mechani
 | 2026-09 | Threat report names seven Chinese labs〔2026-09-10-daily#2〕; Trump names Dario〔2026-09-14-daily#1〕; Opus 5.5 released〔2026-09-22-daily#1〕 |
 | 2026-10 | Usage policy updated〔2026-10-08-daily#7〕; S-1 made public〔2026-10-26-daily#10〕; Max 20x renamed Ultra〔2026-10-30-daily#1〕 |
 | 2026-11 | Fable 5.2 released〔2026-11-09-daily#1〕; regional policy takes effect〔2026-11-12-daily#5〕; IPO on November 19〔2026-11-19-daily#1〕; media reports expose its internal culture〔2026-11-23-daily#3〕 |
+| 2026-12 | Dario named *Time*'s 2026 Person of the Year〔2026-12-10-daily#1〕 |

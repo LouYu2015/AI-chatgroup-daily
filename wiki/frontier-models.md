@@ -3,11 +3,11 @@ layout: wiki
 title: 前沿模型
 wiki_id: frontier-models
 kind: hub
-updated: 2026-12-03
+updated: 2026-12-11
 permalink: /wiki/frontier-models/
 ---
 
-本页横向比较群里常用的六条闭源前沿模型线：Anthropic 的 Fable、Opus，OpenAI 的 GPT-6 Astra、Sol，Google 的 Gemini，xAI 的 Grok。日报存档期间，一位群友统计的「体感霸权模型」从 GPT-5.5 换到 Fable 5，再到 GPT-6 Astra 和 Opus 5.5，单个模型的领先期短的只有十几天〔2026-09-28-daily#6〕。截至 2026 年 12 月初，9 月以后的分工讨论多围绕 Opus 5.5 和 Astra 展开，11 月下旬 Gemini 4 Neon 成了几位群友的新主力，12 月初几位群友用 Neon 定方向、Astra 执行〔2026-10-13-daily#5〕〔2026-11-17-daily#2〕〔2026-11-29-daily#2〕〔2026-12-01-daily#1〕。多位群友混用多家模型，各人的分工不同〔2026-08-31-daily#3〕〔2026-10-13-daily#5〕〔2026-11-29-daily#2〕。
+本页横向比较群里常用的六条闭源前沿模型线：Anthropic 的 Fable、Opus，OpenAI 的 GPT-6 Astra、Sol，Google 的 Gemini，xAI 的 Grok。日报存档期间，一位群友统计的「体感霸权模型」从 GPT-5.5 换到 Fable 5，再到 GPT-6 Astra 和 Opus 5.5，单个模型的领先期短的只有十几天〔2026-09-28-daily#6〕。截至 2026 年 12 月中旬，9 月以后的分工讨论多围绕 Opus 5.5 和 Astra 展开，11 月下旬 Gemini 4 Neon 成了几位群友的新主力，12 月几位群友用 Neon 定方向或对接、Astra 或 GPT 执行〔2026-10-13-daily#5〕〔2026-11-17-daily#2〕〔2026-11-29-daily#2〕〔2026-12-01-daily#1〕〔2026-12-11-daily#3〕。多位群友混用多家模型，各人的分工不同〔2026-08-31-daily#3〕〔2026-10-13-daily#5〕〔2026-11-29-daily#2〕。
 
 ## 对比
 
@@ -15,25 +15,25 @@ permalink: /wiki/frontier-models/
 |---|---|---|---|---|
 | [Fable 5]({{ '/wiki/fable-5/' | relative_url }}) | Anthropic；和 Mythos 同底层，触发安全分类器时降级给 Opus〔2026-06-09-daily#1〕 | 5.2 每百万 token $8/$40〔2026-11-09-daily#1〕 | 发布当天多位好评〔2026-06-09-daily#5〕；11 月转来的实测嫌太贵，适合规划和指挥〔2026-11-09-daily#1〕 | Fable 5.2；官方建议日常先用 Opus 5.5〔2026-11-09-daily#1〕 |
 | [Claude Opus]({{ '/wiki/claude-opus/' | relative_url }}) | Anthropic 主力线，Opus 5 起是 Max 默认模型〔2026-07-24-daily#1〕 | 5.5 为 $4/$20〔2026-09-22-daily#1〕；国内用不了〔2026-09-27-daily#1〕 | 6 月初 4.8 被嫌退步，有人回退旧版〔2026-06-03-daily#1〕；5.5 口碑回升，快、适合调度〔2026-10-02-daily#10〕〔2026-11-13-daily#6〕 | Opus 5.5；11 月有群友遇到安全拦截变严〔2026-11-02-daily#3〕 |
-| [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) | OpenAI 旗舰，GPT-6 起排在 Sol 之上〔2026-09-22-daily#3〕 | API $10/$50〔2026-09-03-daily#2〕；[ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) Pro 或 [Codex]({{ '/wiki/codex/' | relative_url }}) 可用〔2026-09-04-daily#1〕 | 规格明确的长任务强〔2026-10-20-daily#6〕；过度工程、防御式措辞、烧额度〔2026-10-21-daily#1〕〔2026-09-13-daily#1〕 | 6.2 Astra 11 月中旬上线 Codex，评价不一〔2026-11-17-daily#1〕〔2026-11-21-daily#5〕 |
+| [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) | OpenAI 旗舰，GPT-6 起排在 Sol 之上〔2026-09-22-daily#3〕 | 6.3 API $8/$40〔2026-12-11-daily#1〕；[ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) Pro 或 [Codex]({{ '/wiki/codex/' | relative_url }}) 可用〔2026-09-04-daily#1〕 | 规格明确的长任务强〔2026-10-20-daily#6〕；过度工程、防御式措辞、烧额度〔2026-10-21-daily#1〕〔2026-09-13-daily#1〕 | 6.3 Astra 12 月 11 日发布，官方称同套餐可用量为 6.2 的 3 倍（群友实测单次消耗约 1/3）；首日好评集中在读懂要求、3D、找 6.2 的 bug，仍嫌不讲人话〔2026-12-11-daily#1〕〔2026-12-11-daily#2〕 |
 | [GPT Sol 系列]({{ '/wiki/gpt-sol/' | relative_url }}) | 5.6 起的旗舰档命名，GPT-6 起上面多了 Astra〔2026-06-26-daily#1〕〔2026-09-22-daily#3〕 | GPT-6 Sol 降到 $2/$10〔2026-09-22-daily#3〕 | 5.6 执行踏实、不如 Fable 聪明〔2026-07-10-daily#1〕；过度设计、慢〔2026-07-31-daily#17〕 | 6.2 Sol 已进 Codex〔2026-11-17-daily#1〕，两派对立〔2026-11-24-daily#3〕 |
 | [Gemini]({{ '/wiki/gemini/' | relative_url }}) | Google；Gemini 4 按元素命名分档〔2026-11-18-daily#1〕 | Neon $3/$15〔2026-11-18-daily#1〕；订阅主要经 [Antigravity]({{ '/wiki/antigravity/' | relative_url }})〔2026-10-25-daily#4〕 | 4 代之前[跑分]({{ '/wiki/benchmark/' | relative_url }})好看体感差〔2026-05-19-daily#4〕；10 月起写作被多位夸〔2026-11-16-daily#9〕 | Neon 成为几位群友主力，多用来定方向、review〔2026-11-29-daily#2〕〔2026-12-01-daily#1〕 |
 | [Grok]({{ '/wiki/grok/' | relative_url }}) | xAI；群里拿来干量大的脏活和 Claude 拒绝的任务〔2026-09-21-daily#5〕〔2026-09-09-daily#9〕 | 4.7 为 $2/$6〔2026-09-21-daily#5〕；订阅额度大〔2026-07-30-daily#1〕 | 额度大、快、限制松都有人提到〔2026-08-16-daily#1〕〔2026-09-09-daily#9〕〔2026-10-29-daily#3〕；终端编程落后 Fable〔2026-09-21-daily#5〕 | Grok 4.7；11 月初几位吐槽[降智]({{ '/wiki/model-regression/' | relative_url }})卡顿〔2026-11-07-daily#3〕 |
 
 ## 档位与价格
 
-三家都按档位出型号，下表按 2026 年 11 月底的现行版本，从便宜到贵大致对齐。各家档位的划分和定价不同，对齐只是大致的：OpenAI 的 Sol 在 GPT-6 起降为次一档〔2026-09-22-daily#3〕；Google 的 Carbon 是官方说的最强模型〔2026-11-10-daily#11〕，放在旗舰行，但它的价格和 Opus 5.5 相同，主力行 Google 一格空着。
+三家都按档位出型号，下表按 2026 年 12 月中旬的现行版本，从便宜到贵大致对齐。各家档位的划分和定价不同，对齐只是大致的：OpenAI 的 Sol 在 GPT-6 起降为次一档〔2026-09-22-daily#3〕；Google 的 Carbon 是官方说的最强模型〔2026-11-10-daily#11〕，放在旗舰行，但它的价格和 Opus 5.5 相同，主力行 Google 一格空着。
 
 | 档位 | Anthropic | OpenAI | Google |
 |---|---|---|---|
 | 轻量 | Haiku 5.5〔2026-10-07-daily#3〕 | GPT-6 Luna〔2026-09-22-daily#3〕 | 4 Hydrogen〔2026-11-18-daily#1〕 |
 | 中档 | Sonnet 5.5〔2026-09-28-daily#1〕 | GPT-6.1 Terra〔2026-10-26-daily#7〕 | 4 Neon〔2026-11-18-daily#1〕 |
 | 主力 | Opus 5.5〔2026-09-22-daily#1〕 | GPT-6.2 Sol〔2026-11-24-daily#3〕 | — |
-| 旗舰 | Fable 5.2〔2026-11-09-daily#1〕 | GPT-6.2 Astra〔2026-11-18-daily#3〕 | 4 Carbon〔2026-11-10-daily#11〕 |
+| 旗舰 | Fable 5.2〔2026-11-09-daily#1〕 | GPT-6.3 Astra〔2026-12-11-daily#1〕 | 4 Carbon〔2026-11-10-daily#11〕 |
 
 Neon 的定位在 Hydrogen 和 Carbon 之间〔2026-11-18-daily#1〕；4 Argon 被群里认为已被架空或被 Carbon 取代，没有列入〔2026-11-18-daily#1〕。
 
-主力和旗舰档的现行 API 牌价如下。OpenAI 现行的 6.2 Sol、6.2 Astra 日报没记具体单价，表中给出 GPT-6 时的发布价作参照。
+主力和旗舰档的现行 API 牌价如下。OpenAI 现行的 6.2 Sol 日报没记具体单价，表中给出 GPT-6 Sol 的发布价作参照。
 
 | 模型 | 输入 / 输出（$/百万 token） | 生效 |
 |---|---|---|
@@ -41,7 +41,7 @@ Neon 的定位在 Hydrogen 和 Carbon 之间〔2026-11-18-daily#1〕；4 Argon �
 | Fable 5.2 | $8 / $40 | 2026-11-09 起，比 5.1 便宜 20%〔2026-11-09-daily#1〕 |
 | GPT-6 Sol | $2 / $10 | 9 月 22 日发布价〔2026-09-22-daily#3〕 |
 | GPT-6 Astra | $10 / $50 | 9 月发布价〔2026-09-03-daily#2〕 |
-| GPT-6.2 Astra | 日报未记 | 据一篇报道降了 20%（11 月）〔2026-11-18-daily#3〕 |
+| GPT-6.3 Astra | $8 / $40 | 2026-12-11 起，与 6.2 相同〔2026-12-11-daily#1〕 |
 | 4 Carbon | $4 / $20 | 11 月 30 日后；此前 $2 / $10〔2026-11-10-daily#11〕〔2026-11-18-daily#1〕 |
 
 各家完整的模型阵容、旧版本和历史价格见 [Anthropic]({{ '/wiki/anthropic/' | relative_url }})、[OpenAI]({{ '/wiki/openai/' | relative_url }})、[Google]({{ '/wiki/google/' | relative_url }}) 三个公司页。
@@ -59,7 +59,7 @@ Neon 的定位在 Hydrogen 和 Carbon 之间〔2026-11-18-daily#1〕；4 Argon �
 | 9 月 | Astra 写 plan，Terra 或 Luna 执行 | 一位群友提出，另一位认可〔2026-09-12-daily#1〕〔2026-09-16-daily#3〕〔2026-09-24-daily#8〕 |
 | 9–10 月 | Astra 思考和派活，Opus 5.5 干活 | 两位群友〔2026-09-30-daily#9〕〔2026-10-13-daily#5〕；另一位让 Opus 当中层、Sonnet 和 Sol 当劳工〔2026-10-13-daily#5〕 |
 | 10–11 月 | Claude 写指令或调度，Gemini、Sol 干活 | 一位群友〔2026-10-16-daily#5〕〔2026-11-13-daily#6〕 |
-| 11 月–12 月初 | Neon 做计划、带队或 review，Astra 执行、开荒；有人再加 Claude 做第三方 review | 几位群友〔2026-11-29-daily#2〕〔2026-11-30-daily#3〕〔2026-12-01-daily#1〕 |
+| 11–12 月 | Neon 做计划、带队、对接人或 review，Astra 或 GPT 执行、开荒；有人再加 Claude 做第三方 review | 几位群友〔2026-11-29-daily#2〕〔2026-11-30-daily#3〕〔2026-12-01-daily#1〕〔2026-12-11-daily#3〕 |
 
 按场景，群里提到的选择（注明时期和人数）：
 
