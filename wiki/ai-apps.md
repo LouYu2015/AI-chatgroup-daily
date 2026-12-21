@@ -3,11 +3,11 @@ layout: wiki
 title: 多模态与应用
 wiki_id: ai-apps
 kind: hub
-updated: 2026-11-29
+updated: 2026-12-15
 permalink: /wiki/ai-apps/
 ---
 
-本页横向看编程之外，群友拿 AI 做的八件事：语音输入、视频、图像、写作、数学、computer use、个人 agent，以及作为聊天产品的 ChatGPT。各方向的进度差别很大：语音转写在日报存档第一天（4 月 15 日）就有方案对比〔2026-04-15-daily#8〕，图像生成从 4 月 21 日 GPT-Image-2 上线起集中讨论〔2026-04-21-daily#4〕；视频 4 月就有群友试做〔2026-04-21-daily#9〕〔2026-04-22-daily#13〕，8 月 H3 开源后开始有人本地出片、算成本〔2026-08-05-daily#4〕；个人 agent 截至 11 月仍卡在「主动性」上〔2026-11-18-daily#7〕。截至 2026 年 11 月，更有意思的是这些方向被串成链条：语音口述交给 agent，agent 再调生图、视频模型或 computer use 把活干完〔2026-07-18-daily#13〕〔2026-11-05-daily#5〕〔2026-11-17-daily#10〕。
+本页横向看编程之外，群友拿 AI 做的八件事：语音输入、视频、图像、写作、数学、computer use、个人 agent，以及作为聊天产品的 ChatGPT。各方向的进度差别很大：语音转写在日报存档第一天（4 月 15 日）就有方案对比〔2026-04-15-daily#8〕，图像生成从 4 月 21 日 GPT-Image-2 上线起集中讨论〔2026-04-21-daily#4〕；视频 4 月就有群友试做〔2026-04-21-daily#9〕〔2026-04-22-daily#13〕，8 月 H3 开源后开始有人本地出片、算成本〔2026-08-05-daily#4〕；个人 agent 截至 11 月仍卡在「主动性」上〔2026-11-18-daily#7〕。截至 2026 年 12 月，更有意思的是这些方向被串成链条：语音口述交给 agent，agent 再调生图、视频模型或 computer use 把活干完〔2026-07-18-daily#13〕〔2026-11-05-daily#5〕〔2026-11-17-daily#10〕。
 
 ## 对比
 
@@ -20,7 +20,7 @@ permalink: /wiki/ai-apps/
 | [图像生成]({{ '/wiki/image-generation/' | relative_url }}) | GPT Image 系是默认（4 月 Image-2，9 月 2.5）〔2026-04-21-daily#4〕〔2026-09-08-daily#6〕；5 月要绕开审核时有群友用 Grok〔2026-05-14-daily#10〕 | 精细编辑听指令，5 月起有群友拿它在开发前出视觉稿〔2026-04-22-daily#1〕〔2026-05-25-daily#9〕 | 10 月：换场景、换动作后人物不像，空间结构画不对〔2026-10-28-daily#7〕〔2026-10-08-daily#13〕 |
 | [AI 写作]({{ '/wiki/ai-writing/' | relative_url }}) | 10 月起两位重度用户写文章首选 [Gemini 4]({{ '/wiki/gemini/' | relative_url }}) Argon〔2026-10-25-daily#4〕 | 11 月一次换模型重写的实验，读者说「几乎闻不到」AI 味〔2026-11-03-daily#7〕 | 11 月一套公开的去 AI 味工具认为，规则和 prompt 只能压住口头禅〔2026-11-03-daily#8〕 |
 | [AI 数学]({{ '/wiki/ai-math/' | relative_url }}) | 7 月一位研究者用 [GPT-5.6 Sol]({{ '/wiki/gpt-sol/' | relative_url }}) ultra 搜证明、[Fable 5]({{ '/wiki/fable-5/' | relative_url }}) 验证〔2026-07-18-daily#15〕 | 11 月 Alpöge 与 Claude 宣布证明黎曼猜想，据报道 Lean 检查通过〔2026-11-20-daily#1〕〔2026-11-29-daily#7〕 | 群里多数证明没人读得懂，只能看 Lean 陈述是否忠实（10–11 月）〔2026-10-06-daily#2〕〔2026-11-20-daily#2〕 |
-| [Computer Use]({{ '/wiki/computer-use/' | relative_url }}) | [Codex]({{ '/wiki/codex/' | relative_url }}) Computer Use，5 月底加了 Windows〔2026-05-29-daily#5〕 | 7–11 月多位群友拿它下会议纪要、代上培训课、回微信〔2026-07-22-daily#8〕〔2026-09-12-daily#14〕〔2026-11-17-daily#10〕 | 6 月：慢，token 消耗高〔2026-06-19-daily#11〕〔2026-06-23-daily#11〕；微信等平台拦自动化（6 月）〔2026-06-11-daily#15〕 |
+| [Computer Use]({{ '/wiki/computer-use/' | relative_url }}) | [Codex]({{ '/wiki/codex/' | relative_url }}) Computer Use，5 月底加了 Windows〔2026-05-29-daily#5〕；12 月 OpenAI 推出视频流路线的 Skydive〔2026-12-14-daily#1〕 | 7–11 月多位群友拿它下会议纪要、代上培训课、回微信〔2026-07-22-daily#8〕〔2026-09-12-daily#14〕〔2026-11-17-daily#10〕 | 6 月：慢，token 消耗高〔2026-06-19-daily#11〕〔2026-06-23-daily#11〕；12 月 Skydive 整项任务约快 5.5 倍（据对比文章），几位上手的群友都觉得会小众〔2026-12-15-daily#1〕〔2026-12-15-daily#3〕；微信等平台拦自动化（6 月）〔2026-06-11-daily#15〕 |
 | [个人 Agent]({{ '/wiki/personal-agent/' | relative_url }}) | 9–10 月自建（常开的电脑加 Codex / [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) / [OpenCode]({{ '/wiki/opencode/' | relative_url }}) 和定时任务）和现成产品（dots、Muse）都有人用〔2026-09-30-daily#10〕〔2026-10-24-daily#2〕〔2026-10-01-daily#6〕；11 月有群友用 Grok Bot 当董秘〔2026-11-03-daily#1〕 | 盯行程、记账、捞漏掉的邮件，人只做最后一步（8–10 月）〔2026-08-14-daily#9〕〔2026-09-09-daily#8〕〔2026-10-08-daily#3〕 | 11 月：要么不主动，要么通知多到被忽略〔2026-11-18-daily#7〕〔2026-11-27-daily#5〕 |
 | [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) | 5 月起网页版 Pro 做调研，11 月拿来审方案；7 月两位群友用语音练口语〔2026-05-09-daily#4〕〔2026-11-15-daily#2〕〔2026-07-11-daily#18〕 | 11 月一位群友说网页版 Pro 比 Codex 里的 [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 强不少，另一位拿它审本地 agent 写的 plan〔2026-11-15-daily#2〕 | 10 月入口混乱〔2026-10-07-daily#1〕；Pro 被换成 mini，7–8 月反馈增多〔2026-07-28-daily#7〕〔2026-08-07-daily#8〕 |
 
@@ -107,3 +107,4 @@ permalink: /wiki/ai-apps/
 | 2026-09 | Opus 5.5 用代码做宣传片走红，编程模型进入视频〔2026-09-24-daily#1〕；[OpenAI]({{ '/wiki/openai/' | relative_url }}) 发布 dots〔2026-09-29-daily#3〕 |
 | 2026-10 | 微信自动化路线集中讨论：视觉、真机镜像、无障碍树〔2026-10-17-daily#5〕〔2026-10-20-daily#3〕〔2026-10-20-daily#4〕；agent 全自动剪辑并上传短视频的实践〔2026-10-31-daily#2〕 |
 | 2026-11 | 有群友用 Grok Bot 当董秘，把活派给本机子 agent〔2026-11-03-daily#1〕 |
+| 2026-12 | OpenAI 推出 Skydive：语音输入加桌面实时视频流操作电脑〔2026-12-14-daily#1〕 |

@@ -3,11 +3,11 @@ layout: wiki
 title: Quotas and Costs
 wiki_id: cost
 kind: hub
-updated: 2026-11-24
+updated: 2026-12-20
 permalink: /wiki/cost/
 ---
 
-This group of pages answers "how much does using AI actually cost, why does the quota keep running out, and is the money well spent": how far apart subscriptions and the API are, how each vendor's plans cap and reset usage, the risk of having an account banned, whether usage says anything about output, and whether the same money buys the same model. The heavy users in the group mostly work on subscriptions; the same usage priced at API list rates would cost far more〔2026-06-22-daily#8〕〔2026-09-26-daily#3〕. As of November 2026: an estimate forwarded in early October claimed that the $200 Codex tier lasts only about a tenth as long in practice as Claude at the same price, and several members promptly moved to Claude (that math predates [OpenAI]({{ '/wiki/openai/' | relative_url }})'s November 7 clarification of the Pro tier multipliers)〔2026-10-05-daily#3〕〔2026-11-08-daily#1〕. OpenAI's Pro tiers and Claude Ultra (rolled out in batches) dropped the 5-hour limit, leaving the weekly quota as the main constraint〔2026-10-30-daily#1〕〔2026-11-08-daily#1〕. API prices have spread out at both ends: Fable 5.2 costs $8/$40 per million tokens, while GPT-6 Luna and Muse Ember go as low as $0.10/$0.50〔2026-11-09-daily#1〕〔2026-09-22-daily#3〕〔2026-11-09-daily#2〕.
+This group of pages answers "how much does using AI actually cost, why does the quota keep running out, and is the money well spent": how far apart subscriptions and the API are, how each vendor's plans cap and reset usage, the risk of having an account banned, whether usage says anything about output, and whether the same money buys the same model. The heavy users in the group mostly work on subscriptions; the same usage priced at API list rates would cost far more〔2026-06-22-daily#8〕〔2026-09-26-daily#3〕. As of December 2026: an estimate forwarded in early October claimed that the $200 Codex tier lasts only about a tenth as long in practice as Claude at the same price, and several members promptly moved to Claude (that math predates [OpenAI]({{ '/wiki/openai/' | relative_url }})'s November 7 clarification of the Pro tier multipliers)〔2026-10-05-daily#3〕〔2026-11-08-daily#1〕. In the first few days after GPT-6.3 Astra launched in December, several members felt they couldn't use up their Codex quota, and a week later they were arguing over whether the quota had already been cut in half〔2026-12-12-daily#1〕〔2026-12-20-daily#1〕. OpenAI's Pro tiers and Claude Ultra (rolled out in batches) dropped the 5-hour limit, leaving the weekly quota as the main constraint〔2026-10-30-daily#1〕〔2026-11-08-daily#1〕. API prices have spread out at both ends: Fable 5.2 costs $8/$40 per million tokens, while GPT-6 Luna and Muse Ember go as low as $0.10/$0.50〔2026-11-09-daily#1〕〔2026-09-22-daily#3〕〔2026-11-09-daily#2〕.
 
 ## Comparison
 
@@ -97,11 +97,11 @@ Conclusion: "expensive model plans, cheap model executes" was tried by members a
 
 | Month | Industry-wide turning points |
 |---|---|
-| 2026-04 | Zhipu stopped selling its old plans, raised prices and added weekly limits〔2026-04-22-daily#3〕; [Copilot]({{ '/wiki/copilot/' | relative_url }}) announced a switch to per-token billing〔2026-04-27-daily#1〕 |
-| 2026-05 | DeepSeek V4 Pro made its 75%-off promotional price permanent〔2026-05-22-daily#2〕; Claude's weekly quota temporarily raised by 50%〔2026-05-13-daily#1〕 |
+| 2026-04–05 | Zhipu stopped selling its old plans, raised prices and added weekly limits〔2026-04-22-daily#3〕; [Copilot]({{ '/wiki/copilot/' | relative_url }}) announced a switch to per-token billing〔2026-04-27-daily#1〕; DeepSeek V4 Pro made its 75%-off promotional price permanent〔2026-05-22-daily#2〕; Claude's weekly quota temporarily raised by 50%〔2026-05-13-daily#1〕 |
 | 2026-06 | Fable 5 priced at $10/$50, twice Opus 4.8〔2026-06-09-daily#1〕; GLM Coding Plan sold out across all tiers〔2026-06-13-daily#6〕 |
 | 2026-07 | GPT-5.6 Sol priced at about half of Fable 5〔2026-07-09-daily#2〕; one member, factoring in reset cards, declared "only GPT survives"〔2026-07-21-daily#9〕; Luna cut 80% in price〔2026-07-30-daily#5〕 |
 | 2026-08 | A screenshot of a tweet claimed GLM 5.2 was cut 95% in price via OpenRouter〔2026-08-10-daily#2〕; DeepSeek announced an upcoming API price increase〔2026-08-05-daily#2〕; Codex began selling paid resets〔2026-08-18-daily#2〕 |
 | 2026-09 | DeepSeek kept only V4.1 Flash, with peak/off-peak pricing〔2026-09-10-daily#5〕; DevDay switched to linear pricing, and several members considered moving to Claude〔2026-09-29-daily#1〕 |
 | 2026-10 | A forwarded estimate claimed the $200 Codex tier lasts only about a tenth as long as Claude at the same price, and several members moved to Claude〔2026-10-05-daily#3〕; Claude Max 20x renamed Ultra〔2026-10-30-daily#1〕 |
 | 2026-11 | Fable 5.2 cut 20% in price〔2026-11-09-daily#1〕; according to Xinzhiyuan citing an OpenAI support page, ChatGPT and Codex share one quota pool from December〔2026-11-01-daily#2〕; a member noticed Codex hadn't reset in a long time〔2026-11-08-daily#1〕 |
+| 2026-12 | GPT-6.3 Astra launched, and OpenAI said Plus/Pro/Business plans get 3 times the usage allowance of 6.2 Astra on the same plan (API prices unchanged)〔2026-12-11-daily#1〕; on the 14th and 15th OpenAI ran two more quota resets that didn't reach everyone〔2026-12-15-daily#6〕; on the 20th members argued over whether the Astra quota had been cut in half〔2026-12-20-daily#1〕 |

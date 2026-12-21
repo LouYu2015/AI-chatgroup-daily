@@ -176,7 +176,7 @@ pages:
     title: Computer Use
     link_names: [Computer Use, computer use]
     kind: concept
-    tags: [computer-use]
+    tags: [computer-use, skydive]
   - id: export-control
     title: 出口管制
     link_names: [出口管制]

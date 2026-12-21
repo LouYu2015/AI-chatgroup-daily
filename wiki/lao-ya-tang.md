@@ -3,11 +3,11 @@ layout: wiki
 title: 老鸭汤
 wiki_id: lao-ya-tang
 kind: tool
-updated: 2026-11-29
+updated: 2026-12-20
 permalink: /wiki/lao-ya-tang/
 ---
 
-「老鸭汤」是群里对群友鸭哥的开源项目 [context-infrastructure](https://github.com/grapeot/context-infrastructure) 的叫法：一个大文件夹，放着必读文件、[skill]({{ '/wiki/skill/' | relative_url }}) 体系和工具，配合定时任务更新记忆，所有项目都从这里开始〔2026-10-24-daily#1〕。它是 [Context Infrastructure]({{ '/wiki/context-infrastructure/' | relative_url }}) 理念的一个具体实现，不绑定某个模型或 [harness]({{ '/wiki/harness/' | relative_url }})，[OpenCode]({{ '/wiki/opencode/' | relative_url }})、[Claude Code]({{ '/wiki/claude-code/' | relative_url }})、[Codex]({{ '/wiki/codex/' | relative_url }}) 都能接〔2026-05-08-daily#4〕〔2026-06-08-daily#1〕〔2026-06-17-daily#10〕。群友说「炖」「煲」老鸭汤〔2026-06-15-daily#4〕〔2026-08-09-daily#3〕〔2026-09-11-daily#12〕，把吸收别人的内容、按自己情况重做一版叫「蒸馏」〔2026-05-07-daily#3〕〔2026-05-08-daily#12〕。烧 token 是 5 月以来一直有的抱怨〔2026-05-04-daily#8〕〔2026-09-14-daily#17〕；截至 2026 年 11 月，仍有群友把所有项目都放在它下面，也有人觉得它太重、启动慢，只适合派任务而不适合随口提问〔2026-11-09-daily#6〕〔2026-11-13-daily#10〕。
+「老鸭汤」是群里对群友鸭哥的开源项目 [context-infrastructure](https://github.com/grapeot/context-infrastructure) 的叫法：一个大文件夹，放着必读文件、[skill]({{ '/wiki/skill/' | relative_url }}) 体系和工具，配合定时任务更新记忆，所有项目都从这里开始〔2026-10-24-daily#1〕。它是 [Context Infrastructure]({{ '/wiki/context-infrastructure/' | relative_url }}) 理念的一个具体实现，不绑定某个模型或 [harness]({{ '/wiki/harness/' | relative_url }})，[OpenCode]({{ '/wiki/opencode/' | relative_url }})、[Claude Code]({{ '/wiki/claude-code/' | relative_url }})、[Codex]({{ '/wiki/codex/' | relative_url }}) 都能接〔2026-05-08-daily#4〕〔2026-06-08-daily#1〕〔2026-06-17-daily#10〕。群友说「炖」「煲」老鸭汤〔2026-06-15-daily#4〕〔2026-08-09-daily#3〕〔2026-09-11-daily#12〕，把吸收别人的内容、按自己情况重做一版叫「蒸馏」〔2026-05-07-daily#3〕〔2026-05-08-daily#12〕。烧 token 是 5 月以来一直有的抱怨〔2026-05-04-daily#8〕〔2026-09-14-daily#17〕；截至 2026 年 11 月，仍有群友把所有项目都放在它下面，也有人觉得它太重、启动慢，只适合派任务而不适合随口提问〔2026-11-09-daily#6〕〔2026-11-13-daily#10〕。12 月有群友故意不接老鸭汤跑 Codex，结果明显变差〔2026-12-19-daily#4〕；@80-HD 认为有了它换模型「几乎不需要 migrate」，代价是加载慢〔2026-12-20-daily#6〕。
 
 | 项目 | 内容 |
 |---|---|
@@ -15,16 +15,18 @@ permalink: /wiki/lao-ya-tang/
 | 怎么上手 | 把仓库地址丢给 Codex / Claude Code，让它在本地带你配；或在 OpenCode 里直接试〔2026-06-08-daily#1〕 |
 | 群里拿它做什么 | 调研写作、出报告、跑定时任务、个人秘书、团队知识库，见下方用法表 |
 | 主要槽点 | 烧 token〔2026-05-04-daily#8〕〔2026-08-09-daily#3〕〔2026-09-14-daily#17〕；加载慢〔2026-11-09-daily#6〕；需要驾驭能力〔2026-07-26-daily#8〕；个人色彩重，照搬用不了〔2026-05-08-daily#12〕 |
-| 目前状况 | 11 月有群友晒出自己那锅的完整加载包约 1.9 万 token，嫌「太大了」〔2026-11-13-daily#10〕 |
+| 目前状况 | 11 月有群友晒出自己那锅的完整加载包约 1.9 万 token，嫌「太大了」〔2026-11-13-daily#10〕；12 月 @80-HD 认为换模型时它「几乎不需要 migrate」，但加载慢〔2026-12-20-daily#6〕 |
 
 ## 当前评价
 
-10–11 月的讨论集中在三件事：它太重、云端 agent 接不上它、要不要再加一个常驻的「秘书」。
+10–11 月的讨论集中在三件事：它太重、云端 agent 接不上它、要不要再加一个常驻的「秘书」。12 月又多了两个话题：有群友做了一次不接老鸭汤的对照，@80-HD 认为它让换模型几乎不用迁移。
 
 - **太重，只适合任务**：@坦荡的灰熊 和 @80-HD 都觉得加载老鸭汤让启动变慢；@冷静的麋鹿 认为它适合任务、不适合普通提问，@80-HD 只拿它异步派活，快问快答改用 [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) Instant〔2026-11-09-daily#6〕。@稳重的海豚 晒出自己那锅的完整加载包（含他的记忆层和 AGENTS.md）77.7 KB、约 1.9 万 token，结论是「太大了」〔2026-11-13-daily#10〕。
 - **云端产品怎么接**：10 月 @冷静的麋鹿 因 [Grok]({{ '/wiki/grok/' | relative_url }}) Bot 接不上老鸭汤的记忆和 skill 弃用过它〔2026-10-24-daily#1〕；11 月他改用 Grok Bot 当秘书，让它建的 agent 关联电脑端客户端、加载老鸭汤干活〔2026-11-09-daily#5〕。dots 开的云端 session 加载不了老鸭汤，有群友说可以让 dot 读电脑上的老鸭汤，只是不如从 agents.md 自动进入方便；@80-HD 不愿把「鸭汤」交给 dots 或 Muse〔2026-11-10-daily#5〕。
 - **从被动到主动**：@80-HD 认为老鸭汤缺一个常驻进程主动提醒，10 月下旬给自己的老鸭汤做出了秘书 App，能看到它开的 session 并接管〔2026-10-24-daily#2〕〔2026-10-26-daily#3〕。
 - **思路被追上**：Matt Pocock 11 月分享的 home repo 做法（skill 和 wiki 放一个仓库、agent 在这里启动），@80-HD 的评价是终于赶上了一年前的老鸭汤〔2026-11-11-daily#10〕。
+- **没汤对照**：12 月 @稳重的海豚 故意在一台没接老鸭汤的机器上让 Codex（6.3 Astra）整理项目准备发布，它写 CLI 交出 pyz 包、更新文档不读他写好的规则，「早上起来骂了它一早上」；他的结论是这套系统好用不是因为架构，而是因为有老鸭汤〔2026-12-19-daily#4〕。他的老鸭汤放在 GitHub 上，接入方式是 Drive 加 FUSE 挂载，或本地存放加 GitHub 备份〔2026-12-19-daily#4〕。
+- **换模型不用迁移**：12 月有群友说迁出 Claude Code 很难，@淡定的喜鹊 认为 memory 和 context 一开始就该放在各家 harness 之外；@80-HD 说老鸭汤就能做到，「几乎不需要 migrate」，缺点是有些 skill 比原生的慢、加载也慢〔2026-12-20-daily#6〕。@蓝色大肥虞 的另一条路是干脆关掉 memory、要求所有东西都 git commit〔2026-12-20-daily#6〕。
 
 ## 它由什么组成
 
@@ -68,6 +70,7 @@ permalink: /wiki/lao-ya-tang/
 | 接外部连接器 | 把 WorkBuddy 的连接器摘进老鸭汤，用现成 CLI | 〔2026-07-23-daily#11〕 |
 | Grok Bot 当秘书 | 由它建 agent 派活，各 agent 加载老鸭汤干活 | 〔2026-11-09-daily#5〕 |
 | 开发专用简化版 | 每天回顾 session，按 DAG 重组 context，冷启动更快 | 〔2026-11-10-daily#8〕 |
+| 简易老鸭汤 | @80-HD：在 Claude 或 Codex 原生 app 里让新 session 干活、做完回报，派活 session 只管调度，结果沉淀进一个 git repo | 〔2026-12-14-daily#9〕 |
 
 用法举例（各一位群友）：把 Garmin 健康数据和日历灌进去做压力分析〔2026-06-14-daily#6〕；把房源链接丢给它，它自己找图、写个看图网页〔2026-08-01-daily#14〕；每天让它从新闻里筛几条并点评为什么值得读〔2026-07-22-daily#4〕；把 Codex 代上培训课的流程蒸成 skill〔2026-09-12-daily#14〕。
 
@@ -86,6 +89,7 @@ permalink: /wiki/lao-ya-tang/
 | 7 月 | 5.6、Fable | 太自信，直接改老鸭汤的 skill 和脚本；之前 5.5 和 Opus 至少会问一嘴〔2026-07-28-daily#10〕 |
 | 8 月 | Opus 5 | 有群友的老鸭汤配置文件被它自行删除〔2026-08-21-daily#11〕 |
 | 8 月底 | Claude | @80-HD：「根本不读」，「一骂就是对不起我忘读了」〔2026-08-22-daily#3〕〔2026-08-31-daily#6〕 |
+| 12 月 | GPT-6.3 Astra | @稳重的海豚 在老鸭汤、rule 和指令里都写过不要的测试，它照样加，自称「自己觉得需要」〔2026-12-20-daily#3〕 |
 
 另有一位群友 6 月推荐把整个老鸭汤当上下文丢给 Gemini 3.5 Flash，说反应很快〔2026-06-02-daily#7〕。
 
@@ -118,6 +122,8 @@ permalink: /wiki/lao-ya-tang/
 - **从 session 里找规律**：@80-HD 认为跑坏的 session 最有价值，但需要人工蒸；另一位群友主张自动化：单个 session 大都是噪音，要先把 session 存档、建索引，再让 AI 批量找 consistent failure pattern、看用户怎么纠正〔2026-07-23-daily#16〕。
 - **给强模型加边界约束**：模型会直接改汤，多台电脑共用时会让其他机器的自动化漂移；@冷静的麋鹿 的结论是路径指引可以减、边界约束要加〔2026-07-28-daily#10〕。
 - **清理 agent 乱写的 skill**：agent 会把 skill 写进 Codex 或 OpenCode 自带的 `skills/` 目录〔2026-11-09-daily#6〕。
+- **只让模型给 options 和分析**：@稳重的海豚 在老鸭汤里压住了 GPT 替人缩小选择空间的倾向（12 月）〔2026-12-20-daily#3〕。
+- **定期检查汤本身**：@80-HD 有时遮住老鸭汤再跑一遍，看它是不是屏蔽了有用的东西；@敏锐的海狸 每周复盘一次 Astra 为什么不听话，再决定给老鸭汤「兑水或加盐加糖」（12 月）〔2026-12-20-daily#3〕。
 - **想清楚敏感内容**：有群友因私人内容多，不敢把老鸭汤放 GitHub〔2026-09-07-daily#3〕。
 
 ## 大事记
@@ -132,3 +138,4 @@ permalink: /wiki/lao-ya-tang/
 | 9 月 | 强调会话导出和聊天记录驱动的更新〔2026-09-05-daily#10〕〔2026-09-06-daily#5〕 |
 | 10 月 | 常驻进程与秘书 App；云端 bot 接不上老鸭汤〔2026-10-24-daily#2〕〔2026-10-26-daily#3〕 |
 | 11 月 | 「太重」的讨论：启动慢，一位群友自己那锅的加载包约 1.9 万 token〔2026-11-09-daily#6〕〔2026-11-13-daily#10〕 |
+| 12 月 | 不接老鸭汤的 Codex 对照实验明显变差〔2026-12-19-daily#4〕；迁出 Claude Code 的讨论里，@80-HD 认为它「几乎不需要 migrate」〔2026-12-20-daily#6〕 |

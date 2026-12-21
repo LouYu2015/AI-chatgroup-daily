@@ -3,11 +3,11 @@ layout: wiki
 title: 额度与成本
 wiki_id: cost
 kind: hub
-updated: 2026-11-24
+updated: 2026-12-20
 permalink: /wiki/cost/
 ---
 
-这一组页面回答「用 AI 到底要花多少钱、额度为什么不够、钱花得值不值」：订阅和 API 差多少，各家套餐怎么限额、怎么重置，账号被封的风险，用量能不能代表产出，以及花同样的钱是否拿到了同样的模型。群里的重度用户主要靠订阅干活，同样的用量按 API 牌价算要贵得多〔2026-06-22-daily#8〕〔2026-09-26-daily#3〕。截至 2026 年 11 月：10 月初一份转发的测算称，$200 档 Codex 的实际耐用度只有同价 Claude 的约十分之一，多位群友随即转投 Claude（这笔账算在 11 月 7 日 [OpenAI]({{ '/wiki/openai/' | relative_url }}) 澄清 Pro 各档倍数之前）〔2026-10-05-daily#3〕〔2026-11-08-daily#1〕；OpenAI 的 Pro 各档和 Claude Ultra（分批）撤掉了 5 小时限制，周额度成了主要约束〔2026-10-30-daily#1〕〔2026-11-08-daily#1〕；API 价格两头拉开，Fable 5.2 每百万 token $8/$40，GPT-6 Luna、Muse Ember 低到 $0.10/$0.50〔2026-11-09-daily#1〕〔2026-09-22-daily#3〕〔2026-11-09-daily#2〕。
+这一组页面回答「用 AI 到底要花多少钱、额度为什么不够、钱花得值不值」：订阅和 API 差多少，各家套餐怎么限额、怎么重置，账号被封的风险，用量能不能代表产出，以及花同样的钱是否拿到了同样的模型。群里的重度用户主要靠订阅干活，同样的用量按 API 牌价算要贵得多〔2026-06-22-daily#8〕〔2026-09-26-daily#3〕。截至 2026 年 12 月：10 月初一份转发的测算称，$200 档 Codex 的实际耐用度只有同价 Claude 的约十分之一，多位群友随即转投 Claude（这笔账算在 11 月 7 日 [OpenAI]({{ '/wiki/openai/' | relative_url }}) 澄清 Pro 各档倍数之前）〔2026-10-05-daily#3〕〔2026-11-08-daily#1〕；12 月 GPT-6.3 Astra 上线头几天，几位群友觉得 Codex 额度用不完，一周后又争论额度是否已经减半〔2026-12-12-daily#1〕〔2026-12-20-daily#1〕；OpenAI 的 Pro 各档和 Claude Ultra（分批）撤掉了 5 小时限制，周额度成了主要约束〔2026-10-30-daily#1〕〔2026-11-08-daily#1〕；API 价格两头拉开，Fable 5.2 每百万 token $8/$40，GPT-6 Luna、Muse Ember 低到 $0.10/$0.50〔2026-11-09-daily#1〕〔2026-09-22-daily#3〕〔2026-11-09-daily#2〕。
 
 ## 对比
 
@@ -97,11 +97,11 @@ permalink: /wiki/cost/
 
 | 月份 | 横向转折 |
 |---|---|
-| 2026-04 | 智谱停售老套餐、涨价并加周限额〔2026-04-22-daily#3〕；[Copilot]({{ '/wiki/copilot/' | relative_url }}) 宣布改按 token 计费〔2026-04-27-daily#1〕 |
-| 2026-05 | DeepSeek V4 Pro 把 2.5 折促销价永久化〔2026-05-22-daily#2〕；Claude 周额度临时上浮 50%〔2026-05-13-daily#1〕 |
+| 2026-04–05 | 智谱停售老套餐、涨价并加周限额〔2026-04-22-daily#3〕；[Copilot]({{ '/wiki/copilot/' | relative_url }}) 宣布改按 token 计费〔2026-04-27-daily#1〕；DeepSeek V4 Pro 把 2.5 折促销价永久化〔2026-05-22-daily#2〕；Claude 周额度临时上浮 50%〔2026-05-13-daily#1〕 |
 | 2026-06 | Fable 5 定价 $10/$50，是 Opus 4.8 的两倍〔2026-06-09-daily#1〕；GLM Coding Plan 全线售罄〔2026-06-13-daily#6〕 |
 | 2026-07 | GPT-5.6 Sol 定价约为 Fable 5 的一半〔2026-07-09-daily#2〕；一位群友算上重置卡后称「只有gpt活着」〔2026-07-21-daily#9〕；Luna 降价 80%〔2026-07-30-daily#5〕 |
 | 2026-08 | 推文截图称 GLM 5.2 经 OpenRouter 渠道降价 95%〔2026-08-10-daily#2〕；DeepSeek 预告 API 涨价〔2026-08-05-daily#2〕；Codex 开卖付费重置〔2026-08-18-daily#2〕 |
 | 2026-09 | DeepSeek 只留 V4.1 Flash、按峰谷计价〔2026-09-10-daily#5〕；DevDay 改线性定价，多位群友考虑转投 Claude〔2026-09-29-daily#1〕 |
 | 2026-10 | 转发的测算称 $200 档 Codex 的耐用度只有同价 Claude 的约十分之一，多位群友转投 Claude〔2026-10-05-daily#3〕；Claude Max 20x 改名 Ultra〔2026-10-30-daily#1〕 |
 | 2026-11 | Fable 5.2 降价 20%〔2026-11-09-daily#1〕；据新智元转述 OpenAI 支持页，12 月起 ChatGPT 与 Codex 合用额度池〔2026-11-01-daily#2〕；有群友发现 Codex 好久没重置〔2026-11-08-daily#1〕 |
+| 2026-12 | GPT-6.3 Astra 上线，官方称 Plus/Pro/Business 同套餐可用量为 6.2 Astra 的 3 倍（API 价格不变）〔2026-12-11-daily#1〕；14、15 日 OpenAI 又有两轮不全员的重置〔2026-12-15-daily#6〕；20 日群友争论 Astra 额度是否减半〔2026-12-20-daily#1〕 |

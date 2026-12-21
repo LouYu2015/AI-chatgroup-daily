@@ -3,17 +3,17 @@ layout: wiki
 title: 开源与国产模型
 wiki_id: open-models
 kind: hub
-updated: 2026-11-28
+updated: 2026-12-14
 permalink: /wiki/open-models/
 ---
 
-这一页把群里常用的四家国产开放权重模型放在一起看：[DeepSeek]({{ '/wiki/deepseek/' | relative_url }})、[通义千问]({{ '/wiki/qwen/' | relative_url }})、[Kimi]({{ '/wiki/kimi/' | relative_url }})、[GLM]({{ '/wiki/glm/' | relative_url }})。群友多把它们和闭源前沿模型（见[前沿模型]({{ '/wiki/frontier-models/' | relative_url }})）搭着用：DeepSeek 当便宜的苦工，Qwen 3.8-27B 在本地跑，GLM 在别家额度不够时顶上，Kimi 做前端和游戏 demo。截至 2026 年 11 月，四家在 10–11 月都有新版本〔2026-10-17-daily#1〕〔2026-10-23-daily#1〕〔2026-11-15-daily#3〕〔2026-11-23-daily#7〕，但群里对它们离前沿还有多远的估计差得很远〔2026-11-15-daily#1〕。
+这一页把群里常用的四家国产开放权重模型放在一起看：[DeepSeek]({{ '/wiki/deepseek/' | relative_url }})、[通义千问]({{ '/wiki/qwen/' | relative_url }})、[Kimi]({{ '/wiki/kimi/' | relative_url }})、[GLM]({{ '/wiki/glm/' | relative_url }})。群友多把它们和闭源前沿模型（见[前沿模型]({{ '/wiki/frontier-models/' | relative_url }})）搭着用：DeepSeek 当便宜的苦工，Qwen 3.8-27B 在本地跑，GLM 在别家额度不够时顶上，Kimi 做前端和游戏 demo。截至 2026 年 12 月，四家在 10–11 月都有新版本〔2026-10-17-daily#1〕〔2026-10-23-daily#1〕〔2026-11-15-daily#3〕〔2026-11-23-daily#7〕，但群里对它们离前沿还有多远的估计差得很远〔2026-11-15-daily#1〕。
 
 ## 对比
 
 | 成员 | 群里拿它做什么 | 价格/门槛 | 群里的评价 | 目前状况 |
 |---|---|---|---|---|
-| [DeepSeek]({{ '/wiki/deepseek/' | relative_url }}) | 便宜快速的苦工〔2026-10-22-daily#3〕；5–6 月两位群友称赞其中文写作〔2026-05-04-daily#3〕〔2026-06-05-daily#6〕 | Flash 空闲时段输出 ¥4/百万 token，高峰翻倍〔2026-09-08-daily#5〕 | 快、便宜；指令遵循和越权反复被吐槽，有重度用户 10 月停用〔2026-10-25-daily#1〕 | 现役 V4.1-Flash-1017，权重开放〔2026-10-17-daily#1〕 |
+| [DeepSeek]({{ '/wiki/deepseek/' | relative_url }}) | 便宜快速的苦工〔2026-10-22-daily#3〕；5–6 月两位群友称赞其中文写作〔2026-05-04-daily#3〕〔2026-06-05-daily#6〕 | Flash 空闲时段输出 ¥4/百万 token，高峰翻倍〔2026-09-08-daily#5〕 | 快、便宜；指令遵循和越权反复被吐槽，有重度用户 10 月停用〔2026-10-25-daily#1〕 | 12 月中换成 V4.1 Flash 1214，权重开放，调用名和价格不变〔2026-12-14-daily#7〕 |
 | [通义千问]({{ '/wiki/qwen/' | relative_url }}) | 主要是本地跑 3.8-27B 做长时间 agent 任务〔2026-10-16-daily#7〕 | 27B 双 5060 Ti 可跑〔2026-08-14-daily#2〕；10 月一位群友嫌 Qwen 挺贵〔2026-10-13-daily#14〕 | 两位重度用户当本地主力〔2026-10-16-daily#7〕；中文写作有两位群友抱怨，另一位认为是 prompt 调教问题〔2026-08-17-daily#2〕 | Qwen4-Max 11 月发布，AA 指数 43〔2026-11-15-daily#3〕 |
 | [Kimi]({{ '/wiki/kimi/' | relative_url }}) | 前端、一句话游戏 demo、写文章〔2026-07-20-daily#3〕〔2026-07-17-daily#6〕〔2026-07-16-daily#2〕 | K3.1 Pro 输出 ¥68/百万 token〔2026-10-23-daily#1〕；7 月 K3 权重 1.56TB，个人跑不起〔2026-07-27-daily#11〕 | K3.1 Pro 两极：有人比作 [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }})，有人碰上空转烧 token〔2026-10-23-daily#1〕 | K3.1 Pro 11 月初开源〔2026-11-03-daily#11〕 |
 | [GLM]({{ '/wiki/glm/' | relative_url }}) | 便宜的日用模型，别家额度不够时转用〔2026-07-02-daily#13〕〔2026-07-24-daily#24〕 | Coding Plan 国区 Max ¥375/月（6 月）〔2026-06-13-daily#6〕；OpenRouter 上 5.2 输出 7 月初 $2.86，8 月有渠道降到 $0.22〔2026-07-06-daily#16〕〔2026-08-10-daily#2〕 | 6–7 月好评集中；官方渠道慢〔2026-06-17-daily#8〕〔2026-09-04-daily#6〕 | GLM-5.4 11 月 23 日无公告上线 Coding Plan〔2026-11-23-daily#7〕 |

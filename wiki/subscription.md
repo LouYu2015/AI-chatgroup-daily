@@ -3,20 +3,20 @@ layout: wiki
 title: 订阅与额度
 wiki_id: subscription
 kind: concept
-updated: 2026-11-30
+updated: 2026-12-20
 permalink: /wiki/subscription/
 ---
 
-群里说的「订阅与额度」，指 Claude、[ChatGPT]({{ '/wiki/chatgpt/' | relative_url }})/Codex、[Gemini]({{ '/wiki/gemini/' | relative_url }})、[Grok]({{ '/wiki/grok/' | relative_url }}) 和国产 Coding Plan 这类包月套餐的档位、限额和重置规则。群里的重度用户主要靠订阅干活：同样的用量按 API 牌价算要贵得多，所以每次限额调整、全员重置都会引出一轮讨论〔2026-06-22-daily#8〕〔2026-09-26-daily#3〕。截至 2026 年 11 月，[OpenAI]({{ '/wiki/openai/' | relative_url }}) 的 Pro 各档和 Claude Ultra（分批）都已撤掉 5 小时限制，周额度成了主要约束〔2026-10-30-daily#1〕〔2026-11-08-daily#1〕。「重置」从偶尔的补偿变成了几家厂商常用的运营手段〔2026-07-15-daily#1〕〔2026-11-26-daily#2〕。国产 Coding Plan 便宜，但难抢，限额也在收紧〔2026-06-26-daily#2〕〔2026-07-10-daily#14〕。
+群里说的「订阅与额度」，指 Claude、[ChatGPT]({{ '/wiki/chatgpt/' | relative_url }})/Codex、[Gemini]({{ '/wiki/gemini/' | relative_url }})、[Grok]({{ '/wiki/grok/' | relative_url }}) 和国产 Coding Plan 这类包月套餐的档位、限额和重置规则。群里的重度用户主要靠订阅干活：同样的用量按 API 牌价算要贵得多，所以每次限额调整、全员重置都会引出一轮讨论〔2026-06-22-daily#8〕〔2026-09-26-daily#3〕。截至 2026 年 12 月，[OpenAI]({{ '/wiki/openai/' | relative_url }}) 的 Pro 各档和 Claude Ultra（分批）都已撤掉 5 小时限制，周额度成了主要约束〔2026-10-30-daily#1〕〔2026-11-08-daily#1〕。12 月 GPT-6.3 Astra 上线头几天，几位群友觉得 Codex 额度用不完，一周后又争论额度是否已经减半〔2026-12-12-daily#1〕〔2026-12-20-daily#1〕。「重置」从偶尔的补偿变成了几家厂商常用的运营手段〔2026-07-15-daily#1〕〔2026-11-26-daily#2〕。国产 Coding Plan 便宜，但难抢，限额也在收紧〔2026-06-26-daily#2〕〔2026-07-10-daily#14〕。
 
 | 项目 | 内容 |
 |---|---|
 | 群里的主力订阅 | Claude 和 OpenAI；一篇 Coding Plan 排名文章里，一线只认这两家的 $200 档〔2026-07-17-daily#22〕 |
 | 限额形态 | 5 小时窗口加周额度两道闸；Claude Ultra 10 月 30 日起分批取消 5 小时，11 月 7 日 OpenAI 澄清所有 Pro 档都没有 5 小时〔2026-10-30-daily#1〕〔2026-11-08-daily#1〕 |
 | 重置 | 7–10 月 OpenAI 频繁全员重置、发重置卡，[Anthropic]({{ '/wiki/anthropic/' | relative_url }})、xAI、[Google]({{ '/wiki/google/' | relative_url }}) 都跟过〔2026-07-15-daily#1〕〔2026-07-15-daily#3〕〔2026-11-23-daily#4〕 |
-| 谁更耐用 | 10 月一份转发的测算称 $200 档 Claude 的 API 等价约为同价 Codex 的 2 倍，多位群友转投 Claude〔2026-10-05-daily#3〕 |
+| 谁更耐用 | 10 月一份转发的测算称 $200 档 Claude 的 API 等价约为同价 Codex 的 2 倍，多位群友转投 Claude〔2026-10-05-daily#3〕；12 月 GPT-6.3 Astra 上线后，Codex 额度又一度显得用不完〔2026-12-12-daily#1〕 |
 | 国产 Coding Plan | [GLM]({{ '/wiki/glm/' | relative_url }}) 4 月加周限额、6 月起售罄难抢；[Kimi]({{ '/wiki/kimi/' | relative_url }}) K3 上线后一度暂停新订阅〔2026-04-22-daily#3〕〔2026-06-13-daily#6〕〔2026-07-19-daily#5〕 |
-| 主要分歧 | 要不要 5 小时限制；直接重置还是发卡；订阅补贴还能撑多久 |
+| 主要分歧 | 要不要 5 小时限制；直接重置还是发卡；订阅补贴还能撑多久；6.3 Astra 额度是否减半 |
 
 Codex 的额度和重置细节见 [Codex]({{ '/wiki/codex/' | relative_url }})，订阅和 API 的差价见 [Token 经济学]({{ '/wiki/token-economics/' | relative_url }})，本页只写结论和跨厂商的对比。
 
@@ -49,6 +49,7 @@ Codex 的额度和重置细节见 [Codex]({{ '/wiki/codex/' | relative_url }})�
 | 9 月 30 日 | 补偿邮件：旧 Pro 200 保留 20x 到 10 月 29 日，另送 62,500 credits，12 月 31 日到期〔2026-09-30-daily#2〕 |
 | 11 月 7 日 | Tibo 澄清：Pro 100 10x、Pro 200 20x、Pro 500 50x，所有 Pro 档都没有 5 小时限制〔2026-11-08-daily#1〕 |
 | 11 月初 | 据新智元转述 OpenAI 支持页：个人档已限制设备登录数；12 月起 Plus/Pro/Business 的 ChatGPT 与 Codex 合用一个额度池，按 token 计量〔2026-11-01-daily#2〕 |
+| 12 月 | 一位群友转述官方文档：Plus/Pro 在 Standard 速度下，GPT-6.3 Astra 用量约为 6.2 Astra 的 3 倍；用购买的 credits 时两者单价相同〔2026-12-20-daily#1〕 |
 
 DevDay 改成线性定价，旧 Pro 200 那种「10 倍月费换 20 倍用量」的批发价没了，群里随即有人说要转投 Claude〔2026-09-29-daily#1〕。
 
@@ -93,7 +94,7 @@ Claude 的全员或大范围重置：
 | 9 月 22 日 | 提高 Pro/Max/Team 的 5 小时上限，开始提供可存储的重置〔2026-09-22-daily#12〕 |
 | 11 月 10 日 | Pro/Max/Ultra/Team 各一次 full reset，12 月 10 日前用；满一年的账号另送 3 次 Fable 重置〔2026-11-10-daily#3〕 |
 
-OpenAI 那边的节奏，结论如下（细节见 [Codex]({{ '/wiki/codex/' | relative_url }})）：6 月出现可存的重置卡〔2026-06-17-daily#4〕；7 月借用户数里程碑连番重置，一位群友数过 6 天 8 次〔2026-07-15-daily#1〕；8 月 18 日起可以付费即时重置，$200 档 $80、$20 档 $8〔2026-08-18-daily#2〕；10 月的日报统计，Codex 当月平均 2.6 天重置一次〔2026-10-22-daily#2〕；11 月负责人换人后，一位群友说 Codex 好久没重置了〔2026-11-08-daily#1〕。
+OpenAI 那边的节奏，结论如下（细节见 [Codex]({{ '/wiki/codex/' | relative_url }})）：6 月出现可存的重置卡〔2026-06-17-daily#4〕；7 月借用户数里程碑连番重置，一位群友数过 6 天 8 次〔2026-07-15-daily#1〕；8 月 18 日起可以付费即时重置，$200 档 $80、$20 档 $8〔2026-08-18-daily#2〕；10 月的日报统计，Codex 当月平均 2.6 天重置一次〔2026-10-22-daily#2〕；11 月负责人换人后，一位群友说 Codex 好久没重置了〔2026-11-08-daily#1〕；12 月 14、15 日又连着两轮重置，覆盖面不一，有群友整个团队席位都被重置、身边个人账号没有，猜是按席位轮到，也有群友四个号两轮都没轮到〔2026-12-15-daily#6〕。
 
 其他家：xAI 7 月开源 Grok Build 时重置所有用户用量〔2026-07-15-daily#3〕；Kimi 10 月为 K3.1 的限流和不必要的额度消耗致歉，补月度额度的 25%〔2026-10-25-daily#3〕；Google 的 [Antigravity]({{ '/wiki/antigravity/' | relative_url }}) 11 月 18 日、23 日、25 日连续重置 Gemini 额度〔2026-11-26-daily#2〕。一位群友说本来不想续 GPT，看到手里还有三张重置卡就留下了〔2026-09-09-daily#18〕。
 
@@ -105,7 +106,7 @@ OpenAI 那边的节奏，结论如下（细节见 [Codex]({{ '/wiki/codex/' | re
 
 ### 谁更耐用
 
-结论：答案随时期反转。5–7 月多位群友说 Codex 量大管饱，10 月起多位群友转投 Claude；11 月 GPT-6.2 的计费 bug 又让 Codex 一度「烧不完」。
+结论：答案随时期反转。5–7 月多位群友说 Codex 量大管饱，10 月起多位群友转投 Claude；11 月 GPT-6.2 的计费 bug 又让 Codex 一度「烧不完」；12 月 GPT-6.3 Astra 上线头几天额度显得用不完，一周后群友对是否减半看法不一。
 
 | 时间 | 说法 |
 |---|---|
@@ -115,6 +116,8 @@ OpenAI 那边的节奏，结论如下（细节见 [Codex]({{ '/wiki/codex/' | re
 | 10 月 10 日 | 一位群友在 Claude Code 里只换模型，也觉得 Codex 订阅更不经用〔2026-10-10-daily#1〕 |
 | 11 月 20 日 | 一位群友说 Gemini $100 档里的 Opus 还不如 Claude $20 档多〔2026-11-20-daily#7〕 |
 | 11 月 25 日 | GPT-6.2 上线后计费打错折，修正后 Astra 快 40%、[Sol]({{ '/wiki/gpt-sol/' | relative_url }}) 快 25% 触顶〔2026-11-25-daily#1〕 |
+| 12 月 12 日 | GPT-6.3 Astra 上线头几天，几位群友连跑数小时，周额度只掉 1%–4%；一位群友后来发现消耗变快，怀疑是重置时的计费 bug〔2026-12-12-daily#1〕 |
+| 12 月 20 日 | 一位群友按 API 价折算 Pro 200 周额度，从发布时约 $3,000 降到约 $1,500；另一位认为只是首日算多了〔2026-12-20-daily#1〕 |
 
 ### 第三方工具、多号与中转
 
@@ -124,7 +127,7 @@ OpenAI 那边的节奏，结论如下（细节见 [Codex]({{ '/wiki/codex/' | re
 - **国产 plan 查客户端**：一位群友的 GLM Coding Plan 用 curl 正常，接 [OpenCode]({{ '/wiki/opencode/' | relative_url }}) 报 429，让 ZCode 分析绕法后 IP 被封；另一位解释说，这类 plan 会检查 system prompt〔2026-06-23-daily#10〕。
 - **OpenAI 从宽到严**：6 月一位群友说 Codex 最宽松，只要别转卖〔2026-06-23-daily#10〕；10 月另一位说 GPT 对中转检测得好，「搭上去直接限流」〔2026-10-12-daily#2〕；11 月起个人档限制设备数，多开 Plus 绕额度的路被堵〔2026-11-01-daily#2〕。
 - **Google 收紧**：Antigravity CLI 1.5.17 起加 `--agent` 会按 4 倍扣额度，官方先说是故意的，后又称已撤回〔2026-11-29-daily#3〕；一位群友用 magpie 把订阅转成 API 后被封号〔2026-11-30-daily#1〕。
-- **多号轮换**：有群友自己写了 credential pool，到量自动换号续跑〔2026-06-22-daily#8〕〔2026-07-03-daily#14〕；也有群友开源了菜单栏轮换工具，开源的还有 codex-subscription-router〔2026-07-08-daily#7〕〔2026-08-23-daily#5〕。那篇 Coding Plan 排名文章则劝退多开账号和中转站，认为拿代码安全和稳定性去换不值〔2026-07-17-daily#22〕。
+- **多号轮换**：有群友自己写了 credential pool，到量自动换号续跑〔2026-06-22-daily#8〕〔2026-07-03-daily#14〕；也有群友开源了菜单栏轮换工具，开源的还有 codex-subscription-router〔2026-07-08-daily#7〕〔2026-08-23-daily#5〕。12 月有群友想给团队建 Claude 高档账号池：一位群友用轮换工具轮流用 6 个 Max 账号；另一位提醒最近 Claude 误封严重，他的做法是把账号挂到 VPS 上，本地用中间人代理转发，用 VPS 上的 subscription token 请求〔2026-12-17-daily#6〕。那篇 Coding Plan 排名文章则劝退多开账号和中转站，认为拿代码安全和稳定性去换不值〔2026-07-17-daily#22〕。
 
 ### 地区价差与购买渠道
 
@@ -153,6 +156,8 @@ OpenAI 那边的节奏，结论如下（细节见 [Codex]({{ '/wiki/codex/' | re
 | 约 80M token/周 | Grok 30 刀档周额度，按官方价折 $42.56 | 7 月 | 〔2026-07-30-daily#2〕 |
 | 月度额度 25% | Kimi 为 K3.1 多扣额度给的补偿 | 10 月 | 〔2026-10-25-daily#3〕 |
 | $6 → $1.5 | Antigravity CLI 加 `--agent` 后，每 1% 周额度的 API 等价 | 11 月 | 〔2026-11-29-daily#3〕 |
+| 11.5× / 23× / 23.7× | 一张 AI 推算的表：Plus / Pro 100 / Pro 200 满额 API 等价与年费之比（估算） | 12 月 13 日 | 〔2026-12-13-daily#2〕 |
+| $1,492–2,659 | 一位群友按 API 价逐日折算的 Pro 200 完整周额度（6.3 Astra） | 12 月 12–20 日 | 〔2026-12-20-daily#1〕 |
 
 ## 争议与分歧
 
@@ -181,6 +186,18 @@ OpenAI 那边的节奏，结论如下（细节见 [Codex]({{ '/wiki/codex/' | re
 - **认为订阅本来就是引流的一方**：11 月一位群友说订阅「不用满都赚」，真正的大头是只能买 API 的企业〔2026-11-19-daily#3〕。
 - **「健身房」说法**：9 月一位群友认为卖订阅的都希望你办卡不来，所以会暗中限制使用强度；另一位不信 Codex 会自我削弱〔2026-09-01-daily#2〕。更多讨论见 [Token 经济学]({{ '/wiki/token-economics/' | relative_url }})。
 
+### GPT-6.3 Astra 的额度减半了吗
+
+12 月 20 日两位都用 Pro 200 的群友，分歧在拿谁做基准〔2026-12-20-daily#1〕：
+
+- **认为减半的一方**：一位群友按 API 价折算，6.3 Astra 头两天周额度约 $3,000，现在约 $1,500；Sol 和 Terra 约 $1,000–1,100，所以 Astra 从三倍降到 1.5 倍。他说 X 上不少人统计也是减半，且只影响 Astra〔2026-12-20-daily#1〕。另有几位群友也觉得消耗变大〔2026-12-20-daily#1〕。
+- **认为没变的一方**：另一位指出官方文档的「3 倍」以 6.2 Astra 为基准，不是 Sol；6.2 Astra 折算约 $500，$1,500 正好三倍，他用 token monitor 对比 12 月 1 日的本地记录也是三倍，只有发布第一天「额度计算有点问题」〔2026-12-20-daily#1〕。
+
+### Pro 500 值不值
+
+- **升档的一方**：一位群友 200 档三天用完，升到 500，说当天做的大胆设计超过过去一年；他的标准是 200 档若只是刚好用完就不必升〔2026-12-20-daily#2〕。一位一直用 500 档的群友自动化多，最近高强度用 Astra，觉得也不是很够〔2026-12-20-daily#2〕。
+- **用不完或退掉的一方**：一位群友开 200 再配 Google，有点用不完；另一位订了 500，第二天找苹果退款，转订 Google 的套餐，以后只让 GPT review 代码〔2026-12-20-daily#2〕。
+
 ## 实用做法
 
 - **用卡挑时机**：有群友的分析是攒着活，在新周期开始后两三天烧完时用卡，等于拿到双倍；周期末用卡只是救急〔2026-09-16-daily#4〕。
@@ -191,6 +208,8 @@ OpenAI 那边的节奏，结论如下（细节见 [Codex]({{ '/wiki/codex/' | re
 - **Claude 重置卡可能触发 KYC**：11 月有群友提醒，用 Anthropic 的重置卡也可能弹出身份验证，另一位确认有这回事〔2026-11-15-daily#7〕；账号风险见 [Claude 封号]({{ '/wiki/claude-ban/' | relative_url }})。
 - **设好 extra usage 上限**：4 月一位群友撞上 5 小时限制后烧完 $200 额外用量，幸好设了上限〔2026-04-17-daily#13〕；ChatGPT 订阅附送的 API 额度也可能被 Pro 模型一个任务刷成负数〔2026-11-24-daily#5〕。
 - **别把订阅转成 API 给别的客户端**：一位群友用 magpie 这样做后 Antigravity 账号被封〔2026-11-30-daily#1〕；GLM Coding Plan 也有群友让 AI 分析怎么绕过客户端检查，结果 IP 被封〔2026-06-23-daily#10〕。
+- **持续模式先想清楚有没有验证器**：GPT-6.3 Astra 的 Persistent mode 开关说明就写着会更快触及用量上限；一篇文章引用的第三方数据是，没有自动验证器的综合榜上它花三倍费用、分数不升反降〔2026-12-13-daily#2〕。
+- **一天烧完一周额度可能被踢下线**：12 月一位群友发现，每次一天用完一周额度，第二天那台电脑总被 OpenAI 以「detecting unusual activity」踢出登录〔2026-12-13-daily#2〕。
 - **公司账号和个人账号分开**：用 Amex 的 ChatGPT Business 抵扣时，有群友提醒千万别合并个人账号〔2026-05-14-daily#5〕。
 
 ## 大事记
@@ -205,3 +224,4 @@ OpenAI 那边的节奏，结论如下（细节见 [Codex]({{ '/wiki/codex/' | re
 | 2026-09 | GPT-6 Astra 需求过大，Pro 20x 暂停新订阅〔2026-09-10-daily#4〕；DevDay 改线性定价，多位群友考虑转投 Claude〔2026-09-29-daily#1〕 |
 | 2026-10 | 转发的测算称 $200 档 Codex 的耐用度只有同价 Claude 的约十分之一，多位群友转投 Claude〔2026-10-05-daily#3〕；Claude Max 20x 改名 Ultra〔2026-10-30-daily#1〕 |
 | 2026-11 | OpenAI 个人档限设备数，宣布 12 月起 ChatGPT 与 Codex 合池〔2026-11-01-daily#2〕；Anthropic 全员 full reset〔2026-11-10-daily#3〕；Antigravity CLI 对 `--agent` 按 4 倍扣额度，官方后来称已撤回〔2026-11-29-daily#3〕 |
+| 2026-12 | GPT-6.3 Astra 上线头几天额度显得用不完〔2026-12-12-daily#1〕；14、15 日 OpenAI 又有两轮不全员的重置〔2026-12-15-daily#6〕；20 日群友争论 Astra 额度是否减半〔2026-12-20-daily#1〕 |

@@ -3,11 +3,11 @@ layout: wiki
 title: Agent 工程
 wiki_id: agent-engineering
 kind: hub
-updated: 2026-11-28
+updated: 2026-12-19
 permalink: /wiki/agent-engineering/
 ---
 
-本页横向梳理群里讨论的几种 agent 工程方法：管单次会话的[上下文工程]({{ '/wiki/context-engineering/' | relative_url }})，管长期积累的 [Context Infrastructure]({{ '/wiki/context-infrastructure/' | relative_url }}) 和群里常用的一套开源实现[老鸭汤]({{ '/wiki/lao-ya-tang/' | relative_url }})〔2026-10-24-daily#1〕，[Agent 记忆]({{ '/wiki/agent-memory/' | relative_url }})，可复用的 [Skill]({{ '/wiki/skill/' | relative_url }})，把外部工具和数据接给 agent 的 [MCP]({{ '/wiki/mcp/' | relative_url }})，模型外面那层 [Harness]({{ '/wiki/harness/' | relative_url }})，以及[多 Agent 与编排]({{ '/wiki/multi-agent/' | relative_url }})。在下面两个例子里，几种方法是搭在一起用的：4 月一位群友说理想的 harness 是「Agent + Skill + Cron 三位一体」〔2026-04-15-daily#5〕；11 月有群友让一个常驻的 bot 只管派活，子 agent 在本机加载自己的上下文体系干活〔2026-11-03-daily#1〕〔2026-11-09-daily#5〕。截至 2026 年 11 月，几层的讨论碰到同一个问题：模型变强以后，旧规则、专用工具和子 agent 该删多少〔2026-11-09-daily#13〕〔2026-11-28-daily#4〕。
+本页横向梳理群里讨论的几种 agent 工程方法：管单次会话的[上下文工程]({{ '/wiki/context-engineering/' | relative_url }})，管长期积累的 [Context Infrastructure]({{ '/wiki/context-infrastructure/' | relative_url }}) 和群里常用的一套开源实现[老鸭汤]({{ '/wiki/lao-ya-tang/' | relative_url }})〔2026-10-24-daily#1〕，[Agent 记忆]({{ '/wiki/agent-memory/' | relative_url }})，可复用的 [Skill]({{ '/wiki/skill/' | relative_url }})，把外部工具和数据接给 agent 的 [MCP]({{ '/wiki/mcp/' | relative_url }})，模型外面那层 [Harness]({{ '/wiki/harness/' | relative_url }})，以及[多 Agent 与编排]({{ '/wiki/multi-agent/' | relative_url }})。在下面两个例子里，几种方法是搭在一起用的：4 月一位群友说理想的 harness 是「Agent + Skill + Cron 三位一体」〔2026-04-15-daily#5〕；11 月有群友让一个常驻的 bot 只管派活，子 agent 在本机加载自己的上下文体系干活〔2026-11-03-daily#1〕〔2026-11-09-daily#5〕。截至 2026 年 12 月，几层的讨论碰到同一个问题：模型变强以后，旧规则、专用工具和子 agent 该删多少〔2026-11-09-daily#13〕〔2026-11-28-daily#4〕〔2026-12-15-daily#8〕。
 
 ## 对比
 
@@ -19,7 +19,7 @@ permalink: /wiki/agent-engineering/
 | [Agent 记忆]({{ '/wiki/agent-memory/' | relative_url }}) | 跨会话留下什么、放在哪 | 多位群友用 Markdown + grep 或语义搜索〔2026-08-21-daily#2〕〔2026-09-16-daily#1〕 | 自带 memory 记偏，6–7 月至少四位关掉〔2026-06-15-daily#17〕〔2026-07-17-daily#20〕 | 争的是让 agent 自己定写什么，还是人把关〔2026-11-18-daily#6〕 |
 | [Skill]({{ '/wiki/skill/' | relative_url }}) | 把经验和工具封装成 agent 按需调用的单元 | `SKILL.md` + 脚本，描述写何时用〔2026-07-01-daily#12〕〔2026-09-12-daily#3〕；多人主张写目标不写步骤〔2026-04-15-daily#4〕〔2026-07-28-daily#15〕 | 装多了吃上下文、抢活〔2026-06-23-daily#3〕〔2026-07-21-daily#13〕 | 11 月一位群友发现新 skill 越抽越少，高频的是工具型〔2026-11-03-daily#6〕 |
 | [Harness]({{ '/wiki/harness/' | relative_url }}) | 模型外的运行框架：工具、循环、上下文、审批 | 7 月多位劝别从头做通用 harness，直接用现成的〔2026-07-30-daily#16〕〔2026-07-30-daily#9〕 | 同模型换 harness 分差可很大〔2026-05-16-daily#5〕〔2026-09-03-daily#1〕；该加还是该减〔2026-11-09-daily#13〕 | 11 月有群友看开放榜单，[Codex]({{ '/wiki/codex/' | relative_url }}) 暂时领先〔2026-11-12-daily#10〕 |
-| [多 Agent 与编排]({{ '/wiki/multi-agent/' | relative_url }}) | 并行、上下文隔离、独立核验〔2026-10-18-daily#1〕 | 一个主控 + 隔离的执行者；强模型规划、便宜模型执行〔2026-09-16-daily#3〕 | 并发烧额度、触发限流，子任务默认继承贵模型〔2026-06-03-daily#7〕〔2026-07-08-daily#8〕 | 一位认为对 [vibe coding]({{ '/wiki/vibe-coding/' | relative_url }}) 编排已无意义〔2026-11-28-daily#4〕，两位仍在搭〔2026-11-27-daily#6〕 |
+| [多 Agent 与编排]({{ '/wiki/multi-agent/' | relative_url }}) | 并行、上下文隔离、独立核验〔2026-10-18-daily#1〕 | 一个主控 + 隔离的执行者；强模型规划、便宜模型执行〔2026-09-16-daily#3〕 | 并发烧额度、触发限流，子任务默认继承贵模型〔2026-06-03-daily#7〕〔2026-07-08-daily#8〕 | 一位认为对 [vibe coding]({{ '/wiki/vibe-coding/' | relative_url }}) 编排已无意义〔2026-11-28-daily#4〕，两位仍在搭〔2026-11-27-daily#6〕；12 月 Orca CEO 同时跑的 AI 从约 400 降到约 100〔2026-12-19-daily#2〕 |
 | [MCP]({{ '/wiki/mcp/' | relative_url }}) | 把外部工具和数据接给 agent 的协议 | 9 月给网页版 Pro 接生产数据，两例都用只读 MCP〔2026-09-16-daily#2〕 | 工具定义占上下文〔2026-05-17-daily#8〕〔2026-04-22-daily#15〕；4 月有文章曝出协议安全缺陷〔2026-04-20-daily#2〕 | 7 月起有群友全换 Skill〔2026-07-31-daily#13〕，也有新工具仍以 MCP 发布〔2026-10-22-daily#6〕 |
 
 各方法的细节、案例和数字见成员页，本页只讲它们之间的关系。
@@ -106,3 +106,4 @@ skill 共享 4 月就推不动〔2026-04-28-daily#9〕；6 月有群友把团队
 | 2026-09 | GPT-6 Astra 上线后常自行加活，有群友查出是旧 memory 和共享 workflow 在驱动；OpenAI 发瘦身指南〔2026-09-15-daily#1〕〔2026-09-12-daily#3〕 |
 | 2026-10 | 「过程确定性还是结果确定性」的选型讨论〔2026-10-11-daily#3〕；云端 bot 接不上本地上下文体系〔2026-10-24-daily#1〕 |
 | 2026-11 | 常驻「董秘」调度〔2026-11-03-daily#1〕；老鸭汤被嫌太重〔2026-11-09-daily#6〕；AIE 上海「加还是减」〔2026-11-09-daily#13〕〔2026-11-28-daily#4〕 |
+| 2026-12 | Anthropic 内部报告称加 agent 买的是时间、不是上限，换更强的模型比加 agent 管用〔2026-12-15-daily#8〕；Orca CEO 因单个模型够强，同时跑的 AI 从约 400 降到约 100〔2026-12-19-daily#2〕 |

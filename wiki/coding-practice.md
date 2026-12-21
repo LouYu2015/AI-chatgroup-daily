@@ -3,11 +3,11 @@ layout: wiki
 title: 编程实践
 wiki_id: coding-practice
 kind: hub
-updated: 2026-11-24
+updated: 2026-12-16
 permalink: /wiki/coding-practice/
 ---
 
-本页把「用 AI 写代码」拆成几个环节横向对照：怎么提需求和写提示、怎么测试、怎么审查，以及 vibe coding、逆向、游戏开发这几类具体场景。每个环节的细节在各自的页面里，这里只讲它们之间怎么衔接、群里在哪些地方意见不一。截至 2026 年 11 月，多位群友的体会是出原型不难，难在后面的打磨〔2026-08-30-daily#12〕，群友自用的小工具快的一个晚上就能做出来〔2026-11-05-daily#7〕；8 月起讨论多落在验收和审查上（agent 跑完的结果能不能信、人还要读多少代码）〔2026-08-25-daily#8〕，11 月又多了上架〔2026-11-11-daily#8〕和代码理解债〔2026-11-21-daily#2〕。工具怎么选见 [编程 Agent]({{ '/wiki/coding-agents/' | relative_url }})，agent 的工程方法和 [MCP]({{ '/wiki/mcp/' | relative_url }}) 等接工具的方式见 [Agent 工程]({{ '/wiki/agent-engineering/' | relative_url }})。
+本页把「用 AI 写代码」拆成几个环节横向对照：怎么提需求和写提示、怎么测试、怎么审查，以及 vibe coding、逆向、游戏开发这几类具体场景。每个环节的细节在各自的页面里，这里只讲它们之间怎么衔接、群里在哪些地方意见不一。截至 2026 年 12 月，多位群友的体会是出原型不难，难在后面的打磨〔2026-08-30-daily#12〕，群友自用的小工具快的一个晚上就能做出来〔2026-11-05-daily#7〕；8 月起讨论多落在验收和审查上（agent 跑完的结果能不能信、人还要读多少代码）〔2026-08-25-daily#8〕，11 月又多了上架〔2026-11-11-daily#8〕和代码理解债〔2026-11-21-daily#2〕。工具怎么选见 [编程 Agent]({{ '/wiki/coding-agents/' | relative_url }})，agent 的工程方法和 [MCP]({{ '/wiki/mcp/' | relative_url }}) 等接工具的方式见 [Agent 工程]({{ '/wiki/agent-engineering/' | relative_url }})。
 
 ## 对比
 
@@ -18,7 +18,7 @@ permalink: /wiki/coding-practice/
 | [测试]({{ '/wiki/testing/' | relative_url }}) | 怎么用测试约束 agent、防它糊弄 | 测试让 agent 能自动跑、自动改；一位群友说主要目标是帮 AI 自主迭代〔2026-05-07-daily#6〕〔2026-06-07-daily#4〕 | 10–11 月一位群友的 [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 测试写得太多太慢〔2026-10-23-daily#4〕〔2026-11-05-daily#2〕 |
 | [提示词工程]({{ '/wiki/prompt-engineering/' | relative_url }}) | 指令写多细、换模型怎么改 | 写清目标、范围和验收〔2026-09-23-daily#9〕〔2026-11-05-daily#1〕 | 7 月起争强模型还要不要写步骤，9 月争 AGENTS.md 删不删〔2026-07-12-daily#13〕〔2026-09-23-daily#9〕 |
 | [逆向工程]({{ '/wiki/reverse-engineering/' | relative_url }}) | AI 拆二进制、App、游戏能走多远 | 10 月一次讨论把成败归到有没有可靠反馈〔2026-10-17-daily#6〕 | 11 月 Astra 半小时重写出可通关的老游戏第一章，动画和音频对不上〔2026-11-15-daily#4〕 |
-| [AI 游戏开发]({{ '/wiki/game-dev/' | relative_url }}) | agent 能不能做出好玩的游戏 | 代码能写，好不好玩得人判断〔2026-05-05-daily#1〕 | 3D 角色、骨骼和动作仍是主要坑〔2026-11-05-daily#3〕 |
+| [AI 游戏开发]({{ '/wiki/game-dev/' | relative_url }}) | agent 能不能做出好玩的游戏 | 代码能写，好不好玩得人判断〔2026-05-05-daily#1〕 | 12 月 Astra 6.3 连跑 12–24 小时做出 3D 场景和人脸〔2026-12-15-daily#5〕〔2026-12-16-daily#3〕；骨骼绑定和动作仍是主要坑〔2026-11-05-daily#3〕〔2026-12-15-daily#5〕 |
 
 ## 一条工作流怎么串起来
 

@@ -3,11 +3,11 @@ layout: wiki
 title: 图像生成
 wiki_id: image-generation
 kind: concept
-updated: 2026-11-15
+updated: 2026-12-19
 permalink: /wiki/image-generation/
 ---
 
-群里说的「图像生成」，主要是用 GPT Image、[Gemini]({{ '/wiki/gemini/' | relative_url }}) 图像模型（Nano Banana）、[Grok]({{ '/wiki/grok/' | relative_url }}) Imagine、Seedream、Qwen-Image 等模型出图、改图，以及把生图接进 [Codex]({{ '/wiki/codex/' | relative_url }})、[Cursor]({{ '/wiki/cursor/' | relative_url }}) 这类 agent 工具。讨论从 2026 年 4 月 21 日 GPT-Image-2 全量上线和 API 发布开始集中出现〔2026-04-21-daily#4〕〔2026-04-22-daily#1〕，之后日报里提到最多的是 GPT 系，9 月出了 GPT Image 2.5〔2026-09-08-daily#6〕。截至 2026 年 11 月，近两个月日报里谈到的有人物一致性〔2026-10-28-daily#7〕、开源模型本地跑〔2026-10-28-daily#8〕〔2026-11-10-daily#10〕，以及生图在 agent 工作流里的用法〔2026-11-07-daily#4〕〔2026-11-15-daily#6〕。视频生成另见 [AI 视频]({{ '/wiki/ai-video/' | relative_url }})。
+群里说的「图像生成」，主要是用 GPT Image、[Gemini]({{ '/wiki/gemini/' | relative_url }}) 图像模型（Nano Banana）、[Grok]({{ '/wiki/grok/' | relative_url }}) Imagine、Seedream、Qwen-Image 等模型出图、改图，以及把生图接进 [Codex]({{ '/wiki/codex/' | relative_url }})、[Cursor]({{ '/wiki/cursor/' | relative_url }}) 这类 agent 工具。讨论从 2026 年 4 月 21 日 GPT-Image-2 全量上线和 API 发布开始集中出现〔2026-04-21-daily#4〕〔2026-04-22-daily#1〕，之后日报里提到最多的是 GPT 系，9 月出了 GPT Image 2.5〔2026-09-08-daily#6〕。截至 2026 年 12 月，近两个月日报里谈到的有人物一致性〔2026-10-28-daily#7〕、开源模型本地跑〔2026-10-28-daily#8〕〔2026-11-10-daily#10〕，以及生图在 agent 工作流里的用法〔2026-11-07-daily#4〕〔2026-11-15-daily#6〕，12 月有群友让 agent 做出了整本漫画〔2026-12-14-daily#11〕。视频生成另见 [AI 视频]({{ '/wiki/ai-video/' | relative_url }})。
 
 | 项目 | 内容 |
 |---|---|
@@ -36,6 +36,7 @@ permalink: /wiki/image-generation/
 | Seedream 5.0 Pro | 7 月 | 主打图层分离、坐标和色号控制；播报者自评「好像有点 nb」〔2026-07-08-daily#5〕 |
 | Qwen-Image-2.1（开源） | 9–11 月 | 可本地跑；一则社区对比里更适合当放大精修工具〔2026-09-20-daily#11〕〔2026-10-28-daily#8〕〔2026-11-10-daily#10〕 |
 | MiniMax H3-Image | 11 月 | 预告「10 秒出 4K」；社区对比中角色一致性编辑胜过 [Qwen]({{ '/wiki/qwen/' | relative_url }})〔2026-11-10-daily#10〕 |
+| MiniMax H3 | 12 月 | 一位群友拿它给 GPT 出的图再过一遍，说能彻底抹掉 AI 感〔2026-12-14-daily#11〕 |
 
 ## 核心问题
 
@@ -73,6 +74,7 @@ permalink: /wiki/image-generation/
 - **设计稿驱动 UI**：9 月有群友推荐的流程是 image gen 出设计稿 → [computer use]({{ '/wiki/computer-use/' | relative_url }}) 截图实现 → 标注差异反复迭代〔2026-09-09-daily#10〕。
 - **agent 里直接出图**：Codex 的 imagegen [skill]({{ '/wiki/skill/' | relative_url }})、Cursor 2.4 的 GenerateImage 工具都能在任务中出图，详见下方「实用做法」〔2026-04-26-daily#9〕〔2026-11-07-daily#4〕。
 - **生图 vs 纯文字**：11 月「把这个房间填满」的玩法里，GPT 调独立生图模型交出效果图，Claude chat（[Fable 5.2]({{ '/wiki/fable-5/' | relative_url }})）画了五分钟交出扁平标签墙，有群友指出它明显没调图像模型〔2026-11-15-daily#6〕。
+- **agent 做整本漫画**：12 月一位群友用 [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 把朋友的小说做成漫画，Astra 先出一本设定画集再画分镜，交付美术原图、提示词、可编辑工程和预览视频〔2026-12-14-daily#11〕。
 
 ## 关键数字
 
@@ -116,6 +118,14 @@ permalink: /wiki/image-generation/
 
 11 月有群友拿 GPT 画的霍格沃茨和自己脑补的白色草图对比，认为成品「可想象性还不如我的白色草图」；另一位说看过影视或去过实地后形象会被固化〔2026-11-07-daily#5〕。反方提醒轻小说本来就直接配插图〔2026-11-07-daily#5〕。还有一位群友两边都说过：他给网文配了插图，觉得阅读体验「高了几十个档次」，但也说对小说来说「脑补才是看书的醍醐味」〔2026-11-07-daily#4〕〔2026-11-07-daily#5〕。
 
+### AI 漫画做到了什么程度
+
+12 月日报里有两次 AI 做漫画的尝试，评价不一：前两条说的是那本 Astra 漫画〔2026-12-14-daily#11〕，第三条是另一次仿梗图四格〔2026-12-18-daily#11〕。
+
+- **分镜**：一位群友觉得缺乏分镜设计；做漫画的群友认为分镜已超出自己对 AI 的预期；另一位指出这已是现成的分镜稿加剧本，可直接进漫剧管线〔2026-12-14-daily#11〕。
+- **画面**：一位群友说「每一张都是封面级」；另一位觉得太精致反而有 AI 感，笔触粗糙些更像漫画，还有一位也嫌 AI 画面高频信息太多〔2026-12-14-daily#11〕。
+- **幽默**：几天后有群友让 AI 仿一张统计学梗图做几何双关四格，发梗图的群友评价「缺乏那种幽默感」，做图的人也同意「能感觉到很努力地模仿了」〔2026-12-18-daily#11〕。
+
 ## 实用做法
 
 - **避开「油画海报感」**：4 月有群友指出 [OpenAI]({{ '/wiki/openai/' | relative_url }}) 生图一直有油画海报感，另一位建议让它生成手机拍摄风格的图（GPT-Image-2）〔2026-04-21-daily#4〕。
@@ -124,6 +134,8 @@ permalink: /wiki/image-generation/
 - **Codex 里用 imagegen skill**：官方 skill 在 `~/.codex/skills/.system/` 下，套餐内不额外收费，一张 2–5 分钟（4 月）〔2026-04-26-daily#9〕。GPT Image 2.5 刚发布时 Codex 还用不上新能力，要走网页版〔2026-09-08-daily#6〕。
 - **Cursor 配图锁风格和角色**：一位群友给网文配插图时，每次一张，description 写「风格锁 + 角色锁 + 原文场景」，aspect_ratio 用 3:4，reference_image_paths 挑角色参考图保持一致（11 月，Cursor 2.4）〔2026-11-07-daily#4〕。
 - **Cursor 内置生图质量存疑**：上面那位群友觉得额度消耗小得出奇，怀疑背后不是 changelog 写的 Nano Banana Pro，换到 agy 生成质量明显更高〔2026-11-07-daily#4〕。
+- **GPT 出图后过一遍 H3 去 AI 感**：12 月一位群友的做法，他说能彻底抹掉 AI 感〔2026-12-14-daily#11〕。
+- **先做人设再创作**：日报记的一般流程是先用 Midjourney 做一整套人设再开始画；但「有辨识度」的脸很考验品味和经验（12 月）〔2026-12-14-daily#11〕。
 - **开源组合流水线**：社区帖子给的做法是 LLM 扩写 prompt → H3 生成 → Qwen 2.1 放大精修〔2026-11-10-daily#10〕。
 - **查 AI 图看细节**：坦克两个炮塔、飞机三个螺旋桨、板报和门锁、多出来的人、几个人脸一模一样，都是群友挑出的破绽〔2026-04-24-daily#11〕〔2026-04-24-daily#22〕〔2026-07-14-daily#14〕。
 
@@ -131,6 +143,7 @@ permalink: /wiki/image-generation/
 
 - **Codex 带参考图编辑报错**：7 月「5.6 这波更新」后，用 Codex imagegen 带 reference image 编辑一直报网络上传错误；纯生图的自动化没遇到，当时无解〔2026-07-12-daily#16〕。
 - **空间结构画不对**：10 月给 GPT 光纤、耦合器、滤片轮的布局草图，生成图里滤片轮仍歪着，结构不紧凑〔2026-10-08-daily#13〕。
+- **关键帧和多视角靠不住**：12 月一位群友做 3D 角色时用 imagegen 生成关键帧来指导摆骨骼，连起来播放才看出姿势很不自然；另一位群友补充，用 imagegen 直接生成多视角也不行〔2026-12-19-daily#7〕。
 
 ## 大事记
 
@@ -143,3 +156,4 @@ permalink: /wiki/image-generation/
 | 2026-08 | Grok Imagine Image2 发布；Grok 订阅可用 CLI 生图〔2026-08-11-daily#4〕〔2026-08-10-daily#7〕 |
 | 2026-09 | GPT Image 2.5 上线，API 分 Flare / Sunburst，原生透明背景〔2026-09-08-daily#6〕；Qwen-Image-2.1 开源〔2026-09-20-daily#11〕 |
 | 2026-11 | MiniMax H3-Image 预告；有群友发现 GPT 已能做 GIF，一张循环 GIF 处理了 1 分 25 秒〔2026-11-10-daily#10〕〔2026-11-07-daily#5〕 |
+| 2026-12 | 有群友用 Astra 把小说做成整本漫画，评价分歧〔2026-12-14-daily#11〕 |

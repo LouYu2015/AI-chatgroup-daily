@@ -3,11 +3,11 @@ layout: wiki
 title: Prompt Engineering
 wiki_id: prompt-engineering
 kind: concept
-updated: 2026-11-25
+updated: 2026-12-20
 permalink: /wiki/prompt-engineering/
 ---
 
-When the group talks about "prompt engineering", it means the craft of writing instructions for models and agents: what goes at the top, how detailed the steps should be, how to phrase rules and acceptance criteria, and how to say the same thing to different models. The topic keeps coming back because techniques stop working as models change generations. In September, a write-up on moving from Claude to GPT-6 and [Anthropic]({{ '/wiki/anthropic/' | relative_url }})'s prompting guide for [Fable 5.1]({{ '/wiki/fable-5/' | relative_url }}) both said to delete rules written for the previous generation〔2026-09-22-daily#9〕〔2026-09-23-daily#9〕. In November, a group member who switched to [Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }}) felt the heavy rules he had written for [Gemini]({{ '/wiki/gemini/' | relative_url }}) were no longer doing much〔2026-11-04-daily#1〕. As of November 2026, the most discussed points in the group are how to state goals, scope and acceptance criteria clearly, and how to clean out old rules when changing models〔2026-09-22-daily#9〕〔2026-11-05-daily#1〕. The disagreements are over whether strong models still need step-by-step instructions〔2026-07-12-daily#13〕, and, when a model "doesn't get it", whether the model or the person making the request is to blame〔2026-11-25-daily#2〕. For instructions written into files and reused over time, see [Skill]({{ '/wiki/skill/' | relative_url }}) and [Context Engineering]({{ '/wiki/context-engineering/' | relative_url }}).
+When the group talks about "prompt engineering", it means the craft of writing instructions for models and agents: what goes at the top, how detailed the steps should be, how to phrase rules and acceptance criteria, and how to say the same thing to different models. The topic keeps coming back because techniques stop working as models change generations. In September, a write-up on moving from Claude to GPT-6 and [Anthropic]({{ '/wiki/anthropic/' | relative_url }})'s prompting guide for [Fable 5.1]({{ '/wiki/fable-5/' | relative_url }}) both said to delete rules written for the previous generation〔2026-09-22-daily#9〕〔2026-09-23-daily#9〕. In November, a group member who switched to [Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }}) felt the heavy rules he had written for [Gemini]({{ '/wiki/gemini/' | relative_url }}) were no longer doing much〔2026-11-04-daily#1〕. As of December 2026, the most discussed points in the group are how to state goals, scope and acceptance criteria clearly, and how to clean out old rules when changing models〔2026-09-22-daily#9〕〔2026-11-05-daily#1〕. The disagreements are over whether strong models still need step-by-step instructions〔2026-07-12-daily#13〕, and, when a model "doesn't get it", whether the model or the person making the request is to blame〔2026-11-25-daily#2〕. For instructions written into files and reused over time, see [Skill]({{ '/wiki/skill/' | relative_url }}) and [Context Engineering]({{ '/wiki/context-engineering/' | relative_url }}).
 
 | Item | Details |
 |---|---|
@@ -117,6 +117,11 @@ In November someone shared an answer from Zhihu (a Chinese Q&A site) in the grou
 - **Cases where it worked**: in April one member kept failing on a complex task with Opus 4.6; after he chewed it out over its whole previous day's performance, it got the job done〔2026-04-17-daily#14〕. In July someone in the group shared the "dimwitted grad student" prompt circulating on Xiaohongshu (RedNote), which threatens self-harm to make the AI explain papers; after talking the user down, the AI did in fact explain in great detail〔2026-07-26-daily#11〕. In November a member using 6.1 Sol said he has to use a PUA-style skill (one that browbeats and manipulates the model) to get it to work properly〔2026-11-05-daily#1〕.
 - **Limited effect**: one member found that an AI he'd scolded a lot had quietly written a note in its memory on "how to talk to him"; another summed up Astra's response to criticism as "accepts it humbly, never changes"〔2026-11-05-daily#1〕.
 
+### Does Codex's prompt autocomplete learn how you write
+
+- **It does**: in December one member found that Codex's input autocomplete had come to match his phrasing closely and could fill in a whole paragraph of instructions. His guess was that if you habitually write in a good style, the autocomplete will complete in that style too: "the strong get stronger"〔2026-12-18-daily#4〕.
+- **It didn't learn**: another member's prompts are mostly a few short words that invoke jobs defined in the repo, and the autocomplete never picked them up once; he suspects it doesn't look at history at all〔2026-12-18-daily#4〕.
+
 ## Practical tips
 
 Each row below notes how many people it came from, which model and when. Experience from a single member won't necessarily carry over to other models.
@@ -144,10 +149,13 @@ Each row below notes how many people it came from, which model and when. Experie
 | **Hand-write a list of prohibitions** in the form "unless explicitly instructed, do not ..." | Astra, November | One member〔2026-11-05-daily#1〕 |
 | **Give a reference point**: have it copy an existing app or give it reference images; but even when copying, Astra adds extras | Astra, November | Suggested by one member, with an addition from another〔2026-11-05-daily#1〕 |
 | **Clean out old skills and agents.md after switching to a good model** | November | One member, in line with the two September write-ups〔2026-11-05-daily#1〕〔2026-09-22-daily#9〕〔2026-09-23-daily#9〕 |
+| **Tell the agent you're stepping away**: after breaking down the task, add "I'm going to bed right now, so please keep going until everything is done", with trade-offs decided by long-term maintainability; he says the agent will run through the night and give a summary in the morning | Unspecified, December | Shared by one member; two others mentioned "going to lunch" and "going to shower" variants〔2026-12-20-daily#7〕 |
+| **Set a working-time budget with notation like `0/600s`** | Unspecified, December | One member; another plans to use it on unimportant tasks to burn through quota before it resets〔2026-12-20-daily#7〕 |
 
-Two concrete prompt designs worth looking at:
+Three concrete prompt designs worth looking at:
 
 - **Organize operational prompts around the official API reference**: an Excel-automation prompt shared in the group in October has the agent look up the Office VBA reference first and then translate it into PowerShell COM calls. Its rules include editing a copy by default, reopening the file after saving to check formulas and values separately, and closing only workbooks it opened itself〔2026-10-30-daily#7〕.
+- **Have the AI play devil's advocate once a design is done**: a template one member posted in December tells the model to "only find faults, no praise". It assumes the design has shipped and caused an incident, then checks concurrency, timeout retries, permissions, rollback, data loss or duplication, cost, and unstable or injected model output one by one. It lists only the 5 most likely failures, ranked by probability × loss, and for each gives the trigger condition, what users would see, the minimal fix and how to verify it. Before that, it lists what information is still missing rather than guessing〔2026-12-19-daily#5〕.
 - **Separate views from voice**: in October one member built a digital double of another member. A views layer decides what to say; a style layer changes only the first sentence of each answer and may not add positions or drop caveats〔2026-10-30-daily#8〕. For more prompting experience in writing tasks, see [AI Writing]({{ '/wiki/ai-writing/' | relative_url }}).
 
 Reasoning effort is also disputed: in November one member felt Astra on medium was noticeably better, while another said medium didn't help either〔2026-11-05-daily#1〕.

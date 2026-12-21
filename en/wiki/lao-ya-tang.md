@@ -3,11 +3,11 @@ layout: wiki
 title: Lao Ya Tang
 wiki_id: lao-ya-tang
 kind: tool
-updated: 2026-11-29
+updated: 2026-12-20
 permalink: /wiki/lao-ya-tang/
 ---
 
-Lao Ya Tang (老鸭汤, "old duck soup") is what the group calls [context-infrastructure](https://github.com/grapeot/context-infrastructure), an open-source project by group member Ya Ge (鸭哥, roughly "Brother Duck", hence the duck soup). It is one big folder holding required-reading files, a [skill]({{ '/wiki/skill/' | relative_url }}) system and tools, with scheduled jobs that keep its memory updated; every project starts from inside it〔2026-10-24-daily#1〕. It is one concrete implementation of the [Context Infrastructure]({{ '/wiki/context-infrastructure/' | relative_url }}) idea and is not tied to any particular model or [harness]({{ '/wiki/harness/' | relative_url }}): [OpenCode]({{ '/wiki/opencode/' | relative_url }}), [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) and [Codex]({{ '/wiki/codex/' | relative_url }}) can all plug into it〔2026-05-08-daily#4〕〔2026-06-08-daily#1〕〔2026-06-17-daily#10〕. Members talk about "stewing" or "simmering" their own pot of duck soup〔2026-06-15-daily#4〕〔2026-08-09-daily#3〕〔2026-09-11-daily#12〕, and call taking in someone else's material and rebuilding it to fit their own situation "distilling"〔2026-05-07-daily#3〕〔2026-05-08-daily#12〕. Token burn has been a steady complaint since May〔2026-05-04-daily#8〕〔2026-09-14-daily#17〕. As of November 2026, some members still keep every project under it, while others find it too heavy and slow to start, good for handing off tasks but not for quick questions〔2026-11-09-daily#6〕〔2026-11-13-daily#10〕.
+Lao Ya Tang (老鸭汤, "old duck soup") is what the group calls [context-infrastructure](https://github.com/grapeot/context-infrastructure), an open-source project by group member Ya Ge (鸭哥, roughly "Brother Duck", hence the duck soup). It is one big folder holding required-reading files, a [skill]({{ '/wiki/skill/' | relative_url }}) system and tools, with scheduled jobs that keep its memory updated; every project starts from inside it〔2026-10-24-daily#1〕. It is one concrete implementation of the [Context Infrastructure]({{ '/wiki/context-infrastructure/' | relative_url }}) idea and is not tied to any particular model or [harness]({{ '/wiki/harness/' | relative_url }}): [OpenCode]({{ '/wiki/opencode/' | relative_url }}), [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) and [Codex]({{ '/wiki/codex/' | relative_url }}) can all plug into it〔2026-05-08-daily#4〕〔2026-06-08-daily#1〕〔2026-06-17-daily#10〕. Members talk about "stewing" or "simmering" their own pot of duck soup〔2026-06-15-daily#4〕〔2026-08-09-daily#3〕〔2026-09-11-daily#12〕, and call taking in someone else's material and rebuilding it to fit their own situation "distilling"〔2026-05-07-daily#3〕〔2026-05-08-daily#12〕. Token burn has been a steady complaint since May〔2026-05-04-daily#8〕〔2026-09-14-daily#17〕. As of November 2026, some members still keep every project under it, while others find it too heavy and slow to start, good for handing off tasks but not for quick questions〔2026-11-09-daily#6〕〔2026-11-13-daily#10〕. In December one member deliberately ran Codex without Lao Ya Tang, and the results were clearly worse〔2026-12-19-daily#4〕; @80-HD thinks that with it, switching models means "you barely need to migrate", at the cost of slow loading〔2026-12-20-daily#6〕.
 
 | Item | Details |
 |---|---|
@@ -15,16 +15,18 @@ Lao Ya Tang (老鸭汤, "old duck soup") is what the group calls [context-infras
 | Getting started | Give the repo URL to Codex or Claude Code and have it walk you through setting it up locally, or just try it in OpenCode〔2026-06-08-daily#1〕 |
 | What the group uses it for | Research and writing, reports, scheduled jobs, a personal secretary, team knowledge bases; see the usage table below |
 | Main complaints | Burns tokens〔2026-05-04-daily#8〕〔2026-08-09-daily#3〕〔2026-09-14-daily#17〕; slow to load〔2026-11-09-daily#6〕; takes some skill to drive〔2026-07-26-daily#8〕; so personal to its author that copying it as-is doesn't work〔2026-05-08-daily#12〕 |
-| Current status | In November a member showed that the full bundle his own pot loads is about 19,000 tokens and called it "way too big"〔2026-11-13-daily#10〕 |
+| Current status | In November a member showed that the full bundle his own pot loads is about 19,000 tokens and called it "way too big"〔2026-11-13-daily#10〕; in December @80-HD said that when you switch models it means "you barely need to migrate", though it loads slowly〔2026-12-20-daily#6〕 |
 
 ## Current assessment
 
-Discussion in October and November centered on three things: it is too heavy, cloud agents can't reach it, and whether it needs an always-on "secretary" on top.
+Discussion in October and November centered on three things: it is too heavy, cloud agents can't reach it, and whether it needs an always-on "secretary" on top. December added two more topics: a member ran a comparison without Lao Ya Tang, and @80-HD argued it makes switching models almost migration-free.
 
 - **Too heavy, only worth it for tasks**: @Upright Grizzly and @80-HD both found that loading Lao Ya Tang makes startup slower. @Calm Elk thinks it suits tasks, not ordinary questions, and @80-HD only uses it to hand off work asynchronously, switching to [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) Instant for quick Q&A〔2026-11-09-daily#6〕. @Steady Dolphin showed the full bundle his pot loads (including his memory layers and AGENTS.md): 77.7 KB, about 19,000 tokens. His verdict: "way too big"〔2026-11-13-daily#10〕.
 - **How cloud products can connect**: In October @Calm Elk dropped [Grok]({{ '/wiki/grok/' | relative_url }}) Bot because it couldn't reach his Lao Ya Tang memory and skills〔2026-10-24-daily#1〕. In November he went back to Grok Bot as his secretary, having the agents it creates link to the desktop client on his computer and load Lao Ya Tang to do the work〔2026-11-09-daily#5〕. Sessions started by dots (a cloud agent product) can't load Lao Ya Tang. One member said you can have dots read the copy on your computer, though that is less convenient than entering it automatically through agents.md. @80-HD doesn't want to hand his "duck soup" over to dots or Muse (another cloud agent product)〔2026-11-10-daily#5〕.
 - **From passive to proactive**: @80-HD felt Lao Ya Tang lacked a resident process that reminds you of things on its own. In late October he built a secretary app for his own Lao Ya Tang that can see the sessions it has started and take them over〔2026-10-24-daily#2〕〔2026-10-26-daily#3〕.
 - **Others catching up to the idea**: When Matt Pocock shared his "home repo" approach in November (skills and wiki in one repo, with agents launched from there), @80-HD's take was that this had finally caught up with Lao Ya Tang from a year earlier〔2026-11-11-daily#10〕.
+- **A run without the soup**: In December @Steady Dolphin deliberately had Codex (6.3 Astra) tidy up a project for release on a machine not connected to Lao Ya Tang. Asked to write a CLI, it handed back a pyz package, and when updating the docs it didn't read the rules he had already written; he ended up "spending the whole morning yelling at it." His conclusion: the system works well not because of its architecture, but because of Lao Ya Tang〔2026-12-19-daily#4〕. His Lao Ya Tang lives on GitHub, and he connects it either through Drive plus a FUSE mount or through local storage with a GitHub backup〔2026-12-19-daily#4〕.
+- **Switching models without migrating**: In December a member said moving off Claude Code is hard, and @Unfazed Magpie argued that memory and context should have lived outside every vendor's harness from the start. @80-HD said Lao Ya Tang already does this, "you barely need to migrate"; the downsides are that some skills are slower than the native ones, and loading is slow too〔2026-12-20-daily#6〕. @Big Fat Blue Fish's alternative is to turn memory off entirely and require everything to be committed to git〔2026-12-20-daily#6〕.
 
 ## What it's made of
 
@@ -68,6 +70,7 @@ Bottom line: the original is highly personal to its author. @80-HD calls the ori
 | External connectors | Pulling connectors out of Tencent's WorkBuddy into Lao Ya Tang to use ready-made CLIs | 〔2026-07-23-daily#11〕 |
 | Grok Bot as secretary | Grok Bot creates agents and hands out work; each agent loads Lao Ya Tang to do it | 〔2026-11-09-daily#5〕 |
 | Slimmed-down version for development | Reviews sessions daily and reorganizes context as a DAG, for faster cold starts | 〔2026-11-10-daily#8〕 |
+| Simple Lao Ya Tang | @80-HD: in the native Claude or Codex app, have a new session do the work and report back when done; the dispatching session only orchestrates, and results are consolidated into a git repo | 〔2026-12-14-daily#9〕 |
 
 Example uses (one member each): feeding in Garmin health data and a calendar for stress analysis〔2026-06-14-daily#6〕; giving it links to property listings, after which it found the photos itself and built a web page for browsing them〔2026-08-01-daily#14〕; having it pick a few news items each day and explain why each is worth reading〔2026-07-22-daily#4〕; distilling into a skill the workflow of having Codex sit through company training courses on your behalf〔2026-09-12-daily#14〕.
 
@@ -86,6 +89,7 @@ The same pot of soup works very differently depending on the model. The table is
 | July | 5.6, Fable | Overconfident: they edit Lao Ya Tang's skills and scripts directly, whereas 5.5 and Opus would at least ask first〔2026-07-28-daily#10〕 |
 | August | Opus 5 | Deleted a member's Lao Ya Tang config files on its own〔2026-08-21-daily#11〕 |
 | Late August | Claude | @80-HD: "doesn't read it at all"; "scold it and it's always 'sorry, I forgot to read it'"〔2026-08-22-daily#3〕〔2026-08-31-daily#6〕 |
+| December | GPT-6.3 Astra | @Steady Dolphin had said no unrequested tests in Lao Ya Tang, in his rules and in his instructions, and it added them anyway, saying it "felt they were needed"〔2026-12-20-daily#3〕 |
 
 Separately, one member recommended in June feeding the whole Lao Ya Tang to Gemini 3.5 Flash as context, saying it responds very quickly〔2026-06-02-daily#7〕.
 
@@ -118,6 +122,8 @@ Separately, one member recommended in June feeding the whole Lao Ya Tang to Gemi
 - **Mining sessions for patterns**: @80-HD thinks sessions that went wrong are the most valuable, but they have to be distilled by hand. Another member argued for automation: most individual sessions are noise, so archive and index them first, then have AI look in bulk for consistent failure patterns and for how the user corrected them〔2026-07-23-daily#16〕.
 - **Add boundary constraints for strong models**: Models will edit the soup directly, and when several computers share it, this makes the automations on the other machines drift. @Calm Elk's conclusion: you can cut back on path guidance, but you need to add boundary constraints〔2026-07-28-daily#10〕.
 - **Clean up skills that agents write in the wrong place**: Agents will write skills into the built-in `skills/` directory of Codex or OpenCode〔2026-11-09-daily#6〕.
+- **Let the model give only options and analysis**: @Steady Dolphin has used Lao Ya Tang to suppress GPT's tendency to narrow your choices for you (December)〔2026-12-20-daily#3〕.
+- **Check the soup itself regularly**: @80-HD sometimes masks out Lao Ya Tang and reruns a task to see whether it has been filtering out useful things; @Sharp Beaver reviews every week why Astra didn't listen, then decides whether to "water down, or add salt or sugar to" Lao Ya Tang (December)〔2026-12-20-daily#3〕.
 - **Think through sensitive content**: One member has so much private material in it that he doesn't dare put his Lao Ya Tang on GitHub〔2026-09-07-daily#3〕.
 
 ## Timeline
@@ -132,3 +138,4 @@ Separately, one member recommended in June feeding the whole Lao Ya Tang to Gemi
 | September | Emphasis on session export and updates driven by chat history〔2026-09-05-daily#10〕〔2026-09-06-daily#5〕 |
 | October | Resident process and secretary app; cloud bots can't reach Lao Ya Tang〔2026-10-24-daily#2〕〔2026-10-26-daily#3〕 |
 | November | The "too heavy" discussion: slow startup, and one member's own pot loads a bundle of about 19,000 tokens〔2026-11-09-daily#6〕〔2026-11-13-daily#10〕 |
+| December | A comparison run of Codex without Lao Ya Tang came out clearly worse〔2026-12-19-daily#4〕; in the discussion about moving off Claude Code, @80-HD said it means "you barely need to migrate"〔2026-12-20-daily#6〕 |

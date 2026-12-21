@@ -3,11 +3,11 @@ layout: wiki
 title: Computer Use
 wiki_id: computer-use
 kind: concept
-updated: 2026-11-21
+updated: 2026-12-15
 permalink: /wiki/computer-use/
 ---
 
-When the group talks about computer use, it means letting a model look at the screen, move the mouse, and type, so it can drive desktop apps, browsers, or phones. The daily digest first mentioned it in early May 2026, when [Codex]({{ '/wiki/codex/' | relative_url }})'s Computer Use still only supported macOS〔2026-05-07-daily#5〕. Since then, members have used it to download meeting notes, reply to WeChat messages, sit through training courses, and debug GUIs. As of November 2026, Codex is the single tool that shows up most often in the digests, though [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}), Claude, a locally run Qwen, and others each have their own examples. Three questions keep coming back: whether it is worth using for browser tasks at all, whether to work from screenshots or read the accessibility tree, and how to stop it from doing something reckless on a real machine.
+When the group talks about computer use, it means letting a model look at the screen, move the mouse, and type, so it can drive desktop apps, browsers, or phones. The daily digest first mentioned it in early May 2026, when [Codex]({{ '/wiki/codex/' | relative_url }})'s Computer Use still only supported macOS〔2026-05-07-daily#5〕. Since then, members have used it to download meeting notes, reply to WeChat messages, sit through training courses, and debug GUIs. As of December 2026, Codex is the single tool that shows up most often in the digests, though [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}), Claude, a locally run Qwen, and others each have their own examples. In mid-December OpenAI launched Skydive, which feeds a live video stream of the desktop into the model, and the group talked about it for several days〔2026-12-14-daily#1〕〔2026-12-15-daily#3〕. Three questions keep coming back: whether it is worth using for browser tasks at all, whether to work from screenshots or read the accessibility tree, and how to stop it from doing something reckless on a real machine.
 
 | Item | Details |
 |---|---|
@@ -15,6 +15,7 @@ When the group talks about computer use, it means letting a model look at the sc
 | Where it fits | One member's view: the value lies in desktop apps and phone apps that have no API, and it adds little for browsers〔2026-09-15-daily#11〕 |
 | Main weaknesses | Slow: in June, GPT 5.5 took three to four minutes to "look, find the button, click it"〔2026-06-19-daily#11〕; high token usage〔2026-06-23-daily#11〕 |
 | Anti-automation | WeChat, Xiaohongshu (RedNote), and major websites all block it〔2026-05-11-daily#2〕〔2026-06-11-daily#15〕〔2026-07-24-daily#8〕; driving desktop clients gets blocked less often than driving web pages〔2026-11-17-daily#10〕 |
+| New in December | OpenAI Skydive: OpenAI says it is 17–26 times faster than the old version, while a comparison article works out that whole tasks are about 5.5 times faster; the members who tried it praised its speed and accuracy, and all of them expect it to stay niche〔2026-12-14-daily#1〕〔2026-12-15-daily#1〕〔2026-12-15-daily#3〕 |
 | Safety concerns | GPT-6 takes it upon itself to open the browser and download things〔2026-09-07-daily#9〕; one member simply set up a separate computer just for the agent〔2026-11-21-daily#3〕 |
 
 ## Core questions
@@ -29,6 +30,7 @@ Bottom line: Codex appears in the digests far more than anything else. Most verd
 | GPT 5.5 + 5.3 Spark | June | 5.5 is too slow; when 5.5 spawned a subagent and handed the UI clicking to Spark, one member said it was "a bit faster than doing it by hand myself"〔2026-06-19-daily#11〕 |
 | GPT-5.6 / [GPT-6]({{ '/wiki/gpt-6-astra/' | relative_url }}) | September | More eager to reach for Chrome and Computer Use on its own; this started with 5.6 and is more pronounced in GPT-6〔2026-09-07-daily#9〕 |
 | ChatGPT desktop Voice | Late July | One member used a hotkey to summon voice mode and control the whole computer; another said it felt like "Jarvis v0.1"〔2026-07-31-daily#12〕 |
+| Skydive (OpenAI, ChatGPT macOS desktop app) | Mid-December | See the next section; the few members who tried it praised its speed and accuracy, though one complained "it's fast, sure, but why is it still kind of dumb"〔2026-12-14-daily#2〕 |
 | Terra | November | One member found it "powerful and cheap"〔2026-11-01-daily#11〕 |
 | Claude ([Opus 4.6]({{ '/wiki/claude-opus/' | relative_url }}) / Remote Control) | May, November | In May a member mentioned having earlier used Opus 4.6 to drive VS Code through UIA, which worked but was slow〔2026-05-10-daily#1〕; in November, while it was operating a CNC engraver, the pointer kept getting moved away, so it stopped and asked the user not to touch the mouse; another member found it worse than Codex, "too fussy"〔2026-11-21-daily#7〕 |
 | [Copilot]({{ '/wiki/copilot/' | relative_url }}) | September | In early September a member confirmed it was available〔2026-09-03-daily#7〕; one member said "it keeps telling me it can't see anything"〔2026-09-18-daily#7〕 |
@@ -37,6 +39,40 @@ Bottom line: Codex appears in the digests far more than anything else. Most verd
 | WorkBuddy | November | It opens a separate virtual session that a human can't get into, and asks the user to paste passwords into the chat box〔2026-11-21-daily#3〕; another member said its computer use is fast〔2026-11-21-daily#7〕 |
 | Huawei Xiaoyi (Huawei's phone assistant) | June | Describe what you want in text and it generates a skill script; it checks in automatically at midnight every day〔2026-06-08-daily#13〕 |
 | Tencent Eciyuan (鹅次元) | November | A gaming companion agent that reads the screen purely visually; the member who tried it said the latency was 5–10 seconds〔2026-11-09-daily#9〕 |
+
+### Skydive: from screenshots to a video stream
+
+Bottom line: in mid-December OpenAI launched Skydive in the ChatGPT macOS desktop app, replacing the screenshot loop with a live video stream of the desktop plus [voice input]({{ '/wiki/voice-input/' | relative_url }})〔2026-12-14-daily#1〕. The several members who tried it all said it works well, and all of them expect it to stay niche〔2026-12-15-daily#3〕.
+
+| Item | Details |
+|---|---|
+| Underlying model | The system card says it is GPT-6.1 Terra; the group at first credited the speed to 6.3 Astra's audio and video understanding, a member corrected that, and the revised view is that the speed comes from the rebuilt pipeline, Terra itself, and the ultrafast tier〔2026-12-15-daily#1〕 |
+| Speed | OpenAI says that on the same model it is 17 times (Default) and 26 times (Fastest) faster than the Fast tier of the old version〔2026-12-14-daily#1〕; a comparison article points out that this is single-step reaction time, and whole tasks are only about 5.5 times faster〔2026-12-15-daily#1〕 |
+| Availability | Rolling out first to Pro (excluding the European Economic Area, the UK, and Switzerland) and Business Premium; macOS 26 and later only, with a Windows version to follow〔2026-12-14-daily#1〕〔2026-12-15-daily#1〕 |
+| Billing | Shares the weekly quota with Codex and ChatGPT Work, and background listening is billed even when you aren't speaking〔2026-12-14-daily#1〕; by the comparison article's math, the default tier costs about $4.6 per hour and the top-speed tier nearly $43 per hour〔2026-12-15-daily#1〕 |
+| Safety and privacy | Per OpenAI: sending messages and permanently deleting files require confirmation; moving the mouse pauses it, and pressing Esc twice within 1 second stops it; screen images and microphone audio aren't saved during a run, and OpenAI says the data isn't used for training〔2026-12-14-daily#1〕. Per the comparison article: it uploads the entire desktop, external monitors included, and records that trigger a high-risk flag are kept for 30 days, false positives included〔2026-12-15-daily#1〕 |
+
+OpenAI's estimates of how long you get if the entire weekly quota goes to Skydive〔2026-12-14-daily#1〕:
+
+| Plan | Time available |
+|---|---|
+| Pro 100 | About 5 hours |
+| Pro 200 | About 10 hours |
+| Pro 500 | About 25 hours on Default, about 2.7 hours on Fastest |
+| Business Premium | About 5 hours |
+
+Past the weekly quota, credits are deducted automatically, and one member pointed out that this batch of credits expires at the end of the month〔2026-12-14-daily#2〕.
+
+Verdicts from the first two days:
+
+- **Chores move fast**: in an hour on the $100 tier, @Composed Magpie had it plan an itinerary and book tickets, write to recover an account, install Blender and import an old project, and edit a video. His takeaway was that these are things that "if I had to do them myself, I probably would never have gotten around to at all"〔2026-12-14-daily#2〕.
+- **It won't fill in CAPTCHAs**: the same member told it "I've already authorized you" several times, and it still refused〔2026-12-14-daily#2〕.
+- **It still gets stuck**: one member watched it sit frozen where it should have clicked: "it's fast, sure, but why is it still kind of dumb"〔2026-12-14-daily#2〕.
+- **It will stay niche**: you have to keep talking and ideally have a room to yourself, and talking to a computer "makes you look incompetent"; while it has the computer, all you can do is play on your phone; one member said it's like Voice Mode: "its biggest use case is when you're eating chips"〔2026-12-14-daily#2〕〔2026-12-15-daily#3〕.
+- **Once it slows down, the verdict flips**: on the evening of the second day after launch, one member hit "Slow connection": "once the speed drops, the experience completely flips"〔2026-12-15-daily#3〕.
+- **Playing games**: one member had it play Path of Exile 2 with no guidance, and found how it responded after first dying to a boss "kind of astonishing"; in a shared news brief (based on a 44-minute recording by a creator on X), it went 4 kills and 11 deaths in League of Legends and won mainly thanks to its teammates; by the group's math, hiring a human booster (about ¥35 an hour) is cheaper〔2026-12-15-daily#2〕.
+
+The other two players at the same time (per the comparison article above): on December 15 Google opened Gemini computer use on Mac for free to personal English-language accounts in the US, India, Japan, and South Korea; it operates in a separate virtual display, so it doesn't take over your main screen or mouse. [DeepSeek]({{ '/wiki/deepseek/' | relative_url }}) V4.1 Flash 1214 focuses on background operation, with off-peak API pricing about one-seventh of Terra's list price〔2026-12-15-daily#1〕.
 
 ### Browsers: standalone browser agents are a dead end
 
@@ -67,6 +103,7 @@ Bottom line: the screenshot approach is slow and burns a lot of tokens. The ways
 | iphone-use reading the screen once | About 0.1 seconds | 2026-10 | 〔2026-10-20-daily#4〕 |
 | iphone-use tapping by label and waiting for the UI to settle | About 1.9 seconds (4.2 seconds for the WebDriverAgent-based version) | 2026-10 | 〔2026-10-20-daily#4〕 |
 | Eciyuan screen-reading latency | 5–10 seconds | 2026-11 | 〔2026-11-09-daily#9〕 |
+| Skydive completing a single OSWorld 2.1 task (official) | Down from about 11 minutes to about 2 minutes | 2026-12 | 〔2026-12-14-daily#1〕 |
 | [Gemini 3]({{ '/wiki/gemini/' | relative_url }}) Flash reading an image and replying (in a similar product one member had built earlier) | About 1.5 seconds | Before 2026-11 | 〔2026-11-09-daily#9〕 |
 
 - 5.3 Spark is fast, but it also burns through the 5-hour quota quickly, so it is only suited to handling the GUI part and nothing else〔2026-06-19-daily#11〕.
@@ -100,6 +137,8 @@ Each of the following is one member's case.
 | Posting a second-hand listing on Xiaohongshu | Codex | November〔2026-11-17-daily#10〕 |
 | Operating a CNC engraver to make a GPU water block | Claude Remote Control | November〔2026-11-21-daily#7〕 |
 | Simulating phone button presses to play Dou Dizhu (a Chinese card game) | Not specified | August〔2026-08-16-daily#6〕 |
+| Pulling a PDF someone sent on WeChat and filling it into a form | Skydive | December〔2026-12-14-daily#2〕 |
+| Opening Figma live in a product meeting and going through dozens of design iterations | Skydive | December〔2026-12-14-daily#2〕 |
 
 In September another member also found a third-party open-source implementation, [codex-with-chatgpt](https://github.com/XiaoDuoYa/codex-with-chatgpt). It uses a two-layer Computer Use + MCP architecture so that ChatGPT can review Codex's changes through read-only MCP tools〔2026-09-17-daily#5〕.
 
@@ -113,7 +152,7 @@ In September another member also found a third-party open-source implementation,
 ### Should you force it onto WeChat
 
 - **Route around it**: in June one member argued that "gradually choosing to give up on WeChat is the AI-native approach"〔2026-06-11-daily#15〕; in October another member's rule was that if there is an API or a bot, use that, and UIA is the last resort〔2026-10-13-daily#8〕.
-- **Using it anyway**: in June one member found WeChat would log itself out while Codex was operating it, and another said you just log back in〔2026-06-11-daily#15〕; in late July a member was surprised that desktop WeChat hadn't detected computer use〔2026-07-31-daily#12〕; in October a member connected a client group to Claude, someone worried about getting banned, and he said that wouldn't happen〔2026-10-13-daily#8〕.
+- **Using it anyway**: in June one member found WeChat would log itself out while Codex was operating it, and another said you just log back in〔2026-06-11-daily#15〕; in late July a member was surprised that desktop WeChat hadn't detected computer use〔2026-07-31-daily#12〕; in October a member connected a client group to Claude, someone worried about getting banned, and he said that wouldn't happen〔2026-10-13-daily#8〕; in December a member used Skydive to pull a file from WeChat without getting blocked, "at least today"〔2026-12-14-daily#2〕.
 - **Why WeChat is hostile to automation**: in June a member set the record straight that it is mostly about fighting gray- and black-market operations: "the gray- and black-market people are probably better at these automation/AI features than most people in this group"〔2026-06-11-daily#15〕.
 
 ### Compliance
@@ -142,3 +181,4 @@ In September a member used Codex to take a company training course for him, and 
 | 2026-09 | GPT-6 reaching for the browser on its own raises concerns〔2026-09-07-daily#9〕; the macOS background vs. Windows foreground difference gets sorted out〔2026-09-18-daily#7〕 |
 | 2026-10 | Discussion shifts to phone automation and giving agents their own computers〔2026-10-20-daily#4〕〔2026-10-21-daily#3〕 |
 | 2026-11 | Discussion of credential custody〔2026-11-21-daily#3〕; Claude stops on its own while operating a CNC engraver〔2026-11-21-daily#7〕 |
+| 2026-12 | OpenAI launches Skydive, which takes the video-stream route〔2026-12-14-daily#1〕; Google opens Gemini computer use on Mac for free〔2026-12-15-daily#1〕 |

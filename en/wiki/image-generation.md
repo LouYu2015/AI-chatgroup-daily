@@ -3,11 +3,11 @@ layout: wiki
 title: Image Generation
 wiki_id: image-generation
 kind: concept
-updated: 2026-11-15
+updated: 2026-12-19
 permalink: /wiki/image-generation/
 ---
 
-When the group talks about "image generation," it mostly means creating and editing images with models such as GPT Image, the [Gemini]({{ '/wiki/gemini/' | relative_url }}) image models (Nano Banana), [Grok]({{ '/wiki/grok/' | relative_url }}) Imagine, Seedream and Qwen-Image, plus wiring image generation into agent tools like [Codex]({{ '/wiki/codex/' | relative_url }}) and [Cursor]({{ '/wiki/cursor/' | relative_url }}). The discussion took off on April 21, 2026, when GPT-Image-2 rolled out to everyone and its API was released〔2026-04-21-daily#4〕〔2026-04-22-daily#1〕. Since then the GPT family has come up most often in the digests, and GPT Image 2.5 arrived in September〔2026-09-08-daily#6〕. As of November 2026, the topics in the past two months of digests have been character consistency〔2026-10-28-daily#7〕, running open-source models locally〔2026-10-28-daily#8〕〔2026-11-10-daily#10〕, and how image generation fits into agent workflows〔2026-11-07-daily#4〕〔2026-11-15-daily#6〕. For video generation, see [AI Video]({{ '/wiki/ai-video/' | relative_url }}).
+When the group talks about "image generation," it mostly means creating and editing images with models such as GPT Image, the [Gemini]({{ '/wiki/gemini/' | relative_url }}) image models (Nano Banana), [Grok]({{ '/wiki/grok/' | relative_url }}) Imagine, Seedream and Qwen-Image, plus wiring image generation into agent tools like [Codex]({{ '/wiki/codex/' | relative_url }}) and [Cursor]({{ '/wiki/cursor/' | relative_url }}). The discussion took off on April 21, 2026, when GPT-Image-2 rolled out to everyone and its API was released〔2026-04-21-daily#4〕〔2026-04-22-daily#1〕. Since then the GPT family has come up most often in the digests, and GPT Image 2.5 arrived in September〔2026-09-08-daily#6〕. As of December 2026, the topics in the past two months of digests have been character consistency〔2026-10-28-daily#7〕, running open-source models locally〔2026-10-28-daily#8〕〔2026-11-10-daily#10〕, and how image generation fits into agent workflows〔2026-11-07-daily#4〕〔2026-11-15-daily#6〕. In December, one member had an agent produce an entire comic book〔2026-12-14-daily#11〕. For video generation, see [AI Video]({{ '/wiki/ai-video/' | relative_url }}).
 
 | Item | Details |
 |---|---|
@@ -36,6 +36,7 @@ Bottom line: the GPT Image family is the default choice; some members use Grok t
 | Seedream 5.0 Pro | July | Pitched on layer separation plus coordinate and color-code control; the member who posted the news said it "seems kind of awesome"〔2026-07-08-daily#5〕 |
 | Qwen-Image-2.1 (open source) | September–November | Runs locally; in one community comparison it was better suited as an upscaling and refinement tool〔2026-09-20-daily#11〕〔2026-10-28-daily#8〕〔2026-11-10-daily#10〕 |
 | MiniMax H3-Image | November | Teased as "4K in 10 seconds"; in a community comparison it beat [Qwen]({{ '/wiki/qwen/' | relative_url }}) at character-consistent editing〔2026-11-10-daily#10〕 |
+| MiniMax H3 | December | One member runs images made by GPT through it a second time and said this completely wipes out the AI look〔2026-12-14-daily#11〕 |
 
 ## Core questions
 
@@ -73,6 +74,7 @@ Bottom line: members use image generation as a "draw it first, then build it" de
 - **Mockup-driven UI**: in September, a member recommended this flow: image gen produces a design mockup → [computer use]({{ '/wiki/computer-use/' | relative_url }}) takes screenshots while implementing it → mark up the differences and iterate〔2026-09-09-daily#10〕.
 - **Images straight from the agent**: Codex's imagegen [skill]({{ '/wiki/skill/' | relative_url }}) and Cursor 2.4's GenerateImage tool can both produce images mid-task; see "Practical tips" below〔2026-04-26-daily#9〕〔2026-11-07-daily#4〕.
 - **Image model vs. text only**: in a "fill this room" challenge in November, GPT called a separate image model and delivered a rendered image, while Claude chat ([Fable 5.2]({{ '/wiki/fable-5/' | relative_url }})) worked for five minutes and delivered a flat wall of labels; one member pointed out it clearly hadn't called an image model〔2026-11-15-daily#6〕.
+- **An agent makes a whole comic book**: in December, one member used [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) to turn a friend's novel into a comic. Astra first produced a concept art book, then drew the storyboards, and delivered the original artwork, the prompts, editable project files and a preview video〔2026-12-14-daily#11〕.
 
 ## Key numbers
 
@@ -116,6 +118,14 @@ Eight local Qwen 2.1 test runs ("fa" means flash attention on; M5 Max with a 40-
 
 In November, one member compared GPT's rendering of Hogwarts with the white sketch he had imagined in his head, and felt the finished image left "less to imagine than my white sketch"; another said that once you've seen a film adaptation or visited the real place, your mental image gets fixed〔2026-11-07-daily#5〕. On the other side, someone pointed out that light novels come with illustrations to begin with〔2026-11-07-daily#5〕. One member argued both sides: he added illustrations to a web novel and felt the reading experience was "dozens of levels better," but also said that for novels, "filling it in with your own imagination is the real joy of reading"〔2026-11-07-daily#4〕〔2026-11-07-daily#5〕.
 
+### How far have AI comics come?
+
+The December digests recorded two attempts at AI-made comics, with mixed reviews: the first two points below are about that Astra comic book〔2026-12-14-daily#11〕, and the third is about a separate four-panel comic modeled on a meme〔2026-12-18-daily#11〕.
+
+- **Storyboarding**: one member felt it lacked real storyboard design; the member who made the comic said the storyboarding already went beyond their own expectations of AI; another pointed out that it was already a ready-made storyboard plus script that could go straight into a comic-drama production pipeline〔2026-12-14-daily#11〕.
+- **Art**: one member said "every single page is cover-worthy"; another felt it was so polished that it looked AI-made, and that rougher brushwork would feel more like a comic; a third also found the AI images too crowded with high-frequency detail〔2026-12-14-daily#11〕.
+- **Humor**: a few days later, a member had AI imitate a statistics meme to make a four-panel geometry-pun comic. The member who had posted the meme said it "lacks that sense of humor," and the person who made it agreed: "you can tell it tried really hard to imitate it"〔2026-12-18-daily#11〕.
+
 ## Practical tips
 
 - **Avoid the "oil-painting poster look"**: in April, one member noted that [OpenAI]({{ '/wiki/openai/' | relative_url }}) image generation has always had an oil-painting poster feel; another suggested asking for images in a phone-photo style (GPT-Image-2)〔2026-04-21-daily#4〕.
@@ -124,6 +134,8 @@ In November, one member compared GPT's rendering of Hogwarts with the white sket
 - **Use the imagegen skill in Codex**: the official skill lives under `~/.codex/skills/.system/`, costs nothing extra on a plan, and takes 2–5 minutes per image (April)〔2026-04-26-daily#9〕. When GPT Image 2.5 had just launched, Codex couldn't use the new capabilities yet, so you had to go through the web app〔2026-09-08-daily#6〕.
 - **Lock style and characters when illustrating in Cursor**: when one member illustrated a web novel, he generated one image at a time, wrote the description as "style lock + character lock + the scene from the original text," set aspect_ratio to 3:4, and picked character reference images for reference_image_paths to keep the characters consistent (November, Cursor 2.4)〔2026-11-07-daily#4〕.
 - **Doubts about Cursor's built-in image quality**: the same member found the quota usage suspiciously low and suspected the model behind it was not Nano Banana Pro as the changelog says; switching to agy (the Antigravity CLI) gave noticeably better images〔2026-11-07-daily#4〕.
+- **Run GPT images through H3 to remove the AI look**: this is one member's approach from December; he said it completely wipes out the AI look〔2026-12-14-daily#11〕.
+- **Design the characters before creating**: the general workflow recorded in the digest is to first build a full set of character designs in Midjourney before starting to draw, but a face that is "distinctive" really tests your taste and experience (December)〔2026-12-14-daily#11〕.
 - **Open-source pipeline**: a community post suggested this approach: an LLM expands the prompt → H3 generates → Qwen 2.1 upscales and refines〔2026-11-10-daily#10〕.
 - **Check details to spot AI images**: a tank with two turrets, a plane with three propellers, bulletin boards and door locks, extra people, several identical faces: these are all giveaways members have caught〔2026-04-24-daily#11〕〔2026-04-24-daily#22〕〔2026-07-14-daily#14〕.
 
@@ -131,6 +143,7 @@ In November, one member compared GPT's rendering of Hogwarts with the white sket
 
 - **Codex errors when editing with a reference image**: in July, after "this round of 5.6 updates," editing with a reference image in Codex imagegen kept failing with network upload errors. Plain generation in automated runs hadn't hit the problem, and there was no fix at the time〔2026-07-12-daily#16〕.
 - **Spatial structure comes out wrong**: in October, a member gave GPT a layout sketch with optical fiber, a coupler and a filter wheel; in the generated image the filter wheel was still crooked and the layout wasn't compact〔2026-10-08-daily#13〕.
+- **Keyframes and multiple views are unreliable**: in December, one member making a 3D character used imagegen to generate keyframes as a guide for posing the rig, and only when they were played back in sequence did it become clear the poses were very unnatural; another member added that generating multiple views directly with imagegen doesn't work either〔2026-12-19-daily#7〕.
 
 ## Timeline
 
@@ -143,3 +156,4 @@ In November, one member compared GPT's rendering of Hogwarts with the white sket
 | 2026-08 | Grok Imagine Image2 launches; Grok subscriptions can generate images through the CLI〔2026-08-11-daily#4〕〔2026-08-10-daily#7〕 |
 | 2026-09 | GPT Image 2.5 launches; the API comes in Flare / Sunburst tiers with native transparent backgrounds〔2026-09-08-daily#6〕; Qwen-Image-2.1 is open-sourced〔2026-09-20-daily#11〕 |
 | 2026-11 | MiniMax H3-Image is teased; one member finds GPT can now make GIFs, with one looping GIF taking 1 minute 25 seconds to process〔2026-11-10-daily#10〕〔2026-11-07-daily#5〕 |
+| 2026-12 | A member uses Astra to turn a novel into a full comic book, with divided reviews〔2026-12-14-daily#11〕 |

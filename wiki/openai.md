@@ -3,7 +3,7 @@ layout: wiki
 title: OpenAI
 wiki_id: openai
 kind: hub
-updated: 2026-12-11
+updated: 2026-12-20
 permalink: /wiki/openai/
 ---
 
@@ -15,16 +15,16 @@ permalink: /wiki/openai/
 | 订阅与价格要点 | DevDay 后改成每 $20 换 1 份 Plus 用量的线性定价，10 月 29 日 Pro 各档翻倍；12 月起 ChatGPT 与 Codex 合用额度池〔2026-09-29-daily#1〕〔2026-10-29-daily#1〕〔2026-11-01-daily#2〕 |
 | 收入结构 | 据 8 月一张饼图，个人订阅约六成、Business 约三成、API 约一成〔2026-08-29-daily#2〕 |
 | 群里的总体态度 | 产品有人当主力〔2026-11-16-daily#8〕；批评集中在额度规则、套餐调整和数学成果的发布方式〔2026-09-29-daily#1〕〔2026-10-09-daily#1〕 |
-| 目前状况 | 6.2 Sol / 6.2 Astra 11 月 17 日上线，评价分化〔2026-11-17-daily#1〕〔2026-11-24-daily#3〕；12 月 11 日 6.3 Astra 上线，API 价格不变，官方称 Plus/Pro/Business 同套餐可用量为 6.2 Astra 的 3 倍〔2026-12-11-daily#1〕；11 月中文圈出现封号潮〔2026-11-07-daily#1〕 |
+| 目前状况 | 6.2 Sol / 6.2 Astra 11 月 17 日上线，评价分化〔2026-11-17-daily#1〕〔2026-11-24-daily#3〕；12 月 11 日 6.3 Astra 上线，API 价格不变，官方称 Plus/Pro/Business 同套餐可用量为 6.2 Astra 的 3 倍〔2026-12-11-daily#1〕，一周后群友争论 6.3 的额度是否减半〔2026-12-20-daily#1〕；12 月中 ChatGPT macOS 桌面版推出电脑操作界面 Skydive〔2026-12-14-daily#1〕；11 月中文圈出现封号潮〔2026-11-07-daily#1〕 |
 
 ## 产品线
 
 | 产品 | 定位 | 群里的评价 | 目前状况 |
 |---|---|---|---|
 | [GPT Sol]({{ '/wiki/gpt-sol/' | relative_url }}) | 5.6 起的旗舰档命名，GPT-6 起 Astra 之下的一档〔2026-06-26-daily#1〕〔2026-09-22-daily#3〕 | 5.6 时期：执行踏实但慢，爱过度设计〔2026-07-10-daily#1〕〔2026-07-31-daily#17〕 | 6.2 Sol 两派对立：有 Astra 就不必用 vs 干活还行〔2026-11-24-daily#3〕 |
-| [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) | 旗舰模型，9 月 3 日发布〔2026-09-04-daily#1〕 | 规格明确的长任务很强；防御式写作、烧额度被吐槽〔2026-10-20-daily#6〕〔2026-10-21-daily#1〕 | 6.2 版外部差评多，群里评价不一〔2026-11-18-daily#3〕〔2026-11-25-daily#1〕；12 月 11 日 6.3 上线，首日好评集中在读懂要求、3D、找 6.2 的 bug〔2026-12-11-daily#2〕 |
+| [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) | 旗舰模型，9 月 3 日发布〔2026-09-04-daily#1〕 | 规格明确的长任务很强；防御式写作、烧额度被吐槽〔2026-10-20-daily#6〕〔2026-10-21-daily#1〕 | 6.2 版外部差评多，群里评价不一〔2026-11-18-daily#3〕〔2026-11-25-daily#1〕；12 月 11 日 6.3 上线，首日好评集中在读懂要求、3D、找 6.2 的 bug〔2026-12-11-daily#2〕；上线后一周多，开放任务跑偏、额度是否缩水有争议〔2026-12-15-daily#4〕〔2026-12-20-daily#1〕 |
 | [Codex]({{ '/wiki/codex/' | relative_url }}) | coding agent，CLI + 桌面 App〔2026-07-09-daily#1〕 | 额度和重置规则反复变〔2026-10-07-daily#4〕〔2026-10-29-daily#1〕；多位群友抱怨过度工程〔2026-08-04-daily#9〕〔2026-09-20-daily#1〕 | 有人转投 Claude，也有人当主力几个月〔2026-10-05-daily#3〕〔2026-11-16-daily#8〕 |
-| [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) | 聊天产品，网页、手机、桌面〔2026-07-09-daily#1〕 | 网页版 Pro 仍有群友评价很高；入口和 UI 被吐槽乱〔2026-11-15-daily#2〕〔2026-10-07-daily#1〕 | 个人档限设备数，12 月起与 Codex 合池〔2026-11-01-daily#2〕 |
+| [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) | 聊天产品，网页、手机、桌面〔2026-07-09-daily#1〕 | 网页版 Pro 仍有群友评价很高；入口和 UI 被吐槽乱〔2026-11-15-daily#2〕〔2026-10-07-daily#1〕 | 个人档限设备数，12 月起与 Codex 合池〔2026-11-01-daily#2〕；12 月中 macOS 桌面版推出 Skydive，桌面实时视频流直接进模型〔2026-12-14-daily#1〕 |
 | [GPT Image]({{ '/wiki/image-generation/' | relative_url }}) | 生图模型，4 月 Image-2、9 月 2.5〔2026-04-21-daily#4〕〔2026-09-08-daily#6〕 | 编辑听指令、文字准〔2026-04-21-daily#4〕〔2026-04-22-daily#1〕；有群友说 Image-2 出来后就很久没用 [Gemini]({{ '/wiki/gemini/' | relative_url }})〔2026-05-13-daily#12〕 | 人物换场景后一致性仍是痛点〔2026-10-28-daily#7〕 |
 
 DevDay 上另发布了 Astra 驱动的常驻[个人 agent]({{ '/wiki/personal-agent/' | relative_url }})「dots」，Tibo 称它自己干活不占套餐用量；有群友夸语音通话「反应快不啰嗦」，也有人发现云端电脑连不上微信、没有 root〔2026-09-29-daily#3〕。7 月发布的企业客服 agent 产品 Presence，被一篇分析文章解读为把 FDE 现场的「捕获—修正—回流」闭环做进产品〔2026-07-22-daily#1〕。
@@ -54,7 +54,7 @@ DevDay 上另发布了 Astra 驱动的常驻[个人 agent]({{ '/wiki/personal-ag
 | | GPT-6.2 Sol | 两派：有 Astra 就不必用它 vs 干活还行〔2026-11-24-daily#3〕 |
 | Astra（GPT-6 起旗舰） | GPT-6 Astra | 规格明确的长任务很强；过度工程、防御式写作、烧额度是主要槽点〔2026-10-20-daily#6〕〔2026-10-21-daily#1〕〔2026-09-13-daily#1〕 |
 | | GPT-6.2 Astra | 外部差评多；群里用过的几位说更省额度、更抗造，智能提升不明显〔2026-11-18-daily#3〕；12 月初 AA 智能指数与 Gemini 4 Neon 并列 62，有群友问为何用起来更笨，另一位说它碰上说不清楚的任务就不行〔2026-12-02-daily#3〕 |
-| | GPT-6.3 Astra | 上线首日好评集中在读懂复杂要求、3D、找出 6.2 留下的 bug，群友实测每次消耗约为 6.2 的三分之一；仍被嫌不讲人话〔2026-12-11-daily#1〕〔2026-12-11-daily#2〕 |
+| | GPT-6.3 Astra | 上线首日好评集中在读懂复杂要求、3D、找出 6.2 留下的 bug，群友实测每次消耗约为 6.2 的三分之一；仍被嫌不讲人话〔2026-12-11-daily#1〕〔2026-12-11-daily#2〕。上线后一周多，3D 打印建模、编曲剪辑有好评〔2026-12-12-daily#8〕〔2026-12-12-daily#3〕，开放任务跑偏、降智和额度缩水的说法再起〔2026-12-15-daily#4〕〔2026-12-20-daily#1〕 |
 
 **Pro 是推理模式，不是型号。** 官网说法是并行的 test-time compute，有群友比作 Gemini 的 Deep Think。7 月有群友抓包看到，[OpenCode]({{ '/wiki/opencode/' | relative_url }}) 里的「Sol Pro」请求是 `model: gpt-5.6-sol` 加 `reasoning.mode: "pro"`，可以和 effort、Fast 自由组合〔2026-07-11-daily#2〕。5.5 Pro 与 5.4 Pro 同价，有群友据此推测成本主要在 Pro 机制本身，与底层是哪代模型关系不大〔2026-04-25-daily#1〕。群里对各代 Pro 的印象：
 
@@ -196,4 +196,4 @@ DevDay 上另发布了 Astra 驱动的常驻[个人 agent]({{ '/wiki/personal-ag
 | 2026-09 | Astra 发布，网安能力达 Critical 级〔2026-09-01-daily#4〕；NS 证明与署名风波〔2026-09-08-daily#1〕〔2026-09-08-daily#2〕；IPO 推迟到明年〔2026-09-12-daily#10〕；据 12 月流传的时间线，20 日起暂停最强模型训练 11 天〔2026-12-01-daily#3〕；DevDay 改线性定价〔2026-09-29-daily#1〕 |
 | 2026-10 | 28 天连续发布〔2026-10-04-daily#1〕；722 篇手稿引发数学家联合声明〔2026-10-09-daily#1〕；窃听案〔2026-10-13-daily#13〕；Pro 各档翻倍〔2026-10-29-daily#1〕 |
 | 2026-11 | 宣布 12 月 ChatGPT 与 Codex 合池〔2026-11-01-daily#2〕；Cat Wu 加入，Tibo 调去管安全〔2026-11-05-daily#10〕〔2026-11-06-daily#5〕；中文圈封号潮〔2026-11-07-daily#1〕；6.2 Sol / Astra 上线〔2026-11-17-daily#1〕 |
-| 2026-12 | 11 日 6.3 Astra 上线，API 价格不变，官方称订阅用量 3 倍，Tibo 当天再发一次重置〔2026-12-11-daily#1〕 |
+| 2026-12 | 11 日 6.3 Astra 上线，API 价格不变，官方称订阅用量 3 倍，Tibo 当天再发一次重置〔2026-12-11-daily#1〕；中旬 ChatGPT macOS 版推出 Skydive〔2026-12-14-daily#1〕；20 日群友争论 6.3 额度是否减半〔2026-12-20-daily#1〕 |

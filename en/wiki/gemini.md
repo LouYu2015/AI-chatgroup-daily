@@ -3,11 +3,11 @@ layout: wiki
 title: Gemini
 wiki_id: gemini
 kind: model
-updated: 2026-12-10
+updated: 2026-12-20
 permalink: /wiki/gemini/
 ---
 
-Gemini is [Google]({{ '/wiki/google/' | relative_url }})'s family of large models. It has come up in the digest archive continuously since April 2026, but for the first half of that period it was mostly something to complain about: every release posted great [benchmark]({{ '/wiki/benchmark/' | relative_url }}) scores, then disappointed as soon as people used it, and it picked up the nickname "the American Doubao" (Doubao being ByteDance's mass-market chatbot app)〔2026-05-19-daily#4〕〔2026-05-20-daily#11〕〔2026-05-24-daily#11〕. The turning point was the Gemini 4 series from October on: several members praised the writing of Argon and Carbon, and Neon, launched on November 18, became the main model for quite a few members, some of whom switched over from [Opus]({{ '/wiki/claude-opus/' | relative_url }})〔2026-10-25-daily#4〕〔2026-11-16-daily#9〕〔2026-11-29-daily#2〕. As of early December 2026, many members praise Gemini 4's writing, and in December one more member, finding Opus 5.5 [dumbed down]({{ '/wiki/model-regression/' | relative_url }}), planned to switch to Neon. On the quota, one member complained at the end of November while another found it plenty in December; some still complain about its front-end taste and the [Antigravity]({{ '/wiki/antigravity/' | relative_url }}) client〔2026-11-23-daily#5〕〔2026-11-27-daily#3〕〔2026-11-29-daily#2〕〔2026-12-10-daily#4〕.
+Gemini is [Google]({{ '/wiki/google/' | relative_url }})'s family of large models. It has come up in the digest archive continuously since April 2026, but for the first half of that period it was mostly something to complain about: every release posted great [benchmark]({{ '/wiki/benchmark/' | relative_url }}) scores, then disappointed as soon as people used it, and it picked up the nickname "the American Doubao" (Doubao being ByteDance's mass-market chatbot app)〔2026-05-19-daily#4〕〔2026-05-20-daily#11〕〔2026-05-24-daily#11〕. The turning point was the Gemini 4 series from October on: several members praised the writing of Argon and Carbon, and Neon, launched on November 18, became the main model for quite a few members, some of whom switched over from [Opus]({{ '/wiki/claude-opus/' | relative_url }})〔2026-10-25-daily#4〕〔2026-11-16-daily#9〕〔2026-11-29-daily#2〕. As of late December 2026, many members praise Gemini 4's writing, and in December one more member, finding Opus 5.5 [dumbed down]({{ '/wiki/model-regression/' | relative_url }}), planned to switch to Neon. Helium, released in mid-December, won praise for handling small tasks fast, though one member felt Neon's and Helium's writing had regressed from Carbon's〔2026-12-18-daily#9〕〔2026-12-20-daily#10〕. On the quota, one member complained at the end of November while another found it plenty in December; some still complain about its front-end taste and the [Antigravity]({{ '/wiki/antigravity/' | relative_url }}) client〔2026-11-23-daily#5〕〔2026-11-27-daily#3〕〔2026-11-29-daily#2〕〔2026-12-10-daily#4〕.
 
 | Item | Details |
 |---|---|
@@ -15,7 +15,7 @@ Gemini is [Google]({{ '/wiki/google/' | relative_url }})'s family of large model
 | How to get it | A Google AI subscription (Pro / Ultra), used mainly through Antigravity (command line `agy`); there is also an API〔2026-10-13-daily#1〕〔2026-10-25-daily#4〕 |
 | What the group uses it for | Writing articles and reports〔2026-10-25-daily#4〕〔2026-11-13-daily#6〕, drawing up plans for other models to execute〔2026-11-29-daily#2〕〔2026-11-30-daily#3〕, quick everyday tasks〔2026-07-07-daily#18〕 |
 | Main complaints | Good benchmarks, poor real-world feel (before the 4 series)〔2026-05-19-daily#4〕〔2026-05-20-daily#11〕; thin quota〔2026-10-14-daily#1〕; front-end taste〔2026-11-29-daily#2〕 |
-| Current status | Carbon and Neon both launched in November; one member thinks Argon has been sidelined, leaving effectively three tiers: Hydrogen, Neon, and Carbon〔2026-11-18-daily#1〕 |
+| Current status | Carbon and Neon both launched in November; one member thinks Argon has been sidelined, leaving effectively three tiers: Hydrogen, Neon, and Carbon〔2026-11-18-daily#1〕; in December Google released Helium, faster and cheaper than Hydrogen〔2026-12-18-daily#9〕 |
 
 ## Versions
 
@@ -32,16 +32,18 @@ The Flash versions before Gemini 4 started out with bad reviews in the group and
 | 4 Carbon | 2026-11-10 | Aimed at long-horizon agent tasks, 1M context〔2026-11-10-daily#11〕 | Writes clearly and uninhibitedly, but very slow〔2026-11-11-daily#6〕〔2026-11-13-daily#6〕 |
 | 4 Hydrogen | Mid-November | The cheapest tier, with a free API〔2026-11-18-daily#1〕 | One member called it "truly the GOAT," with the sweet spot at medium〔2026-11-16-daily#9〕〔2026-11-18-daily#1〕 |
 | 4 Neon | 2026-11-18 | Sits between Hydrogen and Carbon〔2026-11-18-daily#1〕 | The new main model for several members〔2026-11-23-daily#5〕〔2026-11-29-daily#2〕 |
+| Helium | Mid-December | Faster and cheaper than Hydrogen, aimed at high-volume tasks and parallel subagents; the default model for the new agent in the Gemini App〔2026-12-18-daily#9〕 | Great for small stuff and talks like a normal person; one member doesn't fully trust it with code yet〔2026-12-20-daily#10〕 |
 
 The long-rumored Gemini 3.5 Pro never shipped. At the end of June a leak said it would come out that week; in mid-July a member claimed Google's stock dropped sharply that day precisely because Gemini had been delayed; in September a report said every internal 3.5 Pro candidate had been killed because none was much stronger than Flash〔2026-06-29-daily#2〕〔2026-07-16-daily#5〕〔2026-09-02-daily#1〕. On November 21 another tweet said a Gemini 4 Cobalt had appeared in AI Studio, tier unknown〔2026-11-21-daily#9〕.
 
 ## Current verdict
 
-This section draws only on discussion from October through December 10, 2026. Overall, the Gemini 4 series turned its reputation around, and many members praise the writing; the disagreements center on whether Neon can replace Opus 5.5 and whether the quota is enough.
+This section draws only on discussion from October through December 20, 2026. Overall, the Gemini 4 series turned its reputation around, and many members praise the writing; the disagreements center on whether Neon can replace Opus 5.5 and whether the quota is enough.
 
 | Version | What the group said (October–December) |
 |---|---|
 | Neon | One member said it makes "bottomlessly deep plans" and follows instructions well〔2026-11-19-daily#11〕; one said it's on par with Opus 5.5 on complex tasks〔2026-11-23-daily#5〕; one hands it all tasks by default and called it "an all-rounder"〔2026-11-29-daily#2〕; in December one member praised how well it communicates, saying "it sweet-talks you into a daze while still getting the job done," while another said his Neon "yells at me every day"〔2026-12-10-daily#4〕; in early December several members had it set the direction while Astra did the execution, and one member said it breaks rules that were explicitly written down and makes mistakes on detailed work〔2026-12-01-daily#1〕 |
+| Helium | In December one member used it on the "Very High" setting in Antigravity for text work and found it faster than Neon, talks like a normal person, doesn't hit walls on ordinary tasks like website management, though he doesn't fully trust it with code yet; another finds it great for small stuff; one member said its Chinese word choice leans archaic, dialect often slips in, and it sometimes ignores the system prompt〔2026-12-20-daily#10〕 |
 | Carbon | Several members use it for writing and for untangling complex problems, finding it clear and easy to read〔2026-11-13-daily#6〕; the weak spot is speed, one article took nearly a day〔2026-11-13-daily#6〕; the day after launch it was already throwing high-load errors〔2026-11-11-daily#6〕; one member forwarded a screenshot of a very poor "pelican riding a bicycle" it drew when accessed through a reverse proxy〔2026-11-12-daily#12〕; in December one member said he has barely used Carbon since getting Neon〔2026-12-10-daily#4〕 |
 | Hydrogen | One member said its performance per token beats Sonnet and Opus, and "Sonnet might be out of a job"〔2026-11-16-daily#9〕; one member recommended starting with the $20 Pro plan to use it〔2026-11-21-daily#10〕 |
 | Argon | Ranked ahead of Opus 5.5 in a blind writing test〔2026-10-15-daily#4〕; came last of seven models in a [code review]({{ '/wiki/code-review/' | relative_url }}) evaluation〔2026-10-14-daily#1〕; after Neon launched, one member felt it was pricey and less intelligent, and had been sidelined〔2026-11-18-daily#1〕 |
@@ -63,7 +65,7 @@ This section draws only on discussion from October through December 10, 2026. Ov
 - **Planning**: Neon is used to make plans and review Astra's proposals〔2026-11-29-daily#2〕〔2026-11-30-daily#3〕.
 - **Speed (Flash and Hydrogen)**: "only 3.5 Flash seems to give me that flying feeling"〔2026-07-07-daily#18〕; Hydrogen "is really fast"〔2026-11-21-daily#10〕.
 - **Building small tools through conversation**: in December one member used Gemini to build a violin intonation practice tool in under 20 turns of conversation; it marks note positions on the fingerboard under three tuning systems, plays the notes, and can print〔2026-12-08-daily#7〕.
-- **Vision and 3D**: one member found Gemini 4 very strong at vision〔2026-10-13-daily#1〕; one member recommended Carbon for making 3D models〔2026-11-20-daily#8〕.
+- **Vision and 3D**: one member found Gemini 4 very strong at vision〔2026-10-13-daily#1〕; one member recommended Carbon for making 3D models〔2026-11-20-daily#8〕; in December, in one member's 3D modeling pipeline, Gemini turned a single character illustration into a set of 6 reference images forming a 360-degree turnaround, and he said "half the credit goes to Gemini" for how the models turned out〔2026-12-20-daily#5〕.
 
 **Weaknesses**
 
@@ -94,7 +96,7 @@ This section draws only on discussion from October through December 10, 2026. Ov
 ### Is the writing actually good
 
 - **Good**: see above; several members rank it top tier〔2026-10-25-daily#4〕〔2026-11-16-daily#9〕.
-- **Not good**: in June one member complained it kept producing empty, grandiose prose "no matter how often you correct it"〔2026-06-30-daily#13〕; an Argon review article called its Chinese writing "dreadful"〔2026-10-13-daily#1〕; in November one member complained its output "isn't even sentences a Chinese speaker would say"〔2026-11-12-daily#12〕; also in November, one member felt it was still a bit sycophantic〔2026-11-16-daily#9〕.
+- **Not good**: in June one member complained it kept producing empty, grandiose prose "no matter how often you correct it"〔2026-06-30-daily#13〕; an Argon review article called its Chinese writing "dreadful"〔2026-10-13-daily#1〕; in November one member complained its output "isn't even sentences a Chinese speaker would say"〔2026-11-12-daily#12〕; also in November, one member felt it was still a bit sycophantic〔2026-11-16-daily#9〕; in December one member, after testing in depth, concluded that on pure writing Neon and Helium have both regressed from Carbon, with word choice often needing correction, and he suspects Google's RSI has suppressed writing ability〔2026-12-20-daily#10〕.
 
 ### Is Carbon worth paying for
 

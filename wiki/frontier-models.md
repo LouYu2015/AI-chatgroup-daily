@@ -3,7 +3,7 @@ layout: wiki
 title: 前沿模型
 wiki_id: frontier-models
 kind: hub
-updated: 2026-12-11
+updated: 2026-12-20
 permalink: /wiki/frontier-models/
 ---
 
@@ -15,9 +15,9 @@ permalink: /wiki/frontier-models/
 |---|---|---|---|---|
 | [Fable 5]({{ '/wiki/fable-5/' | relative_url }}) | Anthropic；和 Mythos 同底层，触发安全分类器时降级给 Opus〔2026-06-09-daily#1〕 | 5.2 每百万 token $8/$40〔2026-11-09-daily#1〕 | 发布当天多位好评〔2026-06-09-daily#5〕；11 月转来的实测嫌太贵，适合规划和指挥〔2026-11-09-daily#1〕 | Fable 5.2；官方建议日常先用 Opus 5.5〔2026-11-09-daily#1〕 |
 | [Claude Opus]({{ '/wiki/claude-opus/' | relative_url }}) | Anthropic 主力线，Opus 5 起是 Max 默认模型〔2026-07-24-daily#1〕 | 5.5 为 $4/$20〔2026-09-22-daily#1〕；国内用不了〔2026-09-27-daily#1〕 | 6 月初 4.8 被嫌退步，有人回退旧版〔2026-06-03-daily#1〕；5.5 口碑回升，快、适合调度〔2026-10-02-daily#10〕〔2026-11-13-daily#6〕 | Opus 5.5；11 月有群友遇到安全拦截变严〔2026-11-02-daily#3〕 |
-| [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) | OpenAI 旗舰，GPT-6 起排在 Sol 之上〔2026-09-22-daily#3〕 | 6.3 API $8/$40〔2026-12-11-daily#1〕；[ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) Pro 或 [Codex]({{ '/wiki/codex/' | relative_url }}) 可用〔2026-09-04-daily#1〕 | 规格明确的长任务强〔2026-10-20-daily#6〕；过度工程、防御式措辞、烧额度〔2026-10-21-daily#1〕〔2026-09-13-daily#1〕 | 6.3 Astra 12 月 11 日发布，官方称同套餐可用量为 6.2 的 3 倍（群友实测单次消耗约 1/3）；首日好评集中在读懂要求、3D、找 6.2 的 bug，仍嫌不讲人话〔2026-12-11-daily#1〕〔2026-12-11-daily#2〕 |
+| [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) | OpenAI 旗舰，GPT-6 起排在 Sol 之上〔2026-09-22-daily#3〕 | 6.3 API $8/$40〔2026-12-11-daily#1〕；[ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) Pro 或 [Codex]({{ '/wiki/codex/' | relative_url }}) 可用〔2026-09-04-daily#1〕 | 规格明确的长任务强〔2026-10-20-daily#6〕；过度工程、防御式措辞、烧额度〔2026-10-21-daily#1〕〔2026-09-13-daily#1〕 | 6.3 Astra 12 月 11 日发布，官方称同套餐可用量为 6.2 的 3 倍（群友实测单次消耗约 1/3）；首日好评集中在读懂要求、3D、找 6.2 的 bug，仍嫌不讲人话〔2026-12-11-daily#1〕〔2026-12-11-daily#2〕；上线后一周多，开放任务跑偏、额度是否缩水有争议〔2026-12-15-daily#4〕〔2026-12-20-daily#1〕 |
 | [GPT Sol 系列]({{ '/wiki/gpt-sol/' | relative_url }}) | 5.6 起的旗舰档命名，GPT-6 起上面多了 Astra〔2026-06-26-daily#1〕〔2026-09-22-daily#3〕 | GPT-6 Sol 降到 $2/$10〔2026-09-22-daily#3〕 | 5.6 执行踏实、不如 Fable 聪明〔2026-07-10-daily#1〕；过度设计、慢〔2026-07-31-daily#17〕 | 6.2 Sol 已进 Codex〔2026-11-17-daily#1〕，两派对立〔2026-11-24-daily#3〕 |
-| [Gemini]({{ '/wiki/gemini/' | relative_url }}) | Google；Gemini 4 按元素命名分档〔2026-11-18-daily#1〕 | Neon $3/$15〔2026-11-18-daily#1〕；订阅主要经 [Antigravity]({{ '/wiki/antigravity/' | relative_url }})〔2026-10-25-daily#4〕 | 4 代之前[跑分]({{ '/wiki/benchmark/' | relative_url }})好看体感差〔2026-05-19-daily#4〕；10 月起写作被多位夸〔2026-11-16-daily#9〕 | Neon 成为几位群友主力，多用来定方向、review〔2026-11-29-daily#2〕〔2026-12-01-daily#1〕 |
+| [Gemini]({{ '/wiki/gemini/' | relative_url }}) | Google；Gemini 4 按元素命名分档〔2026-11-18-daily#1〕 | Neon $3/$15〔2026-11-18-daily#1〕；订阅主要经 [Antigravity]({{ '/wiki/antigravity/' | relative_url }})〔2026-10-25-daily#4〕 | 4 代之前[跑分]({{ '/wiki/benchmark/' | relative_url }})好看体感差〔2026-05-19-daily#4〕；10 月起写作被多位夸〔2026-11-16-daily#9〕 | Neon 成为几位群友主力，多用来定方向、review〔2026-11-29-daily#2〕〔2026-12-01-daily#1〕；12 月中旬发布比 Hydrogen 更快更便宜的 Helium〔2026-12-18-daily#9〕 |
 | [Grok]({{ '/wiki/grok/' | relative_url }}) | xAI；群里拿来干量大的脏活和 Claude 拒绝的任务〔2026-09-21-daily#5〕〔2026-09-09-daily#9〕 | 4.7 为 $2/$6〔2026-09-21-daily#5〕；订阅额度大〔2026-07-30-daily#1〕 | 额度大、快、限制松都有人提到〔2026-08-16-daily#1〕〔2026-09-09-daily#9〕〔2026-10-29-daily#3〕；终端编程落后 Fable〔2026-09-21-daily#5〕 | Grok 4.7；11 月初几位吐槽[降智]({{ '/wiki/model-regression/' | relative_url }})卡顿〔2026-11-07-daily#3〕 |
 
 ## 档位与价格
@@ -26,7 +26,7 @@ permalink: /wiki/frontier-models/
 
 | 档位 | Anthropic | OpenAI | Google |
 |---|---|---|---|
-| 轻量 | Haiku 5.5〔2026-10-07-daily#3〕 | GPT-6 Luna〔2026-09-22-daily#3〕 | 4 Hydrogen〔2026-11-18-daily#1〕 |
+| 轻量 | Haiku 5.5〔2026-10-07-daily#3〕 | GPT-6 Luna〔2026-09-22-daily#3〕 | 4 Hydrogen〔2026-11-18-daily#1〕；12 月中旬起有更便宜的 Helium〔2026-12-18-daily#9〕 |
 | 中档 | Sonnet 5.5〔2026-09-28-daily#1〕 | GPT-6.1 Terra〔2026-10-26-daily#7〕 | 4 Neon〔2026-11-18-daily#1〕 |
 | 主力 | Opus 5.5〔2026-09-22-daily#1〕 | GPT-6.2 Sol〔2026-11-24-daily#3〕 | — |
 | 旗舰 | Fable 5.2〔2026-11-09-daily#1〕 | GPT-6.3 Astra〔2026-12-11-daily#1〕 | 4 Carbon〔2026-11-10-daily#11〕 |

@@ -90,7 +90,7 @@ groups:
   - name: OpenAI
     tags: [
       openai, gpt-6, gpt-6-astra, astra-cost, gpt-5-6, gpt-5-5, gpt-5, sol, luna, gpt-pro,
-      chatgpt, chatgpt-ads, gpt-image-2, openai-devday, gpt,
+      chatgpt, chatgpt-ads, gpt-image-2, openai-devday, gpt, skydive,
     ]
   - name: Google
     tags: [gemini, gemini-flash, gemini-3-5-flash, neon]
@@ -157,7 +157,7 @@ groups:
     name_en: Voice & Multimodal
     tags: [
       voice-input, voiceflow, typeless, speech-recognition, whisper, tts, image-generation,
-      ai-video, seedance, product-video, 3d-modeling,
+      ai-video, ai-music, seedance, product-video, 3d-modeling,
     ]
   - name: 工作与生活
     name_en: Work & Life
@@ -203,6 +203,7 @@ names:
   chatgpt: ChatGPT
   chatgpt-ads: ChatGPT 广告
   gpt-image-2: GPT Image 2
+  skydive: Skydive
   openai-devday: OpenAI DevDay
   gpt: GPT
   # 国产模型
@@ -398,6 +399,7 @@ names:
   tts: 语音合成
   image-generation: 图像生成
   ai-video: AI 视频
+  ai-music: AI 音乐
   seedance: Seedance
   product-video: 产品视频
   3d-modeling: 3D 建模
@@ -460,6 +462,7 @@ names_en:
   chatgpt: ChatGPT
   chatgpt-ads: ChatGPT Ads
   gpt-image-2: GPT Image 2
+  skydive: Skydive
   openai-devday: OpenAI DevDay
   gpt: GPT
   # 国产模型
@@ -655,6 +658,7 @@ names_en:
   tts: Text-to-Speech
   image-generation: Image Generation
   ai-video: AI Video
+  ai-music: AI Music
   seedance: Seedance
   product-video: Product Videos
   3d-modeling: "3D Modeling"
@@ -711,6 +715,7 @@ notes:
   ai-for-science: AI 用于科研发现（天文、物理、生物等），纯数学用 ai-math / formal-math
   soul-md: 给 Agent 写的人格/价值观文件 SOUL.md
   orca: Agent 终端管理工具 Orca
+  skydive: OpenAI 的桌面电脑操作 Agent（2026-12 发布，底层 GPT-6.1 Terra）
   disposable-software: 用完即弃的一次性小软件
   voice-input: 用语音打字的输入工具和习惯（Typeless、VoiceFlow 等）；语音转写模型本身用 speech-recognition
   speech-recognition: 语音转文字的模型和技术（Whisper、ASR、会议录音转写）
