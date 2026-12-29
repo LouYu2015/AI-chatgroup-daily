@@ -3,7 +3,7 @@ layout: wiki
 title: Antigravity
 wiki_id: antigravity
 kind: tool
-updated: 2026-11-30
+updated: 2026-12-24
 permalink: /wiki/antigravity/
 ---
 
@@ -15,7 +15,7 @@ Antigravity 是 [Google]({{ '/wiki/google/' | relative_url }}) 的编程 agent �
 | 订阅门槛 | 随 Gemini 订阅（美区价）：Pro $20 档、Ultra $100/$200 档〔2026-05-19-daily#4〕〔2026-11-23-daily#4〕〔2026-11-13-daily#7〕；订阅额度不能给第三方工具用（6 月的说法），Pro 每月送的 $10 API 抵用金可以〔2026-06-02-daily#7〕〔2026-11-27-daily#2〕 |
 | 群里怎么用 | 用 Gemini 4 系列写作、规划〔2026-10-25-daily#4〕〔2026-11-30-daily#3〕；也有人把 `agy` 当 subagent 让 [Codex]({{ '/wiki/codex/' | relative_url }}) 或 [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) 调用〔2026-11-18-daily#8〕〔2026-11-21-daily#6〕 |
 | 主要槽点 | 软件 bug 多、界面难用〔2026-06-29-daily#12〕〔2026-11-21-daily#6〕；账号被判在中国就用不了〔2026-11-23-daily#6〕〔2026-11-27-daily#2〕 |
-| 目前状况 | 11 月多次重置额度，其中 23 日和感恩节两次是全员〔2026-11-18-daily#13〕〔2026-11-27-daily#3〕；`--agent` 4 倍扣额度的改动官方称已撤回〔2026-11-23-daily#4〕〔2026-11-29-daily#3〕 |
+| 目前状况 | 11 月多次重置额度，其中 23 日和感恩节两次是全员〔2026-11-18-daily#13〕〔2026-11-27-daily#3〕，30 日又有群友被提前重置〔2026-12-01-daily#4〕；12 月 24 日再次重置，周重置时间不变〔2026-12-24-daily#8〕；`--agent` 4 倍扣额度的改动官方称已撤回〔2026-11-23-daily#4〕〔2026-11-29-daily#3〕 |
 
 ## 当前评价
 
@@ -28,7 +28,7 @@ Antigravity 是 [Google]({{ '/wiki/google/' | relative_url }}) 的编程 agent �
 
 ### 里面的 Claude 只是点缀
 
-Antigravity 的模型列表里有 [Claude Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }}) 和 Sonnet 5.5，用它不怕被 [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) 封号（参见 [Claude 封号]({{ '/wiki/claude-ban/' | relative_url }})）〔2026-11-13-daily#7〕。至于 Antigravity 为什么能用 Claude，一位群友的解释是 Claude 部署在 GCP 上，就像 Azure 上有 [OpenAI]({{ '/wiki/openai/' | relative_url }})〔2026-11-20-daily#7〕。但额度少是多位群友的共同说法：
+11 月时，Antigravity 的模型列表里有 [Claude Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }}) 和 Sonnet 5.5，用它不怕被 [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) 封号（参见 [Claude 封号]({{ '/wiki/claude-ban/' | relative_url }})）〔2026-11-13-daily#7〕。至于 Antigravity 为什么能用 Claude，一位群友的解释是 Claude 部署在 GCP 上，就像 Azure 上有 [OpenAI]({{ '/wiki/openai/' | relative_url }})〔2026-11-20-daily#7〕。但额度少是多位群友的共同说法：
 
 - 「分分钟干光」，另一位估计也就 10 分钟〔2026-11-13-daily#7〕。
 - 「Gemini 100 刀里面的 Opus 都赶不上 Claude 20 里面的量，就是个吉祥物」〔2026-11-20-daily#7〕。
@@ -56,7 +56,7 @@ Antigravity 的模型列表里有 [Claude Opus 5.5]({{ '/wiki/claude-opus/' | re
 
 ### 反代和 ACP 调用
 
-- **官方收紧的一方**：`agy` CLI 1.5.17 起，用 `--agent` 跑自定义 agent 按 4 倍扣额度，Google 协作者 11 月 27 日称「刻意设计」关闭 issue，抓取到的页面后来显示已撤回〔2026-11-29-daily#3〕。一位群友 11 月 29 日用 magpie 把订阅转成 API，Antigravity 账号被封〔2026-11-30-daily#1〕。
+- **官方收紧的一方**：`agy` CLI 1.5.17 起，用 `--agent` 跑自定义 agent 按 4 倍扣额度，更新说明没提，Google 协作者 11 月 27 日称「刻意设计」关闭 issue，抓取到的页面后来显示已撤回；当时有文章建议设 `AGY_CLI_DISABLE_AUTO_UPDATE=1` 锁版本〔2026-11-29-daily#3〕。一位群友 11 月 29 日用 magpie 把订阅转成 API，Antigravity 账号被封〔2026-11-30-daily#1〕。
 - **群里的看法**：一位群友只通过 ACP 用 agy；另一位认为这是逼人用 AGY 本身，不只是用它的模型〔2026-11-29-daily#3〕。几位群友认为反代即使不封号也很可能被[降智]({{ '/wiki/model-regression/' | relative_url }})〔2026-11-30-daily#1〕。
 
 ## 实用技巧与坑
@@ -69,7 +69,6 @@ Antigravity 的模型列表里有 [Claude Opus 5.5]({{ '/wiki/claude-opus/' | re
 - **只分流两个域名**：把 `cloudcode-pa.googleapis.com` 和 `daily-cloudcode-pa.googleapis.com` 分流到日本节点即可，不用整机走代理〔2026-11-30-daily#2〕。Windows 上也有人推荐 [antigravity-proxy](https://github.com/yuaotian/antigravity-proxy) 补丁，只让 Antigravity 进程走代理〔2026-11-27-daily#2〕。
 - **被封可能自己解开**：10 月一位群友的 Antigravity 账号被标记、报地区不可用，申诉两次没回音；他说上次是十天半个月后收到解封邮件。另一位之前因「违反用户协议」被封，申诉没反应，一个月后突然解封〔2026-10-16-daily#6〕。
 - **不要把订阅转成 API**：有群友说 token 导出给别的工具会封号〔2026-10-25-daily#4〕，11 月底已有人因此被封〔2026-11-30-daily#1〕。
-- **自定义角色写进 AGENTS.md**（11 月底，可能已过时）：官方给的 4 倍扣费绕法是不加 `--agent`，把设定写进 AGENTS.md、GEMINI.md 或 skills；有文章建议设 `AGY_CLI_DISABLE_AUTO_UPDATE=1` 锁版本。官方后来称这项改动已撤回〔2026-11-29-daily#3〕。
 - **试试 Knowledge Work 模式**：一位群友测到 Neon 在该模式下看文档和思考的时间是 Software Engineering 模式的两倍多；另一位猜是调了不同 effort〔2026-11-30-daily#3〕。
 - **遥测流量传闻**：一条推文称后台一天上传约 100 GB、关遥测也没用，拦 `play.googleapis.com` 即可；这是单方说法，群里没人验证〔2026-11-23-daily#6〕。
 - **额度掉得快**：6 月一位群友 $20 档一个任务没跑完就用光〔2026-06-06-daily#11〕；11 月 23 日重置后两位觉得掉得比以前快〔2026-11-23-daily#4〕，还有人「两小时蹬完一周额度」〔2026-11-27-daily#3〕。
@@ -83,3 +82,4 @@ Antigravity 的模型列表里有 [Claude Opus 5.5]({{ '/wiki/claude-opus/' | re
 | 2026-07 | 上线 Gemini 3.6 Flash 并全员重置周额度，群里反应冷淡〔2026-07-22-daily#13〕 |
 | 2026-10 | 地区检测收紧，有账号被标记不可用〔2026-10-13-daily#2〕〔2026-10-16-daily#6〕；两位群友写文章首选 Argon，入口在 agy〔2026-10-25-daily#4〕 |
 | 2026-11 | 11 月 18 日、23 日和感恩节前后多次重置，Pro 档开放 Carbon〔2026-11-18-daily#13〕〔2026-11-23-daily#4〕〔2026-11-27-daily#3〕；`--agent` 4 倍扣费风波、反代封号〔2026-11-29-daily#3〕〔2026-11-30-daily#1〕 |
+| 2026-12 | 24 日周中重置额度、周期不变，一位群友说「相当于多送了一周」〔2026-12-24-daily#8〕 |

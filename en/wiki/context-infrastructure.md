@@ -67,7 +67,7 @@ Bottom line: one member found that personal skills turn generic and stop working
 | Pod + `.dev` | Teams of 3–4 people; each project's `.dev` holds its own skills, SOPs and architecture docs | 〔2026-09-12-daily#4〕 |
 | Pure-Markdown single source of truth | One pure-Markdown setup per repo; agents may not change decisions a human has confirmed | 〔2026-11-29-daily#5〕 |
 
-The shift to "the team layer is a marketplace" came in June. One member's team version stored only knowledge and SOPs, so what he built up in daily use couldn't be distilled back into it. Another member replied that team context infra "is not the place to store the information the team needs", and that adapting things to each person's own system is the AI's job〔2026-06-23-daily#3〕. When TeamAI CLI came out, one member worried that shared skills would interfere with each other, and another confirmed that could happen〔2026-09-11-daily#9〕.
+The shift to "the team layer is a marketplace" came in June. One member's team version stored only knowledge and SOPs, so what he built up in daily use couldn't be distilled back into it. Another member replied that team context infra "is not the place to store the information the team needs", and that adapting things to each person's own system is the AI's job〔2026-06-23-daily#3〕.
 
 ### Across tools: does the model read your files?
 
@@ -100,7 +100,7 @@ Bottom line: implementations seen in the group range from "a single file" to "hu
 | Duck Flock | routing.md + more than 100 expert design docs | Each agent gets its own pot; the overall system only holds the philosophy〔2026-07-19-daily#11〕 |
 | Project Brain | 6 root pages in Git, split into a rewritable consensus layer and an append-only timeline | A member pushed back: "AI writing code may cost zero, but cleaning up after AI doesn't"〔2026-06-28-daily#6〕 |
 | Pure-Markdown single source of truth | Each fact has exactly one owner document, with hot/warm/cold tiers and read-only validation scripts | The author admitted most of the cost-saving numbers come from a single-model sandbox〔2026-11-29-daily#5〕 |
-| Tencent TeamAI CLI | A shared Git repo; for experimental features, friction signals decide whether something gets consolidated into the team knowledge base | A member worried that skills would interfere with each other〔2026-09-11-daily#9〕 |
+| Tencent TeamAI CLI | A shared Git repo; for experimental features, friction signals decide whether something gets consolidated into the team knowledge base | A member worried that shared skills would interfere with each other, and another confirmed that could happen〔2026-09-11-daily#9〕 |
 
 Products are moving in this direction too: when OpenAI Presence launched in July, one analysis argued that it builds failure logs, reproduction, patching and regression into the product, which has a bit of a context infrastructure flavor; another member said it is "basically just storing the jsonl"〔2026-07-22-daily#1〕.
 
@@ -109,9 +109,7 @@ Products are moving in this direction too: when OpenAI Presence launched in July
 | Number | Meaning | When | Source |
 |---|---|---|---|
 | 10 minutes | How long one task took a member running context infra on OpenCode; the cause was thought to be overly heavy context | April | 〔2026-04-16-daily#13〕 |
-| 70k / nearly 80K | Tokens of context eaten by skills when one member opened Claude Code | June | 〔2026-06-10-daily#11〕〔2026-06-23-daily#3〕 |
 | 10–20% | Share of skills that hit odd problems when one company adapted them across tools | June | 〔2026-06-23-daily#3〕 |
-| Ten to twenty thousand | Number of sessions (half a year's worth) one member had the AI scan to update his rules | September | 〔2026-09-06-daily#5〕 |
 | Same / 8% more | Agoda replayed production MRs: removing all context and keeping a carefully written AGENTS.md gave the same completion rate, and the run with context spent 8% more | November | 〔2026-11-13-daily#11〕 |
 | 0.8→1.9 MB | In the pure-Markdown setup above, the v2 heavy-governance route went through 36 versions in 4 months, the skills directory ballooned, and none of the 5 repos converged | November | 〔2026-11-29-daily#5〕 |
 | 20 times | Number of times the same project's checker blocked unauthorized changes to confirmed rules in production sessions | November | 〔2026-11-29-daily#5〕 |
@@ -155,12 +153,10 @@ In November one member argued for recording the why on the spot in comments, PRs
 - **Export your sessions first and make them searchable**: set up session export and semantic search, and before solving a problem, check how you solved it before〔2026-09-16-daily#1〕.
 - **When turning experience into a skill, write three things**: success criteria, mistakes the AI has actually made, and deterministic tools; add an index.md to the Skills folder and reference it in AGENTS.md〔2026-05-26-daily#1〕.
 - **Only write what the model can't figure out**: the model reads CI scripts and workflows on its own, so instructions should cover "when to use this" and non-obvious constraints〔2026-06-12-daily#9〕.
-- **Record a one-off lesson as an observation first**: promote it to a rule only once it recurs, to avoid over-generalizing〔2026-08-09-daily#5〕.
 - **Axioms only at the global level, details in projects**: store technical details in project-level files and keep project details out of the global layer, or it easily bloats〔2026-09-16-daily#1〕〔2026-07-19-daily#11〕.
 - **Trigger consolidation with natural language**: just say "consolidate the current session", or hand it to a scheduled job; slash commands aren't supported by every [harness]({{ '/wiki/harness/' | relative_url }})〔2026-09-11-daily#12〕.
 - **Force-load key principles**: when dynamic discovery is unreliable, append the principles to the start of the session; or use a deterministic scanner to check for violations afterward and inject the rules via stdout so the AI fixes them, at the cost of running one full round of reasoning first〔2026-08-07-daily#2〕.
 - **Delete rules first when you switch models**: ask of each rule "what problem is this still solving now?"; when writing evals is too hard, remove one or two skills whenever a task result disappoints you and see what changes〔2026-05-28-daily#8〕〔2026-09-23-daily#9〕.
-- **Have the AI give it a checkup from chat history**: periodically have the AI propose changes to skills and axioms based on the last few months of sessions〔2026-09-06-daily#5〕.
 - **Organize it as a directed acyclic graph**: when things get messy, have the AI re-layer them into entry routing, skills and miscellany, and look over the top two layers yourself〔2026-11-09-daily#6〕.
 
 ## Timeline

@@ -3,7 +3,7 @@ layout: wiki
 title: 图像生成
 wiki_id: image-generation
 kind: concept
-updated: 2026-12-19
+updated: 2026-12-20
 permalink: /wiki/image-generation/
 ---
 
@@ -11,15 +11,15 @@ permalink: /wiki/image-generation/
 
 | 项目 | 内容 |
 |---|---|
-| 群里主力 | GPT Image 系（4 月 Image-2，9 月 2.5）；有群友说 Image-2 出来后就很久没用 Gemini 做图〔2026-05-13-daily#12〕 |
+| 群里主力 | GPT Image 系（4 月 Image-2，9 月 2.5，12 月日报里已提到 2.6〔2026-12-08-daily#6〕）；有群友说 Image-2 出来后就很久没用 Gemini 做图〔2026-05-13-daily#12〕 |
 | 最常被夸的 | 精细编辑听指令、文字准；发布时有群友说比 Nano Banana 改得稳〔2026-04-21-daily#4〕〔2026-04-22-daily#1〕 |
-| 价格参考 | GPT-Image-2 low 档一张 4K 约一分钱；Seedream 5.0 Pro 每张 0.3–0.6 元〔2026-05-10-daily#7〕〔2026-07-08-daily#5〕 |
+| 价格参考 | 5 月 GPT-Image-2 low 档一张 4K 约一分钱；7 月 Seedream 5.0 Pro 每张 0.3–0.6 元〔2026-05-10-daily#7〕〔2026-07-08-daily#5〕 |
 | 主要痛点 | 换场景、换动作后人物不像；Elsa 等版权角色被拒；空间结构画不对〔2026-10-28-daily#7〕〔2026-05-13-daily#13〕〔2026-10-08-daily#13〕 |
-| 审核最松 | Grok：GPT 和 Gemini 都拒的 Elsa 线稿它一次出图〔2026-05-14-daily#10〕 |
+| 审核最松 | 5 月是 Grok：GPT 和 Gemini 都拒的 Elsa 线稿它一次出图〔2026-05-14-daily#10〕 |
 
 ## 各模型的群内评价
 
-结论：GPT Image 系是默认选择，Grok 有群友拿来绕开严格审核，Gemini 系 5 月后的专门评价不多，开源侧 9 月起讨论 Qwen-Image-2.1，11 月又出现 MiniMax H3。下表的评价多来自单个群友，「时间」一栏是那次讨论的日期。
+结论：GPT Image 系是默认选择，Grok 有群友拿来绕开严格审核，Gemini 系 5 月后专门评价不多，12 月才有 Nano Banana 3 的对比，开源侧 9 月起讨论 Qwen-Image-2.1，11 月又出现 MiniMax H3。下表的评价多来自单个群友，「时间」一栏是那次讨论的日期。
 
 | 模型 | 时间 | 群里的评价 |
 |---|---|---|
@@ -29,6 +29,7 @@ permalink: /wiki/image-generation/
 | GPT Image 2.5 | 9 月 | 官方主打更快、多轮编辑一致；一位群友实测叠 UI 元素一致性较好〔2026-09-08-daily#6〕 |
 | GPT 生图 | 10 月 | 换装一致性比 Grok 好很多；光路布局图仍画歪〔2026-10-28-daily#7〕〔2026-10-08-daily#13〕 |
 | Nano Banana 2 | 4–5 月 | 多轮修改易崩；slide 场景效果与 Image-2 low 接近，一毛五对一分钱〔2026-04-22-daily#1〕〔2026-05-10-daily#7〕 |
+| Nano Banana 3 | 12 月 | 同题对比 2 代：一位觉得文字更清晰，仍不如 Image 2.6；另一位数出错字反而更多〔2026-12-08-daily#6〕；12 月 20 日另有群友说出 3D 参考图时，2.6 在脑补和结构合理性上略逊于它〔2026-12-20-daily#5〕 |
 | Gemini Image Flash | 5 月 | 一位群友标注时发现它偷偷改图、不按 prompt 来〔2026-05-13-daily#12〕 |
 | Grok（SuperGrok） | 5 月 | 审核宽松，真人限制多、二次元容易〔2026-05-14-daily#10〕 |
 | Grok Imagine Image2 | 8 月 | 报道称仅次于 GPT-Image-2，有群友指其路线参考 Reve 2.0〔2026-08-11-daily#4〕 |
@@ -46,7 +47,7 @@ permalink: /wiki/image-generation/
 
 - **编辑听话**：发布时有群友说 Image-2 精细修改的指令跟随远超竞品，「玩起来很上头」，也有人说「编辑 following 程度很强」〔2026-04-21-daily#4〕〔2026-04-22-daily#1〕。6 月一个被转发的例子里，它按要求把表情包的「前端」改成「后端」、换了只更壮的猫，风格不变，转发者夸它理解准确〔2026-06-23-daily#15〕。
 - **纹理细节**：手写课本笔记风格的图细到纸面纹理，群友猜是拍照问作业的数据被拿去训练了〔2026-04-22-daily#12〕。
-- **便宜**：5 月一位群友实测 low 档一张 4K 只要一分钱，做带图表和文字的 slide 和一毛五一张的 Nano Banana 2 几乎一样，失败率比 Gemini Flash 还低〔2026-05-10-daily#7〕。
+- **便宜**：5 月一位群友实测 low 档一张 4K 只要一分钱，失败率比 Gemini Flash 还低；够不够用有分歧，见下文〔2026-05-10-daily#7〕。
 - **集成进工具**：4 月底 Codex 套餐内附带生图，任务中可直接调用，不额外收费〔2026-04-26-daily#9〕。
 
 ### 人物一致性还没解决
@@ -55,7 +56,6 @@ permalink: /wiki/image-generation/
 
 - **单改衣服基本 100% OK**：一位群友做固定人物换装时的体验；换场景和动作、多条指令同发最容易跑偏〔2026-10-28-daily#7〕。
 - **头像越改越像别人**：5 月有群友说改发型或分辨率都会让脸变成别人，得头和身体分开生成再合并，但步骤一多就会「逐渐美颜」〔2026-05-10-daily#7〕。
-- **方案分两派**：AI 给的建议是 FaceID / Identity Adapter、PhotoMaker V2、PuLID 等身份条件方案；另一位群友认为不必训练 LoRA，一张参考图直接上 GPT 生图先试，因为最新模型专门优化了一致性〔2026-10-28-daily#7〕。
 - **开源侧**：社区帖子说 Qwen-Image-2.1 给多张参考图会复制人物、只给一张又被锁死在原角度，MiniMax H3 在这项上明显胜出；帖子样本只有一组，也有人反驳对比不公平〔2026-11-10-daily#10〕。
 
 ### 审核与版权
@@ -86,8 +86,6 @@ permalink: /wiki/image-generation/
 | 0.3 / 0.6 元 | Seedream 5.0 Pro 每张（1K 以下 / 2K 以上） | 7 月 | 〔2026-07-08-daily#5〕 |
 | $30 | SuperGrok 档可用 Grok Imagine Image2 | 8 月 | 〔2026-08-11-daily#4〕 |
 | 50% | GPT Image 2.5 API 中杯 Flare 的提速 | 9 月 | 〔2026-09-08-daily#6〕 |
-| 24 秒 | M5 Max 本地跑 Qwen 2.1，768 分辨率 8 步出图 | 10 月 | 〔2026-10-28-daily#8〕 |
-| 62.2 秒 | 同机 1024 分辨率 8 步编辑一张图 | 10 月 | 〔2026-10-28-daily#8〕 |
 
 本地 Qwen 2.1 的 8 组测试（fa 指开启 flash attention；M5 Max、40 核 GPU、128GB 统一内存，stable-diffusion.cpp + Metal，计时含启动和模型加载）〔2026-10-28-daily#8〕：
 
@@ -111,8 +109,8 @@ permalink: /wiki/image-generation/
 
 ### 一致性靠专门方案还是靠新模型
 
-- **上专门方案**：用身份适配器把身份作为推理条件，避免 LoRA 把发型、衣服、光照一起学进去〔2026-10-28-daily#7〕。
-- **直接用 GPT**：一张参考图先试，最新模型专门优化了一致性，宣传片就是同一个人不停换背景〔2026-10-28-daily#7〕。
+- **上专门方案**：AI 给的建议是 FaceID / Identity Adapter、PhotoMaker V2、PuLID 等，用身份适配器把身份作为推理条件，避免 LoRA 把发型、衣服、光照一起学进去〔2026-10-28-daily#7〕。
+- **直接用 GPT**：一位群友认为不必训练 LoRA，一张参考图先试，最新模型专门优化了一致性，宣传片就是同一个人不停换背景〔2026-10-28-daily#7〕。
 
 ### 画出来是否挤掉想象
 
@@ -150,7 +148,7 @@ permalink: /wiki/image-generation/
 | 月份 | 主要变化 |
 |---|---|
 | 2026-04 | GPT-Image-2 全量上线、API 发布，群里集体玩乙游海报〔2026-04-21-daily#4〕〔2026-04-21-daily#13〕；月底 Codex 套餐内附带生图〔2026-04-26-daily#9〕 |
-| 2026-05 | Image-2 low 档实测一分钱一张 4K〔2026-05-10-daily#7〕；GPT、Gemini 拒版权角色，Grok 放行〔2026-05-13-daily#13〕〔2026-05-14-daily#10〕 |
+| 2026-05 | GPT、Gemini 拒版权角色，Grok 放行〔2026-05-13-daily#13〕〔2026-05-14-daily#10〕 |
 | 2026-06 | DeepMind Vision Banana 论文：纯生图模型在分割、深度估计上超过专家模型〔2026-06-08-daily#5〕 |
 | 2026-07 | Seedream 5.0 Pro 开放调用〔2026-07-08-daily#5〕；AI 照片拿下地方摄影赛一等奖后被通报〔2026-07-14-daily#14〕 |
 | 2026-08 | Grok Imagine Image2 发布；Grok 订阅可用 CLI 生图〔2026-08-11-daily#4〕〔2026-08-10-daily#7〕 |

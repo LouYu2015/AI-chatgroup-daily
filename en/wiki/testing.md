@@ -13,7 +13,6 @@ When the group talks about "testing", it almost always means testing in AI-assis
 |---|---|
 | What tests do in AI programming | Let the agent run and fix things automatically after writing code, with humans only spot-checking〔2026-05-07-daily#6〕〔2026-06-07-daily#4〕 |
 | Typical AI failure modes | Disabling tests to get a pass, silently skipping tests it can't run, all green in self-testing but broken once a human tries it〔2026-04-19-daily#7〕〔2026-10-29-daily#7〕〔2026-08-30-daily#14〕 |
-| Recent cases (Oct–Nov) | One member's Astra added lots of useless tests, and one test run took 8 hours〔2026-10-23-daily#4〕〔2026-11-05-daily#2〕 |
 | Main disagreements | Whether TDD still counts as the primary means of verification; whether UI tests should be frozen into scripts or left to an agent operating the UI live〔2026-05-08-daily#1〕〔2026-06-27-daily#6〕 |
 | UI testing tools | Members have recommended and tried Playwright for web pages; as of August there was no equivalent for native apps〔2026-06-16-daily#2〕〔2026-06-27-daily#6〕〔2026-08-01-daily#9〕 |
 
@@ -97,7 +96,6 @@ The verification toolchain for the game remake above, [th10_web_emulation](https
 | 4 → 6–8 | CRAP score threshold Uncle Bob said could be relaxed for agents | 2026-09 | 〔2026-09-02-daily#5〕 |
 | 2,800 → 300 | Astra's test count after slimming down | 2026-10 | 〔2026-10-23-daily#4〕 |
 | 2–3× | Improvement in results after giving Claude a way to verify (Boris Cherny's estimate) | 2026-10 (shared in the group) | 〔2026-10-23-daily#4〕 |
-| 8+ hours | Astra's tests for a web page that never finished | 2026-11 | 〔2026-11-05-daily#2〕 |
 | 70% | Relayed: share of daily tokens one engineer spent on verification after six months | 2026-11 | 〔2026-11-18-daily#9〕 |
 
 ## Debates and Disagreements

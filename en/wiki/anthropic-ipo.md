@@ -3,11 +3,11 @@ layout: wiki
 title: Anthropic IPO
 wiki_id: anthropic-ipo
 kind: concept
-updated: 2026-11-26
+updated: 2026-12-21
 permalink: /wiki/anthropic-ipo/
 ---
 
-This page tracks [Anthropic]({{ '/wiki/anthropic/' | relative_url }})'s path from IPO preparations to its first days of trading, along with the group's discussion around it. The June 1 daily digest reported that Anthropic had confidentially filed an S-1 〔2026-06-01-daily#14〕. From August, reports put the possible valuation as high as $2 trillion, and in October word came that some investors were considering lowering that to about $1.5 trillion 〔2026-08-15-daily#1〕〔2026-10-16-daily#10〕. On October 26 the public S-1 was posted in the group 〔2026-10-26-daily#10〕, and on November 19 the company listed at an IPO price of $83 per share 〔2026-11-18-daily#11〕〔2026-11-19-daily#1〕. The group cared about three things: whether subscription subsidies and quotas would shrink after the listing, how the losses and gross margins in the prospectus should actually be read, and whether Anthropic has a moat. As of late November 2026, an unverified tweet claimed ANT had fallen below $80 〔2026-11-26-daily#4〕. This page only collects reporting and group members' opinions. It is not investment advice.
+This page tracks [Anthropic]({{ '/wiki/anthropic/' | relative_url }})'s path from IPO preparations to its first days of trading, along with the group's discussion around it. The June 1 daily digest reported that Anthropic had confidentially filed an S-1 〔2026-06-01-daily#14〕. Valuation expectations reported before the listing started at possibly as high as $2 trillion, and in October word came that some investors were considering lowering that to about $1.5 trillion 〔2026-08-15-daily#1〕〔2026-10-16-daily#10〕. On October 26 the public S-1 was posted in the group 〔2026-10-26-daily#10〕, and on November 19 the company listed at an IPO price of $83 per share 〔2026-11-18-daily#11〕〔2026-11-19-daily#1〕. The group cared about three things: whether subscription subsidies and quotas would shrink after the listing, how the losses and gross margins in the prospectus should actually be read, and whether Anthropic has a moat. As of late November 2026, an unverified tweet claimed ANT had fallen below $80 〔2026-11-26-daily#4〕; a comparison chart shared in the group in early December, by contrast, showed market cap up a cumulative $574.8 billion from the IPO price to the December 4 close 〔2026-12-06-daily#7〕. This page only collects reporting and group members' opinions. It is not investment advice.
 
 | Item | Details |
 |---|---|
@@ -32,10 +32,9 @@ Most pre-IPO news came from media outlets citing people familiar with the matter
 | October 16 | Plan to file publicly on October 26 and list in November 〔2026-10-16-daily#10〕 | An article forwarded by a member | October 26 / November |
 | October 26 | Public S-1 posted in the group ([SEC filing](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm)) 〔2026-10-26-daily#10〕 | Official filing | — |
 | November 10 | Robinhood showed an offering price range of $70–78; also available on Kraken 〔2026-11-10-daily#4〕 | Brokerage pages (member screenshots) | Random allocation the day before the IPO |
-| November 12 | Subscriptions for IPO shares had opened 〔2026-11-12-daily#12〕 | Heads-up from a member | — |
 | November 13 | Institutional investors from mainland China and Hong Kong excluded 〔2026-11-13-daily#8〕 | Bloomberg exclusive alert | This IPO |
 | November 18 | IPO priced at $83, raising about $81.3 billion 〔2026-11-18-daily#11〕 | Summarized in the daily digest | Listing on November 19 |
-| November 26 | A tweet said lockups would start expiring on an internal schedule from December 15 〔2026-11-26-daily#4〕 | Personal tweet, not verified by anyone in the group | From December 15 (per the tweet) |
+| November 26 | A tweet said lockups would start expiring on an internal schedule from December 15 〔2026-11-26-daily#4〕 | Personal tweet, not verified by anyone in the group | From December 15 (per the tweet at the time; the daily digests have no follow-up) |
 
 The September 20 report gave two reasons for the delay: giving the company time to show its Q3 financials, and dealing with AI safety warnings publicly issued by a former researcher 〔2026-09-20-daily#6〕. The daily digests do not explain how the "already filed" news of September 28 relates to the October 16 claim of "filing publicly on October 26" 〔2026-09-28-daily#2〕〔2026-10-16-daily#10〕.
 
@@ -43,12 +42,13 @@ The September 20 report gave two reasons for the delay: giving the company time 
 
 ### Will the IPO make subscriptions pricier or stingier?
 
-The group has had this worry since May. Everything the daily digests recorded is worry and speculation.
+The group has had this worry since May. Most of what the daily digests recorded is worry and speculation from before the listing.
 
 - **The subsidy-window theory (May)**: An infographic shared by one member argued that the $200/month coding plan is worth roughly $8,000–10,000 at API prices, a pre-IPO subsidy. After the IPO, intelligence per dollar might peak, so people should use as much as they can while the window lasts 〔2026-05-23-daily#1〕. Another member pushed back: token costs for similar intelligence may also fall fast, so things might hold up after the subsidy ends 〔2026-05-23-daily#1〕.
 - **Smaller subsidies after the IPO (July)**: When the roadshow rumors came out, one member's first thought was that "after the IPO it feels like the subsidies won't be as big" 〔2026-07-17-daily#3〕.
 - **Lower quality or lower quota (September)**: After seeing the prospectus numbers, one member said he can't even use up the $20 [Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }}) plan, and "it feels like after the IPO they'll have to cut quality or cut the quota" 〔2026-09-28-daily#2〕.
 - **Simplified Chinese interface and UnionPay cards (October)**: Claude got an official Simplified Chinese interface, subscriptions could use a Chinese address, and payment could be made with UnionPay cards. Two members guessed this was about making money from Chinese users ahead of the IPO; two others thought it was a trap to ban accounts. That evening a forum post said someone who thought the IPO meant looser rules "got taken down in one second" 〔2026-10-06-daily#7〕. For the background on account bans, see [Claude account bans]({{ '/wiki/claude-ban/' | relative_url }}).
+- **After the IPO (December)**: API prices for Opus 5.6 and Sonnet 5.6 are the same as for the previous generation. A holiday promotion running alongside gives Pro, Max, Ultra and Team users up to double usage, ending January 3, 2027 〔2026-12-21-daily#1〕. This is a limited-time offer and says nothing about how regular quotas will change.
 
 ### How to read the losses and profits
 
@@ -81,8 +81,7 @@ The figures come from different sources and definitions, and the same metric may
 | $4.59 billion | Revenue, up 1,088% year over year | FY2025 | 〔2026-09-28-daily#2〕 |
 | $16.3 billion | Revenue (S-1 figure compiled by a member) | H1 2026 | 〔2026-10-26-daily#10〕 |
 | $16.8 billion | Revenue, up 45% quarter over quarter (investor communications) | Q3 2026 | 〔2026-10-16-daily#10〕〔2026-10-26-daily#10〕 |
-| About $559 million | Projected adjusted operating profit, excluding stock-based compensation (added by a member in August) | Q2 2026 | 〔2026-08-26-daily#5〕 |
-| $974 million | Operating profit (breakdown article) | Q2 2026 | 〔2026-10-31-daily#8〕 |
+| $974 million | Operating profit (breakdown article); the projection a member added in August was about $559 million, adjusted and excluding stock-based compensation | Q2 2026 | 〔2026-10-31-daily#8〕〔2026-08-26-daily#5〕 |
 | $3.447 billion | Free cash flow | H1 2026 | 〔2026-10-31-daily#8〕 |
 | $131.65 billion | Cash and short-term investments | As of 2026-06-30 | 〔2026-10-26-daily#10〕 |
 | $7.3 billion | Compute spending, 58% of OpEx | FY2025 | 〔2026-09-28-daily#2〕 |
@@ -93,7 +92,7 @@ The figures come from different sources and definitions, and the same metric may
 | About 900% | NRR (S-1 figure compiled by a member) | Not stated | 〔2026-10-26-daily#10〕 |
 | Over 1,900 | Customers with $1 million or more in TTM revenue | As of 2026-09-30 | 〔2026-10-26-daily#10〕 |
 
-The $559 million for Q2 is a projection a member added in August, while the $974 million is the figure an October breakdown article took from the prospectus: one is a projection, the other an actual 〔2026-08-26-daily#5〕〔2026-10-31-daily#8〕. The three compute commitment figures also come from different sources and points in time 〔2026-10-16-daily#10〕〔2026-10-31-daily#8〕〔2026-11-18-daily#11〕.
+The three compute commitment figures come from different sources and points in time 〔2026-10-16-daily#10〕〔2026-10-31-daily#8〕〔2026-11-18-daily#11〕.
 
 ### Trading after the IPO
 
@@ -102,6 +101,7 @@ The $559 million for Q2 is a projection a member added in August, while the $974
 | November 19, first day | Opened at 111.50, high 115.10, low 92.72, closed at 97.17 (+17.07%) | 〔2026-11-20-daily#5〕 |
 | November 20, premarket | 87.06 (−10.40%), still above the $83 IPO price | 〔2026-11-20-daily#5〕 |
 | November 26 | A tweet said it had fallen below $80; not verified | 〔2026-11-26-daily#4〕 |
+| December 4, close | A comparison chart shared in the group put market cap up a cumulative $574.8 billion from its level at the IPO price | 〔2026-12-06-daily#7〕 |
 
 ## Debates and Disagreements
 
@@ -125,13 +125,12 @@ On listing day the group argued over whether Anthropic has any exclusive barrier
 
 ### Should you subscribe before the IPO?
 
-The daily digests record only scattered opinions. One member put in an order for 100 shares on Robinhood 〔2026-11-10-daily#4〕, and when subscriptions opened another member's advice was "no need to rush, you can wait" 〔2026-11-12-daily#12〕. After the listing, some got shares at the IPO price and someone got only 4 shares 〔2026-11-19-daily#1〕. As the price slid, the group mostly joked at its own expense: "a year's work for nothing," "now I'm paying to go to work" 〔2026-11-20-daily#5〕.
+The daily digests record only scattered opinions. One member put in an order for 100 shares on Robinhood, where the page said allocation is random and you may get only a small fraction or nothing 〔2026-11-10-daily#4〕; when subscriptions opened, another member's advice was "no need to rush, you can wait" 〔2026-11-12-daily#12〕. After the listing, some got shares at the IPO price and someone got only 4 shares 〔2026-11-19-daily#1〕. As the price slid, the group mostly joked at its own expense: "a year's work for nothing," "now I'm paying to go to work" 〔2026-11-20-daily#5〕.
 
 ## Practical Tips
 
 - **Check the basis before reading profit**: GAAP net loss, adjusted operating profit, and inference-only gross margin are three different numbers. When quoting figures from prospectus breakdowns, quote the basis along with them 〔2026-10-26-daily#10〕〔2026-10-31-daily#8〕〔2026-11-18-daily#11〕.
 - **Tell reports apart from filings**: Pre-IPO valuations and timetables mostly came from media reports or articles forwarded by members, many citing people familiar with the matter or investor forecasts, and they changed twice 〔2026-09-20-daily#6〕〔2026-10-16-daily#10〕.
-- **Retail allocation is random**: Robinhood allocates IPO shares randomly the day before the IPO, so you may get only a small fraction or nothing 〔2026-11-10-daily#4〕. When someone asked about the lockup period, a member casually answered "30 days, I think," without a source 〔2026-11-19-daily#1〕.
 - **A Simplified Chinese interface doesn't mean China access is open**: After the official Simplified Chinese interface and UnionPay cards showed up in October, some people were still banned quickly 〔2026-10-06-daily#7〕. In November the regional restrictions extended to Bedrock, and the IPO also excluded institutions from mainland China and Hong Kong 〔2026-11-13-daily#8〕.
 - **The API cache lasts only 5 minutes**: An S-1 breakdown pointed out that the API's default context cache lives only 5 minutes; coming back after a pause of more than five minutes triggers a full-price re-read costing $12–15 〔2026-10-31-daily#8〕.
 

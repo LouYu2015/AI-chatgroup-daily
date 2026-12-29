@@ -44,7 +44,7 @@ Bottom line: the approaches that showed up in the digests fall into three groups
 |---|---|---|
 | Oral exams | Cornell and other universities are rolling out 20-minute in-person defenses; Georgia Tech built an AI oral exam system | 〔2026-05-07-daily#9〕 |
 | Two-lane assessment | Tsinghua splits assessment into a "safe lane" (e.g. online quizzes replaced by in-person oral exams) and an "open lane" (complex projects with no limits on tools) | 〔2026-10-18-daily#11〕 |
-| Tiered disclosure | One school's AI Partnership Scale has five levels; from level 3 up, students must attach a usage note, annotations, or a collaboration log | 〔2026-11-08-daily#11〕 |
+| Tiered disclosure | One school's AI Partnership Scale has five levels; levels 1 and 2 need no disclosure, level 3 requires a short usage note, level 4 requires marking AI-supported content, and level 5 requires a process reflection or collaboration log | 〔2026-11-08-daily#11〕 |
 | Bans | A September report said New York City was about to ban student-facing generative AI in grades K-8, with daily screen time for grades 3 to 5 capped at 30 minutes; high schools may use it in limited ways, and teachers may use it to prepare lessons but not to grade | 〔2026-09-02-daily#10〕 |
 | Campus-wide platform | For the new term, the University of Science and Technology of China's GenAI platform offers [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}), DeepSeek-V4.1, Kimi-K3 and others, with Chinese open-source models deployed locally and unlimited tokens | 〔2026-09-11-daily#7〕 |
 | Research accounts | [OpenAI]({{ '/wiki/openai/' | relative_url }}) is opening frontier models for free to 100,000 researchers, starting with 10,000 this summer | 〔2026-07-29-daily#4〕 |
@@ -88,7 +88,7 @@ Bottom line: plenty of parents in the group have shared how their kids use AI, b
 | November | A community post: a 9-year-old who writes no code, just describes what he wants out loud, took a platform game to 88 levels and 20 bosses in a month | 〔2026-11-28-daily#7〕 |
 | November | One parent used Gemini to build a web app for their child to practice phonics | 〔2026-11-28-daily#7〕 |
 
-In the 88-level game post, the child's instructions went down to specific mechanics and numbers (for example, cut one head off the hydra and two grow back). After the 15th boss he ran out of ideas, and when the AI listed 17 new mechanics, his answer was "add all of them to the game"〔2026-11-28-daily#7〕.
+In the 88-level game post, the child's instructions went down to specific mechanics and numbers (for example, cut one head off the hydra and two grow back). After the 15th boss he ran out of ideas, and when the AI listed 17 new mechanics, his answer was "add all of them to the game"; he also nitpicked the AI-generated trailer over and over〔2026-11-28-daily#7〕.
 
 ## Key numbers
 
@@ -160,12 +160,10 @@ In June a member tested AI on every subject of the 2026 gaokao: full marks in ma
 - **Teach verification with controlled experiments**: in September the group discussed a teaching design with three comparison groups (a minimal loop, prompt improvements only, and added code acceptance checks), all scored on the same independent test suite, without assuming any group has to win〔2026-09-18-daily#10〕.
 - **Agent battles as the final project**: in August a member suggested having student teams build agents that compete against each other, and someone recommended MIT Battlecode as a template; in September someone else recommended the [PokéAgent Challenge](https://pokeagentchallenge.com/)〔2026-08-18-daily#7〕〔2026-09-18-daily#10〕.
 - **Define learning outcomes before preparing a lesson**: an open-source lesson-prep skill featured in an October digest first sets learning outcomes and a lesson-by-lesson outline, and only generates slides after those are confirmed; some of its companion skills aren't public, so you have to fill them in yourself〔2026-10-31-daily#3〕.
-- **Require disclosure by tier**: one school sorts work into five levels by how much AI was involved; the higher the level, the more students must hand in, ranging from a short usage note to a process reflection or collaboration log〔2026-11-08-daily#11〕.
 
 **With kids**
 
 - **Build small tools just for your kids**: members have used AI to build a website for learning Chinese characters and a phonics practice app〔2026-09-06-daily#10〕〔2026-11-28-daily#7〕; in November someone also recommended an interactive visual math dictionary with draggable parameters as an early introduction for kids〔2026-11-14-daily#13〕.
-- **Let the child describe it and pick for themselves**: in the 88-level game case, the child came up with mechanics and pointed out problems, and left all the code to AI〔2026-11-28-daily#7〕.
 - **Watch out for kids recruiting AI to argue for them**: in November one parent wanted to use Gemini to explain why ice cream is bad for you, and the child turned it around, trying to coax Gemini into saying popsicles are harmless〔2026-11-28-daily#7〕.
 
 ## Timeline

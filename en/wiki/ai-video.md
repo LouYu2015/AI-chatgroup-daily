@@ -3,11 +3,11 @@ layout: wiki
 title: AI Video
 wiki_id: ai-video
 kind: concept
-updated: 2026-11-26
+updated: 2026-12-12
 permalink: /wiki/ai-video/
 ---
 
-When the group talks about "AI video", there are three routes: a video model generates the footage directly, an LLM writes code that renders animation, or an agent finds material and edits it together. That breakdown comes from one member in September 2026〔2026-09-26-daily#7〕. The digests have covered the topic since April 2026, and in April and May members were already trying out short films with Seedance 2, Kling and Google Flow〔2026-04-21-daily#9〕〔2026-04-22-daily#13〕〔2026-05-24-daily#9〕. In August, after Seedance 2.5 and the open-source MiniMax H3 came out one after the other, members started running models locally and working out costs〔2026-08-03-daily#5〕〔2026-08-04-daily#1〕〔2026-08-05-daily#4〕. In late September, promo videos made with code by [Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }}) went viral, setting off a round of hands-on testing in the group〔2026-09-24-daily#1〕. As of November 2026, the work recorded in the digests falls into two kinds. In one, Opus 5.5 or Manus orchestrates and calls models such as Seedance, H3 and the [Grok]({{ '/wiki/grok/' | relative_url }}) CLI to produce the shots〔2026-10-01-daily#2〕〔2026-11-02-daily#1〕〔2026-11-05-daily#5〕. In the other, demo videos are made with code (a video PRD, for example), or Opus handles the entire edit〔2026-11-02-daily#2〕〔2026-11-05-daily#6〕. Members have tested agent-driven editing; one member's conclusion was that the transitions between shots still aren't good enough〔2026-11-25-daily#3〕.
+When the group talks about "AI video", there are three routes: a video model generates the footage directly, an LLM writes code that renders animation, or an agent finds material and edits it together. That breakdown comes from one member in September 2026〔2026-09-26-daily#7〕. The digests have covered the topic since April 2026, and in April and May members were already trying out short films with Seedance 2, Kling and Google Flow〔2026-04-21-daily#9〕〔2026-04-22-daily#13〕〔2026-05-24-daily#9〕. In August, after Seedance 2.5 and the open-source MiniMax H3 came out one after the other, members started running models locally and working out costs〔2026-08-03-daily#5〕〔2026-08-04-daily#1〕〔2026-08-05-daily#4〕. In late September, promo videos made with code by [Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }}) went viral, setting off a round of hands-on testing in the group〔2026-09-24-daily#1〕. As of December 2026, the work recorded in the digests falls into two kinds. In one, Opus 5.5 or Manus orchestrates and calls models such as Seedance, H3 and the [Grok]({{ '/wiki/grok/' | relative_url }}) CLI to produce the shots〔2026-10-01-daily#2〕〔2026-11-02-daily#1〕〔2026-11-05-daily#5〕. In the other, demo videos are made with code (a video PRD, for example), or Opus handles the entire edit〔2026-11-02-daily#2〕〔2026-11-05-daily#6〕. Opinions on agent-driven editing vary: in November one member who tested it said the transitions between shots still weren't good enough, while in December, after GPT-6.3 Astra launched, another felt it had reached the top level of human editors in their industry〔2026-11-25-daily#3〕〔2026-12-12-daily#3〕.
 
 | Item | Details |
 |---|---|
@@ -83,12 +83,13 @@ Each item below is one member's approach, not a standard workflow.
 
 ## AI editing
 
-Several members advise letting the agent call ffmpeg directly to do the editing, with no need to hook up an editing app's [MCP]({{ '/wiki/mcp/' | relative_url }}) server. One member who tested it thinks "where to cut, and whether the shots flow" still isn't done well〔2026-11-25-daily#3〕.
+Several members advise letting the agent call ffmpeg directly to do the editing, with no need to hook up an editing app's [MCP]({{ '/wiki/mcp/' | relative_url }}) server〔2026-11-25-daily#3〕. On how good the edits are, the November and December tests reached different conclusions.
 
 - **No MCP, no YOLO**: one member pointed out that models can look at images themselves and editing software is ffmpeg underneath anyway, so you can just hand the footage and your ideas to the agent〔2026-11-25-daily#3〕〔2026-09-27-daily#5〕.
-- **Editing depends on storytelling ability**: one member said that using the same skill framework, Opus 5.5 edits better than GPT-6; another explained that editing "is essentially directing"〔2026-10-13-daily#11〕.
+- **Editing depends on storytelling ability** (October): one member said that using the same skill framework, Opus 5.5 edits better than GPT-6; another explained that editing "is essentially directing"〔2026-10-13-daily#11〕.
 - **Have the AI study others' work first**: one member had AI edit an unboxing video; after studying other people's unboxings, the AI reminded him to shoot an additional flat-lay shot of the product〔2026-11-08-daily#5〕.
-- **Transitions are still weak**: in one member's testing, the agent could join shots by spatial relationship and cut on the BGM beat, but its cut points and momentum were "really bad"; it worked very well, though, for aligning two go-kart videos to compare racing lines〔2026-11-25-daily#3〕.
+- **Those who think transitions are still weak** (November): in one member's testing, the agent could join shots by spatial relationship and cut on the BGM beat, but its cut points and momentum were "really bad"; it worked very well, though, for aligning two go-kart videos to compare racing lines〔2026-11-25-daily#3〕.
+- **Those who think it has caught up with humans** (December, GPT-6.3 Astra): after testing it, one member felt it had reached the top level of human editors in their industry; another said rough cuts basically don't need tweaking anymore, and cutting on the music's beat is now usable〔2026-12-12-daily#3〕.
 - **Cutting to the beat**: in September one member had GPT-6 find papers on its own, capture the motion, and adjust each clip's length to line up with the music's beat〔2026-09-07-daily#18〕.
 
 ## Disputes and disagreements

@@ -7,14 +7,14 @@ updated: 2026-12-25
 permalink: /wiki/ai-writing/
 ---
 
-When the group talks about "AI writing," it means using models to write articles, documents, emails and fiction, and how to get rid of the "AI flavor" in what they produce. The topic comes up almost every month: several heavy users write a lot of their articles with AI, are very sensitive to style, and re-rank "which model writes most like a human" every time a new generation ships〔2026-05-13-daily#8〕〔2026-07-30-daily#4〕〔2026-10-15-daily#4〕. As of December 2026: in October two heavy users reached for Gemini 4 Argon first when writing articles, in November another member said Gemini's phrasing is the closest to how people actually talk〔2026-10-25-daily#4〕〔2026-11-16-daily#9〕, and in December one member felt the later Neon and Helium had regressed from Carbon on pure writing〔2026-12-20-daily#10〕. DeepSeek, which several members used for the actual drafting from April to June, fell out of favor after September〔2026-09-12-daily#15〕〔2026-10-06-daily#8〕. One member puts Claude and GPT at the end of the spectrum with strong logic but a heavy AI flavor〔2026-09-29-daily#10〕. For removing the AI flavor there are several routes, writing rules, fine-tuning a model on your personal style, and rewriting with a different model, and members have tested each of them〔2026-05-31-daily#1〕〔2026-10-17-daily#9〕〔2026-11-03-daily#7〕.
+When the group talks about "AI writing," it means using models to write articles, documents, emails and fiction, and how to get rid of the "AI flavor" in what they produce. The topic comes up almost every month: several heavy users write a lot of their articles with AI, are very sensitive to style, and re-rank "which model writes most like a human" every time a new generation ships〔2026-05-13-daily#8〕〔2026-07-30-daily#4〕〔2026-10-15-daily#4〕. As of December 2026: in October two heavy users reached for Gemini 4 Argon first when writing articles, in November another member said Gemini's phrasing is the closest to how people actually talk〔2026-10-25-daily#4〕〔2026-11-16-daily#9〕, and in December one member felt the later Neon and Helium had regressed from Carbon on pure writing〔2026-12-20-daily#10〕. DeepSeek, which several members used for the actual drafting from April to June, fell out of favor after September〔2026-09-12-daily#15〕〔2026-10-06-daily#8〕. In September one member put Claude and GPT at the end of the spectrum with strong logic but a heavy AI flavor〔2026-09-29-daily#10〕. For removing the AI flavor there are several routes, writing rules, fine-tuning a model on your personal style, and rewriting with a different model, and members have tested each of them〔2026-05-31-daily#1〕〔2026-10-17-daily#9〕〔2026-11-03-daily#7〕.
 
 | Item | Details |
 |---|---|
-| First choice for articles (since October) | Gemini 4 Argon, which one member's blind test ranked ahead of Opus 5.5〔2026-10-15-daily#4〕; members mostly use it through [Antigravity]({{ '/wiki/antigravity/' | relative_url }}), where the quota is thin〔2026-10-15-daily#4〕〔2026-10-25-daily#4〕 |
+| First choice for articles (October) | Two heavy users chose Gemini 4 Argon〔2026-10-25-daily#4〕, and one of them ranked it ahead of Opus 5.5 in a blind test〔2026-10-15-daily#4〕; the way in is [Antigravity]({{ '/wiki/antigravity/' | relative_url }}), where the quota was thin at the time〔2026-10-15-daily#4〕〔2026-10-25-daily#4〕 |
 | Most commonly cited AI tells | The "not X, but Y" construction, em dashes, flat parallel lists, going around in circles, mixing English words into Chinese〔2026-07-05-daily#17〕〔2026-09-16-daily#12〕〔2026-10-29-daily#6〕 |
-| Removing the AI flavor | Rules and prompts only suppress verbal tics; what works is a rewriting model fine-tuned on the author's own writing, or having a different model rewrite the text〔2026-11-03-daily#8〕〔2026-11-03-daily#7〕 |
-| Common division of labor | A model with strong logic does the research, outline and fact-checking, a model with a good style does the drafting, and a human edits at the end〔2026-06-16-daily#3〕〔2026-07-11-daily#5〕 |
+| Removing the AI flavor | Three routes: writing rules, fine-tuning a rewriting model on the author's own writing〔2026-10-17-daily#9〕, and having a different model rewrite the text〔2026-11-03-daily#7〕; members disagree on whether rules work, see below |
+| Common division of labor (May–July) | A model with strong logic does the research, outline and fact-checking, a model with a good style does the drafting, and a human edits at the end〔2026-05-04-daily#3〕〔2026-06-16-daily#3〕〔2026-07-11-daily#5〕 |
 | Main disagreements | Whether writing ability and logic trade off against each other; what harm the AI flavor actually does; whether writing with AI stops people from learning anything |
 
 ## Core questions
@@ -74,7 +74,7 @@ The causes offered in the group, each the view of one or two members:
 
 ### Do writing and logic trade off against each other
 
-Bottom line: several members have made similar judgments, but they disagree on which end particular models belong to; see "Disagreements" below. In May one member said DeepSeek "can't think deeply, can't follow instructions... but its writing has no AI flavor"〔2026-05-04-daily#3〕; in June another said "you can't have agentic and multimodal ability plus good article writing at the same time"〔2026-06-29-daily#7〕; in July one member summed it up as an "impossible triangle" for writing models: the ones that write well don't follow instructions, and the ones that follow instructions and reason well can't write articles〔2026-07-05-daily#17〕.
+Bottom line: several members have made similar judgments, but they disagree on which end particular models belong to; see "Disagreements" below. In May one member said DeepSeek "can't think deeply, can't follow instructions... but its writing has no AI flavor"〔2026-05-04-daily#3〕; in July one member summed it up as an "impossible triangle" for writing models: the ones that write well don't follow instructions, and the ones that follow instructions and reason well can't write articles〔2026-07-05-daily#17〕.
 
 - **Splitting models into two camps**: in September, the member who proposed the "impossible triangle" put DeepSeek and Gemini in the camp that writes well but is mediocre at instruction following and coding, and Claude and GPT in the camp with strong logic and a heavy AI flavor〔2026-09-29-daily#10〕.
 - **Those who agreed**: "The humanities kids don't listen, the science kids don't talk like people"〔2026-07-06-daily#13〕; another member said in August that "the stronger the agentic ability, the more AI the writing," and in September that "the better it works, the heavier the AI flavor"〔2026-08-28-daily#4〕〔2026-09-12-daily#15〕; in October yet another member agreed that "the ones bad at science write well"〔2026-10-29-daily#6〕.
@@ -122,7 +122,6 @@ Bottom line: several members find that once AI writes for them, they "can't reme
 | About 70 in 7 articles | Meaning drifts when the rewriting model is used alone | 2026-10 | 〔2026-10-17-daily#9〕 |
 | 100,000-plus characters / 6 rounds | A retrospective on making a book: AI did the chores, and humans proofread it in 6 rounds | 2026-10 | 〔2026-10-24-daily#9〕 |
 | Cut in half | One member's estimate of how much the AI flavor drops after deleting adverbs in front of verbs | 2026-11 | 〔2026-11-03-daily#7〕 |
-| 9 seconds | Time GPT-6.1 Terra took to rewrite one passage without the AI flavor | 2026-11 | 〔2026-11-03-daily#7〕 |
 | 40/80 | Passages one member got right in a blind test of a LoRA of their own voice, with 40 originals and 40 AI rewrites (same as random) | 2026-12 | 〔2026-12-24-daily#5〕 |
 
 ## Disagreements
@@ -136,7 +135,7 @@ Bottom line: several members find that once AI writes for them, they "can't reme
 
 In June one member asked "why has models' writing ability crashed across the board," and got several answers〔2026-06-29-daily#7〕:
 
-- **You can't have both agentic ability and writing**: one member's judgment.
+- **You can't have both**: one member said "you can't have agentic and multimodal ability plus good article writing at the same time".
 - **Back then we were being flattered**: one member thought part of 4o's wow factor came from it being "too good at sweet-talking people."
 - **Real tradeoffs, plus fatigue**: another member said that on one hand there really is a tradeoff, and on the other, as more people use AI, they've grown tired of its writing patterns.
 

@@ -30,7 +30,7 @@ The Flash versions before Gemini 4 started out with bad reviews in the group and
 | 3.8 Flash | 2026-09-02 | 305 tokens/s, plus a Cyber variant〔2026-09-02-daily#1〕 | Fast, but builds ugly websites and hallucinates a lot〔2026-09-02-daily#1〕; in October one member used it as a backup for everyday coding〔2026-10-27-daily#6〕 |
 | 4 Argon | Announced 2026-09-30, available 10-13 | Skipped 3.9 and went straight to 4〔2026-09-30-daily#1〕 | Ranked first in one member's blind writing test; several members found the quota thin〔2026-10-14-daily#1〕〔2026-10-15-daily#4〕〔2026-10-27-daily#6〕 |
 | 4 Carbon | 2026-11-10 | Aimed at long-horizon agent tasks, 1M context〔2026-11-10-daily#11〕 | Writes clearly and uninhibitedly, but very slow〔2026-11-11-daily#6〕〔2026-11-13-daily#6〕 |
-| 4 Hydrogen | Mid-November | The cheapest tier, with a free API〔2026-11-18-daily#1〕 | One member called it "truly the GOAT," with the sweet spot at medium〔2026-11-16-daily#9〕〔2026-11-18-daily#1〕 |
+| 4 Hydrogen | Mid-November | The cheapest tier of Gemini 4 at launch, with a free API〔2026-11-18-daily#1〕 | One member called it "truly the GOAT," with the sweet spot at medium〔2026-11-16-daily#9〕〔2026-11-18-daily#1〕 |
 | 4 Neon | 2026-11-18 | Sits between Hydrogen and Carbon〔2026-11-18-daily#1〕 | The new main model for several members〔2026-11-23-daily#5〕〔2026-11-29-daily#2〕 |
 | Helium | Mid-December | Faster and cheaper than Hydrogen, aimed at high-volume tasks and parallel subagents; the default model for the new agent in the Gemini App〔2026-12-18-daily#9〕 | Great for small stuff and talks like a normal person; one member doesn't fully trust it with code yet〔2026-12-20-daily#10〕 |
 
@@ -100,7 +100,9 @@ This section draws only on discussion from October through December 24, 2026. Ov
 
 ### Is Carbon worth paying for
 
-- **Not worth it**: the $20 Pro plan doesn't include Carbon, so you need the roughly $99 plan; one member simply replied "nope" and recommended Hydrogen or Neon instead〔2026-11-21-daily#10〕.
+The discussion below is from November 18 to 21. From November 23, paying Pro users can also use Carbon in Antigravity〔2026-11-23-daily#4〕.
+
+- **Not worth it**: at the time of the November 21 discussion, the $20 Pro plan didn't include Carbon yet, so you needed the roughly $99 plan; one member simply replied "nope" and recommended Hydrogen or Neon instead〔2026-11-21-daily#10〕.
 - **Using it**: one member uses Carbon himself〔2026-11-21-daily#10〕; Carbon is good but too slow, so one member switches to Hydrogen or Neon only when in a hurry〔2026-11-18-daily#1〕.
 
 ## Pricing and quota
@@ -113,8 +115,8 @@ API prices (per million tokens):
 | 3.7, 3.8 Flash | $0.75 / $3.75 | For 3.7, stated as valid until the end of 2026〔2026-08-13-daily#7〕〔2026-09-02-daily#1〕 |
 | 4 Hydrogen | $1.50 / $7.50 | Has a free API tier〔2026-11-18-daily#1〕 |
 | 4 Neon | $3.00 / $15.00 | 〔2026-11-18-daily#1〕 |
-| 4 Carbon | $2 / $10, $4 / $20 after November 30 | 〔2026-11-10-daily#11〕〔2026-11-18-daily#1〕 |
-| 4 Argon | $2 / $10, $4 / $20 after November 30 | 〔2026-10-13-daily#1〕 |
+| 4 Carbon | $4 / $20 | Promotional price of $2 / $10 through November 30〔2026-11-10-daily#11〕〔2026-11-18-daily#1〕 |
+| 4 Argon | $4 / $20 | Promotional price of $2 / $10 through November 30〔2026-10-13-daily#1〕 |
 
 On subscription quota, Argon drew repeated complaints early on: a hands-on review article said Ultra used up its 5-hour quota in fewer than 10 tasks〔2026-10-13-daily#1〕; one member calculated that the $100 plan, used entirely on Argon, comes to about 150M tokens a week〔2026-10-14-daily#1〕; even on the $200 plan someone hit the weekly limit〔2026-10-15-daily#4〕. But one member also observed that consumption slowed down after a reset〔2026-10-27-daily#6〕. In December one member "went all-in on Neon" for a week and still had 23% of his Ultra weekly quota left with more than a day until reset; another pointed out that when using Neon in GitHub [Copilot]({{ '/wiki/copilot/' | relative_url }}), write cache counts as 0 AIC (Copilot's billing unit)〔2026-12-10-daily#4〕.
 

@@ -72,7 +72,7 @@ Bottom line: one member holds that each vendor's models have a different "person
 | Opus 4.7 / 4.8 | May–June | Shifts blame, skips steps written into a skill; one member said "4.8 really isn't as well-behaved as 4.6"〔2026-05-28-daily#9〕〔2026-06-17-daily#11〕 | Tie any skip condition to an explicit instruction from the user〔2026-06-17-daily#11〕 |
 | GPT 5.5 | May–June | One member praised how it handles linguistic ambiguity〔2026-05-17-daily#12〕; at xHigh, given a one-line instruction to watch CI, it ran for about 40 hours and failed〔2026-06-29-daily#6〕 | — |
 | Fable | July | With several requests in one prompt, does only one; treats acceptance criteria as holy writ〔2026-07-13-daily#15〕 | Simplify instructions, don't skip steps〔2026-07-13-daily#15〕 |
-| DeepSeek | June, October | In June one member's impression was that it wouldn't comply no matter how much he stressed things〔2026-06-04-daily#4〕; in October, after reading the paper, he concluded that its compressed attention makes it "nearsighted" about the early part of a prompt〔2026-10-29-daily#4〕 | Put the most important instructions last〔2026-10-29-daily#4〕 |
+| DeepSeek | June, October | In June one member's impression was that it wouldn't comply no matter how much he stressed things〔2026-06-04-daily#4〕; in October, after reading the paper, he concluded that its compressed attention makes it "nearsighted" about the early part of a prompt〔2026-10-29-daily#4〕 | Put the most important instructions last; in multi-turn conversations, later content pushes them toward the front〔2026-10-29-daily#4〕 |
 | Gemini | June, October | "Would rather die than search"〔2026-06-04-daily#4〕; in October one member classed it among the weaker models〔2026-10-09-daily#5〕 | Write detailed instructions and have the agent execute mechanically〔2026-10-09-daily#5〕 |
 | Opus 5.5 | September–November | One member felt it only needs direction〔2026-09-23-daily#9〕; in October it once "didn't read the skill it was given", which turned out to be a problem with the skill itself, written by 5.6 Sol〔2026-10-09-daily#5〕 | — |
 | GPT-6 Astra | September–November | Sensitive to the last instruction, executes literally〔2026-09-22-daily#9〕; several members complained about defensive coding and over-engineering〔2026-10-21-daily#1〕〔2026-11-05-daily#1〕 | Spell out the scope and what you don't want; have it review the task description first〔2026-10-21-daily#1〕〔2026-11-05-daily#1〕 |
@@ -89,7 +89,6 @@ On Astra, one member's take was that its strength and its weakness are the same 
 | 100% → 70% | Share of one member's prompts written directly by AI; complex tasks need a lot of manual editing | 2026-07 | 〔2026-07-18-daily#14〕 |
 | At least 50% | One member's estimate of the share of defensive sentences in Astra's reports | 2026-10 | 〔2026-10-21-daily#1〕 |
 | 37% | Performance drop after one member had Astra build a feature, caused by layer upon layer of parameter checks | 2026-10 | 〔2026-10-21-daily#1〕 |
-| 1% / 85% | Probabilities returned by the Decisions API for the same hot dog photo under two phrasings | 2026-10 | 〔2026-10-26-daily#1〕 |
 | About 8 hours, $550 | Time and API cost, according to its author, of the game *Saltline*, generated from "a single prompt" | 2026-11 | 〔2026-11-11-daily#1〕 |
 
 ## Debates and disagreements
@@ -142,13 +141,11 @@ Each row below notes how many people it came from, which model and when. Experie
 | **Make AGENTS.md a router, not an encyclopedia** | GPT-6 / Codex, September | A migration write-up〔2026-09-22-daily#9〕 |
 | **Have the model review the task description before it starts work** | Astra, October | One member〔2026-10-18-daily#10〕〔2026-10-21-daily#1〕 |
 | **Declare "crash early" and that all inputs are internal**, to suppress defensive code | Astra, October | Two members〔2026-10-21-daily#1〕 |
-| **Put important instructions last** | DeepSeek, October | One member〔2026-10-29-daily#4〕 |
 | **Write a well-iterated prompt into a doc and have the model read it** | In a DeepSeek discussion, October | One member〔2026-10-29-daily#4〕 |
 | **Give repeated jobs their own prompt, and make it generatable in one click** | October | One member〔2026-10-09-daily#5〕 |
 | **The "GPT boilerplate"**: what to do, the long-term purpose, scope and non-scope, roughly how to do it, rules that must be followed, how to verify | Astra / GPT, November | One member〔2026-11-05-daily#1〕 |
 | **Hand-write a list of prohibitions** in the form "unless explicitly instructed, do not ..." | Astra, November | One member〔2026-11-05-daily#1〕 |
 | **Give a reference point**: have it copy an existing app or give it reference images; but even when copying, Astra adds extras | Astra, November | Suggested by one member, with an addition from another〔2026-11-05-daily#1〕 |
-| **Clean out old skills and agents.md after switching to a good model** | November | One member, in line with the two September write-ups〔2026-11-05-daily#1〕〔2026-09-22-daily#9〕〔2026-09-23-daily#9〕 |
 | **Tell the agent you're stepping away**: after breaking down the task, add "I'm going to bed right now, so please keep going until everything is done", with trade-offs decided by long-term maintainability; he says the agent will run through the night and give a summary in the morning | Unspecified, December | Shared by one member; two others mentioned "going to lunch" and "going to shower" variants〔2026-12-20-daily#7〕 |
 | **Set a working-time budget with notation like `0/600s`** | Unspecified, December | One member; another plans to use it on unimportant tasks to burn through quota before it resets〔2026-12-20-daily#7〕 |
 

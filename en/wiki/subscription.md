@@ -24,7 +24,7 @@ For Codex quota and reset details see [Codex]({{ '/wiki/codex/' | relative_url }
 
 ### How tiers and prices have changed
 
-Bottom line: Anthropic first tightened its lower tiers in April and May, loosened limits under competition from May to July, and at the end of October renamed its tiers and dropped the 5-hour limit on the top one. OpenAI moved to linear pricing at the end of September; the multipliers it clarified on November 7 are Pro 100 at 10x, Pro 200 at 20x and Pro 500 at 50x. Among Chinese vendors, GLM raised prices and added a weekly limit in April; the others mainly suffer from plans that are hard to buy and limits that aren't transparent.
+Bottom line: Anthropic first tightened its lower tiers in April and May, loosened limits under competition from May to July, and at the end of October renamed its tiers and dropped the 5-hour limit on the top one. OpenAI announced linear pricing at the end of September, then on October 29 doubled usage on every Pro tier (which is how the old Pro 200 kept its 20x); since then it has been Pro 100 at 10x, Pro 200 at 20x and Pro 500 at 50x 〔2026-10-29-daily#1〕〔2026-11-08-daily#1〕. Among Chinese vendors, GLM raised prices and added a weekly limit in April; the others mainly suffer from plans that are hard to buy and limits that aren't transparent.
 
 **Claude**
 
@@ -44,15 +44,15 @@ The renaming email explained that the old "20x" referred to the 5-hour quota, wh
 
 | Date | Tiers and multipliers (relative to Plus) |
 |---|---|
-| May | A promotion raised Codex 5-hour usage on the $200 Pro plan to 25x; it expired on May 31 and went back to 20x 〔2026-05-30-daily#11〕〔2026-06-01-daily#11〕 |
 | September 10 | Demand for [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) was so high that new $200 Pro subscriptions and upgrades were paused; on the 13th a member said new accounts seemed able to sign up again 〔2026-09-10-daily#4〕〔2026-09-13-daily#1〕 |
-| September 29 | DevDay: Plus 1x, Pro 100 5x, Pro 200 10x, Pro 500 25x, i.e. each $20 buys one Plus worth of usage 〔2026-09-29-daily#1〕 |
-| September 30 | Compensation email: existing Pro 200 subscribers keep 20x until October 29 and get an extra 62,500 credits, expiring December 31 〔2026-09-30-daily#2〕 |
-| November 7 | Tibo clarified: Pro 100 10x, Pro 200 20x, Pro 500 50x, and no Pro tier has a 5-hour limit 〔2026-11-08-daily#1〕 |
-| Early November | According to Xinzhiyuan (a Chinese AI news outlet) relaying an OpenAI support page: individual plans now limit how many devices can log in; from December, ChatGPT and Codex on Plus/Pro/Business share one quota pool, metered by tokens 〔2026-11-01-daily#2〕 |
+| September 29 | DevDay announced linear pricing: Pro 100 5x, Pro 200 10x, Pro 500 25x (doubled a month later, see below) 〔2026-09-29-daily#1〕 |
+| September 30 | Compensation email: existing Pro 200 subscribers were originally to keep 20x until October 29, plus an extra 62,500 credits, expiring December 31 〔2026-09-30-daily#2〕 |
+| October 29 | Usage limits doubled on every Pro tier, and Pro 200 will no longer be cut 〔2026-10-29-daily#1〕; on November 7 Tibo clarified: Pro 100 10x, Pro 200 20x, Pro 500 50x, none with a 5-hour limit 〔2026-11-08-daily#1〕 |
+| Early November | According to Xinzhiyuan (a Chinese AI news outlet) relaying an OpenAI support page: individual plans now limit how many devices can log in 〔2026-11-01-daily#2〕 |
+| From December | ChatGPT and Codex on Plus/Pro/Business share one quota pool, metered by tokens (as stated in early November) 〔2026-11-01-daily#2〕; on December 25 one member's Pro 500 usage page already showed the two merged 〔2026-12-25-daily#1〕 |
 | December | One member, relaying the official docs: on Plus/Pro at Standard speed, GPT-6.3 Astra gets about 3 times the usage of 6.2 Astra; when paying with purchased credits, the two cost the same per unit 〔2026-12-20-daily#1〕 |
 
-DevDay's linear pricing ended the wholesale deal of the old Pro 200, where 10 times the monthly fee bought 20 times the usage, and people in the group immediately said they would switch to Claude 〔2026-09-29-daily#1〕.
+The DevDay plan ended the wholesale deal of the old Pro 200, where 10 times the monthly fee bought 20 times the usage, and people in the group immediately said they would switch to Claude 〔2026-09-29-daily#1〕; a month later Pro 200 got to keep its 20x 〔2026-10-29-daily#1〕.
 
 **Chinese and other vendors**
 
@@ -64,7 +64,7 @@ DevDay's linear pricing ended the wholesale deal of the old Pro 200, where 10 ti
 | Alibaba Cloud Bailian | July | Token Plan, metered uniformly in Credits | Usable in Claude Code and [Cursor]({{ '/wiki/cursor/' | relative_url }}); the old Coding Plan is being phased out 〔2026-07-18-daily#6〕 |
 | Doubao | June | Premium plan at 500 yuan/month | 10 times the quota of the standard plan 〔2026-06-24-daily#4〕 |
 | Grok | July–October | SuperGrok Heavy $300 ($99 for the first three months); in October, three tiers at $30/$100/$200 | In October the three tiers were labeled 4x/15x/50x of Plus 〔2026-07-30-daily#1〕〔2026-10-12-daily#2〕 |
-| Google AI | October–November | In October a member mentioned Ultra has $100 and $200 tiers; in November the $20 Pro plan didn't include Carbon and you needed the roughly $99 tier | From November 23, the $20 Pro plan can use Carbon too 〔2026-10-28-daily#2〕〔2026-11-21-daily#10〕〔2026-11-23-daily#4〕 |
+| Google AI | October–November | $20 Pro; in October a member mentioned Ultra has $100 and $200 tiers 〔2026-10-28-daily#2〕 | From November 23, the $20 Pro plan can use Carbon in Antigravity too; before that you needed the roughly $99 tier 〔2026-11-23-daily#4〕 |
 | Cursor | July | Tiers including $60 and $200 | Gives a 30-day quota outright, with no 5-hour or weekly limit 〔2026-07-11-daily#16〕〔2026-07-29-daily#8〕 |
 
 ### The 5-hour window and the weekly quota
@@ -73,7 +73,7 @@ Bottom line: what annoys people most about two stacked gates is not knowing how 
 
 - **Two stacked gates**: A news report forwarded in June said users had filed a class action against Anthropic over this, alleging that Max 20x actually gives only 6–8 times Pro's usage and Max 5x about 3.5 times, precisely because the 5-hour window is stacked on top of the weekly cap 〔2026-06-16-daily#7〕. The same month one member calculated that a week of Claude Max is worth about 8 five-hour windows; another said GPT's is about 5 〔2026-06-15-daily#21〕.
 - **Invisible limits**: In May one member found that ordinary Claude accounts also have an org-level monthly cap 〔2026-05-04-daily#7〕. On GLM's new plans, one member said good models are charged at triple rate during peak hours and the quota for the individual plan isn't transparent 〔2026-06-13-daily#6〕.
-- **When you hit the limit**: Claude used to stop dead at the limit; on July 12 a member saw Fable showing "-7% left" and still running 〔2026-07-12-daily#3〕. In July, Codex could keep going past the 5-hour limit by drawing on the weekly quota, and one member said it usually overran by about 10% before stopping 〔2026-07-11-daily#9〕; in September another reported it now stops hard at 0% 〔2026-09-04-daily#3〕.
+- **When you hit the limit**: Claude used to stop dead at the limit; on July 12 a member saw Fable showing "-7% left" and still running 〔2026-07-12-daily#3〕. In September a member reported that Codex used to run about 10% further after reaching 0%, but now stops hard at 0% 〔2026-09-04-daily#3〕.
 - **Auto-resume**: In May Claude Code added automatic continuation after the quota resets 〔2026-05-04-daily#7〕, and in September Codex added auto-resume when the window rolls over 〔2026-09-09-daily#6〕.
 - **The 5-hour limit on Plus**: On July 12 OpenAI temporarily removed the 5-hour limit for Plus/Business/Pro 〔2026-07-12-daily#2〕; on August 24 it announced the limit would return for Plus the next day, to smooth out load and keep casual users from using up a whole week at once 〔2026-08-24-daily#4〕.
 - **The cost of a weekly-only quota**: Grok's $30 tier has no 5-hour limit, and one member used up a week's quota in 5 hours 〔2026-07-30-daily#2〕; when Claude Ultra dropped the 5-hour limit, members worried about burning through a week in a day 〔2026-10-30-daily#1〕.
@@ -93,10 +93,15 @@ Global or wide-scale Claude resets:
 | July 15 | 5-hour and weekly quotas for everyone, almost at the same time as Codex 〔2026-07-15-daily#1〕 |
 | Early September | All Max users reset, citing the Fable 5.1 release plus a long weekend 〔2026-09-04-daily#3〕 |
 | September 22 | Raised the 5-hour limit for Pro/Max/Team and began offering bankable resets 〔2026-09-22-daily#12〕 |
-| November 10 | One full reset each for Pro/Max/Ultra/Team, to be used before December 10; accounts at least a year old got 3 extra Fable resets 〔2026-11-10-daily#3〕 |
-| December 21 | One free reset each for most existing users, handed out with the holiday promotion 〔2026-12-21-daily#1〕; it has to be clicked manually under "Settings > Usage", is valid until 23:59 Pacific on December 24, and expires after that 〔2026-12-22-daily#2〕 |
+| November 10 | One full reset each for Pro/Max/Ultra/Team; accounts at least a year old got 3 extra Fable resets 〔2026-11-10-daily#3〕 |
+| December 21 | One free reset each for most existing users, handed out with the holiday promotion 〔2026-12-21-daily#1〕; it had to be claimed manually, and the window closed on December 24 〔2026-12-22-daily#2〕 |
 
-OpenAI's pattern, in brief (details in [Codex]({{ '/wiki/codex/' | relative_url }})): bankable reset cards appeared in June 〔2026-06-17-daily#4〕; in July it reset repeatedly on user-count milestones, and one member counted 8 resets in 6 days 〔2026-07-15-daily#1〕; from August 18 you could pay for an instant reset, $80 on the $200 tier and $8 on the $20 tier 〔2026-08-18-daily#2〕; by the digest's count in October, Codex reset on average every 2.6 days that month 〔2026-10-22-daily#2〕; in November, after the person in charge changed, one member said Codex hadn't reset in a long time 〔2026-11-08-daily#1〕; on December 14 and 15 there were two more resets in a row, with uneven coverage: one member's entire team seats were reset while personal accounts around them weren't, and they guessed it was rolling out by seat; another member had four accounts and none of them got either reset 〔2026-12-15-daily#6〕; as of the evening of December 24 there had been no reset 〔2026-12-24-daily#8〕, then on the 25th the Christmas reset arrived and Tibo announced a second one for the next day 〔2026-12-25-daily#1〕; for the daily resets after that, see [Codex]({{ '/wiki/codex/' | relative_url }}) 〔2026-12-26-daily#1〕〔2026-12-27-daily#3〕.
+For OpenAI, only the rhythm is listed here; for each individual reset see [Codex]({{ '/wiki/codex/' | relative_url }}):
+
+- **June–July**: Bankable reset cards appeared in June 〔2026-06-17-daily#4〕; in July it reset repeatedly on user-count milestones, and one member counted 8 resets in 6 days 〔2026-07-15-daily#1〕.
+- **From August 18**: You can pay for an instant reset, $80 on the $200 tier and $8 on the $20 tier 〔2026-08-18-daily#2〕.
+- **October–November**: By one member's count on October 21, resets came every 2.6 days on average during the "28-day challenge" 〔2026-10-21-daily#2〕; in early November one member said it hadn't reset in a long time 〔2026-11-08-daily#1〕.
+- **December**: Resets became frequent again; for the rounds on the 1st, 11th, 19th and others see the Codex page 〔2026-12-02-daily#2〕〔2026-12-11-daily#1〕〔2026-12-19-daily#6〕. On the 14th and 15th there were two in a row with uneven coverage: one member's entire team seats were reset, while another had four accounts and none of them got either one 〔2026-12-15-daily#6〕. After the Christmas reset on the 25th, resets continued for several days in a row 〔2026-12-25-daily#1〕〔2026-12-26-daily#1〕〔2026-12-27-daily#3〕.
 
 Other vendors: xAI reset all users' usage when it open-sourced Grok Build in July 〔2026-07-15-daily#3〕; in October Kimi apologized for K3.1's rate limiting and unnecessary quota consumption and credited 25% of the monthly quota 〔2026-10-25-daily#3〕; Google's [Antigravity]({{ '/wiki/antigravity/' | relative_url }}) reset Gemini quotas on November 18, 23 and 25 in a row 〔2026-11-26-daily#2〕, and once more on December 24 〔2026-12-24-daily#8〕. One member said they hadn't planned to renew GPT, but kept it after seeing they still had three reset cards 〔2026-09-09-daily#18〕.
 
@@ -115,12 +120,12 @@ Bottom line: the answer flipped over time. From May to July several members said
 |---|---|
 | May | During the double-usage promotion Codex was "generous and filling"; one member said the same work used half of Claude Code's quota while barely scratching Codex's 〔2026-05-04-daily#7〕〔2026-05-05-daily#6〕 |
 | July | One member said Codex that month was "almost a 100X subsidy"; another calculated that maxing out the weekly quota was cheaper than K3 〔2026-07-11-daily#9〕〔2026-07-21-daily#9〕 |
-| Early October | Forwarded calculation: the $200 Claude plan is worth about $3,400/week and the $200 Codex plan about $1,700/week (API equivalent) 〔2026-10-05-daily#3〕 |
+| Early October | Forwarded calculation: the $200 Claude plan is worth about $3,400/week and the $200 Codex plan about $1,700/week (API equivalent); it put the cost of GPT-6 Astra at the time at about 5 times that of Opus 5.5, so with that factored in, the real gap in how long they last is 10x 〔2026-10-05-daily#3〕 |
 | October 10 | One member, switching only the model inside Claude Code, also found the Codex subscription ran out faster 〔2026-10-10-daily#1〕 |
 | November 20 | One member said the Opus usage in Gemini's $100 tier is less than in Claude's $20 tier 〔2026-11-20-daily#7〕 |
 | November 25 | After GPT-6.2 launched, billing applied the wrong discount; once fixed, Astra hit the limit 40% faster and [Sol]({{ '/wiki/gpt-sol/' | relative_url }}) 25% faster 〔2026-11-25-daily#1〕 |
 | December 12 | In the first few days after GPT-6.3 Astra launched, several members ran it for hours straight and their weekly quota dropped only 1%–4%; one member later noticed consumption speeding up and suspected a billing bug tied to the reset 〔2026-12-12-daily#1〕 |
-| December 20 | One member, converting at API prices, put the Pro 200 weekly quota at about $3,000 at launch and about $1,500 now; another thought the first day had simply been miscounted 〔2026-12-20-daily#1〕 |
+| December 20 | Members argued over whether the 6.3 Astra quota had been cut in half; see "Debates and Disagreements" 〔2026-12-20-daily#1〕 |
 | December 24 | During Claude's double-quota period, one member said "I already can't use up Claude's 2x"; the same day, two other members were running low on Codex quota or had run out 〔2026-12-24-daily#8〕 |
 | December 26–27 | During Codex's daily resets, impressions went to both extremes. Slow burn: one member on the $200 tier ran nonstop for 24 hours and used only 35%, and another hadn't used even 1% after a reset. Fast burn: one on the $100 tier hit the bottom quickly and suspected the quota had shrunk, and another felt it had been losing value over the past two weeks, with the $200 tier now getting less done than the $100 tier used to 〔2026-12-26-daily#1〕〔2026-12-27-daily#3〕 |
 
@@ -152,15 +157,11 @@ Bottom line: the same plan varies a lot in price across regions and channels, an
 
 | Number | Meaning | Date | Source |
 |---|---|---|---|
-| About $2,000 → $1,200 | API equivalent of a week of Claude quota, as observed by one member | May | 〔2026-05-07-daily#2〕 |
-| $80 / $8 | Single paid reset on the Codex $200 / $20 tiers | From August 18 | 〔2026-08-18-daily#2〕 |
 | $25 | Single instant reset on US Pro 100 | October 3 | 〔2026-10-03-daily#5〕 |
-| 53 resets, every 6.9 days on average | Historical reset count and interval tracked by codex-resets.com | September 22 | 〔2026-09-22-daily#12〕 |
+| 69 resets, typical interval about 2.3 days | Global Codex resets tracked by the third-party site tiboreset.com (since September 17, 2025; another 16 banked resets are counted separately). The typical interval is the site's own measure, not an average; dividing the total number of days gives an average of about 6.8 days | As of late December | 〔2026-12-27-daily#3〕 |
 | $640–840 vs $820–1,370 | One member's own measurement of the weekly quota's API equivalent on the Claude Code $100 tier and the Codex $500 tier | October 8 | 〔2026-10-08-daily#4〕 |
 | ¥11.65 vs ¥9.95 | Price per 1x of quota on Kimi's ¥699 tier vs its ¥199 tier; the pricier tier is actually more expensive per unit | July | 〔2026-07-18-daily#8〕 |
 | About 80M tokens/week | Weekly quota of Grok's $30 tier, worth $42.56 at official prices | July | 〔2026-07-30-daily#2〕 |
-| 25% of monthly quota | Kimi's compensation for overcharging quota on K3.1 | October | 〔2026-10-25-daily#3〕 |
-| $6 → $1.5 | API equivalent of each 1% of weekly quota on Antigravity CLI after adding `--agent` | November | 〔2026-11-29-daily#3〕 |
 | 11.5× / 23× / 23.7× | From an AI-estimated table: ratio of full-quota API equivalent to annual fee for Plus / Pro 100 / Pro 200 (estimates) | December 13 | 〔2026-12-13-daily#2〕 |
 | $1,492–2,659 | One member's day-by-day API-price conversion of a full Pro 200 weekly quota (6.3 Astra) | December 12–20 | 〔2026-12-20-daily#1〕 |
 
@@ -219,11 +220,11 @@ On December 21 an interview piece described a student who paid for the $200 Pro 
 - **Don't bet on an official reset**: One member gambled on a Christmas reset and used up their reset card for the 26th early; by the evening of December 24 it still hadn't come, with 4 days to go until their natural reset 〔2026-12-24-daily#8〕. The Christmas reset only arrived the next day 〔2026-12-25-daily#1〕.
 - **Leave always-on agents a fallback**: In December one member ran out of quota on every account and couldn't do anything after that. Another member sets a model order for each session, so when one quota runs out it switches to the next automatically and only stops once every subscription is used up; another suggested falling back to an API plus [DeepSeek]({{ '/wiki/deepseek/' | relative_url }}) Flash 〔2026-12-26-daily#6〕.
 - **Letting Codex use resets for you has a threshold**: Once you allow Codex to use a card for you within a conversation, it only kicks in when 10% or less of your quota is left 〔2026-10-22-daily#2〕.
-- **Follow official announcements**: One member built an email alert service that watches Tibo's tweets 〔2026-09-12-daily#13〕, and codex-resets.com tracks historical resets 〔2026-09-22-daily#12〕.
+- **Follow official announcements**: One member built an email alert service that watches Tibo's tweets 〔2026-09-12-daily#13〕, and codex-resets.com 〔2026-09-22-daily#12〕 and tiboreset.com 〔2026-12-27-daily#3〕 track historical resets.
 - **Use the renewal rules**: ChatGPT auto-renewal doesn't reset the quota, but paying again after the plan expires does, though unused quota is forfeited at expiry 〔2026-11-09-daily#11〕; in September one member found that upgrading to $200 triggers a reset immediately 〔2026-09-04-daily#3〕.
 - **Claude reset cards may trigger KYC**: In November one member warned that using an Anthropic reset card can also bring up identity verification, and another confirmed it happens 〔2026-11-15-daily#7〕; for account risks see [Claude Account Bans]({{ '/wiki/claude-ban/' | relative_url }}).
 - **Set a cap on extra usage**: In April one member hit the 5-hour limit and burned through $200 of extra usage, luckily with a cap set 〔2026-04-17-daily#13〕; the API credit bundled with a ChatGPT subscription can also be driven negative by a single Pro model task 〔2026-11-24-daily#5〕.
-- **Don't turn a subscription into an API for other clients**: One member did this with magpie and got their Antigravity account banned 〔2026-11-30-daily#1〕; on the GLM Coding Plan, a member had AI analyze how to bypass the client check and got their IP banned 〔2026-06-23-daily#10〕.
+- **Don't turn a subscription into an API, and don't bypass client checks**: One member each on Antigravity and the GLM Coding Plan got banned for this, the first by account and the second by IP; see above for what happened 〔2026-11-30-daily#1〕〔2026-06-23-daily#10〕.
 - **Before using Persistent mode, ask whether you have a verifier**: The description on GPT-6.3 Astra's Persistent mode toggle itself says you'll hit usage limits faster; third-party data cited in one article showed that on an aggregate leaderboard with no automatic verifier, it spent three times as much and scored lower rather than higher 〔2026-12-13-daily#2〕.
 - **Burning a week's quota in one day may get you logged out**: In December one member found that every time they used up a week's quota in a single day, OpenAI would log that computer out the next day for "detecting unusual activity" 〔2026-12-13-daily#2〕.
 - **Keep company and personal accounts separate**: When paying for ChatGPT Business with an Amex offer, one member warned never to merge it with your personal account 〔2026-05-14-daily#5〕.
@@ -238,6 +239,6 @@ On December 21 an interview piece described a student who paid for the $200 Pro 
 | 2026-07 | OpenAI ran repeated global resets around the GPT-5.6 launch and user-count milestones, and Anthropic followed 〔2026-07-09-daily#4〕〔2026-07-15-daily#1〕 |
 | 2026-08 | Codex introduced paid resets 〔2026-08-18-daily#2〕; a SuperGrok Heavy discount had members working out how to milk it 〔2026-08-16-daily#1〕 |
 | 2026-09 | GPT-6 Astra demand was so high that new Pro 20x subscriptions were paused 〔2026-09-10-daily#4〕; DevDay moved to linear pricing and several members considered switching to Claude 〔2026-09-29-daily#1〕 |
-| 2026-10 | A forwarded calculation said the $200 Codex tier lasts only about a tenth as long as Claude at the same price, and several members switched to Claude 〔2026-10-05-daily#3〕; Claude Max 20x was renamed Ultra 〔2026-10-30-daily#1〕 |
-| 2026-11 | OpenAI limited device counts on individual plans and announced that ChatGPT and Codex would share a pool from December 〔2026-11-01-daily#2〕; Anthropic gave everyone a full reset 〔2026-11-10-daily#3〕; Antigravity CLI charged quota at 4x for `--agent`, which Google later said had been reverted 〔2026-11-29-daily#3〕 |
-| 2026-12 | For the first few days after GPT-6.3 Astra launched, the quota seemed impossible to use up 〔2026-12-12-daily#1〕; on the 14th and 15th OpenAI ran two more resets that didn't reach everyone 〔2026-12-15-daily#6〕; on the 20th members argued over whether the Astra quota had been cut in half 〔2026-12-20-daily#1〕; on the 21st Claude announced a limited-time quota boost of up to double 〔2026-12-21-daily#1〕; on the 25th Codex had its Christmas reset, followed by daily resets over the next few days 〔2026-12-25-daily#1〕〔2026-12-26-daily#1〕〔2026-12-27-daily#3〕 |
+| 2026-10 | A forwarded calculation said the $200 Claude tier lasts much longer than Codex at the same price, and several members switched to Claude 〔2026-10-05-daily#3〕; OpenAI doubled usage on every Pro tier, and the $200 tier would no longer be cut 〔2026-10-29-daily#1〕; Claude Max 20x was renamed Ultra 〔2026-10-30-daily#1〕 |
+| 2026-11 | OpenAI reportedly limited device counts on individual plans, with ChatGPT and Codex to share a pool from December 〔2026-11-01-daily#2〕; Anthropic gave everyone a full reset 〔2026-11-10-daily#3〕; Antigravity CLI charged quota at 4x for `--agent`, which Google later said had been reverted 〔2026-11-29-daily#3〕 |
+| 2026-12 | For the first few days after GPT-6.3 Astra launched, the quota seemed impossible to use up 〔2026-12-12-daily#1〕; on the 20th members argued over whether the Astra quota had been cut in half 〔2026-12-20-daily#1〕; on the 21st Claude announced a limited-time quota boost of up to double 〔2026-12-21-daily#1〕; on the 25th Codex had its Christmas reset, followed by daily resets over the next few days 〔2026-12-25-daily#1〕〔2026-12-26-daily#1〕〔2026-12-27-daily#3〕 |

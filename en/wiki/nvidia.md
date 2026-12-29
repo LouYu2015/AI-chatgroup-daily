@@ -35,7 +35,7 @@ Bottom line: in the second half of 2026, NVIDIA card news in the digests was mos
 | Dell B300 (3T configuration) | Late September | Someone on WeChat Moments was offering near-stock units with four-week delivery at 10.5 million per unit (the digest doesn't give a currency), in a batch of 64; MSRP is over $500,000〔2026-09-29-daily#14〕 |
 
 - **RTX Spark vs. DGX Spark**: in late May @Innocent Raccoon estimated the RTX Spark's bandwidth at about 600G, higher than the 290G of the DGX Spark (128GB model) at the time, and was glad not to have bought a DGX Spark; another member asked, "isn't running big models on Windows just asking for pain?"〔2026-05-31-daily#6〕.
-- **Why the 3060 is back**: the reasons passed along were threefold: Samsung's 8nm process doesn't compete with the 50 series for TSMC capacity, GDDR6 avoids the GDDR7 bottleneck, and fewer memory chips keep the cost low. The member who forwarded this also warned that anyone who wants a 50-series card should buy soon, since capacity would be cut further in the second half of the year〔2026-08-26-daily#7〕.
+- **Why the 3060 is back**: the reasons passed along were threefold: Samsung's 8nm process doesn't compete with the 50 series for TSMC capacity, GDDR6 avoids the GDDR7 bottleneck, and fewer memory chips keep the cost low. The member who forwarded this also warned at the time that anyone who wants a 50-series card should buy soon, since capacity would be cut further in the second half of the year〔2026-08-26-daily#7〕.
 - **LPDDR5 is tight too**: in October @Attentive Panda judged that local deployment is catching on faster than expected, and that LPDDR5 capacity is being squeezed by DGX Spark and robotics; one member said their company could barely even get AGX Thor anymore〔2026-10-02-daily#3〕.
 - **The B300 futures price gap**: in the same section another member said spot units usually go for around 14 million, and someone else estimated monthly rent per unit at 220,000–250,000〔2026-09-29-daily#14〕.
 
@@ -105,6 +105,8 @@ Bottom line: from admitting the affair to being reinstated took about two weeks.
 
 ### Can NVIDIA manage without Jensen Huang
 
+All of the views below predate the November 23 news of his reinstatement.
+
 - **Not much impact**: @Steady Dolphin thought NVIDIA would keep running fine without Jensen, unlike Musk and SpaceX〔2026-11-08-daily#10〕; @Candid Parrot said "the demand is there; it has nothing to do with who's CEO"〔2026-11-11-daily#9〕.
 - **A serious blow**: a forwarded analysis argued that his flat management style (more than 60 direct reports, no COO) and his grip on CoWoS capacity would be hard to replace, and that without him the cloud providers would gain bargaining leverage〔2026-11-11-daily#9〕. One member wasn't optimistic about Kress, saying she had always opposed circular financing, and if she voiced that opposition on an earnings call the stock would crash and a string of companies would get trampled in the stampede; another member's take was that "CFOs who become CEO basically never work out"〔2026-11-14-daily#2〕.
 - **After the November 17 earnings**: @Warm Zebra's verdict was that revenue and profit had doubled, and they had "slaughtered the ox that lays golden eggs" (the Chinese for "ox" here, 黄牛, starts with Huang's surname); @80-HD noticed the stock barely moved〔2026-11-17-daily#3〕.
@@ -121,9 +123,8 @@ Bottom line: from admitting the affair to being reinstated took about two weeks.
 
 ## Practical tips
 
-- **Don't count on the DGX Spark 128GB getting cheaper**: in October the older 128GB model had already gone up to around $7,000 and was sold out in many places. One member said once the stock is gone there won't be any more; another had wanted to wait for a price drop because of the low bandwidth, and it never came. The new 64GB version has an MSRP of $4,999, with half the memory and 273 GB/s of bandwidth per unit〔2026-10-02-daily#3〕.
+- **Don't count on the DGX Spark 128GB getting cheaper**: in October the older 128GB model had already gone up to around $7,000 and was sold out in many places. One member said once the stock is gone there won't be any more; another had wanted to wait for a price drop because of the low bandwidth, and it never came. The new 64GB version is cheaper, but has half the memory〔2026-10-02-daily#3〕.
 - **Before comparing rental prices, work out what's included**: in June, when @Cautious Grizzly used GPT for an estimate, the comparison listed cheap-cloud H100s at about $2–4/h and hyperscaler-managed ones at $7–12+; big contracts also include the cluster, SLA and priority delivery〔2026-06-05-daily#2〕.
-- **Verify discontinuation news first**: in October Dexerto said the 5090 had been discontinued, and one member pointed out this was only a rumor〔2026-10-12-daily#7〕.
 - **During the crisis, check the original source behind "breaking news"**: the post on Futu (a Chinese brokerage app) saying "the board removed Jensen Huang" was just commentary, and Barchart's "Jensen Huang fired" was based on WSJ's "preparing to replace"〔2026-11-11-daily#9〕; the "employee open letter" was immediately judged fake by two members, and another thought it was adapted from the 2023 [OpenAI]({{ '/wiki/openai/' | relative_url }}) open letter〔2026-11-13-daily#1〕; one member judged the "CNN beef brisket" screenshot (claiming he made employees taste-test new brisket in the cafeteria) to be fake news〔2026-11-16-daily#5〕.
 - **Watch the sourcing of long articles**: for several long-reads forwarded to the group during the crisis, the digests noted that they relied on anonymous sources, were the author's own speculation, or were entirely AI-generated〔2026-11-13-daily#2〕〔2026-11-15-daily#11〕〔2026-11-15-daily#12〕.
 

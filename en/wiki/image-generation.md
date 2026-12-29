@@ -3,7 +3,7 @@ layout: wiki
 title: Image Generation
 wiki_id: image-generation
 kind: concept
-updated: 2026-12-19
+updated: 2026-12-20
 permalink: /wiki/image-generation/
 ---
 
@@ -11,15 +11,15 @@ When the group talks about "image generation," it mostly means creating and edit
 
 | Item | Details |
 |---|---|
-| Group's main tool | The GPT Image family (Image-2 in April, 2.5 in September); one member said that after Image-2 came out he hadn't used Gemini for images in a long time〔2026-05-13-daily#12〕 |
+| Group's main tool | The GPT Image family (Image-2 in April, 2.5 in September, and 2.6 already mentioned in the December digests〔2026-12-08-daily#6〕); one member said that after Image-2 came out he hadn't used Gemini for images in a long time〔2026-05-13-daily#12〕 |
 | Most praised for | Precise edits that follow instructions, and accurate text; at launch, members said its edits were more reliable than Nano Banana's〔2026-04-21-daily#4〕〔2026-04-22-daily#1〕 |
-| Price reference | GPT-Image-2 at the low tier: about ¥0.01 per 4K image; Seedream 5.0 Pro: ¥0.3–0.6 per image〔2026-05-10-daily#7〕〔2026-07-08-daily#5〕 |
+| Price reference | In May, GPT-Image-2 at the low tier: about ¥0.01 per 4K image; in July, Seedream 5.0 Pro: ¥0.3–0.6 per image〔2026-05-10-daily#7〕〔2026-07-08-daily#5〕 |
 | Main pain points | Characters stop looking like themselves after a change of scene or pose; copyrighted characters such as Elsa get refused; spatial layouts come out wrong〔2026-10-28-daily#7〕〔2026-05-13-daily#13〕〔2026-10-08-daily#13〕 |
-| Loosest moderation | Grok: it produced an Elsa line drawing on the first try after both GPT and Gemini refused〔2026-05-14-daily#10〕 |
+| Loosest moderation | In May, Grok: it produced an Elsa line drawing on the first try after both GPT and Gemini refused〔2026-05-14-daily#10〕 |
 
 ## What the group says about each model
 
-Bottom line: the GPT Image family is the default choice; some members use Grok to get around strict moderation; there has been little Gemini-specific feedback since May; on the open-source side, Qwen-Image-2.1 has been discussed since September, and MiniMax H3 showed up in November. Most of the opinions below come from a single member, and the "When" column is the date of that discussion.
+Bottom line: the GPT Image family is the default choice; some members use Grok to get around strict moderation; there has been little Gemini-specific feedback since May, with a comparison of Nano Banana 3 only arriving in December; on the open-source side, Qwen-Image-2.1 has been discussed since September, and MiniMax H3 showed up in November. Most of the opinions below come from a single member, and the "When" column is the date of that discussion.
 
 | Model | When | What the group said |
 |---|---|---|
@@ -29,6 +29,7 @@ Bottom line: the GPT Image family is the default choice; some members use Grok t
 | GPT Image 2.5 | September | Officially pitched as faster with consistent multi-turn edits; one member found it kept things consistent when layering UI elements onto a photo〔2026-09-08-daily#6〕 |
 | GPT image generation | October | Far better than Grok at keeping a character consistent across outfit changes; still drew an optical layout diagram crooked〔2026-10-28-daily#7〕〔2026-10-08-daily#13〕 |
 | Nano Banana 2 | April–May | Tends to fall apart over multiple rounds of edits; for slides, results were close to Image-2 at the low tier, at ¥0.15 vs. ¥0.01 per image〔2026-04-22-daily#1〕〔2026-05-10-daily#7〕 |
+| Nano Banana 3 | December | Compared with version 2 on the same prompt: one member found the text clearer but still not as good as Image 2.6; another counted the typos and found there were actually more of them〔2026-12-08-daily#6〕. On December 20, another member said that for 3D reference images, 2.6 is slightly behind it at filling in unseen parts and keeping structure plausible〔2026-12-20-daily#5〕 |
 | Gemini Image Flash | May | While using it for labeling, one member caught it quietly altering images instead of following the prompt〔2026-05-13-daily#12〕 |
 | Grok (SuperGrok) | May | Loose moderation; strict on real people, easygoing on anime-style art〔2026-05-14-daily#10〕 |
 | Grok Imagine Image2 | August | Reports ranked it second only to GPT-Image-2; one member said its approach borrowed from Reve 2.0〔2026-08-11-daily#4〕 |
@@ -46,7 +47,7 @@ Bottom line: at the April launch, members were won over by its editing and text 
 
 - **Edits do what you ask**: at launch, one member said Image-2 follows fine-grained edit instructions far better than competitors and is "addictive to play with"; another said "its edit following is really strong"〔2026-04-21-daily#4〕〔2026-04-22-daily#1〕. In an example shared in June, it changed the word "frontend" to "backend" in a meme and swapped in a beefier cat as asked, without changing the style; the member who shared it praised how accurately it understood the request〔2026-06-23-daily#15〕.
 - **Texture detail**: images in the style of handwritten textbook notes were detailed down to the paper texture; members guessed that photos people upload when asking for homework help had been used as training data〔2026-04-22-daily#12〕.
-- **Cheap**: in May, one member found that a 4K image at the low tier cost only about ¥0.01; for slides with charts and text it was almost as good as Nano Banana 2 at ¥0.15 per image, and it failed less often than Gemini Flash〔2026-05-10-daily#7〕.
+- **Cheap**: in May, one member found that a 4K image at the low tier cost only about ¥0.01, and it failed less often than Gemini Flash; whether the quality is good enough is disputed (see below)〔2026-05-10-daily#7〕.
 - **Built into tools**: at the end of April, Codex plans started including image generation, which can be called directly during a task at no extra charge〔2026-04-26-daily#9〕.
 
 ### Character consistency is still unsolved
@@ -55,7 +56,6 @@ Bottom line: one member's experience in October was that changing only the outfi
 
 - **Changing only the outfit works almost 100% of the time**: this was one member's experience doing outfit changes on a fixed character; changing scene and pose, or sending several instructions at once, is what most often goes wrong〔2026-10-28-daily#7〕.
 - **Profile pictures drift toward someone else**: in May, one member said that changing either the hairstyle or the resolution turned the face into someone else's. The workaround was to generate the head and body separately and then combine them, but with more steps the face gradually got "beautified"〔2026-05-10-daily#7〕.
-- **Two camps on the fix**: an AI's suggestion was identity-conditioning methods such as FaceID / Identity Adapter, PhotoMaker V2 and PuLID. Another member argued there's no need to train a LoRA: try GPT image generation with a single reference image first, since the latest models are specifically optimized for consistency〔2026-10-28-daily#7〕.
 - **Open-source side**: a community post said that Qwen-Image-2.1 duplicates the character when given multiple reference images, and gets locked into the original angle when given just one; MiniMax H3 clearly won on this. The post had only one set of samples, and some people objected that the comparison was unfair〔2026-11-10-daily#10〕.
 
 ### Moderation and copyright
@@ -86,8 +86,6 @@ Bottom line: members use image generation as a "draw it first, then build it" de
 | ¥0.3 / ¥0.6 | Seedream 5.0 Pro per image (1K and below / 2K and above) | July | 〔2026-07-08-daily#5〕 |
 | $30 | The SuperGrok tier that includes Grok Imagine Image2 | August | 〔2026-08-11-daily#4〕 |
 | 50% | Speedup of Flare, the mid-tier option in the GPT Image 2.5 API | September | 〔2026-09-08-daily#6〕 |
-| 24 seconds | Qwen 2.1 running locally on an M5 Max: one image at 768 resolution, 8 steps | October | 〔2026-10-28-daily#8〕 |
-| 62.2 seconds | Same machine: editing one image at 1024 resolution, 8 steps | October | 〔2026-10-28-daily#8〕 |
 
 Eight local Qwen 2.1 test runs ("fa" means flash attention on; M5 Max with a 40-core GPU and 128GB unified memory, stable-diffusion.cpp + Metal; times include startup and model loading)〔2026-10-28-daily#8〕:
 
@@ -111,8 +109,8 @@ Eight local Qwen 2.1 test runs ("fa" means flash attention on; M5 Max with a 40-
 
 ### Specialized methods or just a newer model for consistency?
 
-- **Use a specialized method**: an identity adapter makes identity a condition at inference time, which avoids a LoRA also learning the hairstyle, clothing and lighting〔2026-10-28-daily#7〕.
-- **Just use GPT**: try a single reference image first; the latest models are specifically optimized for consistency, and the promo video showed the same person against constantly changing backgrounds〔2026-10-28-daily#7〕.
+- **Use a specialized method**: an AI's suggestion was FaceID / Identity Adapter, PhotoMaker V2, PuLID and the like, using an identity adapter to make identity a condition at inference time, which avoids a LoRA also learning the hairstyle, clothing and lighting〔2026-10-28-daily#7〕.
+- **Just use GPT**: one member argued there's no need to train a LoRA: try a single reference image first, since the latest models are specifically optimized for consistency, and the promo video showed the same person against constantly changing backgrounds〔2026-10-28-daily#7〕.
 
 ### Do generated images crowd out imagination?
 
@@ -150,7 +148,7 @@ The December digests recorded two attempts at AI-made comics, with mixed reviews
 | Month | Main changes |
 |---|---|
 | 2026-04 | GPT-Image-2 rolls out to everyone with an API; the whole group starts making otome-game posters〔2026-04-21-daily#4〕〔2026-04-21-daily#13〕; at month's end, Codex plans add image generation〔2026-04-26-daily#9〕 |
-| 2026-05 | Tests show Image-2's low tier at about ¥0.01 per 4K image〔2026-05-10-daily#7〕; GPT and Gemini refuse a copyrighted character, Grok lets it through〔2026-05-13-daily#13〕〔2026-05-14-daily#10〕 |
+| 2026-05 | GPT and Gemini refuse a copyrighted character, Grok lets it through〔2026-05-13-daily#13〕〔2026-05-14-daily#10〕 |
 | 2026-06 | DeepMind's Vision Banana paper: a pure image-generation model beats specialist models at segmentation and depth estimation〔2026-06-08-daily#5〕 |
 | 2026-07 | Seedream 5.0 Pro opens for API use〔2026-07-08-daily#5〕; an AI photo wins first prize in a local photography contest and is then publicly called out〔2026-07-14-daily#14〕 |
 | 2026-08 | Grok Imagine Image2 launches; Grok subscriptions can generate images through the CLI〔2026-08-11-daily#4〕〔2026-08-10-daily#7〕 |

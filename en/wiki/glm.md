@@ -14,18 +14,16 @@ GLM is Zhipu's family of open-weight models. In the group, people mostly use it 
 | Current status | GLM-5.4 appeared in the Z.AI Coding Plan menu on November 23, with image/video/PDF input and 1M context〔2026-11-23-daily#7〕; in the September–November digests, the member using GLM daily was on GLM-5.3-Flash (the same member both times)〔2026-09-29-daily#12〕〔2026-11-24-daily#7〕 |
 | Price | On OpenRouter, GLM-5.2 cost $0.91 input / $2.86 output per million tokens in July〔2026-07-06-daily#16〕; in August one provider cut that by 95% to $0.07 / $0.22〔2026-08-10-daily#2〕; for the Coding Plan, see the table below |
 | What the group uses it for | Examples (all from the same heavy user): main daily coding model〔2026-07-02-daily#13〕, regular blog writing〔2026-07-05-daily#16〕, AI news research〔2026-09-29-daily#12〕, batch tagging〔2026-11-24-daily#7〕; other members switched to it when they ran out of quota elsewhere〔2026-07-02-daily#13〕〔2026-07-24-daily#24〕 |
-| Main complaints | Zhipu's own channels are slow: the same GLM-5.3-Flash weights ran at 20 tps on the Coding Plan and 70 tps on Ollama Cloud〔2026-09-04-daily#6〕; 5.2 can't read images, which hurts for frontend work〔2026-06-17-daily#8〕〔2026-06-20-daily#6〕 |
+| Main complaints | Zhipu's own channels are slow: the same GLM-5.3-Flash weights ran at 20 tps on the Coding Plan and 70 tps on Ollama Cloud〔2026-09-04-daily#6〕; 5.2 can't read images, but 5.4 supports image input〔2026-06-17-daily#8〕〔2026-11-23-daily#7〕 |
 | Choosing a channel | In late June one member said repeatedly that GLM on Ollama Cloud was 5–10x faster than the official service, and another also found it fast on Ollama〔2026-06-26-daily#3〕〔2026-06-28-daily#7〕; for a comparison of plan tiers, see [Subscriptions and Quotas]({{ '/wiki/subscription/' | relative_url }}) |
 
 ## Current assessment
 
-Over the last two months (late September to November) there hasn't been much GLM talk in the group: mainly daily use and local deployment of GLM-5.3-Flash, plus the GLM-5.4 launch. No new overall verdict has emerged.
+From late September to November there wasn't much GLM talk in the group: mainly daily use and local deployment of GLM-5.3-Flash, plus the GLM-5.4 launch. No new overall verdict emerged.
 
 - **GLM-5.3-Flash as a daily driver**: In late September one member said he uses it every day for AI news research〔2026-09-29-daily#12〕. In November the same member hosted it on a 512GB M5 Ultra Mac Studio, getting 65.6 t/s decode and 1663 t/s prefill. His own verdict: "right on the line between usable and not usable." It was more reliable than [Qwen 3.8]({{ '/wiki/qwen/' | relative_url }}) and suited his tagging task, but still too slow for the volume of work〔2026-11-24-daily#7〕.
 - **GLM-5.4 just launched, with only one line of feedback**: On November 23 a member found the Coding Plan had "suddenly stopped working." Another member looked into it and concluded it was a transient Z.ai server-side failure during the 5.4 rollout window; it recovered on its own after 15:00, with occasional disconnects that a retry fixes. One member tried it in [OpenCode]({{ '/wiki/opencode/' | relative_url }}) and found it "really slow"〔2026-11-23-daily#7〕.
 - **GLM-5.3 enters security and industry discussions**: On September 29 Anthropic's Frontier Red Team published a report saying GLM-5.3's ability to build end-to-end exploits is close to Claude Mythos Preview, with bypass rates of 64%–100% for simple attacks〔2026-09-29-daily#5〕. In November a company continued training on top of GLM-5.3 to produce Hydrogen-1.0, a 753B science model, and released its weights〔2026-11-04-daily#6〕.
-
-Earlier, in August, one member's overall take on GLM-5.3-Flash was that it's "usable as a main model," while the complaints at the time were speed and hallucination; see the version table and the disputes below.
 
 ## Versions and channels
 
@@ -67,8 +65,6 @@ The group has two explanations for the speed gap between channels, and they poin
 | International version | One member said $150/month〔2026-06-15-daily#19〕 | June |
 | Max weekly cap | One member measured about 0.8–1B tokens/week; another said usage counts triple at peak hours〔2026-06-13-daily#6〕 | June |
 | Old Lite plan | No weekly cap; one member could use 300–500M tokens a week〔2026-06-13-daily#6〕 | June |
-| Hangzhou citywide Coding program | Pro quarterly pass costs ¥903.84 after subsidy, annual pass ¥3,163.44; Shangcheng District businesses get a 55% subsidy on annual passes〔2026-09-10-daily#6〕 | 9-10 to 12-09 |
-| ZCode Global Build | Coding Plan users running 5.3-Flash inside ZCode were billed at 0x usage, for 10 hours a day〔2026-09-03-daily#5〕 | 9-03 to 9-18 |
 
 On July 10 a member complained that after switching to the new plan, 5.2's limits had become noticeably stricter, and on the Pro tier "even a small throwaway frontend means waiting hours"〔2026-07-10-daily#14〕.
 
@@ -116,9 +112,8 @@ Weaknesses:
 - **For light use, Ollama's $20 tier is enough**: One member makes a few changes, goes off to do something else, and by the time he's back the 5-hour session has reset〔2026-06-28-daily#7〕. Extra usage isn't worth it, though: one member burned $5 writing a single [Skill]({{ '/wiki/skill/' | relative_url }})〔2026-06-26-daily#3〕. Using Ollama from mainland China requires a VPN, and one member said "it seems you also need TUN mode on"〔2026-07-09-daily#16〕.
 - **Ollama has occasional glitches**: repeating a big chunk of output, or malformed tool calls〔2026-06-26-daily#3〕.
 - **Use [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) as the [harness]({{ '/wiki/harness/' | relative_url }})**: In June a member asked which harness to pair with 5.2, and the answer was Claude Code; another said Z.ai's compliance terms explicitly allow connecting it to Claude Code〔2026-06-28-daily#7〕.
-- **Look for the API on OpenRouter**: In July a member thought the API only went up to 5.1, because Zhipu's official site only listed up to 5.1, when in fact 5.2 had long been on OpenRouter〔2026-07-06-daily#16〕.
 - **Emphasize references in agents.md**: 5.2 doesn't follow reference file paths on its own; emphasizing them fixes it, though another member warned this approach doesn't scale〔2026-07-07-daily#20〕.
-- **When frontend work needs vision, switch models or hook up a subagent**: One member tried having GLM call a multimodal [Kimi]({{ '/wiki/kimi/' | relative_url }}) subagent, but the context didn't carry over properly〔2026-06-20-daily#6〕.
+- **When frontend work needs vision, switch models or hook up a subagent** (June, when 5.2 couldn't read images): One member tried having GLM call a multimodal [Kimi]({{ '/wiki/kimi/' | relative_url }}) subagent, but the context didn't carry over properly〔2026-06-20-daily#6〕.
 - **The Coding Plan has fair-usage bans**: In July a member was blocked under the fair usage policy and asked how to get unblocked, with no replies〔2026-07-08-daily#10〕; in June another member had his IP banned by Zhipu〔2026-06-26-daily#3〕.
 - **Reference numbers for running 5.3-Flash locally**: dual GB10 tuned from about 24 tok/s to 46.9 tok/s single-stream〔2026-08-27-daily#4〕〔2026-08-28-daily#8〕; M5 Ultra at 65.6 t/s decode〔2026-11-24-daily#7〕. The MXFP4 quantized version of 5.2 is 395GB〔2026-06-26-daily#2〕.
 

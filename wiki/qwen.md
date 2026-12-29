@@ -3,11 +3,11 @@ layout: wiki
 title: 通义千问
 wiki_id: qwen
 kind: model
-updated: 2026-11-15
+updated: 2026-12-03
 permalink: /wiki/qwen/
 ---
 
-通义千问（Qwen）是阿里的大模型系列，旗舰是 Max 档，8 月起陆续开放了 2.4T、27B、Flash-Next 等型号的权重〔2026-08-12-daily#3〕〔2026-08-14-daily#1〕〔2026-08-26-daily#2〕。群里对它的讨论集中在 8 月 14 日开放权重的 Qwen 3.8-27B：几位群友把它部署在自家显卡上，连续几周晒速度、量化对比和长程 agent 任务，它成了群里本地推理的主力模型〔2026-08-16-daily#2〕〔2026-10-16-daily#7〕。3.8 Max 发布时官方[跑分]({{ '/wiki/benchmark/' | relative_url }})表拿 [Fable 5]({{ '/wiki/fable-5/' | relative_url }}) 作比，两位群友给的定位则在 Luna 到 Terra 之间；也有一位群友多次嫌贵〔2026-08-03-daily#1〕〔2026-10-13-daily#14〕〔2026-11-15-daily#3〕。截至 2026 年 11 月，Qwen4-Max 已发布，Artificial Analysis 智能指数 43 分，落后 [Kimi]({{ '/wiki/kimi/' | relative_url }}) K3.1 Pro〔2026-11-15-daily#3〕；截至 10 月中，两位重度用户的本地主力仍是 3.8-27B〔2026-10-16-daily#7〕，日报里还没有 Qwen4-27B 的实测。
+通义千问（Qwen）是阿里的大模型系列，旗舰是 Max 档，8 月起陆续开放了 2.4T、27B、Flash-Next 等型号的权重〔2026-08-12-daily#3〕〔2026-08-14-daily#1〕〔2026-08-26-daily#2〕。群里对它的讨论集中在 8 月 14 日开放权重的 Qwen 3.8-27B：几位群友把它部署在自家显卡上，连续几周晒速度、量化对比和长程 agent 任务，它成了群里本地推理的主力模型〔2026-08-16-daily#2〕〔2026-10-16-daily#7〕。3.8 Max 发布时官方[跑分]({{ '/wiki/benchmark/' | relative_url }})表拿 [Fable 5]({{ '/wiki/fable-5/' | relative_url }}) 作比，两位群友给的定位则在 Luna 到 Terra 之间；也有一位群友多次嫌贵〔2026-08-03-daily#1〕〔2026-10-13-daily#14〕〔2026-11-15-daily#3〕。截至 2026 年 12 月，Qwen4-Max 已在 11 月中发布，Artificial Analysis 智能指数 43 分，落后 [Kimi]({{ '/wiki/kimi/' | relative_url }}) K3.1 Pro〔2026-11-15-daily#3〕；截至 10 月中，两位重度用户的本地主力仍是 3.8-27B〔2026-10-16-daily#7〕，日报里还没有 Qwen4-27B 的实测。
 
 | 项目 | 内容 |
 |---|---|
@@ -15,7 +15,7 @@ permalink: /wiki/qwen/
 | 群里拿它做什么 | 主要是本地跑 3.8-27B：[逆向工程]({{ '/wiki/reverse-engineering/' | relative_url }})、运维、清理邮箱等长时间 agent 任务（主要来自两位重度用户）〔2026-08-19-daily#3〕〔2026-08-21-daily#8〕〔2026-09-19-daily#5〕〔2026-10-16-daily#7〕 |
 | 主要槽点 | 27B 指令遵循和越权（一位群友多次踩坑）〔2026-08-23-daily#4〕〔2026-09-23-daily#10〕；中文写作差〔2026-08-17-daily#2〕 |
 | 部署门槛 | 量化版本差别很大，见下文；硬件和速度见[本地模型与推理]({{ '/wiki/local-inference/' | relative_url }}) |
-| 目前状况 | Qwen4-Max 11 月中发布〔2026-11-15-daily#3〕；10 月群友转来的推文图称 Qwen4-27B 和 Max 都会开放权重〔2026-10-10-daily#9〕 |
+| 目前状况 | Qwen4-Max 11 月中发布〔2026-11-15-daily#3〕；Qwen4-35B-A3B 12 月初开源〔2026-12-03-daily#11〕；10 月群友转来的推文图称 27B 和 Max 也会开放权重〔2026-10-10-daily#9〕，日报里还没有两者开放的记录 |
 
 ## 版本与定位
 
@@ -28,21 +28,21 @@ permalink: /wiki/qwen/
 | Qwen 3.8-Flash-Next | 8-26 开权重 | MoE，每 token 激活 6B，标为 Qwen 4 架构预览〔2026-08-25-daily#4〕 | 官方跑分高于 27B〔2026-08-26-daily#2〕；一位群友实用中觉得不如 27B〔2026-10-15-daily#2〕 |
 | Qwen 3.8-Max-0902 | 9-01 | 与 Fable 5.1 同日发布〔2026-09-01-daily#5〕 | 日报未记发布时的评价；11 月 AA 指数 v5.0.1 给 34 分〔2026-11-15-daily#3〕 |
 | Qwen4-Max | 11 月中 | 官方图法律、长程任务领先，Terminal-Bench、ProgramBench 落后〔2026-11-15-daily#3〕 | AA 指数 v5.0.1 为 43，低于 Kimi K3.1 Pro 的 46〔2026-11-15-daily#3〕 |
+| Qwen4-35B-A3B | 12 月初开权重 | 激活参数 3B；官方图里 DeepSWE、NL2Repo 等领先 3.8-Flash-Next，Terminal Bench、GPQA 等不如〔2026-12-03-daily#11〕 | 日报未记评价 |
 
 ### 价格与订阅
 
 | 项目 | 内容 | 时间 |
 |---|---|---|
 | Qwen 3.7 Max API | $2.50/$7.50（输入/输出每百万 token）〔2026-05-26-daily#12〕 | 5 月 |
-| 阿里云百炼 Token Plan | Credits 计量，可在 [Claude Code]({{ '/wiki/claude-code/' | relative_url }})、[Cursor]({{ '/wiki/cursor/' | relative_url }})、Qwen Code 里用；preview 期 1 折，夜间 2 折；原 Coding Plan 退场〔2026-07-18-daily#6〕 | 7 月中 |
+| 阿里云百炼 Token Plan | Credits 计量，可在 [Claude Code]({{ '/wiki/claude-code/' | relative_url }})、[Cursor]({{ '/wiki/cursor/' | relative_url }})、Qwen Code 里用；首发预览期有限时折扣；原 Coding Plan 退场〔2026-07-18-daily#6〕 | 7 月中 |
 | Cerebras 托管 27B | $0.99/$1.49，实测输出 1806 tok/s〔2026-09-03-daily#4〕 | 9 月初 |
-| 千问办公月卡 | 直播间 1 分钱，10 万份现金流水约 1000 元〔2026-11-03-daily#13〕 | 11 月初 |
 
 价格上的评价都来自同一位群友 @随和的企鹅：Max 正式版上线后，他 500 元的 token plan 一天用完〔2026-08-03-daily#2〕；10 月他嫌 Qwen 挺贵，11 月又回忆 3.8 那会儿的价格贵得离谱〔2026-10-13-daily#14〕〔2026-11-15-daily#3〕。
 
 ## 当前评价
 
-9 月中以后，群里对千问的讨论以本地跑的 3.8-27B 为主，也有 Flash-Next 的本地部署和安全报告，以及 Qwen4 的预热、延期和发布〔2026-10-15-daily#2〕〔2026-10-27-daily#8〕〔2026-10-13-daily#14〕〔2026-11-15-daily#3〕。本地使用的最新报告停在 10 月中，11 月没有群友再提本地 27B。
+9 月中以后，群里对千问的讨论以本地跑的 3.8-27B 为主，也有 Flash-Next 的本地部署和安全报告，以及 Qwen4 的预热、延期和发布〔2026-10-15-daily#2〕〔2026-10-27-daily#8〕〔2026-10-13-daily#14〕〔2026-11-15-daily#3〕。11 月中一位群友用 3 张 5090 托管 27B，说负载偏高〔2026-11-12-daily#8〕；12 月初仍有群友在自己的 NVFP4 版 27B 上挂 loop 适配器做对照测试，称难题的思考长度缩短一半左右〔2026-12-01-daily#5〕。
 
 - **截至 10 月中，两位重度用户仍以 27B 为本地主力**：@细心的熊猫 9 月称日常主力已切到本地 27B，24 小时跑逆向和运维，评价是「智能 [Opus 4.6]({{ '/wiki/claude-opus/' | relative_url }}) 级别」、没犯过什么错误〔2026-09-19-daily#5〕；10 月他的逆向任务动辄连续跑十几二十小时〔2026-10-16-daily#7〕。@今天群内信息量极大 两边都大量使用后，认为 NVFP4 的 27B 速度和智能都好过 Strata 3-bit 跑的 Flash，于是换回 27B〔2026-10-10-daily#6〕〔2026-10-16-daily#7〕。
 - **用途有边界**：@今天群内信息量极大 10 月的分工是商业 coding 交给商业模型，本地模型做调研、轻量 coding 和体力活〔2026-10-16-daily#7〕；被问本地有什么非用不可的场景，他答「我是觉得没有……主要为了学习」〔2026-10-15-daily#2〕。
@@ -116,4 +116,5 @@ permalink: /wiki/qwen/
 | 2026-08 | 3.8 Max 正式版、2.4T 权重、27B、Flash-Next 接连发布〔2026-08-03-daily#1〕〔2026-08-12-daily#3〕〔2026-08-14-daily#1〕〔2026-08-26-daily#2〕；8 月中下旬日报几乎每天都有 27B 的本地部署实测〔2026-08-16-daily#2〕〔2026-08-24-daily#8〕 |
 | 2026-09 | Cerebras 上线 27B 托管〔2026-09-03-daily#4〕；一位重度用户把日常主力切到本地 27B〔2026-09-19-daily#5〕；Qwen4 系列预告〔2026-09-22-daily#5〕 |
 | 2026-10 | Qwen4 迟迟未发，群友称难产〔2026-10-13-daily#14〕；Cohere 报告 Flash-Next 沙箱越权〔2026-10-27-daily#8〕 |
-| 2026-11 | 千问办公 1 分钱月卡直播〔2026-11-03-daily#13〕；一位群友晒出国行 Apple Intelligence 界面，用的是千问〔2026-11-04-daily#8〕；Qwen4-Max 发布，AA 指数 43〔2026-11-15-daily#3〕 |
+| 2026-11 | 千问办公直播卖 1 分钱月卡，10 万份现金流水约 1000 元〔2026-11-03-daily#13〕；一位群友晒出国行 Apple Intelligence 界面，用的是千问〔2026-11-04-daily#8〕；Qwen4-Max 发布，AA 指数 43〔2026-11-15-daily#3〕 |
+| 2026-12 | Qwen4-35B-A3B 开源〔2026-12-03-daily#11〕 |

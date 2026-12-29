@@ -14,18 +14,16 @@ GLM 是智谱的开源权重模型系列，群里主要通过智谱 Coding Plan�
 | 目前状况 | GLM-5.4 11 月 23 日出现在 Z.AI Coding Plan 菜单，支持图片/视频/PDF 输入、1M 上下文〔2026-11-23-daily#7〕；9–11 月日报里有群友日常使用的是 GLM-5.3-Flash（同一位群友）〔2026-09-29-daily#12〕〔2026-11-24-daily#7〕 |
 | 价格 | OpenRouter 上 GLM-5.2 7 月为输入 $0.91 / 输出 $2.86 每百万 token〔2026-07-06-daily#16〕，8 月有渠道降价 95% 到 $0.07 / $0.22〔2026-08-10-daily#2〕；Coding Plan 见下方表格 |
 | 群里拿它做什么 | 用法举例（同一位重度用户）：日常编码主力〔2026-07-02-daily#13〕、定期写博客〔2026-07-05-daily#16〕、AI 新闻调研〔2026-09-29-daily#12〕、批量打标〔2026-11-24-daily#7〕；也有群友在别家额度不够时转用它〔2026-07-02-daily#13〕〔2026-07-24-daily#24〕 |
-| 主要槽点 | 智谱官方渠道慢：同一份 GLM-5.3-Flash 权重，Coding Plan 20 tps、Ollama Cloud 70 tps〔2026-09-04-daily#6〕；5.2 不能读图，写前端吃亏〔2026-06-17-daily#8〕〔2026-06-20-daily#6〕 |
+| 主要槽点 | 智谱官方渠道慢：同一份 GLM-5.3-Flash 权重，Coding Plan 20 tps、Ollama Cloud 70 tps〔2026-09-04-daily#6〕；5.2 不能读图，5.4 已支持图片输入〔2026-06-17-daily#8〕〔2026-11-23-daily#7〕 |
 | 渠道选择 | 6 月底一位群友多次说 Ollama Cloud 上的 GLM 比官方快 5–10 倍，另一位也说 Ollama 上很快〔2026-06-26-daily#3〕〔2026-06-28-daily#7〕；订阅档位对比见[订阅与额度]({{ '/wiki/subscription/' | relative_url }}) |
 
 ## 当前评价
 
-最近两个月（9 月底到 11 月）群里关于 GLM 的讨论不多，主要是 GLM-5.3-Flash 的日常使用和本地部署，以及 GLM-5.4 上线；没有新的整体评价出现。
+9 月底到 11 月，群里关于 GLM 的讨论不多，主要是 GLM-5.3-Flash 的日常使用和本地部署，以及 GLM-5.4 上线；没有新的整体评价出现。
 
 - **GLM-5.3-Flash 被当作日用模型**：9 月底一位群友说每天用它做 AI 新闻调研〔2026-09-29-daily#12〕；同一位群友 11 月在 512G 的 M5 Ultra Mac Studio 上托管它，decode 65.6 t/s、prefill 1663 t/s，自评「在实用和不实用的边界上」，比 [Qwen 3.8]({{ '/wiki/qwen/' | relative_url }}) 靠谱，适合他的打标任务，但相对任务量还是太慢〔2026-11-24-daily#7〕。
 - **GLM-5.4 刚上线，评价只有一句**：11 月 23 日有群友发现 Coding Plan「突然不好用了」，另一位排查后认为是 5.4 上线窗口期 Z.ai 服务端瞬时故障，15:00 后自动恢复，偶尔仍断连、重试即可；一位群友在 [OpenCode]({{ '/wiki/opencode/' | relative_url }}) 上试用，觉得「速度好慢」〔2026-11-23-daily#7〕。
 - **GLM-5.3 进入安全和行业讨论**：9 月 29 日 Anthropic Frontier Red Team 发报告，称 GLM-5.3 构建端到端漏洞利用的能力接近 Claude Mythos Preview，简单攻击的绕过率 64%–100%〔2026-09-29-daily#5〕；11 月有公司在 GLM-5.3 上继续训练出 753B 的科学模型 Hydrogen-1.0 并开放权重〔2026-11-04-daily#6〕。
-
-稍早的 8 月，一位群友对 GLM-5.3-Flash 的总评是「当主力模型可用」，同期槽点是慢和幻觉，详见下方版本表和争议。
 
 ## 版本与渠道
 
@@ -67,8 +65,6 @@ GLM 是智谱的开源权重模型系列，群里主要通过智谱 Coding Plan�
 | 国际版 | 一位群友说 $150/月〔2026-06-15-daily#19〕 | 6 月 |
 | Max 周限额 | 一位群友实测约 0.8–1B token/周；另一位说高峰期按三倍消耗〔2026-06-13-daily#6〕 | 6 月 |
 | 老版 Lite | 无周限额，一位群友一周能用 300–500M token〔2026-06-13-daily#6〕 | 6 月 |
-| 杭州全城 Coding 计划 | Pro 季卡实付 903.84 元、年卡 3163.44 元；上城区企业年卡补贴 55%〔2026-09-10-daily#6〕 | 9-10 至 12-09 |
-| ZCode Global Build | Coding Plan 用户在 ZCode 内用 5.3-Flash 用量 ×0，每天 10 小时〔2026-09-03-daily#5〕 | 9-03 至 9-18 |
 
 7 月 10 日有群友抱怨换新套餐后 5.2 限额明显变严，Pro 档「随便搞个小前端都要等几小时」〔2026-07-10-daily#14〕。
 
@@ -116,9 +112,8 @@ GLM 是智谱的开源权重模型系列，群里主要通过智谱 Coding Plan�
 - **Ollama 低频用 $20 档就够**：一位群友改几处就去忙别的，回来 5 小时 session 正好重置〔2026-06-28-daily#7〕；但 extra usage 不划算，一位群友写一个 [Skill]({{ '/wiki/skill/' | relative_url }}) 烧了 $5〔2026-06-26-daily#3〕。国内用 Ollama 要梯子，一位群友说「好像还得开 tun」〔2026-07-09-daily#16〕。
 - **Ollama 偶有 glitch**：重复输出一大段或工具调用格式出错〔2026-06-26-daily#3〕。
 - **[harness]({{ '/wiki/harness/' | relative_url }}) 用 [Claude Code]({{ '/wiki/claude-code/' | relative_url }})**：6 月有群友问 5.2 配哪个 harness，回答是 CC；另一位说 Z.ai 合规条款里写了可以接 Claude Code〔2026-06-28-daily#7〕。
-- **API 在 OpenRouter 上找**：7 月有群友以为 API 只到 5.1，原因是智谱官网列表只挂到 5.1，实际 5.2 早已上 OpenRouter〔2026-07-06-daily#16〕。
 - **agents.md 里的引用要强调**：5.2 不主动展开 reference file path，强调一下能解决；另一位群友提醒这样做不可持续〔2026-07-07-daily#20〕。
-- **前端需要看图时换模型或接子代理**：一位群友试过让 GLM 调用带多模态的 [Kimi]({{ '/wiki/kimi/' | relative_url }}) 子代理，上下文衔接不上〔2026-06-20-daily#6〕。
+- **前端需要看图时换模型或接子代理**（6 月，5.2 不能读图时）：一位群友试过让 GLM 调用带多模态的 [Kimi]({{ '/wiki/kimi/' | relative_url }}) 子代理，上下文衔接不上〔2026-06-20-daily#6〕。
 - **Coding Plan 有 fair usage 封禁**：7 月有群友被 fair usage policy block，求解禁经验无人回应〔2026-07-08-daily#10〕；6 月另一位群友被官方封了 IP〔2026-06-26-daily#3〕。
 - **本地跑 5.3-Flash 的参考数字**：双 GB10 从约 24 tok/s 调到单流 46.9 tok/s〔2026-08-27-daily#4〕〔2026-08-28-daily#8〕；M5 Ultra decode 65.6 t/s〔2026-11-24-daily#7〕。5.2 的 MXFP4 量化版有 395GB〔2026-06-26-daily#2〕。
 

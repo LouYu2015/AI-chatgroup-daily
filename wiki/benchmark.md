@@ -31,7 +31,7 @@ permalink: /wiki/benchmark/
 - **反方证据**：7 月 [Kimi]({{ '/wiki/kimi/' | relative_url }}) K3 被传刷榜时，有群友说自己在榜单外的使用感受与榜单完全一致〔2026-07-21-daily#1〕；另一位群友说，据他手头的非公开测试集，Kimi 也比 Opus 高好几个点〔2026-07-21-daily#2〕。9 月 Vector DB Bench 的结论，也有群友说和自己的体感一致〔2026-09-14-daily#7〕。
 - **落差也可能在人**：同一天，那位站体感派的群友复盘说，订阅价格和执行力都比不过 GPT，「体感不如 benchmark 好自然就会感觉是刷榜」，也可能是 Fable 加 Sol 的组合把阈值拉得太高〔2026-07-21-daily#1〕。
 
-反过来的情况也有：11 月 GPT-6.2 Astra 发布后外部 KOL 一边倒差评，群里用了一两天的几位评价温和得多〔2026-11-18-daily#3〕；SemiAnalysis 的 GDPx 软件工程榜把 [Fable 5.2]({{ '/wiki/fable-5/' | relative_url }}) 排在 Astra 前面很远，群里同样不信〔2026-11-26-daily#1〕。
+反过来的情况也有：11 月 GPT-6.2 Astra 发布后外部 KOL 一边倒差评，群里用了一两天的几位评价温和得多〔2026-11-18-daily#3〕；SemiAnalysis 的 GDPx 软件工程榜把 [Fable 5.2]({{ '/wiki/fable-5/' | relative_url }}) 排在 Astra 前面很远，群里的反应同样偏怀疑〔2026-11-26-daily#1〕。
 
 ### 刷榜、污染与检索作弊
 
@@ -63,7 +63,7 @@ Cursor 的严格沙箱数据：清掉 .git、限制网络之后，Opus 4.8 Max �
 | Terminal-Bench-Science 0.1，Opus 5.5：xhigh vs max | 61.9% vs 59.0% | 〔2026-09-25-daily#2〕 |
 
 - **harness**：5 月 Opus 4.8 的官方表用 Terminus-2 的数字对比 GPT-5.5，脚注里才写 Codex CLI 下是 83.4%。有群友说「很鸡贼」，也承认算一种公平比较〔2026-05-28-daily#1〕〔2026-05-29-daily#10〕。9 月 Astra 的 ARC-AGI-3 成绩出来后，有群友深挖两种 harness：Standard 是闭卷、单轮、无状态，Provider Adapter 允许多轮交互、在后台跑代码，更接近 Codex 的生产环境；前者才反映纯模型智力〔2026-09-03-daily#1〕。12 月 DeepSeek V4.1 Flash 1214 的官方表里，编码 agent 基准统一用 Claude Code harness 测〔2026-12-14-daily#7〕；AA 的编码 agent 指数则是各模型用各自的 harness（Claude Code、Codex、[DeepSeek Harness]({{ '/wiki/dsh/' | relative_url }}) 等），1214 版在这个口径下从 37 升到 49〔2026-12-15-daily#12〕。详见 [Harness]({{ '/wiki/harness/' | relative_url }})。
-- **effort**：Opus 5 的 model card 写明 FrontierBench 最佳值出现在 xhigh 而非 max，建议迁移时重新扫一遍 effort，有群友说 Sol 的 max 也不总比 xhigh 强〔2026-07-25-daily#3〕。9 月 HLE-Diamond 统一用「reasoning high」评测，Noam Brown 指出各家 high 的思考量差异很大，不如报每题美元成本〔2026-09-23-daily#1〕。
+- **effort**：Opus 5 的 model card 写明 FrontierBench 最佳值出现在 xhigh 而非 max，有群友说 Sol 的 max 也不总比 xhigh 强〔2026-07-25-daily#3〕。9 月 HLE-Diamond 统一用「reasoning high」评测，Noam Brown 指出各家 high 的思考量差异很大，不如报每题美元成本〔2026-09-23-daily#1〕。
 - **token 和成本**：Opus 5.5 发布时，max effort 下每题平均输出 11.9 万 token，Astra 同等任务约 2.7 万，有群友一句话概括「为了跑分了」〔2026-09-22-daily#1〕。8 月 Fireworks 发现开源推理引擎上 GLM-5.3-Flash 的思考长度是官方 API 的两倍、分数相同；调查还发现评测提示词里的逐步思考指令会让它过度思考 2–3 倍〔2026-08-30-daily#8〕。
 - **接错 API**：10 月一位做 agent 开发的群友举例：某次 ARC AGI 评测调 GPT 时连 response id 都没传对，跑出低分还以为发现了大新闻；Kimi 的 response API 也有特殊要求，随手搭的 agent 容易忽略〔2026-10-30-daily#5〕。
 
@@ -74,7 +74,7 @@ Cursor 的严格沙箱数据：清掉 .git、限制网络之后，Opus 4.8 Max �
 | 榜单 | 测什么 | 群里的看法 |
 |---|---|---|
 | SWE-bench Pro | 真实仓库修 issue | 5–6 月起被指饱和、污染、检索作弊〔2026-05-28-daily#11〕〔2026-06-25-daily#3〕 |
-| DeepSWE | 未公开题、人工参考解 | 5 月是「新尺子」〔2026-05-28-daily#11〕；9 月有群友说各家完全一样的榜可能只剩 DeepSWE 1.1〔2026-09-03-daily#9〕；公开后也被刷〔2026-08-14-daily#8〕 |
+| DeepSWE | 人工参考解的仓库任务，发布时题库未公开 | 5 月是「新尺子」〔2026-05-28-daily#11〕；9 月有群友说各家完全一样的榜可能只剩 DeepSWE 1.1〔2026-09-03-daily#9〕；公开后也被刷〔2026-08-14-daily#8〕 |
 | Terminal-Bench | 终端 agent 任务 | 8 月一位群友认为是所有 benchmark 里可信度最高的〔2026-08-12-daily#1〕；但随 harness 变动大〔2026-05-16-daily#5〕 |
 | ARC-AGI-3 | 无说明的交互游戏 | 9 月关注点是 harness 口径〔2026-09-03-daily#1〕 |
 | HLE | 闭卷难题 | 一位群友：不让用工具，「拼预训练了，参数越多越好」〔2026-09-23-daily#1〕 |
@@ -131,8 +131,6 @@ Cursor 的严格沙箱数据：清掉 .git、限制网络之后，Opus 4.8 Max �
 | 几千美元 | 一位群友说的 Opus 测一次 100 题的花费 | 2026-07 | 〔2026-07-21-daily#2〕 |
 | 约 10 个 | 145 个模型、625 个 benchmark 变体中各家共用的榜 | 2026-09 | 〔2026-09-03-daily#9〕 |
 | 4–20 倍 | NUS 实测：公开基准错误率搬到自家音频数据上的差距 | 2026-11 | 〔2026-11-09-daily#13〕 |
-| 15 题 | SemiAnalysis GDPx 软件工程领域的题量 | 2026-11 | 〔2026-11-26-daily#1〕 |
-| 93.46 / 48.92 | 一位群友实测 MiniMax M4 的 MRCR V2 分数：128K / 256K–512K 口径 | 2026-12 | 〔2026-12-07-daily#1〕 |
 
 ## 争议与分歧
 
@@ -158,7 +156,7 @@ Cursor 的严格沙箱数据：清掉 .git、限制网络之后，Opus 4.8 Max �
 
 - **先看口径再看分数**：确认 harness、effort、是否联网、是否取最高值。官方脚注和图注里常写着关键信息：Opus 4.8 的表把 GPT-5.5 的 Codex CLI 成绩放在脚注里〔2026-05-28-daily#1〕，K3.1 Pro 的跑分图注明 Claude 可能含 fallback、GPT 可能含 cyberguard〔2026-10-23-daily#1〕。
 - **把成本放上横轴**：Noam Brown 呼吁 benchmark 以 token、成本或时间为横轴，有群友希望这成为标配〔2026-06-09-daily#7〕。9 月 Terminal-Bench-Science 的成本散点图上，Opus 5.5 xhigh 只比 Astra 低不到两个百分点、成本明显更低，一位群友的结论是没必要追 max〔2026-09-25-daily#2〕。
-- **重新扫 effort**：换代时不要照搬上一代的推理档位；Opus 5 model card 建议的优化目标是成功率乘可验证质量、再除以全链路成本〔2026-07-25-daily#3〕。
+- **重新扫 effort**：Opus 5 model card 建议迁移时别照搬上一代的推理档位、重新扫一遍，优化目标是成功率乘可验证质量、再除以全链路成本〔2026-07-25-daily#3〕。
 - **自建题要防开卷**：删掉 .git 历史，清理远程链接，评测时断网〔2026-09-07-daily#14〕〔2026-07-01-daily#8〕。
 - **agent 自报的指标要复算**：12 月初 @80-HD 讲了一个例子：有人做的 classifier，agent 报准确率 90% 以上，手动算一下不到 80%；另一位群友的做法是结果出来先让 AI 跑很多遍才敢下结论〔2026-12-01-daily#8〕。
 - **把开放任务化成做题**：12 月 @蓝色大肥虞 推进 C++ parser、对着参考图雕头像时，想办法让结果能算出分数，变成优化问题后质量明显上去；他的说法是把问题化简为做题再沉淀进 skill，不跟结果较真的话「最后就纯粹看哪个模型会哄人」〔2026-12-15-daily#4〕。
@@ -176,4 +174,4 @@ Cursor 的严格沙箱数据：清掉 .git、限制网络之后，Opus 4.8 Max �
 | 2026-09 | Astra 的 ARC-AGI-3 成绩引发 harness 口径之争；AA 改权重的争议；双盲 effort 测试〔2026-09-03-daily#1〕〔2026-09-10-daily#5〕〔2026-09-23-daily#8〕 |
 | 2026-10 | Bug Hunt 跑分和体感对不上，引出个人 benchmark 方案；AA v5.0 被斥「扯淡」〔2026-10-17-daily#2〕〔2026-10-18-daily#3〕〔2026-10-29-daily#3〕 |
 | 2026-11 | MaxxBench 显示轻改题目分差 23 个百分点；群里对 GDPx 榜和外部 KOL 对 GPT-6.2 的差评都偏怀疑〔2026-11-08-daily#11〕〔2026-11-18-daily#3〕〔2026-11-26-daily#1〕 |
-| 2026-12 | AA v5.0.2 上 Astra 与 Neon 同分、体感却差不少，有群友归因于 benchmark 题目说得太清楚；一位群友实测 MiniMax M4 长上下文，过 128K 后明显下降，256K–512K 口径只有 48.92 分；GPT-6.3 Astra 引出闭环/开环任务之争，有群友主张把开放任务量化成分数〔2026-12-02-daily#3〕〔2026-12-07-daily#1〕〔2026-12-15-daily#4〕 |
+| 2026-12 | AA v5.0.2 上 Astra 与 Neon 同分、体感却差不少，有群友归因于 benchmark 题目说得太清楚；一位群友实测 MiniMax M4 长上下文，过 128K 后明显下降；GPT-6.3 Astra 引出闭环/开环任务之争，有群友主张把开放任务量化成分数〔2026-12-02-daily#3〕〔2026-12-07-daily#1〕〔2026-12-15-daily#4〕 |

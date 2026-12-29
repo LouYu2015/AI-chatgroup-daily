@@ -68,7 +68,7 @@ Bottom line: what one person distills can't be used directly by someone else; yo
 | Building up rules automatically from reviews | Review comments → Coding Convention | Some rules summarized by the model on its own | 〔2026-08-24-daily#3〕 |
 | Summarizing corrections | A few thousand corrections → writing Skill | Reportedly produces articles with no AI flavor | 〔2026-09-05-daily#10〕 |
 | Exporting six months of sessions | Sessions → searchable library | Search before solving a problem; "it usually finds how I did it before" | 〔2026-09-16-daily#1〕 |
-| Adding a distillation layer in the middle | Material with dates and sources → judgments plus the conditions under which they hold | Author says it often beats the Pro models from Claude and GPT | 〔2026-10-05-daily#5〕 |
+| Adding a distillation layer in the middle | Material with dates and sources → judgments plus the conditions under which they hold | Author says it often beats the latest Pro models from Claude and GPT at the time | 〔2026-10-05-daily#5〕 |
 
 ### Case: 24 restaurant judgments distilled from 102 videos
 
@@ -82,17 +82,13 @@ In June, the group discussed a set of 24 core judgments about starting a restaur
 
 ### Case: adding a middle layer of "judgments + conditions"
 
-In early October, a member reviewed a Q&A product he had launched. Running [DeepSeek]({{ '/wiki/deepseek/' | relative_url }}) V4 Flash with his own context, it often beat the latest Pro models from Claude and GPT at giving advice (by the author's own account) 〔2026-10-05-daily#5〕. It relies on the system prompt hardly at all. Two things are key: every piece of material carries its date and source, and a middle distillation layer extracts the judgments he makes repeatedly and spells out the conditions under which each holds. Without that, the AI reading his original words would think the author contradicts himself 〔2026-10-05-daily#5〕.
+In early October, a member reviewed a Q&A product he had launched. Running [DeepSeek]({{ '/wiki/deepseek/' | relative_url }}) V4 Flash with his own context, it often beat the then-latest Pro models from Claude and GPT at giving advice (by the author's own account) 〔2026-10-05-daily#5〕. It relies on the system prompt hardly at all. Two things are key: every piece of material carries its date and source, and a middle distillation layer extracts the judgments he makes repeatedly and spells out the conditions under which each holds. Without that, the AI reading his original words would think the author contradicts himself 〔2026-10-05-daily#5〕.
 
 ## Key numbers
 
 | Number | Meaning | Date | Source |
 |---|---|---|---|
-| 102 videos, about 690,000 Chinese characters | Raw material for Yong Ge's restaurant judgments | 2026-06 | 〔2026-06-28-daily#1〕 |
-| 24 judgments / 5 layers | The distilled restaurant judgments and their framework | 2026-06 | 〔2026-06-28-daily#1〕 |
-| 3 fields | Attempt to crawl industry know-how; all judged junior | 2026-06 | 〔2026-06-27-daily#9〕 |
-| 97 papers → 14 principles | Papers distilled into design principles for system reliability | 2026-08 | 〔2026-08-31-daily#17〕 |
-| A few thousand | Past correction records used to distill a Writing Skill | 2026-09 | 〔2026-09-05-daily#10〕 |
+| 102 videos, about 690,000 Chinese characters → 24 judgments | Raw material and output for Yong Ge's restaurant judgments | 2026-06 | 〔2026-06-28-daily#1〕 |
 | 147,055 | Number of archived group-chat messages; discussion of whether anything could be distilled from them | 2026-07 | 〔2026-07-27-daily#23〕 |
 
 ## Debates and disagreements
@@ -132,14 +128,12 @@ In August, @Sharp Beaver proposed using a skill to distill video courses and lit
 ## Practical tips
 
 - **Save your sessions first**: set up two kinds of skills, one for session export and one for semantic search, and search old sessions before tackling a problem. @Steady Dolphin did this and can usually find how he handled it before 〔2026-09-16-daily#1〕. For storage and retrieval details, see [Agent Memory]({{ '/wiki/agent-memory/' | relative_url }}).
-- **Look for failure patterns in bulk, not one session at a time**: a single session is mostly noise. Have the AI look in bulk for consistent failure patterns, focusing on how you corrected it 〔2026-07-23-daily#16〕.
-- **Sessions that went wrong are worth the most**: in @80-HD's experience, the failed sessions are the ones worth distilling 〔2026-07-23-daily#16〕.
+- **Look for failure patterns in bulk, not one session at a time**: a single session is mostly noise. Have the AI look in bulk for consistent failure patterns, focusing on how you corrected it. @80-HD thinks the sessions most worth distilling are the ones that went wrong, but that they have to be distilled by hand 〔2026-07-23-daily#16〕.
 - **Separate objective experience from subjective preferences**: for technical experience, retrieval is enough; preferences such as writing style are noisy and need careful polishing 〔2026-09-16-daily#1〕.
 - **Build distillation into your routine**: consolidate at the session level daily and reflect weekly; you can set these up as scheduled jobs for the AI to run automatically 〔2026-05-04-daily#2〕.
 - **Re-distill other people's Skills**: first ask the original author how they updated it step by step, then have the AI help you make a similar plan and distill your own version bit by bit 〔2026-05-08-daily#12〕. For how to write a Skill itself, see [Skill]({{ '/wiki/skill/' | relative_url }}).
 - **Spell out the conditions when distilling judgments**: give material its date and source, and when extracting, state the conditions under which each judgment holds, so the AI doesn't conclude the original words contradict each other 〔2026-10-05-daily#5〕. This maps onto the distinction between procedural and conditional knowledge 〔2026-06-28-daily#1〕.
 - **Give every principle acceptance criteria and counterexamples**: each of the 14 principles distilled from 97 papers comes with a guideline, acceptance criteria, examples and counterexamples, and can be invoked explicitly in an agent 〔2026-08-31-daily#17〕.
-- **Let the model build up rules from reviews**: part of one member's Coding Convention was summarized by the model itself from review comments 〔2026-08-24-daily#3〕.
 - **Put in manual work before indexing**: in @Focused Swordfish's experience, even for your own know-how library, the step before indexing takes heavy manual effort, and that is what makes later agent retrieval work well 〔2026-07-17-daily#17〕.
 - **Use a checklist when distilling chat logs**: @Lively Alpaca's extraction checklist is forward-looking judgments and mindset, concrete practices and failure patterns, and specific techniques 〔2026-07-27-daily#23〕.
 - **Talk first, then write**: in @Calm Elk's experience, anything written in general terms is unreadable. If you first ramble at the AI for ten minutes with [voice input]({{ '/wiki/voice-input/' | relative_url }}) and then write, the result has flesh and blood 〔2026-05-08-daily#12〕.

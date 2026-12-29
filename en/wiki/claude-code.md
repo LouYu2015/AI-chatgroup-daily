@@ -3,19 +3,19 @@ layout: wiki
 title: Claude Code
 wiki_id: claude-code
 kind: tool
-updated: 2026-11-25
+updated: 2026-12-14
 permalink: /wiki/claude-code/
 ---
 
-Claude Code (often shortened to CC in the group) is [Anthropic]({{ '/wiki/anthropic/' | relative_url }})'s coding agent. It can be used through a CLI, a desktop app, a VS Code extension, remote control from a phone, and cloud sessions. The group's records start in mid-April 2026, when members were already heavy users, and the earliest discussion was complaints about 500 errors and usage spiking〔2026-04-15-daily#2〕. In the first half of the year, most of the group's talk about Claude Code was about quota, resets and the subscription policy for `claude -p`. In the second half the conversation moved to [multi-agent]({{ '/wiki/multi-agent/' | relative_url }}) orchestration, the CLAUDE.md vs. AGENTS.md configuration debate, and using it for non-programming work. As of November 2026: in early October a member said he knew people who pay for it out of their own pocket to use at work〔2026-10-01-daily#10〕, and in November a member used it as the controller to dispatch work to [Gemini]({{ '/wiki/gemini/' | relative_url }})〔2026-11-18-daily#8〕. Over the last two months the group has not had any focused discussion assessing its overall quality.
+Claude Code (often shortened to CC in the group) is [Anthropic]({{ '/wiki/anthropic/' | relative_url }})'s coding agent. It can be used through a CLI, a desktop app, a VS Code extension, remote control from a phone, and cloud sessions. The group's records start in mid-April 2026, when members were already heavy users, and the earliest discussion was complaints about 500 errors and usage spiking〔2026-04-15-daily#2〕. In the first half of the year, most of the group's talk about Claude Code was about quota, resets and the subscription policy for `claude -p`. In the second half the conversation moved to [multi-agent]({{ '/wiki/multi-agent/' | relative_url }}) orchestration, the CLAUDE.md vs. AGENTS.md configuration debate, and using it for non-programming work. As of November 2026: in early October a member said he knew people who pay for it out of their own pocket to use at work〔2026-10-01-daily#10〕, and in November a member used it as the controller to dispatch work to [Gemini]({{ '/wiki/gemini/' | relative_url }})〔2026-11-18-daily#8〕. From late September to November the group had no focused discussion assessing its overall quality.
 
 | Item | Details |
 |---|---|
 | Developer | Anthropic; available as CLI, desktop app, VS Code extension, phone remote control, and cloud sessions〔2026-05-18-daily#13〕〔2026-06-10-daily#13〕〔2026-09-23-daily#2〕 |
-| Subscription entry point | From April, the $20 Pro plan no longer includes Claude Code for new users〔2026-04-21-daily#6〕; two members complained that the $20 tier runs out too fast〔2026-05-15-daily#2〕 |
+| Subscription entry point | In April, news shared by a member said Claude Code had been removed from the $20 Pro plan for new users〔2026-04-21-daily#6〕; the daily digests don't say whether it was later restored. Both the doubling of Claude Code limits in May and the Cloud Sessions trial credit in September included Pro〔2026-05-06-daily#1〕〔2026-09-23-daily#2〕 |
 | How the group uses it (each example is one member's practice) | Multiple sessions in parallel〔2026-05-06-daily#5〕, long tasks with `/goal`〔2026-05-11-daily#14〕, watching PRs with `/loop`〔2026-07-01-daily#9〕, non-programming chores〔2026-09-09-daily#8〕 |
 | Main complaints | In the first half of the year: not enough quota, waiting for resets〔2026-05-11-daily#14〕〔2026-06-18-daily#11〕; Remote Control often disconnects〔2026-06-10-daily#13〕; one member said it dodges the core task〔2026-06-25-daily#8〕 |
-| Current state | No concentrated complaints about quota or about it being [dumbed down]({{ '/wiki/model-regression/' | relative_url }}) in the last two months; discussion has shifted to configuration and usage〔2026-11-17-daily#8〕; in early November the group mentioned that several team members had announced their departure, with Cat Wu joining [OpenAI]({{ '/wiki/openai/' | relative_url }})〔2026-11-05-daily#10〕 |
+| Current state | From late September to November, no concentrated complaints about quota or about it being [dumbed down]({{ '/wiki/model-regression/' | relative_url }}); discussion has shifted to configuration and usage〔2026-11-17-daily#8〕 |
 
 ## Current verdict
 
@@ -34,8 +34,6 @@ Based only on discussions from late September to late November. During this peri
 - **Minor annoyances**: One member found that after speaking Chinese in one tab, Chinese would randomly pop up in other tabs too; another thought ultrareview was expensive〔2026-10-08-daily#8〕.
 - **Treated as a risk at companies**: One member said his company's IT had listed Claude Code as a high-risk tool〔2026-10-01-daily#10〕.
 
-Separately, in early November the group mentioned that several people on the Claude Code team had announced they were leaving Anthropic, among them Cat Wu, who joined OpenAI to lead Core Products〔2026-11-05-daily#10〕.
-
 ## Performance under each model generation
 
 Claude Code itself isn't tied to one model, so members' experience often tracked whichever model was current.
@@ -43,7 +41,7 @@ Claude Code itself isn't tied to one model, so members' experience often tracked
 | Model | When it came up in the group | Related discussion in Claude Code |
 |---|---|---|
 | [Opus 4.7]({{ '/wiki/claude-opus/' | relative_url }}) | April–May | One member said that with the GitHub CLI it could wait for CI and fix problems on its own〔2026-05-01-daily#1〕 |
-| Opus 4.8 | Early June | Tool calls degraded into plain-text XML; three members hit this and could only edit the message or start over〔2026-06-02-daily#6〕 |
+| Opus 4.8 | Early June | Tool calls degraded into plain-text XML; three members hit this〔2026-06-02-daily#6〕 |
 | [Fable 5]({{ '/wiki/fable-5/' | relative_url }}) | From June | Expensive; one member saved money with "Opus as controller + Fable as advisor"〔2026-06-10-daily#2〕 |
 | Opus 4.6 | Returned in late July | A 6th option appeared in the model menu, labeled Legacy Opus for writing〔2026-07-26-daily#5〕 |
 | Opus 5.5 | October | Would proactively invite the user to switch to speaking Chinese〔2026-10-12-daily#3〕 |
@@ -55,22 +53,20 @@ In the first half of the year this was the most discussed Claude Code topic in t
 | Date | Change |
 |---|---|
 | 04-16 | Reset at an unusual time; one member said the $200 given out in the "double" promotion was taken back〔2026-04-16-daily#3〕 |
-| 04-21 | Claude Code removed from the $20 Pro plan for new users〔2026-04-21-daily#6〕 |
-| 05-06 | Compute expanded through a partnership with SpaceX; 5-hour limits doubled and peak-hour reductions dropped. One member pointed out that it was the 5-hour window that doubled, not the weekly total〔2026-05-06-daily#1〕 |
-| 05-13 | Weekly limits +50%, until July 13〔2026-05-13-daily#1〕 |
-| 05-13 | Email notice that from June 15, `claude -p` and the Agent SDK would draw on a separate credit (Max 5x: $100 per month)〔2026-05-13-daily#2〕 |
+| 04-21 | News shared by a member: Claude Code removed from the $20 Pro plan for new users〔2026-04-21-daily#6〕 |
+| 05-06 | Compute expanded through a partnership with SpaceX; 5-hour limits doubled (Pro included) and peak-hour reductions dropped. One member pointed out that it was the 5-hour window that doubled, not the weekly total〔2026-05-06-daily#1〕 |
+| 05-13 | Weekly limits temporarily +50%, originally until July 13〔2026-05-13-daily#1〕; later extended to July 19〔2026-07-12-daily#1〕〔2026-07-18-daily#1〕, see [Subscriptions and Quotas]({{ '/wiki/subscription/' | relative_url }}) |
+| 05-13 | Email notice that from June 15, `claude -p` and the Agent SDK would draw on a separate credit〔2026-05-13-daily#2〕; on June 15 itself this was called off, and they keep using subscription quota〔2026-06-15-daily#8〕 |
 | 05-15 | Unscheduled reset of 5-hour and weekly quotas for all users〔2026-05-15-daily#2〕 |
-| 05-25 | One member said that a few days earlier it could automatically launch 50 subagents, but now seemed capped at 8; another thought it had always been 8〔2026-05-25-daily#8〕 |
 | 06-01 | Fixed the bug that launched too many subagents; reset for all users, but reset times unchanged〔2026-06-01-daily#10〕 |
 | 06-04 | Version 2.1.163 changed `claude -p` to single-pass mode〔2026-06-04-daily#8〕 |
-| 06-15 | The removal of `-p` from subscriptions, originally due to take effect that day, was cancelled; everything stayed as before〔2026-06-15-daily#8〕 |
 | 06-19 | About 3% of users were shown the wrong limit; reset for all users〔2026-06-19-daily#6〕 |
 | 06-28 | One member felt responses had been slowed down evenly: the 5-hour quota went from running out in about 1 hour to lasting 3 hours〔2026-06-28-daily#8〕 |
 | 09-23 | Cloud Sessions officially launched, with one-time trial credit of $100 for Pro and $250 for Max〔2026-09-23-daily#2〕 |
 
 Some specific impressions:
 
-- **The $20 tier doesn't last**: In May a member said "their $20 is like $2 anywhere else"〔2026-05-15-daily#2〕.
+- **The $20 tier doesn't last**: In May two members complained that it runs out too fast, one of them saying "their $20 is like $2 anywhere else"〔2026-05-15-daily#2〕.
 - **Weekly quota can't keep up**: In May, after the 5-hour window was doubled, the weekly quota stayed the same, and one member on the $200 tier used up a week's quota in 24 hours〔2026-05-11-daily#14〕.
 - **Waiting for a reset feels like withdrawal**: In June one member asked twice in one day "when does CC reset", while another went around borrowing accounts〔2026-06-18-daily#11〕.
 - **Account pools**: Two members each built tools that rotate through multiple accounts automatically, switching to the next account and continuing once one hits its limit〔2026-07-02-daily#9〕〔2026-07-08-daily#7〕.
@@ -99,7 +95,7 @@ Some specific impressions:
 
 - **Those who thought the restriction made sense**: One member said "the whole point of the subscription is to bring you into the Claude ecosystem, and then a bunch of people treat the subscription like an API relay", and also admitted the subscription is too cheap compared with the API〔2026-06-14-daily#1〕〔2026-05-13-daily#2〕.
 - **Those against**: A member who relied on `-p` for orchestration said this "means we can only use their own garbage product", and planned to switch to a tmux wrapper〔2026-06-14-daily#1〕.
-- **Can it be blocked technically**: One member argued that as long as it runs locally it can't be 100% blocked; another designed a workaround that injects messages into the terminal's stdin〔2026-06-14-daily#1〕. After the policy was cancelled on June 15, some still felt "it won't last long"〔2026-06-15-daily#8〕.
+- **Can it be blocked technically**: One member argued that as long as it runs locally it can't be 100% blocked; another designed a workaround that injects messages into the terminal's stdin〔2026-06-14-daily#1〕. After the policy was cancelled on June 15, some felt "it won't last long"〔2026-06-15-daily#8〕; looking back in December, one member said the separate billing was never put into effect〔2026-12-14-daily#9〕.
 
 ### Is Dynamic Workflow worth it
 
@@ -132,7 +128,7 @@ There was outside pressure on this too: in August, Shopify's CEO considered bann
 
 ### Detecting users in China
 
-In late June a reverse-engineering analysis claimed that from version 2.1.91, when `ANTHROPIC_BASE_URL` is set, Claude Code reads the machine's time zone and proxy domain, and uses Unicode variants of the apostrophe in the system prompt as a steganographic marker〔2026-06-30-daily#1〕. In early July, GeekPark (a Chinese tech media outlet) learned from an Alibaba insider that Alibaba, citing security risks, would ban employees from using it in the workplace from July 10〔2026-07-03-daily#6〕. One member asked, "Wasn't Claude Code already not allowed in China?" Another replied that before, people were "using it on the sly"〔2026-07-03-daily#6〕.
+In late June a reverse-engineering analysis claimed that from version 2.1.91, when `ANTHROPIC_BASE_URL` is set, Claude Code reads the machine's time zone and proxy domain, and uses Unicode variants of the apostrophe in the system prompt as a steganographic marker〔2026-06-30-daily#1〕. The July 1 daily digest recorded a response on X from Anthropic's Thariq: this was an experiment started in March to stop resellers from abusing accounts and to guard against distillation, it was expected to be fully rolled back in the next day's release, and stronger mitigations had already been deployed〔2026-07-01-daily#4〕. The daily digests have no later record of whether it was rolled back. The reverse-engineering reports behind a detection page shared in the group in October still list this mechanism, without official confirmation〔2026-10-24-daily#7〕. In early July, GeekPark (a Chinese tech media outlet) learned from an Alibaba insider that Alibaba, citing security risks, would ban employees from using it in the workplace from July 10〔2026-07-03-daily#6〕. One member asked, "Wasn't Claude Code already not allowed in China?" Another replied that before, people were "using it on the sly"〔2026-07-03-daily#6〕.
 
 ## Practical tips and pitfalls
 
@@ -176,4 +172,4 @@ Anthropic and the Claude Code team have publicly described their own usage sever
 | 2026-08 | 2.1.224 turned on cross-session messaging by default; Auto Mode announced as the default from August 14〔2026-08-08-daily#2〕〔2026-08-08-daily#6〕 |
 | 2026-09 | From 2.1.277, falls back to reading AGENTS.md when there is no CLAUDE.md〔2026-09-18-daily#8〕 |
 | 2026-10 | Anthropic published its internal code review pipeline〔2026-10-23-daily#4〕 |
-| 2026-11 | The group mentioned several Claude Code team members announcing their departure, and Cat Wu announcing a move to OpenAI〔2026-11-05-daily#10〕 |
+| 2026-11 | The group mentioned that several people on the Claude Code team had announced they were leaving Anthropic, among them Cat Wu, who joined [OpenAI]({{ '/wiki/openai/' | relative_url }}) to lead product management for Core Products〔2026-11-05-daily#10〕 |

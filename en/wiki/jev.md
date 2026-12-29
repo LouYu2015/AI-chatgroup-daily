@@ -49,7 +49,7 @@ Around September 18, the group's view of Jev shifted from excitement to disillus
 | Marketing | "Textbook-level packaging and marketing promotion (meant as a compliment)"〔2026-09-21-daily#1〕; "kept quite a few influencers fed"〔2026-10-10-daily#11〕 | September–October |
 | Outlook | "Squeezed from both sides by frontier labs and open weights"〔2026-10-02-daily#5〕 | early October |
 
-There were positive voices in mid-October too: after @Attentive Panda swapped the vision model driving his local WeChat automation for Jev, he posted that 40,015 tokens cost only $0.0016 and changed his tune: "jev is actually great"〔2026-10-20-daily#5〕. In November, Jev also showed up inside a local knowledge-base tool, which two members saw as nothing more than BM25 retrieval followed by a fast LLM judgment〔2026-11-10-daily#8〕.
+There were positive voices in mid-October too: after @Attentive Panda swapped the vision model driving his local WeChat automation for Jev, he changed his tune: "jev is actually great"〔2026-10-20-daily#5〕. In November, Jev also showed up inside a local knowledge-base tool, which two members saw as nothing more than BM25 retrieval followed by a fast LLM judgment〔2026-11-10-daily#8〕.
 
 ## How the Group Uses It
 
@@ -135,12 +135,11 @@ A technical teardown claims Jev's inference determinism is locked at deployment,
 
 ## Practical Tips and Pitfalls
 
-- **Try reading probabilities directly from an open-source model first**: in the community Jev Bench in late September, reflex-27b (Qwen 3.8 27B), which reads token probabilities directly with no fine-tuning, scored 76% accuracy, slightly above Jev's 74%〔2026-09-21-daily#1〕; a frozen Qwen3.5-4B reached an 84.5% agreement rate, 3.8 percentage points below Jev, but with the potential for lower latency〔2026-09-19-daily#1〕.
+- **Try reading probabilities directly from an open-source model first**: in one community benchmark, reflex-27b (Qwen 3.8 27B), which reads token probabilities directly with no fine-tuning, was slightly more accurate than Jev〔2026-09-21-daily#1〕; a frozen Qwen3.5-4B had a slightly lower agreement rate than Jev, and another project runs a 0.8B Qwen in the browser with lower latency than the Jev API〔2026-09-19-daily#1〕. See the test table above for the numbers.
 - **Get all option probabilities from a single prefill**: the Pac-Man experiment does just one prefill per step rather than one request per option〔2026-09-30-daily#7〕.
 - **Distill if you need more accuracy**: distilling a 0.8B model on data labeled by a search oracle beat an off-the-shelf 4B model; training needs a CUDA GPU, but inference runs fine on Ollama〔2026-09-30-daily#7〕.
 - **Check how open-source replicas are actually implemented**: among the September replicas, some just turn the question into multiple choice and read the logits, some state in the README that they only replicate the interface, and one is an NLI three-way cross-encoder; [NanoJev](https://github.com/TianyuCodings/NanoJev) (Qwen3-0.6B + decision heads) was considered the closest to Jev's architecture〔2026-09-18-daily#1〕.
 - **Read the source before trusting a game demo**: high-scoring community projects mostly have the program compute the answer〔2026-09-21-daily#3〕.
-- **Treat middling probabilities as "uncertain"**: the company recommends routing 0.30–0.70 to a human〔2026-09-19-daily#1〕.
 - **Don't make it chat**: Jev predicts only one token per call; someone on X had it chat token by token, which was extremely slow, and it claimed to be Qwen〔2026-09-24-daily#2〕.
 - **Access from mainland China**: in September it was reachable through the [OpenRouter endpoint](https://openrouter.ai/typesafe/jev-1.13)〔2026-09-19-daily#1〕; the official docs are at [docs.typesafe.ai](https://docs.typesafe.ai/introduction)〔2026-10-20-daily#5〕.
 

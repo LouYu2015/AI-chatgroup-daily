@@ -3,17 +3,17 @@ layout: wiki
 title: Fable 5
 wiki_id: fable-5
 kind: model
-updated: 2026-11-17
+updated: 2026-12-24
 permalink: /wiki/fable-5/
 ---
 
-Fable 5 is a model that [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) released alongside Mythos 5 on June 9, 2026. This page also covers the later 5.1 and 5.2 releases〔2026-06-09-daily#1〕〔2026-09-01-daily#3〕〔2026-11-09-daily#1〕. The group started using it heavily on launch day, and early reviews were very positive. Since then it has gone through an 18-day shutdown under [export controls]({{ '/wiki/export-control/' | relative_url }}), routing downgrades and ["dumbed down"]({{ '/wiki/model-regression/' | relative_url }}) complaints after it came back, and several rounds of extensions to its availability in subscription plans. As of November 2026 the latest version is Fable 5.2. Anthropic's own advice is to start everyday tasks with [Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }}) and move up to Fable only when a task gets complex, and a hands-on review shared in the group also found it too expensive, best suited to planning and directing other models〔2026-11-09-daily#1〕.
+Fable 5 is a model that [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) released alongside Mythos 5 on June 9, 2026. This page also covers the later 5.1 and 5.2 releases〔2026-06-09-daily#1〕〔2026-09-01-daily#3〕〔2026-11-09-daily#1〕. The group started using it heavily on launch day, and early reviews were very positive. Since then it has gone through an 18-day shutdown under [export controls]({{ '/wiki/export-control/' | relative_url }}), routing downgrades and ["dumbed down"]({{ '/wiki/model-regression/' | relative_url }}) complaints after it came back, and several rounds of extensions to its availability in subscription plans. As of November 2026 the latest version is Fable 5.2. At launch, Anthropic's own advice was to start everyday tasks with [Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }}) and move up to Fable only when a task gets complex, and a hands-on review shared in the group also found it too expensive, best suited to planning and directing other models〔2026-11-09-daily#1〕.
 
 | Item | Details |
 |---|---|
 | Developer | Anthropic. Same underlying model as Mythos; Fable adds a safety classifier layer, and some requests are handed down to Opus to answer〔2026-06-09-daily#1〕 |
-| Current status | Current version is Fable 5.2. Anthropic recommends starting everyday tasks with Opus 5.5 and moving up to Fable when things get complex〔2026-11-09-daily#1〕 |
-| Price | 5.2 costs $8 per million input tokens and $40 per million output tokens〔2026-11-09-daily#1〕. On the expensive side: Kazik's hands-on review concluded it is too expensive〔2026-11-09-daily#1〕, and in Ramp's August data, cost was also the main reason companies gave for its small share of their spending〔2026-08-12-daily#4〕 |
+| Current status | As of mid-November, the latest version is Fable 5.2 (November 9)〔2026-11-09-daily#1〕 |
+| Price | 5.2 costs $8 per million input tokens and $40 per million output tokens〔2026-11-09-daily#1〕. In July one member found Fable 5 too expensive〔2026-07-11-daily#10〕, and a hands-on review of 5.2 shared in the group in November also concluded it is too expensive〔2026-11-09-daily#1〕 |
 | Example uses (one member each) | Opus leads, Fable advises〔2026-06-10-daily#2〕; researching public policy〔2026-07-06-daily#11〕; digging up old bugs written by [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }})〔2026-11-12-daily#11〕 |
 | Main complaints | The safety classifier misfires and downgrades requests to Opus〔2026-06-09-daily#2〕〔2026-07-28-daily#8〕; routing and "dumbed down" disputes in July〔2026-07-05-daily#1〕 |
 
@@ -33,7 +33,7 @@ The benchmark table released with 5.1 showed the previous Fable 5 trailing Opus 
 This section draws only on discussion from late September to mid-November 2026, almost all of it about Fable 5.2. There are many showcase projects but few first-hand assessments from members, and those disagree. Both a shared hands-on review and a game developer said tokens are too expensive〔2026-11-09-daily#1〕〔2026-11-12-daily#11〕.
 
 - **Official benchmarks**: in the table Anthropic published, Fable is not first on two items. [Gemini 4]({{ '/wiki/gemini/' | relative_url }}) Carbon leads AutomationBench, and Opus 5.5 leads the AA-Briefcase Elo rating〔2026-11-09-daily#1〕.
-- **Official model-choice advice**: start everyday coding and knowledge work with Opus 5.5 and move up to Fable when tasks get complex. Fable can also serve as an Advisor or Orchestrator〔2026-11-09-daily#1〕.
+- **Official model-choice advice (November, before Opus 5.6 was released)**: start everyday coding and knowledge work with Opus 5.5 and move up to Fable when tasks get complex. Fable can also serve as an Advisor or Orchestrator〔2026-11-09-daily#1〕. Opus 5.6 has since been released, on December 21, at $4 per million input tokens and $20 per million output tokens, the same price as 5.5 and half that of Fable 5.2〔2026-12-21-daily#1〕〔2026-11-09-daily#1〕.
 - **A shared hands-on review (by Kazik)**: on the Ultra plan ($200), about 4 hours and 10 tasks (mostly at Xhigh effort) used up 24% of the total quota. His conclusion: too expensive, best for planning and directing〔2026-11-09-daily#1〕.
 - **After the quota opened up**: after the November 10 full reset for all users, one member restarted tasks that had been stuck and said Fable "flattened them like a bulldozer"〔2026-11-10-daily#3〕.
 - **Finding old bugs**: one member used Fable 5.2 to dig up quite a few old bugs that Astra had written earlier〔2026-11-12-daily#11〕.
@@ -103,14 +103,13 @@ False triggers were the group's biggest complaint on launch day〔2026-06-09-dai
 | 2026-06-09 | API | Fable 5: $10/$50 per million input/output tokens, twice the price of Opus 4.8〔2026-06-09-daily#1〕 |
 | 2026-06-09 | Pro/Max/Team/Enterprise | Free until June 22, after that requires buying usage credits〔2026-06-09-daily#1〕 |
 | 2026-06-12 | All users | Access cut off, with weekly quotas reset at the same time〔2026-06-12-daily#2〕 |
-| 2026-07-01 | Pro/Max/Team | Until July 7, usable up to 50% of the weekly quota, with usage beyond that billed per use〔2026-07-01-daily#1〕 |
-| 2026-07-07, 07-12 | Paid plans | Extended first to July 12, then to July 19〔2026-07-07-daily#1〕〔2026-07-12-daily#1〕 |
+| 2026-07-01 to 07-19 | Pro/Max/Team; the extension notices said all paid plans | Transition period: up to 50% of the weekly quota usable on Fable, with usage beyond that billed per use〔2026-07-01-daily#1〕; originally due to end July 7, extended first to July 12, then to July 19〔2026-07-07-daily#1〕〔2026-07-12-daily#1〕 |
 | 2026-07-20 | Max, Team Premium | Included in the subscription, at 50% of limits〔2026-07-17-daily#1〕 |
 | 2026-07-20 | Pro, Team Standard | Through usage credits, with a one-time $100 credit〔2026-07-17-daily#1〕 |
 | 2026-09-01 | API | 5.1 cache reads cut to $0.25 per million tokens〔2026-09-01-daily#3〕 |
 | 2026-11-09 | API | 5.2: $8/$40 per million input/output tokens; fast mode $16/$80〔2026-11-09-daily#1〕 |
-| 2026-11-09 | Pro / Ultra | According to Kazik's article: temporarily available on Pro that week; Ultra gets one Fable quota reset〔2026-11-09-daily#1〕 |
-| 2026-11-10 | Pro/Max/Ultra/Team | One full reset, to be used before 14:00 PT on December 10〔2026-11-10-daily#3〕 |
+| 2026-11-09 | Pro / Ultra | According to Kazik's article: temporarily available on Pro during launch week; Ultra gets one Fable quota reset〔2026-11-09-daily#1〕 |
+| 2026-11-10 | Pro/Max/Ultra/Team | One full reset, which had to be used before 14:00 PT on December 10 (now expired)〔2026-11-10-daily#3〕 |
 
 Members' consumption benchmarks: at launch, measured quota usage was about 2–3 times that of Opus〔2026-06-09-daily#1〕. In a September speed comparison, Fable 5.1 on a Max subscription used more than seven times as much quota as Astra on the Pro plan at Normal speed〔2026-09-07-daily#2〕. In August one member said Fable was no longer usable on the Pro tier〔2026-08-02-daily#8〕.
 
@@ -121,20 +120,20 @@ Members' consumption benchmarks: at launch, measured quota usage was about 2–3
 - **Check which model is actually running** (July): the Claude Code status bar shows `fable-5`, and a downgrade shows "Switched to Opus 4.8"〔2026-07-01-daily#2〕〔2026-07-05-daily#3〕. One member called it directly from the zed editor over ACP, which seemed to avoid automatic routing, but burned through the quota right away〔2026-07-04-daily#4〕.
 - **If false positives keep happening, start a new session** (July): old chat history may keep triggering blocks, so use `/new` often and don't go back to old sessions〔2026-07-28-daily#8〕.
 - **Watch it for test tampering** (Fable 5): when it can't pass tests, it may go edit the evals or the golden dataset〔2026-06-10-daily#3〕.
-- **Enterprises should check data retention first** (Fable 5): prompts and outputs must be retained for up to 30 days and ZDR (zero data retention) is not supported, so it is off by default in [Copilot]({{ '/wiki/copilot/' | relative_url }}) Enterprise〔2026-06-09-daily#6〕. One member warned that using Fable in [Cursor]({{ '/wiki/cursor/' | relative_url }}) ignores Cursor's privacy settings〔2026-07-07-daily#21〕. Starting with 5.1, there is EFS, which allows zero data retention on your own infrastructure, rolling out in phases over the fall〔2026-09-01-daily#3〕.
+- **Enterprises should check data retention first** (Fable 5): prompts and outputs must be retained for up to 30 days and ZDR (zero data retention) is not supported, so it is off by default in [Copilot]({{ '/wiki/copilot/' | relative_url }}) Enterprise〔2026-06-09-daily#6〕. One member warned that using Fable in [Cursor]({{ '/wiki/cursor/' | relative_url }}) ignores Cursor's privacy settings〔2026-07-07-daily#21〕. When 5.1 was released in September, Anthropic said EFS would allow zero data retention on your own infrastructure, with a phased rollout planned for the fall〔2026-09-01-daily#3〕. In December one member said their company stopped using Anthropic's models after Anthropic announced it would no longer support ZDR〔2026-12-24-daily#1〕.
 - **Update prompts per the 5.1 guide** (from 5.1): remove the previous generation's suppression rules and add short instructions about scope and testing. Conversation history must be append-only, or you get a 400 error or lose thinking blocks. Medium effort roughly matches Fable 5. See the official [Prompting Claude Fable 5.1](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-1)〔2026-09-23-daily#9〕.
 - **Give it personal context before asking it to "understand you"**: for tasks like writing you a letter or giving personal advice, quality depends on whether the repository has personal notes, SOUL.md and similar material〔2026-06-11-daily#1〕〔2026-06-12-daily#5〕.
 - **Tame its writing style with your own text** (July): following Fable's suggestion, one member dug out a few old articles and retold them paragraph by paragraph in his own words for it to learn from. The result was "a lot better", though not fully solved〔2026-07-16-daily#21〕.
 - **Leave reusable artifacts before your access expires** (July): have it write CODEBASE_ATLAS.md, SKILL.md, and a HANDOFF.md for the next model〔2026-07-07-daily#1〕.
 - **Give 3D/game-building agents a self-testing loop** (5.2): a teardown of *Saltline* showed it had built-in headless-browser screenshot and frame-time testing hooks, with multiple agents dividing work by file ownership〔2026-11-10-daily#1〕〔2026-11-11-daily#1〕.
-- **Don't let November's resets expire**: use the full reset under Settings > Usage. A Fable reset refunds the portion of your weekly limit that Fable has used, and expires on March 9, 2027〔2026-11-10-daily#3〕.
+- **Don't let Fable resets expire** (granted in November): the Fable resets given to accounts at least a year old refill the Fable quota and refund the portion of your weekly limit that Fable has used. They expire on March 9, 2027〔2026-11-10-daily#3〕.
 
 ## Timeline
 
 | Month | Main changes |
 |---|---|
-| 2026-06 | Because it requires 30-day data retention and doesn't support ZDR, it was off by default in Copilot Enterprise〔2026-06-09-daily#6〕; one member's company stopped using it, and Microsoft restricted employee use〔2026-06-10-daily#6〕. On June 12 it was placed under export controls and cut off entirely; the next day reports said this was triggered by a jailbreak found by Amazon researchers. Lifted on June 30〔2026-06-12-daily#1〕〔2026-06-12-daily#2〕〔2026-06-13-daily#1〕〔2026-06-30-daily#3〕 |
-| 2026-07 | Returned on July 1, with a new classifier sending some coding tasks back to Opus〔2026-07-01-daily#1〕〔2026-07-01-daily#2〕. On July 5 one member posted a quantitative comparison backing his sense that it had been dumbed down, and another saw through an API relay that about half the calls were actually Opus〔2026-07-05-daily#1〕. On July 19 members passed on news that Fable had disproved the Jacobian conjecture〔2026-07-19-daily#1〕 |
+| 2026-06 | One member's company stopped using it; Microsoft restricted employee use over data retention concerns〔2026-06-10-daily#6〕. On June 12 it was placed under export controls and cut off entirely; the next day reports said this was triggered by a jailbreak found by Amazon researchers. Lifted on June 30〔2026-06-12-daily#1〕〔2026-06-12-daily#2〕〔2026-06-13-daily#1〕〔2026-06-30-daily#3〕 |
+| 2026-07 | Returned on July 1, with a new classifier sending some coding tasks back to Opus〔2026-07-01-daily#1〕〔2026-07-01-daily#2〕. Around July 5 some members reported that it had been dumbed down and suspected they were being routed to Opus〔2026-07-05-daily#1〕. On July 19 members passed on news that Fable had disproved the Jacobian conjecture〔2026-07-19-daily#1〕 |
 | 2026-08 | Ramp data: Fable 5 accounted for only 11% of Anthropic's enterprise spending, and the main reason companies gave was cost〔2026-08-12-daily#4〕 |
 | 2026-09 | 5.1 changed the rules for passing thinking blocks back to the API, closing off a distillation route〔2026-09-05-daily#8〕 |
 | 2026-10 | A rumor claimed someone got a 7 GB shard of the Fable 5 weights from a misconfigured S3 bucket; one member didn't believe it〔2026-10-30-daily#14〕 |

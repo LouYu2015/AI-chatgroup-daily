@@ -3,7 +3,7 @@ layout: wiki
 title: 语音输入
 wiki_id: voice-input
 kind: concept
-updated: 2026-11-22
+updated: 2026-12-23
 permalink: /wiki/voice-input/
 ---
 
@@ -33,7 +33,7 @@ permalink: /wiki/voice-input/
 | Codex `/voice` | 云端 | 7–10 月 | 一位群友称它是流行 [harness]({{ '/wiki/harness/' | relative_url }}) 里唯一能用的语音识别〔2026-07-30-daily#10〕；10 月新版 CLI 正式带 `/voice`〔2026-10-06-daily#5〕 |
 | Apple 自带听写 | 系统 | 9 月 | 一位群友认为模型能纠正识别错误，用系统自带就够〔2026-09-16-daily#10〕 |
 
-- **Typeless 的价格变化**：9 月 22 日起免费计划每周上限降到 2,000 字〔2026-09-16-daily#10〕；10 月一位群友提到年付 $72，教育邮箱有折扣〔2026-10-06-daily#5〕；11 月 macOS app v2.12.0 推出 Ultra 档，月付 $200，Pro 年付折合每月 $12，群友看完的反应是「除了形容词，我看不到他有什么不一样」〔2026-11-17-daily#15〕。
+- **Typeless 的价格变化**：9 月 22 日起免费计划每周上限降到 2,000 字〔2026-09-16-daily#10〕；教育邮箱有折扣（10 月）〔2026-10-06-daily#5〕；11 月 macOS app v2.12.0 推出 Ultra 档，月付 $200，Pro 年付折合每月 $12，群友看完的反应是「除了形容词，我看不到他有什么不一样」〔2026-11-17-daily#15〕。
 - **微信输入法的新功能**：11 月一位群友发现语音输入旁边还有「AI 录音笔」（Ctrl+Win+Shift），口述一段设计想法后，它不仅整理出结构化笔记，还生成了一个能点的交互 demo〔2026-11-08-daily#4〕。另一位群友说有了微信语音输入法，他把一堆付费语音转文字软件都退订了〔2026-11-08-daily#4〕。
 
 ### 识别模型：本地还是云端
@@ -48,7 +48,7 @@ permalink: /wiki/voice-input/
 | Fun-ASR-Nano | 本地 | 5 月 | [跑分]({{ '/wiki/benchmark/' | relative_url }})好，但 Mac 上质量和速度不如 Qwen3-ASR-1.7B〔2026-05-26-daily#8〕 |
 | SenseVoice | 本地 | 10 月 | 中英混杂不准〔2026-10-10-daily#8〕 |
 | Parakeet TDT v3（Orca 内置） | 本地，670MB | 10 月 | 一位群友推荐〔2026-10-05-daily#4〕 |
-| GPT Realtime | 云端 | 4–7 月 | 只收 24kHz 无压缩 PCM，传输就要十几二十秒；会把 skill 听成 scale〔2026-07-30-daily#3〕 |
+| GPT Realtime | 云端 | 4–7 月 | 只收 24kHz 无压缩 PCM，传输就要十几二十秒〔2026-07-30-daily#3〕 |
 | Grok voice agent STT | 云端 | 7 月起 | 7 月实测：准确率略差 GPT，便宜约 10 倍，5 分钟音频端到端 3.3 秒，带说话人分离和时间戳〔2026-07-29-daily#7〕〔2026-07-30-daily#3〕；10 月有群友云端首选 Grok STT v2〔2026-10-07-daily#7〕 |
 | gpt-4o-mini-transcribe | 云端 | 10 月 | 一位群友觉得准确率不稳〔2026-10-07-daily#7〕 |
 | MAI Transcribe 2 | 云端 | 10 月 | 一位群友让 AI 挨个测试后选定〔2026-10-07-daily#7〕 |
@@ -105,7 +105,7 @@ permalink: /wiki/voice-input/
 | 火山妙记 API | 一位群友五段录音对比中最准；只收公网链接 | 〔2026-06-17-daily#5〕 |
 | Nemotron + Qwen3-ASR（本地） | 有群友做成转写 skill，单文件超过 2 小时直接拒绝 | 〔2026-10-07-daily#7〕〔2026-10-10-daily#8〕 |
 
-- **随身录音硬件**：有群友用 Plaud NotePin 放上充电座自动上云，次日脚本下载、交腾讯会议转写、总结进 Obsidian，但海外版没有这个入口〔2026-06-17-daily#6〕；也有群友推荐 Apple Watch Ultra，说录满一整天没问题，他自己有事才开、能用三天〔2026-06-30-daily#11〕；Anker Soundcore Work 国内版必须用飞书 App，在海外用不起来〔2026-07-02-daily#14〕。
+- **随身录音硬件**：有群友用 Plaud NotePin 放上充电座自动上云，次日脚本下载、交腾讯会议转写、总结进 Obsidian〔2026-06-17-daily#6〕；哪个版本能「充电上云」说法相反：6 月有群友发现海外版没有入口〔2026-06-17-daily#6〕，12 月有群友说据他查只有国际版 NotePin 有，且最近不稳定〔2026-12-23-daily#2〕；也有群友推荐 Apple Watch Ultra，说录满一整天没问题，他自己有事才开、能用三天〔2026-06-30-daily#11〕；Anker Soundcore Work 国内版必须用飞书 App，在海外用不起来〔2026-07-02-daily#14〕。
 - **免费额度在收紧**：6 月底有群友发现豆包录音转写开始限制免费次数〔2026-06-30-daily#11〕。
 
 ### 识别错了要不要紧
@@ -127,8 +127,6 @@ permalink: /wiki/voice-input/
 | 3.3 秒 | Grok 处理 5 分钟音频（含传输） | 7 月 | 〔2026-07-30-daily#3〕 |
 | 20 倍速 | Qwen ASR 在 Mac 上的吞吐 | 10 月 | 〔2026-10-22-daily#9〕 |
 | 18.93% → 4.34% | 中文耳语字错误率，适配前后；加唇读只再降到 4.13% | 10 月 | 〔2026-10-07-daily#7〕 |
-| 2,000 字/周 | Typeless 免费计划上限，9 月 22 日起 | 9 月 | 〔2026-09-16-daily#10〕 |
-| $200/月 | Typeless Ultra；Pro 年付折合 $12/月 | 11 月 | 〔2026-11-17-daily#15〕 |
 
 ## 争议与分歧
 

@@ -3,15 +3,15 @@ layout: wiki
 title: Token Economics
 wiki_id: token-economics
 kind: concept
-updated: 2026-11-28
+updated: 2026-12-27
 permalink: /wiki/token-economics/
 ---
 
-When the group talks about "token economics," it means all the math that revolves around per-token pricing: how far apart subscriptions and the API are, why bills go up even as unit prices fall, how much budget a company should give each employee, and how to get more work out of the same money. The discussions on this page start in mid-April 2026, and new numbers have come in almost every week. Several heavy users have posted daily usage on the order of a billion tokens, so quotas, resets and price cuts directly decide how much they can get done〔2026-06-09-daily#5〕〔2026-07-10-daily#6〕〔2026-07-17-daily#4〕. As of November 2026: subscriptions, converted at API prices, are still worth far more than they cost, but vendors differ a lot. Since October the group has mostly held that the $200 Claude tier lasts longer than [Codex]({{ '/wiki/codex/' | relative_url }}) at the same price, and by November the Codex quota resets had stopped too〔2026-10-05-daily#3〕〔2026-11-09-daily#15〕. Most of a heavy user's usage is cache reads〔2026-10-08-daily#4〕. One heavy user has already moved over 90% of their tasks to cheap models such as [GLM]({{ '/wiki/glm/' | relative_url }}) and [Qwen]({{ '/wiki/qwen/' | relative_url }})〔2026-09-02-daily#4〕. Companies, meanwhile, have shifted from encouraging more usage to setting budget caps〔2026-10-16-daily#9〕.
+When the group talks about "token economics," it means all the math that revolves around per-token pricing: how far apart subscriptions and the API are, why bills go up even as unit prices fall, how much budget a company should give each employee, and how to get more work out of the same money. The discussions on this page start in mid-April 2026, and new numbers have come in almost every week. Several heavy users have posted daily usage on the order of a billion tokens, so quotas, resets and price cuts directly decide how much they can get done〔2026-06-09-daily#5〕〔2026-07-10-daily#6〕〔2026-07-17-daily#4〕. As of December 2026: subscriptions, converted at API prices, are still worth far more than they cost, but vendors differ a lot, and which one lasts longer keeps changing. In October several members thought the $200 Claude tier lasted longer than [Codex]({{ '/wiki/codex/' | relative_url }}) at the same price〔2026-10-05-daily#3〕; in December, after GPT-6.3 Astra launched, Codex's 3x usage seemed to go a long way for a while〔2026-12-13-daily#2〕; on the 20th members argued over whether the quota had already been cut in half〔2026-12-20-daily#1〕; and from the 21st Claude in turn had a limited-time quota boost of up to double〔2026-12-21-daily#1〕. Most of a heavy user's usage is cache reads〔2026-10-08-daily#4〕. One heavy user has already moved over 90% of their tasks to cheap models such as [GLM]({{ '/wiki/glm/' | relative_url }}) and [Qwen]({{ '/wiki/qwen/' | relative_url }})〔2026-09-02-daily#4〕. Companies, meanwhile, have shifted from encouraging more usage to setting budget caps〔2026-10-16-daily#9〕.
 
 | Topic | Summary |
 |---|---|
-| Subscription or API | Heavy users live on subscriptions: converted at API prices, they are worth far more than the fee. Since October several members think the $200 Claude tier lasts longer than Codex at the same price〔2026-10-05-daily#3〕. Paying the API directly is something two members say they "can't afford"〔2026-11-24-daily#5〕〔2026-11-10-daily#9〕 |
+| Subscription or API | Heavy users live on subscriptions: converted at API prices, they are worth far more than the fee. In October several members thought the $200 Claude tier lasted longer than Codex at the same price〔2026-10-05-daily#3〕; in December, after GPT-6.3 Astra launched, Codex seemed to go a long way for a while〔2026-12-13-daily#2〕, but whether it was then cut in half is disputed〔2026-12-20-daily#1〕, and from the 21st Claude in turn had a limited-time quota boost of up to double〔2026-12-21-daily#1〕. Paying the API directly is something two members say they "can't afford"〔2026-11-24-daily#5〕〔2026-11-10-daily#9〕 |
 | Where the bill goes | Over 90% of heavy users' usage is cache reads. They are cheap per token but drive the total bill, and they also inflate the usage numbers〔2026-10-08-daily#4〕〔2026-11-10-daily#9〕 |
 | Cheap models | One heavy user has moved over 90% of tasks to cheap models such as GLM and Qwen〔2026-09-02-daily#4〕; whether this really saves money is still disputed |
 | Corporate budgets | From June on, Meta, Tencent, Tesla, Microsoft, Accenture and others restricted use or cut quotas (mostly from news reports and screenshots)〔2026-06-12-daily#10〕〔2026-06-17-daily#1〕〔2026-07-02-daily#6〕〔2026-09-06-daily#7〕〔2026-10-16-daily#9〕 |
@@ -22,7 +22,7 @@ When the group talks about "token economics," it means all the math that revolve
 
 ### How far apart are subscriptions and the API
 
-Bottom line: measured at API list prices, subscriptions give a lot of leverage, and the way heavy users in the group work is built on that gap. But the multiple varies by vendor and over time, and from October Claude and Codex swapped places.
+Bottom line: measured at API list prices, subscriptions give a lot of leverage, and the way heavy users in the group work is built on that gap. But the multiple varies by vendor and over time: in June's spreadsheet ChatGPT Pro came out ahead of Claude, and October's estimate had it the other way round.
 
 | When | Estimate | Source |
 |---|---|---|
@@ -31,12 +31,15 @@ Bottom line: measured at API list prices, subscriptions give a lot of leverage, 
 | May | Claude's weekly quota dropped from about $2,000 to about $1,200 in API-equivalent value | 〔2026-05-07-daily#2〕 |
 | June | A spreadsheet: Max 20x tops out around $8,000, the [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) Pro $200 tier around $14,000 | 〔2026-06-11-daily#8〕 |
 | August | Top tier of the GLM coding plan, $60 ≈ $1,200 of API | 〔2026-08-24-daily#10〕 |
-| September | An article citing SemiAnalysis: a 40–70x subsidy | 〔2026-09-26-daily#3〕 |
+| September | An article citing SemiAnalysis estimates: maxing out the $200 ChatGPT Pro is worth about $14,000 and Max 20x about $8,000, a 40–70x subsidy | 〔2026-09-26-daily#3〕 |
 | October | A shared estimate: $200 Claude ≈ $3,400/week, $200 Codex ≈ $1,700/week | 〔2026-10-05-daily#3〕 |
 
 - **Claude's quota shrank in May**: one member noticed the weekly-quota cut above, and another called it "token inflation"〔2026-05-07-daily#2〕.
 - **In July Codex was propped up by resets**: during the GPT-5.6 era Codex reset everyone's quota several times. One member said he could burn through a week's or even two weeks' quota in a day, and without resets one $200 account wasn't enough〔2026-07-15-daily#5〕〔2026-07-27-daily#16〕. In November a member asked why the resets had stopped, and another pointed out that the person in charge had changed〔2026-11-09-daily#15〕.
-- **From October Claude is seen as lasting longer**: a shared estimate said that with caching, [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) costs about 5 times as much as [Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }}) and the gap in how long the quota lasts is about 10x; several members switched to Claude 20x〔2026-10-05-daily#3〕. Around the same time a member said the quota on GPT's $200 coding plan had been cut in half〔2026-10-05-daily#3〕.
+- **In October Claude was seen as lasting longer**: a shared estimate said that with caching, [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) costs about 5 times as much as [Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }}) and the gap in how long the quota lasts is about 10x; several members switched to Claude 20x〔2026-10-05-daily#3〕. Around the same time a member said the quota on GPT's $200 coding plan had been cut in half〔2026-10-05-daily#3〕.
+- **In December Codex first went a long way, then came the dispute**: right after GPT-6.3 Astra launched, the digest said the 3x usage still "goes a long way"; in an AI-estimated table one member posted (not official figures), maxing out Pro 200 is worth about 23.7 times its annual fee〔2026-12-13-daily#2〕. On the 20th, one member converted at API prices and found that the Pro 200 weekly quota with 6.3 Astra had dropped from about $3,000 in the first two days to about $1,500, or from about three times Sol's to 1.5 times, and considered that a halving; three others also felt that consumption had gone up or that the same goal ran for less time. Another member thought the first day after launch had simply been overcounted: the official "3x" is measured against 6.2 Astra, and by the first member's own numbers $1,500 is exactly three times〔2026-12-20-daily#1〕.
+- **In late December both vendors were being generous**: from the 21st Claude had a limited-time quota boost of up to double (until January 3), and one member estimated it might be 10–20 times better value than GPT〔2026-12-21-daily#1〕; on the 24th another said "I already can't use up Claude's 2x"〔2026-12-24-daily#8〕. From the 25th Codex in turn reset for several days in a row, with some unable to use it all and others hitting the bottom fast〔2026-12-25-daily#1〕〔2026-12-26-daily#1〕〔2026-12-27-daily#3〕.
+- **A shared pool from December**: according to an [OpenAI]({{ '/wiki/openai/' | relative_url }}) support page relayed in early November, ChatGPT and Codex share one quota pool from December〔2026-11-01-daily#2〕. For details on all of the above, see [Subscriptions and Quotas]({{ '/wiki/subscription/' | relative_url }}).
 
 In October one member measured it with data from his own four plans〔2026-10-08-daily#4〕:
 
@@ -63,7 +66,7 @@ Bottom line: the per-token price for a given level of performance really is fall
 Bottom line: over 90% of a heavy user's tokens are cache reads. They are cheap per token, but they set the total bill, and they also inflate the "burning billions a day" figures.
 
 - **Share**: in October one member's cache hit rates across his four subscriptions ranged from 95.8% to 100%〔2026-10-08-daily#4〕. In July another member's stats showed 98.2% of a single day's 10.1B tokens were cache_read, because each call in gpt-5.6-sol's long loops reread about 156,000 tokens of context. His total of "19 billion in two days," though, later turned out to be tokscale double-counting in swarm mode; the official codex app stats showed only 2.5B for that day〔2026-07-11-daily#8〕.
-- **It's where the savings are**: [DeepSeek]({{ '/wiki/deepseek/' | relative_url }}) Flash charges ¥0.02 per million for cache-hit input during off-peak hours, ¥1 for cache-miss input and ¥4 for output, doubled at peak hours〔2026-10-22-daily#3〕.
+- **It's where the savings are**: [DeepSeek]({{ '/wiki/deepseek/' | relative_url }}) Flash's October price list charges ¥0.02 per million for cache-hit input during off-peak hours, ¥1 for cache-miss input and ¥4 for output, doubled at peak hours〔2026-10-22-daily#3〕.
 - **It can also bite**: from GPT-5.6 on, cache writes are billed at 1.25 times the uncached input price〔2026-07-12-daily#9〕; one Kimi October bill showed ¥328.41 for Context Caching against only ¥85.28 for model inference〔2026-10-25-daily#3〕; on Cerebras, cache reads still count fully toward TPM (tokens per minute), triggering 429 errors within minutes〔2026-09-04-daily#5〕.
 - **The Claude API's 5 minutes**: according to an article dissecting Anthropic's S-1, the API's default cache lives only 5 minutes, so coming back after a pause of more than five minutes triggers a full-price reread costing $12–15〔2026-10-31-daily#8〕.
 - **Padding in the numbers**: one member pointed out that a long session resends the whole context every time, so figures of 10 billion-plus tokens a month are "padded"〔2026-11-10-daily#9〕.
@@ -101,20 +104,13 @@ Bottom line: cheap cloud APIs are so cheap that local deployment struggles to pa
 
 | Number | Meaning (product / tier / basis) | When | Source |
 |---|---|---|---|
-| about $8,000 / $14,000 | API equivalent of maxing out Max 20x / the ChatGPT Pro $200 tier, from a spreadsheet and SemiAnalysis estimates | 2026-06, 09 | 〔2026-06-11-daily#8〕〔2026-09-26-daily#3〕 |
-| $3,400 / $1,700 per week | API equivalent of maxing out $200 Claude / $200 Codex, a user estimate that was shared around | 2026-10 | 〔2026-10-05-daily#3〕 |
-| about 1.9B / week | Equivalent tokens on the Claude Code $100 tier, one member | 2026-10 | 〔2026-10-08-daily#4〕 |
-| about 1.4B / week | Equivalent tokens on the Codex $500 tier, the same member | 2026-10 | 〔2026-10-08-daily#4〕 |
-| about 8.0B / week | Equivalent tokens on the Ollama Cloud $100 tier, the same member | 2026-10 | 〔2026-10-08-daily#4〕 |
 | about 1B / week | One week of ChatGPT $100 Pro; the $200 tier is also about 1B, possibly because the dashboard doesn't apply the fast/ultra multipliers | 2026-07 | 〔2026-07-15-daily#5〕 |
 | 62.9B / $54,700 | One member's total July usage and its API-price equivalent, mostly from subscriptions | 2026-07 | 〔2026-08-02-daily#11〕〔2026-07-17-daily#4〕 |
 | 64B / month | One member's monthly usage | 2026-11 | 〔2026-11-14-daily#8〕 |
 | $22 | Per merged PR for one member, at API prices, 90% Opus | 2026-05–07 | 〔2026-07-08-daily#15〕 |
-| ¥0.02 / ¥1 / ¥4 | DeepSeek Flash off-peak, per million tokens: cache-hit input / cache-miss input / output | 2026-10 | 〔2026-10-22-daily#3〕 |
 | $38 | DeepSeek's average inference revenue per GPU per hour at off-peak prices, from a screenshot and a post relaying it | 2026-10 | 〔2026-10-20-daily#1〕 |
 | 85.4% / 45.1% | Anthropic's gross margin in the first half of this year on inference alone / after including training and research compute | H1 2026 | 〔2026-10-31-daily#8〕 |
 | about 26.3% | Share left for salaries and day-to-day operations in the same period after also deducting cloud-channel revenue share | H1 2026 | 〔2026-10-31-daily#8〕 |
-| $12–15 | A full-price reread after the Claude API's default 5-minute cache expires, per an article dissecting the S-1 | 2026-10 | 〔2026-10-31-daily#8〕 |
 | $1,800 vs $80 | Daily fully loaded cost of a mid-level engineer at a big US tech company (author's estimate) vs daily spend of the top 5% of enterprise Claude Code users | Q3 2026 | 〔2026-11-22-daily#8〕 |
 | about $550 | API-price equivalent of 8 hours of Fable 5.2 writing the web game Saltline, per the author himself | 2026-11 | 〔2026-11-11-daily#1〕 |
 
@@ -172,4 +168,5 @@ Bottom line: cheap cloud APIs are so cheap that local deployment struggles to pa
 | 2026-08 | DeepSeek V4 Flash 0731 hit 8T tokens in a day on [OpenCode]({{ '/wiki/opencode/' | relative_url }}), and a member said "tokens are a commodity"〔2026-08-03-daily#4〕 |
 | 2026-09 | A heavy user said over 90% of his tasks had moved to cheap models〔2026-09-02-daily#4〕; reports said Microsoft set token budget caps for employees〔2026-09-06-daily#7〕; Anthropic filed for its IPO〔2026-09-28-daily#2〕 |
 | 2026-10 | A shared estimate said $200 Claude lasts longer than Codex at the same price, and several members switched to Claude〔2026-10-05-daily#3〕; Accenture cut some employees' Claude budget to $29 a month〔2026-10-16-daily#9〕 |
-| 2026-11 | A member asked why the Codex resets had stopped, and another pointed out the person in charge had changed〔2026-11-09-daily#15〕; The Road to a Trillion Tokens argued for covering the first 100 billion tokens with subscriptions and relying on cheap models after that〔2026-11-23-daily#8〕 |
+| 2026-11 | The Road to a Trillion Tokens argued for covering the first 100 billion tokens with subscriptions and relying on cheap models after that〔2026-11-23-daily#8〕 |
+| 2026-12 | After GPT-6.3 Astra launched, members argued over whether the Codex quota had been cut in half〔2026-12-20-daily#1〕; from the 21st Claude had a limited-time quota boost of up to double〔2026-12-21-daily#1〕; from the 25th Codex reset for several days in a row〔2026-12-25-daily#1〕〔2026-12-26-daily#1〕〔2026-12-27-daily#3〕 |

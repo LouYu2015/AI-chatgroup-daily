@@ -7,7 +7,7 @@ updated: 2026-11-23
 permalink: /wiki/tokenmaxxing/
 ---
 
-Tokenmaxxing means treating token consumption as a measure of AI adoption, or even of individual output: companies build usage dashboards and leaderboards, and employees pump up their usage to climb the rankings. A news report shared in the daily digest in May called it a trend taking hold in Silicon Valley and in China; the same report said Meta's leaderboard was pulled after people gamed it〔2026-05-09-daily#7〕, and at the end of May came news that Amazon had shut down Kirorank〔2026-05-28-daily#14〕. In discussions from May through July, the group was mostly critical of companies grading employees on usage, with members citing Goodhart's law〔2026-05-11-daily#8〕 and the cobra effect〔2026-07-05-daily#12〕. On burning heavily for your own sake, one member argued in early August that it is a necessary investment for building hands-on intuition〔2026-08-02-daily#11〕. As of November 2026, the most recent article on the topic argued that usage is a good metric for independent developers who pay their own way〔2026-11-23-daily#8〕. For corporate budgets and quotas see [AI in the enterprise]({{ '/wiki/enterprise-ai/' | relative_url }}); for the math of subscriptions versus the API see [Token economics]({{ '/wiki/token-economics/' | relative_url }}).
+Tokenmaxxing means treating token consumption as a measure of AI adoption, or even of individual output: companies build usage dashboards and leaderboards, and employees pump up their usage to climb the rankings. A news report shared in the daily digest in May called it a trend taking hold in Silicon Valley and in China; the same report said Meta's leaderboard was pulled after people gamed it〔2026-05-09-daily#7〕, and at the end of May came news that Amazon had shut down Kirorank〔2026-05-28-daily#14〕. In discussions from May through July, the group was mostly critical of companies grading employees on usage, with members citing Goodhart's law〔2026-05-11-daily#8〕 and the cobra effect〔2026-07-05-daily#12〕. On burning heavily for your own sake, one member argued in early August that it is a necessary investment for building hands-on intuition〔2026-08-02-daily#11〕. In November, by contrast, an article argued that usage is a good metric for independent developers who pay their own way〔2026-11-23-daily#8〕. For corporate budgets and quotas see [AI in the enterprise]({{ '/wiki/enterprise-ai/' | relative_url }}); for the math of subscriptions versus the API see [Token economics]({{ '/wiki/token-economics/' | relative_url }}).
 
 | Item | Details |
 |---|---|
@@ -53,12 +53,8 @@ The mid-May article listed two candidates: Salesforce's AWU (one unit per comple
 
 | Number | Meaning | When | Source |
 |---|---|---|---|
-| Nearly 70k / just over 30 PRs | A colleague's YTD Claude Code spend and output on a member's company leaderboard | April | 〔2026-04-24-daily#21〕 |
-| 3k / 160 PRs | The member himself, on the same board | April | 〔2026-04-24-daily#21〕 |
 | About 460,000 in 9 working days | Number of Claude calls by one employee on Disney's dashboard (reported) | May | 〔2026-05-09-daily#7〕 |
-| 60 trillion tokens in 30 days | Meta company-wide usage (reported) | May | 〔2026-05-09-daily#7〕 |
 | $500K salary, $250K burned | Jensen Huang said he'd be uneasy if an engineer paid $500K a year didn't burn $250K in tokens | May | 〔2026-05-09-daily#7〕 |
-| About $90K in one day | Usage of the top employee on Meta's board (per CDM Capital) | June | 〔2026-06-22-daily#13〕 |
 | About $15K a month | One member's usage at his company in one month | July | 〔2026-07-14-daily#17〕 |
 | 62.9B in July, about $54.7K | One member's personal usage, almost entirely through subscriptions | Early August | 〔2026-08-02-daily#11〕〔2026-07-17-daily#4〕 |
 
@@ -77,7 +73,7 @@ The mid-May article listed two candidates: Salesforce's AWU (one unit per comple
 
 ### Who should get quota?
 
-In July a member who leads a team said there is only one kind of person he'll give more quota to without a second thought: one team used AI to build an agent that runs their ad buying, and doubled ad volume while still meeting their ROI target. "For something like that, spend however you like"〔2026-07-14-daily#17〕. In the same discussion, the member with the heavy usage said he wasn't actually worried about being asked whether it was worth it〔2026-07-14-daily#17〕.
+In July a member who leads a team said there is only one kind of person he'll give more quota to without a second thought: one team used AI to build an agent that runs their ad buying, and doubled ad volume while still meeting their ROI target. "For something like that, spend however you like"〔2026-07-14-daily#17〕. In the same discussion, the member who had used about $15,000 in a month said he wasn't actually worried about being asked whether it was worth it〔2026-07-14-daily#17〕.
 
 ## Practical advice
 

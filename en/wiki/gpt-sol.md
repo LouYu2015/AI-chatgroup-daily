@@ -52,7 +52,7 @@ Sol has many options, and it took the group several days just to work out what e
 |---|---|---|
 | max / Ultra | Two levels 5.6 added above xhigh; Ultra dispatches subagents automatically | 〔2026-07-09-daily#3〕 |
 | Ultra | Multi-agent orchestration at the product layer; not available through the API | 〔2026-07-11-daily#2〕 |
-| Pro | On July 11, packet capture suggested it was `reasoning.mode: "pro"`, and the official site described it as parallel test time compute; on July 13 it turned out that what [OpenCode]({{ '/wiki/opencode/' | relative_url }}) captured was only the request it "thought" it was sending, and the mode was dropped along the way | 〔2026-07-11-daily#2〕〔2026-07-13-daily#8〕 |
+| Pro | On July 11, packet capture suggested it was `reasoning.mode: "pro"`, and the official site described it as parallel test time compute; on July 13 it turned out that what [OpenCode]({{ '/wiki/opencode/' | relative_url }}) captured was only the request it "thought" it was sending: when going through the Codex plugin the mode was dropped along the way, so it had been regular Sol all along; OpenCode then hid the options with Pro | 〔2026-07-11-daily#2〕〔2026-07-13-daily#8〕 |
 | Fast | The same capture showed `service_tier: "priority"`, which can be combined with effort | 〔2026-07-11-daily#2〕 |
 
 Speed and quota numbers changed a lot from version to version:
@@ -64,7 +64,7 @@ Speed and quota numbers changed a lot from version to version:
 | Late September | 6.1 Sol | Official: Ultrafast is 8 times faster than standard, peaking at 300 tok/s〔2026-09-29-daily#2〕 |
 | Late September | 6.1 Sol | One member burned a quarter of the weekly quota on the $500 plan in 20 minutes〔2026-09-29-daily#2〕 |
 | Mid-October | 6.1 Sol xhigh | Measured Fast at 97.6 tok/s and Ultrafast at 765.7 tok/s〔2026-10-16-daily#3〕 |
-| November 25 | 6.2 Sol | After the billing fix it hits the limit 25% sooner than before, but still lasts longer than 6.1 Sol〔2026-11-25-daily#1〕 |
+| November 25 | 6.2 Sol | After the billing fix it hits the limit 25% sooner than before, but still lasts longer than 6.1 Sol; separately, a member said they lost 10% in an hour after the fix (without saying whether on Sol or Astra)〔2026-11-25-daily#1〕 |
 
 - In early October another member measured 6.1 Ultrafast at 188 tps〔2026-10-08-daily#5〕.
 - One member tested a translation task: Ultrafast cut it from 101 seconds to 18 seconds, but he said the bottleneck had moved to tool calls and the overall experience did not change fundamentally. Another said that when working, tests take ages to run anyway, so he doesn't even turn on Fast〔2026-09-29-daily#2〕.
@@ -141,10 +141,8 @@ The table below shows several ways members split work between Sol and other mode
 - **Build the tests first, then let it write freely** (5.6): one member plans the test automation first, lets it run until the feature works, then has it delete all the excess code in one go〔2026-08-01-daily#11〕〔2026-08-07-daily#4〕. He wrote these constraints into the Coding Convention of his open-source project, and Sol distilled some of the entries itself from reviews〔2026-08-24-daily#3〕.
 - **Use a checklist file for long tasks** (5.6): have the model save its status to disk every time it updates, and you can spot slacking by how often it makes tool calls to the checklist〔2026-08-24-daily#3〕.
 - **When it won't converge, open a new session for a post-mortem** (5.6): give the old session ID to a new session to analyze what went wrong; usually the goal was not specific enough〔2026-07-12-daily#7〕.
-- **Only trust the first half of the 1M context** (August): Codex can be switched to a 1M window in `~/.codex/config.toml`〔2026-08-17-daily#7〕. In the official figures Sol's MRCR score drops to 73.8% between 512K and 1M, and one member suggested treating the first 500K as the reliable zone〔2026-08-17-daily#7〕.
+- **Only trust the first half of the 1M context** (August): Codex can be switched to a 1M window in `~/.codex/config.toml`〔2026-08-17-daily#7〕. In the official figures Sol's MRCR score drops to 73.8% between 512K and 1M, and one member suggested treating the first 500K as the reliable zone〔2026-08-17-daily#7〕. A week later a member reported being capped back to 258k, with config changes making no difference; according to another member, Tibo said there is no server-side limit, but what people in the group measured doesn't match〔2026-08-24-daily#4〕.
 - **Pitfall: deleting files** (5.6): one member set a task before bed and woke up to find the home directory on his headless server gone; another had it reorganize a course syllabus and the assignment content was deleted〔2026-07-21-daily#18〕〔2026-08-15-daily#10〕.
-- **Pitfall: "Sol Pro" in OpenCode is fake** (July): when going through the Codex plugin, OpenCode dropped the Pro parameter, so everyone had been using regular Sol all along; OpenCode then hid the options with Pro〔2026-07-13-daily#8〕.
-- **Pitfall: quota numbers in 6.2's first week can't be trusted** (November): a billing bug gave 6.2 a mistaken discount, and after the fix one member lost 10% of his quota in an hour〔2026-11-25-daily#1〕.
 
 ## Timeline
 

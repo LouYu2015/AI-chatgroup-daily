@@ -11,7 +11,7 @@ permalink: /wiki/local-inference/
 
 | 项目 | 内容 |
 |---|---|
-| 主力模型 | 8 月起 Qwen 3.8-27B（NVFP4）；9 月起部分群友改跑 Qwen 3.8 Flash-Next、DeepSeek V4.1 Flash、GLM-5.3-Flash 等大 MoE〔2026-09-19-daily#5〕〔2026-09-02-daily#4〕〔2026-09-09-daily#7〕〔2026-10-29-daily#5〕 |
+| 主力模型 | 8 月起 Qwen 3.8-27B（NVFP4）；9 月起部分群友改跑 Qwen 3.8 Flash-Next、DeepSeek V4.1 Flash、GLM-5.3-Flash 等大 MoE，10 月有两位试过 Strata 版 Flash-Next 后回到 27B〔2026-09-19-daily#5〕〔2026-09-02-daily#4〕〔2026-09-09-daily#7〕〔2026-10-29-daily#5〕〔2026-10-03-daily#1〕〔2026-10-10-daily#6〕 |
 | 主流配置 | 5090 单卡或双卡、多张 5060 Ti、M5 Ultra Mac Studio〔2026-10-03-daily#2〕〔2026-10-01-daily#1〕 |
 | 推理引擎 | N 卡用 SGLang、NInfer、vLLM；Mac 用 MLX 系（mlx-serve、oMLX）；大 MoE 塞单卡用 Strata〔2026-08-08-daily#4〕〔2026-09-04-daily#6〕〔2026-10-03-daily#3〕〔2026-10-02-daily#2〕 |
 | 拿来干什么 | 逆向、运维、computer use、邮件和打标这类批量活、隐私数据；不擅长中文写作和抽象指令〔2026-08-19-daily#3〕〔2026-09-02-daily#4〕〔2026-08-23-daily#4〕 |
@@ -27,9 +27,9 @@ permalink: /wiki/local-inference/
 | 5 月 | DeepSeek V4 Flash | 284B MoE、13B 激活；Mac 上 ds4 q2/q4 | @今天群内信息量极大 先说「质量也不错」〔2026-05-22-daily#6〕，两天后认为 284B 也很蠢、很贵、很慢〔2026-05-24-daily#8〕 |
 | 6–8 月初 | Qwen 3.6 27B | 3×5060 Ti，Q6，256K 上下文 | @细心的熊猫：编码和指令遵循比 DeepSeek 强，「历史上真正一个值得用的 open weight 模型」〔2026-06-20-daily#4〕〔2026-06-23-daily#11〕 |
 | 8 月中起 | Qwen 3.8-27B | 稠密、原生多模态、262K；NVFP4 约 20GB | 多位群友部署；@细心的熊猫 评「智能 [Opus 4.6]({{ '/wiki/claude-opus/' | relative_url }}) 级别」〔2026-08-14-daily#1〕〔2026-09-19-daily#5〕；@今天群内信息量极大 评可用但 regression 不少〔2026-08-24-daily#10〕 |
-| 9 月起 | Qwen 3.8 Flash-Next | 125B MoE；MLX 4.7bpw/8bit〔2026-10-13-daily#5〕〔2026-10-17-daily#3〕、Strata 3-bit、[NVIDIA]({{ '/wiki/nvidia/' | relative_url }}) FP4 | @今天群内信息量极大 在 Mac 上用于调研和写作〔2026-09-02-daily#4〕；@细心的熊猫 接进 [Claude Code]({{ '/wiki/claude-code/' | relative_url }})，称 FP4 版「统治级本地模型」〔2026-10-01-daily#1〕〔2026-10-15-daily#2〕 |
+| 9 月起 | Qwen 3.8 Flash-Next | 125B MoE；MLX 4.7bpw/8bit〔2026-10-13-daily#5〕〔2026-10-17-daily#3〕、Strata 3-bit、[NVIDIA]({{ '/wiki/nvidia/' | relative_url }}) FP4 | @今天群内信息量极大 9 月在 Mac 上用于调研和写作〔2026-09-02-daily#4〕，10 月在 5090 上试过 Strata 3-bit 版后回到 27B〔2026-10-10-daily#6〕；@细心的熊猫 接进 [Claude Code]({{ '/wiki/claude-code/' | relative_url }})，称 FP4 版「统治级本地模型」〔2026-10-01-daily#1〕〔2026-10-15-daily#2〕 |
 | 10 月中下旬 | DeepSeek V4.1 Flash | M5 Ultra 256G，MLX（论坛实测约 q3.5） | 论坛实测 97 tok/s〔2026-10-17-daily#3〕；@细心的熊猫 本地 MLX 跑出 73 tok/s〔2026-10-29-daily#5〕，说「竟然很丝滑」、废话比 Qwen 少〔2026-10-23-daily#2〕 |
-| 9–11 月 | GLM-5.3-Flash | 双 GB10；512G M5 Ultra | @优雅的喜鹊 说日吞吐够用、不怕数据外流〔2026-09-09-daily#7〕；@今天群内信息量极大 评「在实用和不实用的边界上」，打标任务上比 Qwen 3.8（未说明哪一版）靠谱〔2026-11-24-daily#7〕 |
+| 9–11 月 | GLM-5.3-Flash | 双 GB10；512G M5 Ultra | @优雅的喜鹊 说日吞吐够用、不怕数据外流〔2026-09-09-daily#7〕；@今天群内信息量极大 评「在实用和不实用的边界上」〔2026-11-24-daily#7〕 |
 
 除了通用 LLM，群里也在本地跑一些专用小模型：
 
@@ -48,24 +48,24 @@ permalink: /wiki/local-inference/
 
 | 引擎 | 适用 | 群里的用法与坑 |
 |---|---|---|
-| SGLang | CUDA，单卡/多卡 | @细心的熊猫 称它断层领先〔2026-08-08-daily#4〕；后端从 triton 换 flashinfer 后 82K 上下文解码快三倍〔2026-08-18-daily#4〕；8 月 master 分支出现负优化，多任务并发易卡死〔2026-08-23-daily#4〕〔2026-08-24-daily#10〕 |
+| SGLang | CUDA，单卡/多卡 | @细心的熊猫 8 月称它断层领先〔2026-08-08-daily#4〕；后端从 triton 换 flashinfer 后 82K 上下文解码快三倍〔2026-08-18-daily#4〕；8 月 master 分支出现负优化，多任务并发易卡死〔2026-08-23-daily#4〕〔2026-08-24-daily#10〕 |
 | NInfer | 仅 5090 + 指定 Qwen 权重 | 手写 C++/CUDA，优势在高并发和 prefill〔2026-08-25-daily#6〕；@今天群内信息量极大 三卡各跑一实例做 cache-aware 负载均衡〔2026-09-04-daily#6〕 |
 | basalt | Blackwell 专用，专攻 nvfp4 | 12 月初 @优雅的喜鹊 转述：跑 qwen4 35b a3b，prefill「破三万」，他觉得比 NInfer 更夸张；单人转述，群里无人实测〔2026-12-06-daily#5〕 |
-| vLLM | CUDA | 6 月不支持 3 卡〔2026-06-20-daily#4〕；8 月搭 unsloth NVFP4 在 5090 上只有 28 tok/s〔2026-08-16-daily#2〕；双卡单端口、大 KV 池时首选〔2026-10-03-daily#2〕 |
-| llama.cpp / Ollama | 通用 | 三卡时的替代〔2026-06-20-daily#4〕；@今天群内信息量极大 在 SGLang 段错误时改用 ollama 跑到 103 tok/s〔2026-08-16-daily#2〕；两者都不调用苹果独立 ANE〔2026-10-15-daily#2〕 |
+| vLLM | CUDA | 双卡单端口、大 KV 池时首选〔2026-10-03-daily#2〕 |
+| llama.cpp / Ollama | 通用 | @今天群内信息量极大 8 月在 vLLM、SGLang 段错误时改用 ollama 跑通〔2026-08-16-daily#2〕；两者都不调用苹果独立 ANE〔2026-10-15-daily#2〕 |
 | MLX / mlx-serve / oMLX | Apple Silicon | M5 Ultra 上 mlx-serve 的 prefill 约是 TensorFold 的两倍〔2026-10-03-daily#3〕；论坛实测用 oMLX 跑 DeepSeek V4.1 Flash〔2026-10-17-daily#3〕 |
 | ds4 | Mac Metal | antirez 纯 C 写的 DeepSeek V4 Flash 引擎，兼容 [OpenAI]({{ '/wiki/openai/' | relative_url }})/Anthropic/Codex 协议，KV cache 落盘、重启可恢复〔2026-05-22-daily#6〕 |
-| Strata | 12GB 以上显存 PC | MoE offload，把 125B 的 Flash-Next 塞进单卡，改一行 `ANTHROPIC_BASE_URL` 接 Claude Code；只能串行处理请求〔2026-10-02-daily#2〕 |
+| Strata | 12GB 以上显存 PC | MoE offload，把 125B 的 Flash-Next 塞进单卡，改一行 `ANTHROPIC_BASE_URL` 接 Claude Code；10 月初版本只能串行处理请求〔2026-10-02-daily#2〕，10 月 11 日的四卡截图里已有 6 个请求同时在跑〔2026-10-11-daily#13〕 |
 | EwokOS / KUDA | 边缘设备（Jetson、高通板） | 12 月初媒体报道：一人写的 OS 带 CUDA 兼容层，8GB Jetson Orin Nano 上 4-bit 解码为 llama.cpp 的 1.46–1.53 倍；无数据中心 GPU 结果、无第三方复现；一位群友担心授权，另一位说「实际上谁敢用呢」〔2026-12-05-daily#3〕 |
 
 群里的部署大多开了投机解码（MTP、DFlash2），收益看内容和配置：
 - **MTP 接受率随内容变**：Qwen 3.8-27B 代码 76%、结构化输出 90%、创意写作只有 37%，写作时速度掉得多〔2026-08-17-daily#2〕；3.8 的接受率整体低于 3.6〔2026-08-17-daily#1〕。
-- **DFlash2 单流最快**：单卡 5090 指南里四种方案中 DFLASH2 最快，2.62 倍加速〔2026-08-19-daily#2〕；@细心的熊猫 实测它单流领先 vLLM + MTP 21–33%，但高并发不如后者〔2026-09-28-daily#5〕，且无法做张量并行〔2026-08-26-daily#9〕。
+- **DFlash2 单流快**：8 月一份单卡 5090 指南里四种方案中 DFLASH2 最快，2.62 倍加速〔2026-08-19-daily#2〕；@细心的熊猫 9 月实测它单流领先 vLLM + MTP 21–33%，但高并发不如后者〔2026-09-28-daily#5〕。8 月他说它无法做张量并行、双卡方案用不了〔2026-08-26-daily#9〕，9 月他的四卡 5060 Ti 已在用 sglang + dflash2〔2026-09-11-daily#8〕。
 
 12 月初群里开始讨论循环深度适配器（loop adapter）：冻结基座，只让中间若干层重复计算，把推理放进隐层、少吐 think token。目前的数字都来自项目作者自测或单人实测，群里没有人复现〔2026-12-01-daily#5〕〔2026-12-03-daily#10〕。
-- **Qwen 3.8-27B（单人实测）**：@优雅的喜鹊 给 NVFP4 版挂上开源的 loopedqwen 适配器（240 MB，重复第 24–39 层），难题上 think 长度砍掉约一半；单 token 速度从约 374 降到约 242 tok/s，三道难题的端到端等待反而快 17%–38%，答案全对。他说「我就当 qwen4 27B 来用了」〔2026-12-01-daily#5〕。
+- **Qwen 3.8-27B（单人实测）**：@优雅的喜鹊 给 NVFP4 版挂上开源的 loopedqwen 适配器（240 MB，重复第 24–39 层），难题上 think 长度砍掉约一半；单 token 速度从约 374 降到约 242 tok/s（硬件未说明），三道难题的端到端等待反而快 17%–38%，答案全对。他说「我就当 qwen4 27B 来用了」〔2026-12-01-daily#5〕。
 - **低比特是零样本套用**：适配器在 BF16 上训练。作者称 1.76-bit 的 Bonsai 循环版（9 GB）在 18 题的 Hard-18 子集上 9/18，高于 BF16 不循环版的 8/18；24 GB 的 M4 Pro Mac mini 装不下 4-bit 循环版，Bonsai 版峰值 12.5 GB〔2026-12-01-daily#5〕。
-- **大 MoE 上的同类适配器（作者自报）**：不同发布者做了 DeepSeek V4.1 Flash 和 Flash-Next 版。DeepSeek V4.1 Flash 的适配器只有 35.4M 参数，LiveCodeBench v6 上 1.75-bit 版在 Apple Silicon 上从 57.6% 升到 75.8%，与不挂适配器的全精度版持平（全精度挂适配器后为 84.8%）；Qwen 3.8 Flash-Next 的适配器 268 MB，分享者称 LiveCodeBench v6 达 85.7%、思考 token 少 34.2%，单张 3090 加内存卸载可跑 IQ3_S〔2026-12-03-daily#10〕。
+- **大 MoE 上的同类适配器（作者自报）**：不同发布者做了 DeepSeek V4.1 Flash 和 Flash-Next 版。DeepSeek V4.1 Flash 的适配器只有 35.4M 参数，LiveCodeBench v6 上 1.75-bit 版在 Apple Silicon 上从 57.6% 升到 75.8%，与不挂适配器的全精度版持平（全精度挂适配器后为 84.8%，think token 少 27%）；Qwen 3.8 Flash-Next 的适配器 268 MB，分享者称 LiveCodeBench v6 达 85.7%、思考 token 少 34.2%，单张 3090 加内存卸载可跑 IQ3_S〔2026-12-03-daily#10〕。
 
 量化档位对质量的影响：
 
@@ -77,7 +77,7 @@ permalink: /wiki/local-inference/
 | 2-bit | DeepSeek V4 Flash | 写长篇小说时风格漂移、越写越像 GPT〔2026-05-23-daily#14〕 |
 | 同显存选小模型 | 27B IQ4_XS vs 9B 未量化 | 一位群友的 NL2Bash 评测里两者 66.7% 对 63.3%，他认为同等显存下 9B 可能更合适〔2026-06-23-daily#12〕 |
 
-长上下文和 KV cache：32GB 显存的 KV 池是硬约束（见[实用做法](#实用做法)）；Qwen 3.8 Flash 架构上下文拉满不掉速〔2026-10-02-daily#2〕；SGLang 的 hicache 可以用系统内存给多 agent 做 prefill 热启动〔2026-08-16-daily#2〕；@细心的熊猫 的本地长任务缓存命中率在 89–98%〔2026-08-20-daily#11〕〔2026-10-29-daily#5〕。
+长上下文和 KV cache：32GB 单卡能留多大 KV 池，各份配置差很多：8 月一份指南约 33K token，@细心的熊猫 的 SGLang 配置 131K（见[实用做法](#实用做法)），10 月横评里 NInfer 加 QUASAR 权重为 31 万〔2026-10-03-daily#2〕，引擎和权重不同，不能直接比；Qwen 3.8 Flash 架构上下文拉满不掉速〔2026-10-02-daily#2〕；SGLang 的 hicache 可以用系统内存给多 agent 做 prefill 热启动〔2026-08-16-daily#2〕；@细心的熊猫 的本地长任务缓存命中率在 89–98%〔2026-08-20-daily#11〕〔2026-10-29-daily#5〕。
 
 12 月下旬有推文宣称在 35B 模型上把 KV cache 固定在 27MB，群里基本不买账〔2026-12-25-daily#6〕：
 - **作者给的口径**：单张 48GB 的 L40S 跑 Qwen4-35B-A3B，上下文从 4K 到 128K，原生 KV cache 从 1.0 GiB 涨到 32.0 GiB，该方案始终是 27.19 MiB；整卡峰值显存 35.53 GiB，也就是模型本身照样占显存〔2026-12-25-daily#6〕。
@@ -92,7 +92,7 @@ permalink: /wiki/local-inference/
 - **原理**：27B FP8 权重约 27GB，每生成一个 token 要把权重读一遍，所以带宽决定 decode 上限；prefill 多个 token 可以并行，是算力瓶颈〔2026-09-17-daily#3〕〔2026-05-22-daily#6〕。
 - **Mac 的问题在长上下文**：M5 Max 128G 跑 27B，60K 上下文 prefill 476 tok/s、decode 24 tok/s，agentic 场景打一句话等五分钟很常见〔2026-09-03-daily#6〕。
 - **M5 Ultra 缩小了差距**：带宽从 819 GB/s 提到 1.2 TB/s，prefill 比 M3 Ultra 快 2–4 倍〔2026-09-21-daily#4〕〔2026-09-22-daily#13〕。10 月实测它跑 27B 的 prefill 高于 4×5060 Ti，但代码单流解码和 8 路并发落后〔2026-10-01-daily#1〕。
-- **N 卡装不下大模型**：5090 的 32GB 跑 27B dense 很强，100B 以上 MoE 束手无策〔2026-08-25-daily#2〕。10 月出现的 Strata 用 MoE offload 把 125B 的 Flash-Next 塞进单卡 5090，decode 已与 M5 Ultra 接近，代价是 3-bit 量化和只能串行处理请求〔2026-10-02-daily#2〕。
+- **N 卡装不下大模型**：5090 的 32GB 跑 27B dense 很强，100B 以上 MoE 束手无策〔2026-08-25-daily#2〕。10 月出现的 Strata 用 MoE offload 把 125B 的 Flash-Next 塞进单卡 5090，decode 已与 M5 Ultra 接近，代价是 3-bit 量化，当时还只能串行处理请求〔2026-10-02-daily#2〕。
 
 ### 多卡怎么拼
 
@@ -166,7 +166,6 @@ permalink: /wiki/local-inference/
 | 10 月 | M5 Ultra 4bit / 4×5060 Ti，短上下文代码 | 138 / 218 | 〔2026-10-01-daily#1〕 |
 | 10 月 | 2×5090 张量并行，NVFP4 | 散文 249，代码 290 | 〔2026-10-03-daily#2〕 |
 | 10 月 | M5 Ultra，mlx-serve+DFlash（生成 400 token，含 prefill 耗时） | 代码 354，散文 153 | 〔2026-10-08-daily#10〕 |
-| 12 月 | NVFP4（硬件未说明），原版 / 挂 loop 适配器 | 约 374 / 约 242 | 〔2026-12-01-daily#5〕 |
 
 ### 大 MoE 速度
 
@@ -198,8 +197,6 @@ permalink: /wiki/local-inference/
 
 | 数字 | 含义 | 时间 | 出处 |
 |---|---|---|---|
-| $0.245 vs $0.42 /1M | Gemma 4 31B 云端价 vs 本地电费 | 6 月 | 〔2026-06-04-daily#7〕 |
-| $11/月 vs $1/天 | 2×5090 电费 vs 同负载 Luna API | 8 月 | 〔2026-08-24-daily#8〕 |
 | 36 小时约 $1 电费 | 本地 Flash-Next 跑 13.8 亿输入 token | 10 月 | 〔2026-10-17-daily#3〕 |
 | $0.80 → $0.40/h | Vast.ai 上 5090 出租价月底下跌 | 6 月 | 〔2026-06-14-daily#10〕 |
 | H100 $3.85 → $4.50/h | Nebius 10 月 1 日起按需涨价 | 9 月 | 〔2026-09-16-daily#7〕 |
@@ -210,7 +207,7 @@ permalink: /wiki/local-inference/
 ### 本地推理到底有没有用
 
 - **认为没有的一方**：@今天群内信息量极大 10 月说「一直在 struggle 本地 host 模型到底有啥用」，非用不可的场景「我是觉得没有……主要为了学习」〔2026-10-03-daily#4〕〔2026-10-15-daily#2〕；11 月他的结论是「订阅秒所有」，除非是有合规要求的公司〔2026-11-12-daily#8〕。另一位群友补充，DeepSeek Flash 已有不限 token、只限 RPM 的订阅，「某种程度上世界已经 token 无限了」〔2026-11-12-daily#8〕。
-- **认为有的一方**：理由各不相同。隐私：有群友用本地模型分析 13 年、300 多万条微信记录〔2026-08-08-daily#4〕，另一位想做全家实时监控的主动式 agent，不愿交给云端〔2026-11-13-daily#9〕。内容限制：在线模型越狱的边界在厂商手里，找书的 PDF、网络安全能力都可能拿不到〔2026-11-13-daily#9〕；8 月有群友写抢课脚本被 Claude 拦截，@细心的熊猫 的回应是「本地模型来者不拒」〔2026-08-18-daily#9〕。额度兜底：三家订阅额度同时用完那天凌晨，有群友说「现在看出来本地模型的价值了」〔2026-08-27-daily#12〕。用量不设限：computer use 极耗 token，有群友推测本地跑的好处正是不用担心 token 不够〔2026-06-23-daily#11〕。
+- **认为有的一方**：理由各不相同。隐私：有群友用本地模型分析自己的微信记录〔2026-08-08-daily#4〕，另一位想做全家实时监控的主动式 agent，不愿交给云端〔2026-11-13-daily#9〕。内容限制：在线模型越狱的边界在厂商手里，找书的 PDF、网络安全能力都可能拿不到〔2026-11-13-daily#9〕；8 月有群友写抢课脚本被 Claude 拦截，@细心的熊猫 的回应是「本地模型来者不拒」〔2026-08-18-daily#9〕。额度兜底：三家订阅额度同时用完那天凌晨，有群友说「现在看出来本地模型的价值了」〔2026-08-27-daily#12〕。用量不设限：computer use 极耗 token，有群友推测本地跑的好处正是不用担心 token 不够〔2026-06-23-daily#11〕。
 - **后续**：@今天群内信息量极大 同意家庭隐私这一条，并说自己一周用了 29 亿本地 token，但何时回本「也很难说」〔2026-11-13-daily#9〕。
 
 ### 27B 够不够聪明
@@ -226,7 +223,7 @@ permalink: /wiki/local-inference/
 
 ### 27B dense 还是大 MoE
 
-- **27B 一方**：@今天群内信息量极大 一直觉得 27B dense 比只激活 6B 的 Flash 聪明〔2026-10-15-daily#2〕；10 月 10 日他说 Flash 用了几亿 token、27B 十几亿，Strata 的 prefill 只有约 5k，27B 短上下文能到 15k，prefill 一慢「就没有用本地的理由了」〔2026-10-10-daily#6〕；10 月 16 日又说两边各跑了约 10 亿 token，速度和智能都是 NVFP4 的 27B 更好〔2026-10-16-daily#7〕。@优雅的喜鹊 也切回 27B，因为 Strata 不能并发〔2026-10-03-daily#1〕。
+- **27B 一方**：@今天群内信息量极大 一直觉得 27B dense 比只激活 6B 的 Flash 聪明〔2026-10-15-daily#2〕；10 月 10 日他说 Flash 用了几亿 token、27B 十几亿，Strata 的 prefill 只有约 5k，27B 短上下文能到 15k，prefill 一慢「就没有用本地的理由了」〔2026-10-10-daily#6〕；10 月 16 日又说两边各跑了约 10 亿 token，速度和智能都是 NVFP4 的 27B 更好〔2026-10-16-daily#7〕。@优雅的喜鹊 也切回 27B，因为 Strata 当时不能并发〔2026-10-03-daily#1〕。
 - **MoE 一方**：@细心的熊猫 称 NVIDIA 的 Qwen3.8-Flash-Next FP4 版是「统治级本地模型」〔2026-10-15-daily#2〕，并贴出 Flash-Next 的 Artificial Analysis 指数 40、逼近 Opus 4.8 的 42〔2026-10-01-daily#1〕；有群友凭体感觉得 Strata 跑的 Flash 写作好一点〔2026-10-16-daily#7〕。
 - **11 月的新数据点**：@今天群内信息量极大 说本地 GLM-5.3-Flash 在打标任务上比 Qwen 3.8（原话未说明哪一版）靠谱不少，同时他仍用 3 张 5090 托管 Qwen 27B〔2026-11-24-daily#7〕〔2026-11-12-daily#8〕。
 
@@ -242,11 +239,11 @@ permalink: /wiki/local-inference/
 - **NVFP4 量化版要挑**：Qwen 3.8-27B 首周 unsloth 的 NVFP4 版质量差，原因是 GDN 层保留 bf16、走了不同 GEMM 路径；按 NVIDIA 官方配方做的版本好得多〔2026-08-14-daily#1〕。
 - **按任务调 thinking**：@细心的熊猫 8 月的做法是工具调用不开 thinking、内容生成开 low〔2026-08-15-daily#6〕，写代码时他建议开 medium〔2026-08-23-daily#4〕。
 - **破坏性命令用 hook 拦**：本地小模型会无视 AGENTS.md 里的文字约束，群友的建议是加 hook 拦截〔2026-09-23-daily#10〕。
-- **5090 跑 Qwen 3.8-27B 别用默认配置**：8 月一位群友只跑到 120 tok/s、32K 上下文，@细心的熊猫 指出默认配置需要深度优化，他自己在 SGLang 上叠补丁跑到单卡 240 tok/s〔2026-08-22-daily#1〕；另一位用 SGLang + NVFP4 量化到 182 tok/s、131K 上下文〔2026-08-16-daily#2〕；当时可用的环境是 CUDA 13.0 + 驱动 580 + Ubuntu 24〔2026-08-16-daily#2〕。
+- **5090 跑 Qwen 3.8-27B 别用默认配置**：8 月一位群友只跑到 120 tok/s、32K 上下文，@细心的熊猫 指出默认配置需要深度优化，他自己在 SGLang 上叠补丁跑到单卡 240 tok/s〔2026-08-22-daily#1〕；当时确认可用的环境是 CUDA 13.0 + 驱动 580 + Ubuntu 24〔2026-08-16-daily#2〕。
 - **升级驱动前做好回滚**：8 月一位群友为升级 CUDA 先升驱动，系统起不来只好重装，教训是「能工作就不要去动它」〔2026-08-16-daily#4〕。
 - **三卡别用 vLLM**：6 月时 vLLM 只支持 1/2/4 卡跑单模型实例，三卡改用 llama.cpp〔2026-06-20-daily#4〕。
 - **编译时限制并行度**：208 核容器默认并行 JIT 编译打爆 90GB 内存，需设 `MAX_JOBS=4`；多卡时 `MAX_JOBS` 要除以 TP rank〔2026-08-19-daily#2〕〔2026-08-22-daily#1〕。
-- **32GB 显存要防 thinking 打爆 KV 池**：8 月 19 日一份单卡 5090 部署指南的配置下 KV 池只有约 33K token，对策是服务端关 thinking、每轮用文件传状态、精简 system prompt〔2026-08-19-daily#2〕；之后调优过的单卡配置已有 131K 上下文池〔2026-08-22-daily#1〕〔2026-09-28-daily#5〕。
+- **32GB 显存要防 thinking 打爆 KV 池**：8 月 19 日一份单卡 5090 部署指南的配置下 KV 池只有约 33K token，对策是服务端关 thinking、每轮用文件传状态、精简 system prompt〔2026-08-19-daily#2〕；同月调优过的单卡配置有 131K 上下文池〔2026-08-22-daily#1〕〔2026-09-28-daily#5〕。
 - **NVFP4 KV cache 先验证再用**：9 月两位群友开启后输出损坏，其中一位让 AI 诊断后的说法是：缺 P2P 内核补丁、新驱动或 Resizable BAR 时会 fallback，输出损坏且从任务质量上很难察觉；他没有再动手验证〔2026-09-28-daily#5〕。
 - **降压调优**：@细心的熊猫 让 AI 调降压，decode 快 6.3%，峰值功耗从 112W 降到 82–91W，输出哈希一致〔2026-08-25-daily#7〕。
 - **留意电路**：美国 110V 下三卡 5090 已超出电力法规要求，需分接不同空气开关，第四张卡要 220V〔2026-08-25-daily#7〕；14 寸 MacBook Pro 只有 100W 充电，长时间满载推理会掉电〔2026-06-04-daily#7〕。
@@ -261,7 +258,7 @@ permalink: /wiki/local-inference/
 | 2026-06 | Qwen 3.6 27B 跑在多卡 5060 Ti 上，有群友称它是「历史上真正一个值得用的 open weight 模型」〔2026-06-23-daily#11〕 |
 | 2026-07 | [Kimi]({{ '/wiki/kimi/' | relative_url }}) K3 权重 1.56TB，私服账本劝退；推主战报称 80 张 5090 无 HBM 跑通全量 K3〔2026-07-27-daily#11〕〔2026-07-28-daily#2〕 |
 | 2026-08 | Qwen 3.8-27B 发布，NVFP4 量化版质量分化；部署潮中单卡 5090 过 200 tok/s；5090、Mac 二手价上涨；「利用率悖论」；@细心的熊猫 完成四卡 5060 Ti 部署〔2026-08-29-daily#7〕〔2026-08-14-daily#1〕〔2026-08-22-daily#1〕〔2026-08-24-daily#8〕〔2026-08-25-daily#3〕〔2026-08-26-daily#15〕 |
-| 2026-09 | @细心的熊猫 把日常主力切到本地 27B、继续加卡；M5 Ultra 评测解禁；5090 美国黄牛价 $6,000〔2026-09-19-daily#5〕〔2026-09-15-daily#9〕〔2026-09-21-daily#4〕〔2026-09-21-daily#6〕 |
-| 2026-10 | M5 Ultra 到手；Strata 让单卡跑 125B MoE，随后部分群友回到 27B；NVIDIA 发布 FP4 版 Flash-Next；DeepSeek V4.1 本地「回不了本」〔2026-10-02-daily#2〕〔2026-10-15-daily#2〕〔2026-10-23-daily#2〕 |
-| 2026-11 | 「本地模型没有价值」与隐私反例之争；512G M5 Ultra 到货跑 GLM-5.3-Flash；黑五 5090 买不到〔2026-11-12-daily#8〕〔2026-11-24-daily#7〕〔2026-11-26-daily#6〕 |
-| 2026-12 | 循环深度适配器继 Qwen 3.8-27B 后，不同发布者做出 DeepSeek V4.1 Flash 和 Flash-Next 版，think token 分别少 27%、34%；均为作者或单人自测〔2026-12-01-daily#5〕〔2026-12-03-daily#10〕 |
+| 2026-09 | @细心的熊猫 把日常主力切到本地 27B、继续加卡；M5 Ultra 评测解禁〔2026-09-19-daily#5〕〔2026-09-15-daily#9〕〔2026-09-21-daily#4〕 |
+| 2026-10 | M5 Ultra 到手；Strata 让单卡跑 125B MoE，随后部分群友回到 27B；NVIDIA 发布 FP4 版 Flash-Next〔2026-10-02-daily#2〕〔2026-10-03-daily#1〕〔2026-10-15-daily#2〕 |
+| 2026-11 | 「本地模型没有价值」与隐私反例之争；512G M5 Ultra 到货跑 GLM-5.3-Flash〔2026-11-12-daily#8〕〔2026-11-13-daily#9〕〔2026-11-24-daily#7〕 |
+| 2026-12 | 循环深度适配器继 Qwen 3.8-27B 后，不同发布者做出 DeepSeek V4.1 Flash 和 Flash-Next 版；均为作者或单人自测〔2026-12-01-daily#5〕〔2026-12-03-daily#10〕 |

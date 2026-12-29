@@ -66,6 +66,5 @@ In July @Composed Squirrel said the same workload ran much slower than in native
 |---|---|
 | 2026-05 | The OMO team accused Anthropic's ultracode and Dynamic Workflow of copying its features; Dax had earlier called OmO a "token burner" and said he had heard Anthropic was using it as a reason to ban third-party clients〔2026-05-29-daily#8〕 |
 | 2026-06 | Public stats dashboard: daily active users 88K on May 28 and 136K on June 22; by model share DeepSeek had 53.6%, GLM 5.2 ranked third, and neither Anthropic nor [OpenAI]({{ '/wiki/openai/' | relative_url }}) appeared〔2026-06-22-daily#4〕 |
-| 2026-07 | The Sol Pro episode went from "free lunch" to debunked within three days〔2026-07-13-daily#8〕; a shared article claimed DAU surged after Anthropic's ban in January, and that Zen reached an annualized run rate of nearly $40 million eight months after launch〔2026-07-31-daily#7〕 |
+| 2026-07 | A shared article claimed DAU surged after Anthropic's ban in January, and that Zen reached an annualized run rate of nearly $40 million eight months after launch〔2026-07-31-daily#7〕 |
 | 2026-08 | Dax tweeted that OpenCode wants to be the cheapest AI provider〔2026-08-09-daily#3〕; DeepSeek V4 Flash usage rose 165% to 58T tokens, taking the top spot〔2026-08-11-daily#5〕; Ox Alpha was free for a limited time, and a member confirmed with an insider that it is GLM〔2026-08-20-daily#8〕〔2026-08-21-daily#6〕 |
-| 2026-10 | A member's third-party iOS client added Ambient Mode, letting you hand work to OpenCode by voice〔2026-10-17-daily#8〕 |

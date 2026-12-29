@@ -21,13 +21,13 @@ A skill is how coding agents such as [Claude Code]({{ '/wiki/claude-code/' | rel
 
 ### How do skills relate to CLAUDE.md, AGENTS.md and MCP
 
-Short answer: the group has no shared definition. Usage ranges from "strictly the Claude skill format" to "a folder plus an index file". A July article argued that the file format has been unified but each vendor's [harness]({{ '/wiki/harness/' | relative_url }}) still does its own thing〔2026-07-31-daily#13〕.
+Short answer: the group has no shared definition. Usage ranges from "strictly the Claude skill format" to "a folder plus an index file".
 
 - **Standard format**: one `SKILL.md`, with extra knowledge in a references folder loaded on demand. A teardown of the Design plugin open-sourced by [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) found the design work split into six separate `SKILL.md` files of 1,500–2,000 words each〔2026-06-07-daily#3〕. For one open-source lesson-prep skill, installing means dropping the folder into `~/.claude/skills/` or `~/.codex/skills/`〔2026-10-31-daily#3〕.
-- **Looser setups**: one approach is to create a Skills folder and reference its index.md from AGENTS.md so the agent loads it at startup〔2026-05-26-daily#1〕. One open-source skill integrates by adding a single pointer line to AGENTS.md〔2026-06-06-daily#10〕, and another installs by handing the agent the repo URL〔2026-05-25-daily#4〕. One member said the skills in [Lao Ya Tang]({{ '/wiki/lao-ya-tang/' | relative_url }}) (老鸭汤, "old duck soup") never fit Claude's definition of a skill in the first place, and the scripts don't even live alongside the skills〔2026-06-10-daily#11〕.
+- **Looser setups**: one approach is to create a Skills folder and reference its index.md from AGENTS.md so the agent loads it at startup〔2026-05-26-daily#1〕. One open-source skill integrates by adding a single pointer line to AGENTS.md〔2026-06-06-daily#10〕. One member said the skills in [Lao Ya Tang]({{ '/wiki/lao-ya-tang/' | relative_url }}) (老鸭汤, "old duck soup") never fit Claude's definition of a skill in the first place, and the scripts don't even live alongside the skills〔2026-06-10-daily#11〕.
 - **Division of labor with Rules**: a write-up of AI development practice at Feishu (ByteDance's workplace chat app) recommended keeping only hard constraints in Rules and consolidating process experience into Skills〔2026-04-26-daily#19〕.
 - **Versus [MCP]({{ '/wiki/mcp/' | relative_url }})**: in April a member suggested converting MCP instructions straight into skills〔2026-04-26-daily#20〕; in July one member had his agent delete all his MCP servers and replace them with skills〔2026-07-31-daily#13〕.
-- **Across harnesses**: on July 31 a member said in the group that Claude Code is pushing the openskill standard yet is the first to ignore it, and posted a July 20 article arguing that the file format is unified while each harness still does its own thing〔2026-07-31-daily#13〕.
+- **Across harnesses**: on July 31 a member said in the group that Claude Code is pushing the openskill standard yet is the first to ignore it, and posted a July 20 article arguing that the file format is unified while each vendor's [harness]({{ '/wiki/harness/' | relative_url }}) still does its own thing〔2026-07-31-daily#13〕.
 
 ### How to write a skill that works
 
@@ -50,7 +50,7 @@ The counterexample comes from October. A member cursed at [Opus 5.5]({{ '/wiki/c
 Short answer: skill descriptions go into the context, so as the count grows they crowd the window, lower trigger accuracy, and pull irrelevant content into every turn. One member complained about this repeatedly from June on, and July and September brought examples of skills competing for jobs and of accidentally tripping safety filters.
 
 - **Eating context**: one member said his company's monorepo had skills dumped in freely, so opening Claude Code used up 70k of context and "Sonnet can't get any work done"〔2026-06-10-daily#11〕. He later said nearly 80K was taken by skill headers when he opened Claude Code; by his estimate a skill costs about 100 tokens, "but it can't survive all the junk skills sitting there"〔2026-06-23-daily#3〕.
-- **Competing for jobs**: one member installed the Feishu CLI globally, and the official setup wizard wrote 26 lark-* skills with one command. Whenever he built a web page or converted to PDF, they jumped in and took over work meant for his own skills. Tracing it back, he found he had issued the install command himself in June, and the suggestion to install everything was quite likely planted in the agent by the docs〔2026-07-21-daily#13〕.
+- **Competing for jobs**: one member installed the Feishu CLI globally, and the official setup wizard wrote 26 lark-* skills (6.5MB in total) with one command. Whenever he built a web page or converted to PDF, they jumped in and took over work meant for his own skills. Tracing it back, he found he had issued the install command himself in June, and the suggestion to install everything was quite likely planted in the agent by the docs〔2026-07-21-daily#13〕.
 - **Priority**: in April a member driving team skills with Claude Code found that system skills were triggered ahead of personal ones, so he deleted the conflicting system skill〔2026-04-30-daily#2〕.
 - **Polluted context trips safety filters**: an offensive-security skill pack had 40 sub-skills whose descriptions were injected every turn. "exploit" appeared 845 times in the session, which pushed a clean 3DGS (3D Gaussian Splatting) experiment repo into cybersecurity review〔2026-09-07-daily#10〕.
 - **Outside data**: a secondhand account of an article said that when a skill library grew to 202 skills, agent pass rates dropped by up to 21%, and in Vercel's controlled evaluation the skill was never triggered in 56% of cases〔2026-07-28-daily#15〕. A September [OpenAI]({{ '/wiki/openai/' | relative_url }}) blog post said that when skill descriptions are too long or too many, Codex truncates them, making it harder for the model to judge when to invoke a skill〔2026-09-12-daily#3〕.
@@ -128,13 +128,7 @@ The group has open-sourced or recommended a lot of skills. Below are the ones wi
 
 | Number | Meaning | When | Source |
 |---|---|---|---|
-| About 100 tokens each | One member's estimate of the cost of each skill header in Claude Code | June | 〔2026-06-23-daily#3〕 |
-| 70K–80K | Context taken up by skills when one member opened Claude Code | June | 〔2026-06-10-daily#11〕〔2026-06-23-daily#3〕 |
 | 21% → 95% → 65% | Anthropic's internal data analysis: without the skill, with the skill, and after a month without maintenance (as relayed by an article) | June–July | 〔2026-06-07-daily#8〕〔2026-07-16-daily#14〕 |
-| 202 skills / down 21% | Skill library size and pass-rate drop (cited in an article) | July | 〔2026-07-28-daily#15〕 |
-| 56% | Share of cases in Vercel's evaluation where the skill was never triggered (cited in an article) | July | 〔2026-07-28-daily#15〕 |
-| 26 skills / 6.5MB | Skills installed by one Feishu CLI command | July | 〔2026-07-21-daily#13〕 |
-| 845 times | How often "exploit" appeared in a session because of the security skill pack | September | 〔2026-09-07-daily#10〕 |
 | 1,351 times | Truncations triggered in 15 days by one 251 KB entry file | November | 〔2026-11-29-daily#5〕 |
 
 On the Anthropic figures, a second article explained that the business data model kept changing while the skill documentation didn't keep up; the numbers recovered only after both were put in the same repository and forced to stay in sync〔2026-07-16-daily#14〕.

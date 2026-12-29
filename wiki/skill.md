@@ -21,13 +21,13 @@ Skill 是 [Claude Code]({{ '/wiki/claude-code/' | relative_url }})、[Codex]({{ 
 
 ### Skill 和 CLAUDE.md、AGENTS.md、MCP 是什么关系
 
-结论：群里没有统一定义，用法从「严格按 Claude skill 格式」到「一个文件夹 + 索引文件」都有。7 月一篇文章认为文件格式已经统一，各家 [harness]({{ '/wiki/harness/' | relative_url }}) 仍各自为政〔2026-07-31-daily#13〕。
+结论：群里没有统一定义，用法从「严格按 Claude skill 格式」到「一个文件夹 + 索引文件」都有。
 
 - **标准格式**：一个 `SKILL.md`，超出的知识放在 references 文件夹按需加载。拆解 [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) 开源的 Design 插件，设计工作被拆成六个独立 `SKILL.md`，每份 1500–2000 词〔2026-06-07-daily#3〕。以一个开源的备课 skill 为例，装法是把文件夹放进 `~/.claude/skills/` 或 `~/.codex/skills/`〔2026-10-31-daily#3〕。
-- **松散写法**：一种做法是建 Skills 文件夹，把 index.md 写进 AGENTS.md，agent 启动时自动加载〔2026-05-26-daily#1〕；有开源 skill 的集成方式是在 AGENTS.md 里加一条指针〔2026-06-06-daily#10〕，也有 skill 是把 repo URL 扔给 agent 安装〔2026-05-25-daily#4〕。一位群友说[老鸭汤]({{ '/wiki/lao-ya-tang/' | relative_url }})的 skill 本来就不符合 Claude skill 的定义，脚本甚至不和 skill 放在一起〔2026-06-10-daily#11〕。
+- **松散写法**：一种做法是建 Skills 文件夹，把 index.md 写进 AGENTS.md，agent 启动时自动加载〔2026-05-26-daily#1〕；有开源 skill 的集成方式是在 AGENTS.md 里加一条指针〔2026-06-06-daily#10〕。一位群友说[老鸭汤]({{ '/wiki/lao-ya-tang/' | relative_url }})的 skill 本来就不符合 Claude skill 的定义，脚本甚至不和 skill 放在一起〔2026-06-10-daily#11〕。
 - **和 Rules 的分工**：一份飞书 AI 开发实践总结建议 Rules 只放硬约束，流程经验沉淀成 Skills〔2026-04-26-daily#19〕。
 - **和 [MCP]({{ '/wiki/mcp/' | relative_url }})**：4 月有群友建议把 MCP 说明直接转成 skill〔2026-04-26-daily#20〕；7 月一位群友让 agent 删掉全部 MCP、换成 skill〔2026-07-31-daily#13〕。
-- **跨 harness**：7 月 31 日有群友在群里说 cc 在主推 openskill 标准，却自己带头不遵守，并贴出一篇 7 月 20 日的文章，观点是文件格式已统一、各家 harness 仍各自为政〔2026-07-31-daily#13〕。
+- **跨 harness**：7 月 31 日有群友在群里说 cc 在主推 openskill 标准，却自己带头不遵守，并贴出一篇 7 月 20 日的文章，观点是文件格式已统一、各家 [harness]({{ '/wiki/harness/' | relative_url }}) 仍各自为政〔2026-07-31-daily#13〕。
 
 ### 怎么写一个好用的 skill
 
@@ -50,7 +50,7 @@ Skill 是 [Claude Code]({{ '/wiki/claude-code/' | relative_url }})、[Codex]({{ 
 结论：skill 的描述会进上下文，数量一多就挤占窗口、降低触发准确率，还会把无关内容带进每一轮对话。6 月起一位群友多次抱怨，7、9 月又有抢活和误触风控的例子。
 
 - **吃上下文**：一位群友说公司 monorepo 随便放 skills，Claude Code 一打开吃掉 70k context，「Sonnet 根本没法干活」〔2026-06-10-daily#11〕；他后来又说打开 CC 近 80K 被 skills header 占掉，他估计一个 skill 约 100 token，「架不住各种垃圾 skill 都在那」〔2026-06-23-daily#3〕。
-- **抢活**：一位群友全局装了飞书 CLI，官方向导一条命令写入 26 个 lark-* skills，做网页、转 PDF 时总跳出来抢他自己 skill 的活；溯源发现安装指令是他 6 月自己下的，全量安装的建议很可能是文档先诱导 agent 提出的〔2026-07-21-daily#13〕。
+- **抢活**：一位群友全局装了飞书 CLI，官方向导一条命令写入 26 个 lark-* skills（共 6.5MB），做网页、转 PDF 时总跳出来抢他自己 skill 的活；溯源发现安装指令是他 6 月自己下的，全量安装的建议很可能是文档先诱导 agent 提出的〔2026-07-21-daily#13〕。
 - **优先级**：4 月有群友用 Claude Code 驱动 team skills 时发现，系统 skill 会优先于个人 skill 被触发，他直接删了冲突的系统 skill〔2026-04-30-daily#2〕。
 - **污染上下文触发风控**：一个进攻型安全技能包有 40 个子技能，描述每轮注入；会话里 exploit 出现 845 次，把一个干净的 3DGS 实验 repo 推进了 cybersecurity 审查〔2026-09-07-daily#10〕。
 - **外部数据**：一篇转述的文章称 skill 库扩到 202 个时 agent 通过率最多降 21%，Vercel 的受控评测里 56% 的案例 skill 从未被触发〔2026-07-28-daily#15〕。[OpenAI]({{ '/wiki/openai/' | relative_url }}) 9 月的博客说 skill 描述太长或太多时 Codex 会截短描述，模型更难判断何时调用〔2026-09-12-daily#3〕。
@@ -128,13 +128,7 @@ Skill 是 [Claude Code]({{ '/wiki/claude-code/' | relative_url }})、[Codex]({{ 
 
 | 数字 | 含义 | 时间 | 出处 |
 |---|---|---|---|
-| 约 100 token / 个 | 一位群友估算的 Claude Code 里每个 skill header 成本 | 6 月 | 〔2026-06-23-daily#3〕 |
-| 70K–80K | 一位群友打开 CC 被 skills 占掉的上下文 | 6 月 | 〔2026-06-10-daily#11〕〔2026-06-23-daily#3〕 |
 | 21% → 95% → 65% | Anthropic 内部数据分析：无 skill、有 skill、停维护一月（文章转述） | 6–7 月 | 〔2026-06-07-daily#8〕〔2026-07-16-daily#14〕 |
-| 202 个 / 降 21% | skill 库规模与通过率（文章引用） | 7 月 | 〔2026-07-28-daily#15〕 |
-| 56% | Vercel 评测中 skill 从未被触发的比例（文章引用） | 7 月 | 〔2026-07-28-daily#15〕 |
-| 26 个 / 6.5MB | 飞书 CLI 一条命令装入的 skills | 7 月 | 〔2026-07-21-daily#13〕 |
-| 845 次 | 安全技能包让 exploit 出现在会话里的次数 | 9 月 | 〔2026-09-07-daily#10〕 |
 | 1,351 次 | 一个 251 KB 入口文件 15 天内触发的截断 | 11 月 | 〔2026-11-29-daily#5〕 |
 
 Anthropic 那组数字，第二篇文章的解释是业务数据模型在变、Skill 文档没同步，把两者放进同一仓库强制同步后才拉回〔2026-07-16-daily#14〕。

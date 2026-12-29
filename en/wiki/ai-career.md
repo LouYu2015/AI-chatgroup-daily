@@ -7,7 +7,7 @@ updated: 2026-12-25
 permalink: /wiki/ai-career/
 ---
 
-When the group talks about "AI and careers", it means how work itself changes once AI coding and agents become widespread: whether there will be layoffs, how many junior roles are left, how hiring tests for "knows how to use AI", how companies measure and limit AI use, and whether to stay employed or go out on your own. The digests have been archived since mid-April 2026, and this topic comes up almost every week, both as forwarded reports and data and as things members have seen at work. As of December 2026: the shrinking of junior roles now has concrete numbers, with one article citing internal [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) research that the junior share of new hires fell from 27% to 9%〔2026-10-20-daily#9〕. A September report said Microsoft had moved from treating "use more AI" as a performance goal to monitoring usage and output and capping budgets〔2026-09-06-daily#7〕. Whether AI will cause mass layoffs was still hotly disputed in the group as of November〔2026-11-17-daily#17〕. In December, two rounds of discussion turned on what difference is left between people when everyone uses SOTA models〔2026-12-12-daily#10〕〔2026-12-16-daily#6〕.
+When the group talks about "AI and careers", it means how work itself changes once AI coding and agents become widespread: whether there will be layoffs, how many junior roles are left, how hiring tests for "knows how to use AI", how companies measure and limit AI use, and whether to stay employed or go out on your own. The digests have been archived since mid-April 2026, and this topic comes up almost every week, both as forwarded reports and data and as things members have seen at work. As of December 2026: the shrinking of junior roles now has concrete numbers, with one article citing internal [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) research that the junior share of new hires fell to 9%〔2026-10-20-daily#9〕. A September report said Microsoft had moved from treating "use more AI" as a performance goal to monitoring usage and output and capping budgets〔2026-09-06-daily#7〕. Whether AI will cause mass layoffs was still hotly disputed in the group as of November〔2026-11-17-daily#17〕. In December, two rounds of discussion turned on what difference is left between people when everyone uses SOTA models〔2026-12-12-daily#10〕〔2026-12-16-daily#6〕.
 
 | Item | Details |
 |---|---|
@@ -22,12 +22,12 @@ When the group talks about "AI and careers", it means how work itself changes on
 
 ### Will AI cause mass layoffs
 
-Bottom line: there are plenty of reports of downsizing, buyouts and PIPs, but members disagree on the cause. One member attributed the Microsoft buyouts to AI infrastructure spending, and others pointed out that an FT chart shows tech-sector output was already rising before [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }})〔2026-10-26-daily#11〕〔2026-10-31-daily#9〕. In May one member said that "by year-end, going by model capability alone, Silicon Valley should be able to lay off 50% of its people"〔2026-05-12-daily#2〕; whether mass layoffs will really happen was still being argued in the group in November〔2026-11-17-daily#17〕.
+Bottom line: there are plenty of reports of downsizing, buyouts and PIPs, but members disagree on the cause: some put it down to AI making work more efficient〔2026-06-15-daily#3〕, others to AI infrastructure squeezing budgets〔2026-10-26-daily#11〕. It was also pointed out that an FT chart shows tech-sector output was already rising before [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }})〔2026-10-31-daily#9〕. In May one member predicted that "by year-end, going by model capability alone, Silicon Valley should be able to lay off 50% of its people"〔2026-05-12-daily#2〕; whether mass layoffs will really happen was still being argued in the group in November〔2026-11-17-daily#17〕.
 
 | When | Event | Source |
 |---|---|---|
 | May | Employment in the 18 occupations the BLS rates as highly exposed to AI changed by −0.2% over 2024–25, against +0.8% for the US as a whole | Bloomberg〔2026-05-15-daily#1〕 |
-| June | Meta forcibly moved about 6,500 engineers into its Applied AI team to write coding problems for its models every week; Zuckerberg promised no more large-scale layoffs this year | Wired〔2026-06-13-daily#5〕 |
+| June | Meta forcibly moved about 6,500 engineers into its Applied AI team to write coding problems for its models every week; Zuckerberg promised at the time that there would be no more large-scale layoffs this year | Wired〔2026-06-13-daily#5〕 |
 | June | After replacing many senior engineers with AI, Ford hired hundreds of people back | Tweet〔2026-06-30-daily#5〕 |
 | July | JD Retail (the retail arm of JD.com) abolished the C4 and C5 manager tiers, removing two levels | Report〔2026-07-08-daily#3〕 |
 | July | India's IT index halved over 18 months, and TCS revenue shrank | Article〔2026-07-27-daily#12〕 |
@@ -60,11 +60,11 @@ On how to train newcomers, the group had several views:
 
 ### Hiring: how to test for "knows how to use AI"
 
-Bottom line: in May one member observed that companies want to hire people who can use AI, but there is no agreed way to test for it. Most of the new approaches seen in the group are "AI allowed, but test code reading and judgment", while traditional handwritten-code interviews are still around.
+Bottom line: in May one member said everyone is rushing to find people who can use AI, but doesn't know how to judge it〔2026-05-11-daily#19〕. Most of the new approaches seen in the group are "AI allowed, but test code reading and judgment", while traditional handwritten-code interviews are still around.
 
 | When | What happened or what's being tried | Source |
 |---|---|---|
-| May | A recruiter asked a candidate "have you used VibeCoding?"; one member said everyone wants people who can use AI but doesn't know how to judge it | Screenshot, member's observation〔2026-05-11-daily#19〕 |
+| May | A recruiter asked a candidate "have you used VibeCoding?" | Screenshot〔2026-05-11-daily#19〕 |
 | May | AI-generated fake résumés and automated applications, plus startups that post jobs without actually hiring, make both hiring and job hunting harder | One member's observation〔2026-05-14-daily#8〕 |
 | June | An article based on 50 interviews: screen for "predictive intuition", i.e. being able to say where an agent will go wrong before it runs | Shared by a member〔2026-06-10-daily#10〕 |
 | October | Candidates cheating with AI in interviews: during screen sharing, the mouse pointer moves along with an invisible window | A member's firsthand account〔2026-10-09-daily#6〕 |
@@ -174,7 +174,7 @@ Most of these are one member's practice or advice, not a group consensus.
 | Month | Main change |
 |---|---|
 | 2026-04 | Several members discussed AI coding making them more tired, with no change in pay〔2026-04-16-daily#8〕 |
-| 2026-05 | Bloomberg: employment in highly AI-exposed occupations fell two years running; a member said that "going by model capability" Silicon Valley could cut half its people by year-end〔2026-05-15-daily#1〕〔2026-05-12-daily#2〕 |
+| 2026-05 | Bloomberg: employment in highly AI-exposed occupations fell two years running〔2026-05-15-daily#1〕 |
 | 2026-06 | The uproar over Meta's Applied AI (AAI) team; an article using the Titanic as a metaphor sparked a layoff debate; the debate over execution losing value and promotion〔2026-06-13-daily#5〕〔2026-06-15-daily#3〕〔2026-06-20-daily#1〕 |
 | 2026-07 | FDE becomes a hot topic; India's IT index called "the first thing shorted by AI"〔2026-07-22-daily#2〕〔2026-07-27-daily#12〕 |
 | 2026-09 | Microsoft report: mass PIPs and token caps, a shift from encouraging more use to controlling it〔2026-09-06-daily#7〕 |

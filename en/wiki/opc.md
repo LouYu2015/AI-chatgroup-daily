@@ -157,7 +157,7 @@ Another member mentioned that in China some people already sell AI agents that r
 - **Use pay-as-you-go for idle projects**: one member recommended Firebase pay-as-you-go, which costs almost nothing when nobody uses the project and is friendlier than Supabase's base monthly fee 〔2026-05-12-daily#6〕.
 - **Don't spend time on visuals yet**: the same member's rule is that a generic UI is fine before you make money; validate the market quickly first 〔2026-05-12-daily#6〕.
 - **Watch out for AI's agreeableness**: ask AI how to build a product and you tend to get advice that sounds sophisticated but doesn't fit your own constraints 〔2026-06-29-daily#8〕. Making decisions alone with AI also lacks the pushback a team at a big company would give you 〔2026-05-27-daily#7〕.
-- **Don't set the model tier too high**: when using a model for consulting jobs, one member found that ultra would take it upon itself to do a lot of extra work; another suggested xhigh is enough when the instructions are clear 〔2026-07-20-daily#13〕.
+- **Don't set the model tier too high**: in July one member using Sol for consulting jobs found that ultra would take it upon itself to do a lot of extra work; another suggested xhigh is enough when the instructions are clear 〔2026-07-20-daily#13〕.
 - **Text-only content sites need to adapt**: one retrospective argued that Google's AI Overviews are squeezing text-only content, and sites should gradually shift toward images, video and small games 〔2026-10-02-daily#13〕.
 
 ## Timeline

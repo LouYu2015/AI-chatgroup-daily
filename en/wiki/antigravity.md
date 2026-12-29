@@ -3,7 +3,7 @@ layout: wiki
 title: Antigravity
 wiki_id: antigravity
 kind: tool
-updated: 2026-11-30
+updated: 2026-12-24
 permalink: /wiki/antigravity/
 ---
 
@@ -15,7 +15,7 @@ Antigravity is [Google]({{ '/wiki/google/' | relative_url }})'s coding agent too
 | Subscription required | Comes with a Gemini subscription (US prices): Pro at $20, Ultra at $100/$200〔2026-05-19-daily#4〕〔2026-11-23-daily#4〕〔2026-11-13-daily#7〕. Subscription quota can't be used in third-party tools (as stated in June), but the $10 monthly API credit that comes with Pro can〔2026-06-02-daily#7〕〔2026-11-27-daily#2〕 |
 | How the group uses it | Writing and planning with the Gemini 4 models〔2026-10-25-daily#4〕〔2026-11-30-daily#3〕; some also have [Codex]({{ '/wiki/codex/' | relative_url }}) or [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) call `agy` as a subagent〔2026-11-18-daily#8〕〔2026-11-21-daily#6〕 |
 | Main complaints | Buggy software and an awkward interface〔2026-06-29-daily#12〕〔2026-11-21-daily#6〕; if Google decides your account is in China, it won't work at all〔2026-11-23-daily#6〕〔2026-11-27-daily#2〕 |
-| Current status | Quota was reset several times in November, with the resets on the 23rd and at Thanksgiving applying to all users〔2026-11-18-daily#13〕〔2026-11-27-daily#3〕; Google says the change that charged `--agent` runs 4x quota has been rolled back〔2026-11-23-daily#4〕〔2026-11-29-daily#3〕 |
+| Current status | Quota was reset several times in November, with the resets on the 23rd and at Thanksgiving applying to all users〔2026-11-18-daily#13〕〔2026-11-27-daily#3〕, and on the 30th some members were reset early again〔2026-12-01-daily#4〕; another reset came on December 24, with the weekly reset time unchanged〔2026-12-24-daily#8〕; Google says the change that charged `--agent` runs 4x quota has been rolled back〔2026-11-23-daily#4〕〔2026-11-29-daily#3〕 |
 
 ## Current verdict
 
@@ -28,7 +28,7 @@ Based only on discussion from October and November. Over those two months, the p
 
 ### The Claude inside is mostly for show
 
-Antigravity's model list includes [Claude Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }}) and Sonnet 5.5, and using them there carries no risk of an [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) account ban (see [Claude account bans]({{ '/wiki/claude-ban/' | relative_url }}))〔2026-11-13-daily#7〕. As for why Antigravity can offer Claude at all, one member's explanation is that Claude is deployed on GCP, the same way [OpenAI]({{ '/wiki/openai/' | relative_url }}) is available on Azure〔2026-11-20-daily#7〕. But several members agree the quota is tiny:
+In November, Antigravity's model list included [Claude Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }}) and Sonnet 5.5, and using them there carried no risk of an [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) account ban (see [Claude account bans]({{ '/wiki/claude-ban/' | relative_url }}))〔2026-11-13-daily#7〕. As for why Antigravity can offer Claude at all, one member's explanation is that Claude is deployed on GCP, the same way [OpenAI]({{ '/wiki/openai/' | relative_url }}) is available on Azure〔2026-11-20-daily#7〕. But several members agree the quota is tiny:
 
 - "Gone in no time"; another member estimated about 10 minutes〔2026-11-13-daily#7〕.
 - "The Opus you get in Gemini's $100 plan doesn't even match what you get in Claude's $20 plan. It's just a mascot."〔2026-11-20-daily#7〕
@@ -56,7 +56,7 @@ The same member has said both: model calls are stable, the software isn't.
 
 ### Reverse proxies and ACP access
 
-- **Google tightening up**: starting with `agy` CLI 1.5.17, running a custom agent with `--agent` was charged at 4x quota. On November 27 a Google collaborator closed the issue, calling it "intended by design"; a later capture of the page showed the change had been rolled back〔2026-11-29-daily#3〕. On November 29 one member used magpie to turn his subscription into an API, and his Antigravity account was banned〔2026-11-30-daily#1〕.
+- **Google tightening up**: starting with `agy` CLI 1.5.17, running a custom agent with `--agent` was charged at 4x quota, which the release notes didn't mention. On November 27 a Google collaborator closed the issue, calling it "intended by design"; a later capture of the page showed the change had been rolled back. At the time, one article recommended setting `AGY_CLI_DISABLE_AUTO_UPDATE=1` to pin the version〔2026-11-29-daily#3〕. On November 29 one member used magpie to turn his subscription into an API, and his Antigravity account was banned〔2026-11-30-daily#1〕.
 - **The group's view**: one member only uses agy through ACP; another thinks the point is to force people to use AGY itself, not just its models〔2026-11-29-daily#3〕. Several members believe that even if a reverse proxy doesn't get you banned, it will very likely get you a [dumbed-down]({{ '/wiki/model-regression/' | relative_url }}) model〔2026-11-30-daily#1〕.
 
 ## Practical tips and pitfalls
@@ -69,7 +69,6 @@ The same member has said both: model calls are stable, the software isn't.
 - **Only route two domains**: sending `cloudcode-pa.googleapis.com` and `daily-cloudcode-pa.googleapis.com` through a Japanese node is enough; the whole machine doesn't need to go through the proxy〔2026-11-30-daily#2〕. On Windows, someone also recommended the [antigravity-proxy](https://github.com/yuaotian/antigravity-proxy) patch, which routes only the Antigravity process through the proxy〔2026-11-27-daily#2〕.
 - **A ban may lift on its own**: in October one member's Antigravity account was flagged with a region-unavailable error, and two appeals got no reply; he said the previous time, an unban email arrived after ten days to two weeks. Another member had earlier been banned for "violating the terms of service"; the appeal went nowhere, and a month later the ban was suddenly lifted〔2026-10-16-daily#6〕.
 - **Don't turn your subscription into an API**: one member said exporting the token to other tools gets accounts banned〔2026-10-25-daily#4〕, and by the end of November someone had been banned for exactly that〔2026-11-30-daily#1〕.
-- **Put custom roles in AGENTS.md** (late November, may be outdated): Google's suggested workaround for the 4x charge was to skip `--agent` and put the persona in AGENTS.md, GEMINI.md or skills; one article recommended setting `AGY_CLI_DISABLE_AUTO_UPDATE=1` to pin the version. Google later said the change had been rolled back〔2026-11-29-daily#3〕.
 - **Try Knowledge Work mode**: one member measured Neon spending more than twice as long reading documents and thinking in this mode as in Software Engineering mode; another guessed the modes use different effort settings〔2026-11-30-daily#3〕.
 - **Telemetry traffic rumor**: a tweet claimed it uploads about 100 GB a day in the background, that turning off telemetry doesn't help, and that blocking `play.googleapis.com` fixes it. This is a single unverified claim; nobody in the group checked it〔2026-11-23-daily#6〕.
 - **Quota drains fast**: in June one member on the $20 plan used it all up before a single task finished〔2026-06-06-daily#11〕; after the November 23 reset two members felt it was draining faster than before〔2026-11-23-daily#4〕, and someone else "burned through a week's quota in two hours"〔2026-11-27-daily#3〕.
@@ -83,3 +82,4 @@ The same member has said both: model calls are stable, the software isn't.
 | 2026-07 | Gemini 3.6 Flash added along with a weekly quota reset for all users; the group shrugged〔2026-07-22-daily#13〕 |
 | 2026-10 | Region checks tightened and some accounts were flagged as unavailable〔2026-10-13-daily#2〕〔2026-10-16-daily#6〕; two members picked Argon as their first choice for writing, accessed through agy〔2026-10-25-daily#4〕 |
 | 2026-11 | Several resets on November 18, November 23 and around Thanksgiving, and Carbon opened to the Pro tier〔2026-11-18-daily#13〕〔2026-11-23-daily#4〕〔2026-11-27-daily#3〕; the `--agent` 4x-charge controversy and bans for reverse-proxy use〔2026-11-29-daily#3〕〔2026-11-30-daily#1〕 |
+| 2026-12 | A mid-week quota reset on the 24th left the weekly cycle unchanged; one member called it "basically a free extra week"〔2026-12-24-daily#8〕 |

@@ -3,7 +3,7 @@ layout: wiki
 title: Computer Use
 wiki_id: computer-use
 kind: concept
-updated: 2026-12-15
+updated: 2026-12-22
 permalink: /wiki/computer-use/
 ---
 
@@ -13,7 +13,7 @@ When the group talks about computer use, it means letting a model look at the sc
 |---|---|
 | Most mentioned in the digests | Codex Computer Use: Windows support arrived in late May, and in September someone was testing it on Ubuntu〔2026-05-29-daily#5〕〔2026-09-03-daily#7〕; from July to November several members used it for chores〔2026-07-22-daily#8〕〔2026-09-12-daily#14〕〔2026-11-17-daily#10〕 |
 | Where it fits | One member's view: the value lies in desktop apps and phone apps that have no API, and it adds little for browsers〔2026-09-15-daily#11〕 |
-| Main weaknesses | Slow: in June, GPT 5.5 took three to four minutes to "look, find the button, click it"〔2026-06-19-daily#11〕; high token usage〔2026-06-23-daily#11〕 |
+| Main weaknesses | The screenshot route is slow: in June, GPT 5.5 took three to four minutes to "look, find the button, click it"〔2026-06-19-daily#11〕; high token usage〔2026-06-23-daily#11〕 |
 | Anti-automation | WeChat, Xiaohongshu (RedNote), and major websites all block it〔2026-05-11-daily#2〕〔2026-06-11-daily#15〕〔2026-07-24-daily#8〕; driving desktop clients gets blocked less often than driving web pages〔2026-11-17-daily#10〕 |
 | New in December | OpenAI Skydive: OpenAI says it is 17–26 times faster than the old version, while a comparison article works out that whole tasks are about 5.5 times faster; the members who tried it praised its speed and accuracy, and all of them expect it to stay niche〔2026-12-14-daily#1〕〔2026-12-15-daily#1〕〔2026-12-15-daily#3〕 |
 | Safety concerns | GPT-6 takes it upon itself to open the browser and download things〔2026-09-07-daily#9〕; one member simply set up a separate computer just for the agent〔2026-11-21-daily#3〕 |
@@ -61,7 +61,7 @@ OpenAI's estimates of how long you get if the entire weekly quota goes to Skydiv
 | Pro 500 | About 25 hours on Default, about 2.7 hours on Fastest |
 | Business Premium | About 5 hours |
 
-Past the weekly quota, credits are deducted automatically, and one member pointed out that this batch of credits expires at the end of the month〔2026-12-14-daily#2〕.
+Past the weekly quota, credits are deducted automatically, and one member pointed out that the batch of credits they had at the time would expire at the end of December〔2026-12-14-daily#2〕.
 
 Verdicts from the first two days:
 
@@ -152,7 +152,8 @@ In September another member also found a third-party open-source implementation,
 ### Should you force it onto WeChat
 
 - **Route around it**: in June one member argued that "gradually choosing to give up on WeChat is the AI-native approach"〔2026-06-11-daily#15〕; in October another member's rule was that if there is an API or a bot, use that, and UIA is the last resort〔2026-10-13-daily#8〕.
-- **Using it anyway**: in June one member found WeChat would log itself out while Codex was operating it, and another said you just log back in〔2026-06-11-daily#15〕; in late July a member was surprised that desktop WeChat hadn't detected computer use〔2026-07-31-daily#12〕; in October a member connected a client group to Claude, someone worried about getting banned, and he said that wouldn't happen〔2026-10-13-daily#8〕; in December a member used Skydive to pull a file from WeChat without getting blocked, "at least today"〔2026-12-14-daily#2〕.
+- **Using it anyway**: in June one member found WeChat would log itself out while Codex was operating it, and another said you just log back in〔2026-06-11-daily#15〕; in late July a member was surprised that desktop WeChat hadn't detected computer use〔2026-07-31-daily#12〕; in October a member connected a client group to Claude, someone worried about getting banned, and he said that wouldn't happen〔2026-10-13-daily#8〕; in December a member used Skydive to pull a file from WeChat without getting blocked, "at least today"〔2026-12-14-daily#2〕; another, who often has agents send finished work to WeChat contacts, said it has never triggered the risk controls〔2026-12-22-daily#5〕.
+- **A case that tripped risk controls**: in December one member's agent used computer use to operate WeChat for Mac and tripped its risk controls. On logging back in, the old version was rejected and the only option was to upgrade to the latest one. The member now bans using computer use on WeChat in AGENTS.md and reads data straight from local files. Another member thinks the difference is the OS: Windows and Mac have different APIs, and on Mac it does trigger them〔2026-12-22-daily#5〕.
 - **Why WeChat is hostile to automation**: in June a member set the record straight that it is mostly about fighting gray- and black-market operations: "the gray- and black-market people are probably better at these automation/AI features than most people in this group"〔2026-06-11-daily#15〕.
 
 ### Compliance
@@ -167,7 +168,7 @@ In September a member used Codex to take a company training course for him, and 
 - **Iterate the UI against a design mockup**: one member's recommended flow is to generate a mockup with image gen, have computer use take screenshots while implementing it, then repeatedly mark up the differences and iterate (September)〔2026-09-09-daily#10〕.
 - **Use a skill to limit when it may touch the browser**: a response to GPT-6's tendency to act on its own〔2026-09-07-daily#9〕.
 - **Read UIA / the accessibility tree first, and screenshot only images**; turn fixed flows into scripts or record them as flows, so replaying them doesn't call the model again〔2026-10-20-daily#3〕〔2026-10-20-daily#4〕.
-- **Mind the foreground on Windows**: according to the OpenAI docs a member looked up, on macOS it can run in the background and keep going after the screen locks; on Windows it takes over the foreground keyboard and mouse and the machine must stay unlocked, though you can put the apps in a virtual machine〔2026-09-18-daily#7〕.
+- **Mind the foreground on Windows** (September): according to the OpenAI docs a member looked up, on macOS it can run in the background and keep going after the screen locks; on Windows it takes over the foreground keyboard and mouse and the machine must stay unlocked, though you can put the apps in a virtual machine〔2026-09-18-daily#7〕.
 - **Give the agent its own computer**: in October a member posted prices for screenless MacBooks on Xianyu (Alibaba's second-hand marketplace), with an M1 Air going for about ¥1,000–1,688, and said it's "cheaper than a VM"; another member warned that models that are too old can't install the latest Xcode〔2026-10-21-daily#3〕.
 - **Phone automation**: on iPhone, iphone-use can operate a real device through the accessibility tree; it requires iOS 15+, and first-time setup needs macOS 15+ and Xcode〔2026-10-20-daily#4〕. For desktop WeChat on Windows there are UI automation options such as wxauto / wxauto-mcp〔2026-10-13-daily#8〕.
 

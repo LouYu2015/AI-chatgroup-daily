@@ -7,14 +7,14 @@ updated: 2026-12-21
 permalink: /wiki/open-models/
 ---
 
-这一页把群里常用的四家国产开放权重模型放在一起看：[DeepSeek]({{ '/wiki/deepseek/' | relative_url }})、[通义千问]({{ '/wiki/qwen/' | relative_url }})、[Kimi]({{ '/wiki/kimi/' | relative_url }})、[GLM]({{ '/wiki/glm/' | relative_url }})。群友多把它们和闭源前沿模型（见[前沿模型]({{ '/wiki/frontier-models/' | relative_url }})）搭着用：DeepSeek 当便宜的苦工，Qwen 3.8-27B 在本地跑，GLM 在别家额度不够时顶上，Kimi 做前端和游戏 demo。截至 2026 年 12 月，四家在 10–11 月都有新版本〔2026-10-17-daily#1〕〔2026-10-23-daily#1〕〔2026-11-15-daily#3〕〔2026-11-23-daily#7〕，但群里对它们离前沿还有多远的估计差得很远〔2026-11-15-daily#1〕。
+这一页把群里常用的四家国产开放权重模型放在一起看：[DeepSeek]({{ '/wiki/deepseek/' | relative_url }})、[通义千问]({{ '/wiki/qwen/' | relative_url }})、[Kimi]({{ '/wiki/kimi/' | relative_url }})、[GLM]({{ '/wiki/glm/' | relative_url }})。群友多把它们和闭源前沿模型（见[前沿模型]({{ '/wiki/frontier-models/' | relative_url }})）搭着用：DeepSeek 当便宜的苦工，Qwen 3.8-27B 在本地跑，GLM 在别家额度不够时顶上，Kimi 做前端和游戏 demo。截至 2026 年 12 月，四家在 10 月以后都出过新版本〔2026-10-23-daily#1〕〔2026-11-23-daily#7〕〔2026-12-03-daily#11〕〔2026-12-14-daily#7〕，但群里对它们离前沿还有多远的估计差得很远〔2026-11-15-daily#1〕。
 
 ## 对比
 
 | 成员 | 群里拿它做什么 | 价格/门槛 | 群里的评价 | 目前状况 |
 |---|---|---|---|---|
 | [DeepSeek]({{ '/wiki/deepseek/' | relative_url }}) | 便宜快速的苦工〔2026-10-22-daily#3〕；5–6 月两位群友称赞其中文写作〔2026-05-04-daily#3〕〔2026-06-05-daily#6〕 | Flash 空闲时段输出 ¥4/百万 token，高峰翻倍〔2026-09-08-daily#5〕 | 快、便宜；指令遵循和越权反复被吐槽，有重度用户 10 月停用〔2026-10-25-daily#1〕 | 12 月中换成 V4.1 Flash 1214，权重开放，调用名和价格不变〔2026-12-14-daily#7〕 |
-| [通义千问]({{ '/wiki/qwen/' | relative_url }}) | 主要是本地跑 3.8-27B 做长时间 agent 任务〔2026-10-16-daily#7〕 | 27B 双 5060 Ti 可跑〔2026-08-14-daily#2〕；10 月一位群友嫌 Qwen 挺贵〔2026-10-13-daily#14〕 | 两位重度用户当本地主力〔2026-10-16-daily#7〕；中文写作有两位群友抱怨，另一位认为是 prompt 调教问题〔2026-08-17-daily#2〕 | Qwen4-Max 11 月发布，AA 指数 43〔2026-11-15-daily#3〕 |
+| [通义千问]({{ '/wiki/qwen/' | relative_url }}) | 主要是本地跑 3.8-27B 做长时间 agent 任务〔2026-10-16-daily#7〕 | 27B 双 5060 Ti 可跑〔2026-08-14-daily#2〕；10 月一位群友嫌 Qwen 挺贵〔2026-10-13-daily#14〕 | 截至 10 月中，两位重度用户当本地主力〔2026-10-16-daily#7〕；中文写作有两位群友抱怨，另一位认为是 prompt 调教问题〔2026-08-17-daily#2〕 | Qwen4-Max 11 月发布，AA 指数 43〔2026-11-15-daily#3〕；Qwen4-35B-A3B 12 月初开源〔2026-12-03-daily#11〕 |
 | [Kimi]({{ '/wiki/kimi/' | relative_url }}) | 前端、一句话游戏 demo、写文章〔2026-07-20-daily#3〕〔2026-07-17-daily#6〕〔2026-07-16-daily#2〕 | K3.1 Pro 输出 ¥68/百万 token〔2026-10-23-daily#1〕；7 月 K3 权重 1.56TB，个人跑不起〔2026-07-27-daily#11〕 | K3.1 Pro 两极：有人比作 [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }})，有人碰上空转烧 token〔2026-10-23-daily#1〕 | K3.1 Pro 11 月初开源〔2026-11-03-daily#11〕 |
 | [GLM]({{ '/wiki/glm/' | relative_url }}) | 便宜的日用模型，别家额度不够时转用〔2026-07-02-daily#13〕〔2026-07-24-daily#24〕 | Coding Plan 国区 Max ¥375/月（6 月）〔2026-06-13-daily#6〕；OpenRouter 上 5.2 输出 7 月初 $2.86，8 月有渠道降到 $0.22〔2026-07-06-daily#16〕〔2026-08-10-daily#2〕 | 6–7 月好评集中；官方渠道慢〔2026-06-17-daily#8〕〔2026-09-04-daily#6〕 | GLM-5.4 11 月 23 日无公告上线 Coding Plan〔2026-11-23-daily#7〕 |
 
@@ -41,7 +41,7 @@ permalink: /wiki/open-models/
 
 | 场景 | 群里用过的 | 依据 |
 |---|---|---|
-| 批量、长跑的便宜活 | DeepSeek Flash、GLM-5.3-Flash | 一位群友约 40 亿 token 花 ¥260.44〔2026-10-22-daily#3〕；一位群友用 GLM-5.3-Flash 做每日新闻调研和批量打标〔2026-09-29-daily#12〕〔2026-11-24-daily#7〕 |
+| 批量、长跑的便宜活 | DeepSeek Flash、GLM-5.3-Flash | 一位群友用 DeepSeek（绝大多数是 Flash）约 40 亿 token 花 ¥260.44〔2026-10-22-daily#3〕；一位群友用 GLM-5.3-Flash 做每日新闻调研和批量打标〔2026-09-29-daily#12〕〔2026-11-24-daily#7〕 |
 | 本地部署 | Qwen 3.8-27B 为主 | 硬件、速度和经济账见[本地模型与推理]({{ '/wiki/local-inference/' | relative_url }}) |
 | 前端、小游戏 | Kimi K3 / K3.1 Pro | K3 发布时登顶 Frontend Code Arena〔2026-07-16-daily#1〕；11 月一位群友直接让 K3.1 在 chat 里写 APK〔2026-11-15-daily#1〕 |
 | 中文写作 | DeepSeek（有争议）、Kimi | 5–6 月两位群友称赞 DeepSeek 中文〔2026-05-04-daily#3〕〔2026-06-05-daily#6〕，9 月有群友嫌 V4.1 AI 味浓〔2026-09-12-daily#15〕；一位群友觉得 K3 写的文章可直接用〔2026-07-16-daily#2〕；GLM、Qwen 的写作都有群友嫌弃〔2026-06-17-daily#8〕〔2026-08-17-daily#2〕 |
@@ -50,7 +50,7 @@ permalink: /wiki/open-models/
 
 ### 渠道
 
-同一个开放权重模型，走官方还是第三方差别很大。GLM 和 DeepSeek 都有群友改走 Ollama Cloud：GLM 体感快 5–10 倍〔2026-06-20-daily#5〕〔2026-06-28-daily#7〕，DeepSeek V4.1 Flash 吞吐约官方 2–2.5 倍、价格约三折，并提供零数据保留〔2026-09-14-daily#5〕。数据去向也是换渠道的理由：DeepSeek 隐私政策写明 API 输入会被用于训练〔2026-09-09-daily#7〕，一位群友说 GLM 官方渠道的数据也会被留存〔2026-06-26-daily#3〕。反过来，第三方可能暗中换模型或量化，8 月就有人怀疑 [OpenCode]({{ '/wiki/opencode/' | relative_url }}) Go 高峰期把 DeepSeek 请求路由到更便宜的模型〔2026-08-18-daily#3〕。
+同一个开放权重模型，走官方还是第三方差别很大。GLM 和 DeepSeek 都有群友改走 Ollama Cloud：6 月有群友说 GLM 体感快 5–10 倍〔2026-06-20-daily#5〕〔2026-06-28-daily#7〕；9 月一位群友实测 DeepSeek V4.1 Flash 吞吐约官方 2–2.5 倍、价格约三折，并提供零数据保留〔2026-09-14-daily#5〕，10 月另一位发现长程任务里会降到和官方持平〔2026-10-07-daily#5〕。数据去向也是换渠道的理由：DeepSeek 隐私政策写明 API 输入会被用于训练〔2026-09-09-daily#7〕，一位群友说 GLM 官方渠道的数据也会被留存〔2026-06-26-daily#3〕。反过来，第三方可能暗中换模型或量化，8 月就有人怀疑 [OpenCode]({{ '/wiki/opencode/' | relative_url }}) Go 高峰期把 DeepSeek 请求路由到更便宜的模型〔2026-08-18-daily#3〕。
 
 ## 争议与分歧
 
@@ -74,7 +74,7 @@ permalink: /wiki/open-models/
 
 ### 单价便宜等不等于用起来便宜
 
-- **便宜的一方**：11 月有群友说除了几个「干活不行」的 flash 模型，忙时也是 DeepSeek 最便宜〔2026-11-06-daily#4〕；10 月一位群友约 40 亿 token 的账单是 ¥260.44〔2026-10-22-daily#3〕。
+- **便宜的一方**：11 月有群友说除了几个「干活不行」的 flash 模型，忙时也是 DeepSeek 最便宜〔2026-11-06-daily#4〕；账单例子见上文「按场景」。
 - **算总账未必便宜的一方**：一份定量分析引用 HN 开发者的说法，GLM-5.2 每任务约 42K token，与 Opus 4.8 相当，GPT-5.5 约 16K〔2026-07-02-daily#1〕；一位群友认为 20x 订阅用满时成本约为 API 标准价的 1/50，DeepSeek 没有价格优势〔2026-09-10-daily#5〕；Kimi K3.1 Pro 空转一次花掉 1.8 亿 token〔2026-10-23-daily#1〕，有群友反问为什么不直接用 Opus 5.5〔2026-10-25-daily#3〕。
 
 ### 开放权重的安全
@@ -95,4 +95,4 @@ permalink: /wiki/open-models/
 | 2026-09 | DeepSeek 商业上合并 Pro 和 Flash，按 Flash 计费、分峰谷价〔2026-09-10-daily#5〕〔2026-09-08-daily#5〕；Anthropic 红队报告点名 GLM-5.3〔2026-09-29-daily#5〕；一位重度用户把日常主力切到本地 Qwen 27B〔2026-09-19-daily#5〕 |
 | 2026-10 | 一位群友称 Qwen4 和 DeepSeek 新版难产，缺卡是原因之一〔2026-10-13-daily#14〕；DeepSeek 1017 开权重，开源推理框架 DeepInfer〔2026-10-17-daily#1〕〔2026-10-20-daily#1〕；K3.1 Pro 额度消耗异常，官方致歉〔2026-10-25-daily#3〕 |
 | 2026-11 | K3.1 开源〔2026-11-03-daily#11〕；Menlo 报告称美国企业开源模型支出 89% 给了中国模型，其中 Kimi 占 61%，有群友不信 Kimi 这个数〔2026-11-06-daily#4〕；Qwen4-Max 发布，AA 指数低于 K3.1 Pro〔2026-11-15-daily#3〕；GLM-5.4 上线〔2026-11-23-daily#7〕 |
-| 2026-12 | DeepSeek V4.1 Flash 1214 开权重〔2026-12-14-daily#7〕，AA 综合智能指数从 1017 版的 32 升到 41，仍低于 Qwen4-Max 的 43〔2026-12-15-daily#12〕 |
+| 2026-12 | Qwen4-35B-A3B 开源〔2026-12-03-daily#11〕；DeepSeek V4.1 Flash 1214 开权重〔2026-12-14-daily#7〕，AA 综合智能指数从 1017 版的 32 升到 41，仍低于 Qwen4-Max 的 43〔2026-12-15-daily#12〕 |

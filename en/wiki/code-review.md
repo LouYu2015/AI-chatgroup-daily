@@ -50,7 +50,7 @@ Bottom line: the AI review problems recorded in the digests are mostly false pos
 
 ### What to watch for when reviewing AI-written code
 
-Bottom line: most problems reported in the group are design-level: tests pass, but the code gets harder to change with every edit. Experiences differ on whether instructions can rein this in. In May a member said "don't duplicate" is a useless instruction; in November another found Astra 6 much better once told explicitly not to over-engineer〔2026-05-08-daily#2〕〔2026-11-22-daily#5〕.
+Bottom line: most problems reported in the group are design-level: tests pass, but the code gets harder to change with every edit. Experiences differ on whether instructions can rein this in. In May a member said "don't duplicate" is a useless instruction; in November another found Astra 6 much better after saying explicitly "don't over-engineer, don't design defensively"〔2026-05-08-daily#2〕〔2026-11-22-daily#5〕.
 
 | Problem | Example | When |
 |---|---|---|
@@ -152,7 +152,7 @@ In November a member used this agent implementation as a case for "humans need t
 - **Once a feature barely runs, try to prove it doesn't**: This step produces a lot of test assets; only then write the next feature〔2026-08-28-daily#2〕.
 - **Keep skimming diffs**: However big the PR, scroll through it quickly, skip generated files, and be wary when it doesn't look clean. Like a hash table, the cost is amortized across every review (September)〔2026-09-02-daily#6〕. One member skims on his phone at a screen per second while the agent works〔2026-06-13-daily#3〕.
 - **Judge the shape of the diff, don't quiz yourself**: Rather than having AI set questions to check whether you reviewed carefully, keep the codebase in good shape so the shape of the diff shows whether it's good or bad (October, @Big Fat Blue Fish)〔2026-10-19-daily#2〕.
-- **Write the habits review uncovers into your conventions**: In every review, collect the AI's over-engineering habits and add them to the coding conventions or context (November)〔2026-11-14-daily#10〕〔2026-11-22-daily#5〕. Also in November, a member found Astra 6 much better after saying explicitly "don't over-engineer, don't design defensively"〔2026-11-22-daily#5〕.
+- **Write the habits review uncovers into your conventions**: In every review, collect the AI's over-engineering habits and add them to the coding conventions or context (November)〔2026-11-14-daily#10〕〔2026-11-22-daily#5〕. Simply saying outright not to over-engineer also works, one member found (see above)〔2026-11-22-daily#5〕.
 - **Do a plan review before execution**: Write down the goal and the approach you expect, have the model produce a plan, and surface conflicts between your ideas and the reality of the code early (August, during the Sol period)〔2026-08-24-daily#2〕.
 - **Ask four questions before a change**: Reversibility (check with `git log -S`), stage, blast radius (find callers with `grep -rl`), and don't refactor and add features at the same time (September)〔2026-09-06-daily#6〕.
 - **Make issues state only facts**: Ronacher wrote an `/is` command that has AI verify independently from the code rather than trust the analysis in the issue. The ideal issue contains only the command, expected result, actual result and logs (May)〔2026-05-24-daily#3〕.

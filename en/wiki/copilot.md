@@ -14,7 +14,7 @@ When the group says Copilot, it usually means one of two products. One is GitHub
 | Developer | Microsoft / GitHub |
 | Why the group uses it | Mostly because the company only provides Copilot; according to word passed around in the group, Microsoft would ban Claude internally starting in July〔2026-05-12-daily#7〕 |
 | Billing | GitHub Copilot announced at the end of April that it would switch to usage-based billing〔2026-04-27-daily#1〕 |
-| Main complaints | Unstable PowerShell integration〔2026-05-12-daily#7〕, tight quota〔2026-07-29-daily#10〕, CLI freezing on long tasks〔2026-10-29-daily#11〕 |
+| Main complaints | Unstable PowerShell integration (May)〔2026-05-12-daily#7〕, tight quota (July)〔2026-07-29-daily#10〕, CLI freezing on long tasks (October)〔2026-10-29-daily#11〕 |
 | Current state | In October a member said the Copilot their company provides only made them about 20% more productive; another member's approach is to pick Astra max and build up SOPs〔2026-10-13-daily#10〕 |
 
 ## Current assessment
@@ -29,7 +29,7 @@ Discussion in September and October centered on three things: internal quota swi
 
 ## Models and availability
 
-GitHub Copilot's selling point is a choice of many models, but members often find the good ones out of reach: Fable 5 is off by default for enterprises, in July one member's Fable 5 was disabled by organization policy, and in June another 404 had no clear cause. The table below only records changes mentioned in the digests.
+GitHub Copilot's selling point is a choice of many models, but members often find the good ones out of reach: Fable 5 was off by default for enterprises when it launched in June, in July one member's Fable 5 was disabled by organization policy, and in June GPT 5.5 and Opus 4.6 all returned 404 for another member, with no clear cause. The table below only records changes mentioned in the digests.
 
 | Date | Model | What happened |
 |---|---|---|
@@ -76,8 +76,8 @@ After Copilot+ PC was declared to have "died suddenly" in September, one member 
 - **Resume when the CLI freezes (October)**: closing the window and resuming in a new one recovers the session, but a task that was halfway through can only be killed〔2026-10-29-daily#11〕.
 - **Don't trust auto (July)**: auto may route to Haiku, which gives worse results and still eats quota〔2026-07-29-daily#10〕.
 - **Steering twice makes it forget the prompt (April, VS Code)**: one member said that on the second steer, 90% of the time it forgets the original prompt; another confirmed it was a regression〔2026-04-17-daily#12〕.
-- **Companies may turn off [MCP]({{ '/wiki/mcp/' | relative_url }})**: from VS Code 116, enterprises can disable MCP through configuration, and at least one member had it disabled〔2026-05-12-daily#7〕〔2026-05-12-daily#13〕.
-- **If all you have is M365 Copilot**: the M365 stack has three tiers: Agent Builder (no-code), Copilot Studio (low-code) and the Microsoft 365 Agents SDK (pro development). The SDK repo is called microsoft/Agents, not Copilot SDK〔2026-04-19-daily#6〕〔2026-04-20-daily#10〕.
+- **Companies may turn off [MCP]({{ '/wiki/mcp/' | relative_url }}) (May)**: from VS Code 116, enterprises can disable MCP through configuration, and at least one member had it disabled〔2026-05-12-daily#7〕〔2026-05-12-daily#13〕.
+- **If all you have is M365 Copilot (April)**: the M365 stack has three tiers: Agent Builder (no-code), Copilot Studio (low-code) and the Microsoft 365 Agents SDK (pro development). The SDK repo is called microsoft/Agents, not Copilot SDK〔2026-04-19-daily#6〕〔2026-04-20-daily#10〕.
 
 ## Timeline
 
@@ -85,7 +85,6 @@ After Copilot+ PC was declared to have "died suddenly" in September, one member 
 |---|---|
 | April 2026 | A member found that GitHub Copilot had stopped accepting new user sign-ups〔2026-04-20-daily#5〕 |
 | May 2026 | According to word passed around in the group, Microsoft would bar employees from using Claude starting in July, leaving only Copilot〔2026-05-12-daily#7〕 |
-| June 2026 | GPT 5.5 and Opus 4.6 in Copilot all returned 404 for one member〔2026-06-16-daily#20〕 |
-| August 2026 | Microsoft announced it would merge Copilot and Microsoft 365 Copilot, with a new brand coming before September〔2026-08-17-daily#6〕 |
+| August 2026 | Microsoft announced it would merge Copilot and Microsoft 365 Copilot, with a new brand identity planned at the time for before September〔2026-08-17-daily#6〕 |
 | September 2026 | Microsoft released Copilot Code, Autopilot and more in what it billed as its "biggest update"〔2026-09-25-daily#4〕; Copilot+ PC was declared to have "died suddenly"〔2026-09-27-daily#2〕 |
 | October 2026 | The Swedish Government Offices switched to approved services such as Copilot〔2026-10-24-daily#8〕 |

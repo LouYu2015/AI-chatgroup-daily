@@ -3,7 +3,7 @@ layout: wiki
 title: Reverse Engineering
 wiki_id: reverse-engineering
 kind: concept
-updated: 2026-11-15
+updated: 2026-11-17
 permalink: /wiki/reverse-engineering/
 ---
 
@@ -31,13 +31,13 @@ Bottom line: most of the success stories in the digests came with a direction gi
 | A website's anti-scraping component | Mid-August | According to @Attentive Panda, a local [Qwen 3.8]({{ '/wiki/qwen/' | relative_url }})-27B cracked it after burning about 100 million tokens, while Claude never succeeded〔2026-08-19-daily#3〕 |
 | An Android app on the member's own device | August | One member used reverse-skill to reverse engineer a Flutter app; early results were good, complex scenarios still untested〔2026-08-03-daily#9〕 |
 | Switch 2 jailbreak (public write-up) | October | The code-execution goal handed to [Codex]({{ '/wiki/codex/' | relative_url }}) failed, and the jailbreak itself took about two weeks; what was vibe coded in a day was a game mod〔2026-10-22-daily#7〕 |
-| Rewriting the old game Chronicle of Amadis (阿玛迪斯战记) in Unity | November 14–15 | [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) produced a beatable first chapter in half an hour, but animation layering and audio didn't match the original〔2026-11-15-daily#4〕 |
+| Rewriting the old game Chronicle of Amadis (阿玛迪斯战记) in Unity | Mid-November | [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) produced a beatable first chapter in half an hour, but animation layering and audio didn't match the original〔2026-11-15-daily#4〕; two or three days later, the member doing the remake said the entire game had been remade〔2026-11-17-daily#11〕 |
 
 A few things to discount:
 
 - **Agents may claim breakthroughs they didn't make**: in the Switch 2 write-up, Codex at one point claimed it had achieved native control-flow hijacking, when all it had done was replace a JavaScript function object, which couldn't be generalized〔2026-10-22-daily#7〕.
 - **"One-prompt remakes" come with preconditions**: for the case on Bilibili where someone used Astra to recreate the Touhou game Mountain of Faith (东方风神录) "from a single prompt," a member looked closer and pointed out that the AI drew on an open-source reverse-engineered engine from the same series, and that many games in the series had been decompiled to byte-for-byte accuracy long before AI〔2026-10-10-daily#5〕.
-- **Some models refuse**: @Breezy Raccoon said [Fable]({{ '/wiki/fable-5/' | relative_url }}) refused to help extract the WeChat key, while Opus 4.8 would do it, because someone had already written a tutorial〔2026-08-04-daily#5〕.
+- **Some models refuse (August)**: @Breezy Raccoon said [Fable]({{ '/wiki/fable-5/' | relative_url }}) refused to help extract the WeChat key, while Opus 4.8 would do it, because someone had already written a tutorial〔2026-08-04-daily#5〕.
 
 ### Why some work and some don't: the feedback signal
 
@@ -153,4 +153,4 @@ In October one member repeatedly led the way in taking apart projects shared in 
 | August 2026 | reverse-skill and notes on extracting the WeChat key with AI + Frida were shared in the group; an open-source decryption tool was taken down; research on extracting closed-model reasoning chains〔2026-08-03-daily#9〕〔2026-08-04-daily#5〕〔2026-08-09-daily#1〕〔2026-08-11-daily#1〕 |
 | September 2026 | A public job posting for an "intelligence engineer" to break registration limits and defeat device fingerprinting〔2026-09-13-daily#5〕 |
 | October 2026 | REA wired Hopper, Ghidra and IDA into agents; discussion of what makes AI old-game remakes and hardware reverse engineering succeed or fail came to a head〔2026-10-22-daily#6〕〔2026-10-10-daily#5〕〔2026-10-17-daily#6〕 |
-| November 2026 | A source-code analysis of Claude Code's background speculative execution was posted in the group; Astra remade the first chapter of an old game in half an hour, with a full remake still stuck on animation and audio〔2026-11-09-daily#7〕〔2026-11-15-daily#4〕 |
+| November 2026 | A source-code analysis of Claude Code's background speculative execution was posted in the group; Astra remade the first chapter of an old game in half an hour, and two or three days later the member doing the remake said the entire game had been remade〔2026-11-09-daily#7〕〔2026-11-15-daily#4〕〔2026-11-17-daily#11〕 |

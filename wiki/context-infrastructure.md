@@ -67,7 +67,7 @@ permalink: /wiki/context-infrastructure/
 | Pod + `.dev` | 3–4 人小组，每个项目的 `.dev` 放专用 skill、SOP、架构文档 | 〔2026-09-12-daily#4〕 |
 | 纯 Markdown 单一事实源 | 每仓库一份纯 Markdown，人确认的决策 agent 不得改 | 〔2026-11-29-daily#5〕 |
 
-「团队层是 marketplace」这个转向来自 6 月：一位群友的团队版只存 knowledge 和 SOP，自己日常用出来的东西蒸馏不回去；另一位群友回应团队 context infra「不是存 team 需要的信息的地方」，适配到个人体系由 AI 完成〔2026-06-23-daily#3〕。TeamAI CLI 出来时，有群友担心共享的 skill 会互相影响，另一位确认有可能〔2026-09-11-daily#9〕。
+「团队层是 marketplace」这个转向来自 6 月：一位群友的团队版只存 knowledge 和 SOP，自己日常用出来的东西蒸馏不回去；另一位群友回应团队 context infra「不是存 team 需要的信息的地方」，适配到个人体系由 AI 完成〔2026-06-23-daily#3〕。
 
 ### 跨工具：模型读不读你的文件
 
@@ -100,7 +100,7 @@ permalink: /wiki/context-infrastructure/
 | 群鸭 | routing.md + 100 多个专家 design doc | 每个 agent 一锅，总体系只管哲学〔2026-07-19-daily#11〕 |
 | Project Brain | 6 个根页面入 Git，分可重写的共识层和只增不改的时间线 | 有群友反驳「AI 写代码是 0 了，擦 AI 屁股可不是」〔2026-06-28-daily#6〕 |
 | 纯 Markdown 单一事实源 | 一个事实只有一个 owner 文档，热温冷分层，只读脚本校验 | 作者承认降本数字多来自单模型沙箱〔2026-11-29-daily#5〕 |
-| 腾讯 TeamAI CLI | 共享 Git 仓库；实验性功能按摩擦信号判断是否沉淀到团队知识库 | 有群友担心 skill 互相影响〔2026-09-11-daily#9〕 |
+| 腾讯 TeamAI CLI | 共享 Git 仓库；实验性功能按摩擦信号判断是否沉淀到团队知识库 | 有群友担心共享的 skill 互相影响，另一位确认有可能〔2026-09-11-daily#9〕 |
 
 产品端也有人往这个方向做：7 月 OpenAI Presence 发布，一篇解读文章认为它把失败记录、重现、修补、回归做进了产品，有点 context infrastructure 的意思；另一位群友说它「本质就是把 jsonl 存起来」〔2026-07-22-daily#1〕。
 
@@ -109,9 +109,7 @@ permalink: /wiki/context-infrastructure/
 | 数字 | 含义 | 时间 | 出处 |
 |---|---|---|---|
 | 10 分钟 | 一位群友在 OpenCode 上用 context infra 跑一个任务的耗时，原因被认为是 context 太重 | 4 月 | 〔2026-04-16-daily#13〕 |
-| 70k / 近 80K | 一位群友打开 Claude Code 时 skills 吃掉的上下文 | 6 月 | 〔2026-06-10-daily#11〕〔2026-06-23-daily#3〕 |
 | 10–20% | 某公司跨工具适配时出奇怪问题的 skill 比例 | 6 月 | 〔2026-06-23-daily#3〕 |
-| 一两万个 | 一位群友让 AI 扫的半年 session 数，用来更新规则 | 9 月 | 〔2026-09-06-daily#5〕 |
 | 相同 / 多 8% | Agoda 回放生产 MR：去掉全部上下文和保留精写 AGENTS.md 完成率相同，带上下文多花 8% | 11 月 | 〔2026-11-13-daily#11〕 |
 | 0.8→1.9 MB | 上述纯 Markdown 方案 v2 重治理路线 4 个月 36 版，skills 目录膨胀，5 个仓库无一收敛 | 11 月 | 〔2026-11-29-daily#5〕 |
 | 20 次 | 同一项目的检查器在生产会话里拦下对已确认规则的未授权改动 | 11 月 | 〔2026-11-29-daily#5〕 |
@@ -155,12 +153,10 @@ permalink: /wiki/context-infrastructure/
 - **先导出 session 并能检索**：配好 session 导出和语义搜索，解决问题前先查以前怎么做的〔2026-09-16-daily#1〕。
 - **经验写成 skill 时写三样**：成功标准、AI 真犯过的坑、确定性工具；Skills 文件夹加 index.md，写进 AGENTS.md〔2026-05-26-daily#1〕。
 - **只写模型看不出来的**：模型自己会读 CI 脚本和 workflow，instruction 写「什么时候该用」和不明显的约束〔2026-06-12-daily#9〕。
-- **单次经验先记 observation**：反复出现再升为规则，避免过度泛化〔2026-08-09-daily#5〕。
 - **全局只放公理，细节放项目**：技术细节存项目级文件，全局层不放项目细节，否则容易 bloat〔2026-09-16-daily#1〕〔2026-07-19-daily#11〕。
 - **沉淀用自然语言触发**：说一句「把当前 session 沉淀一下」，或交给定时任务；slash command 不是所有 [harness]({{ '/wiki/harness/' | relative_url }}) 都支持〔2026-09-11-daily#12〕。
 - **关键原则强制加载**：动态发现不稳时，把原则 append 到 session 开头；或用确定性扫描器事后检查违规、通过 stdout 注入规则让 AI 修正，代价是先跑完一遍推理〔2026-08-07-daily#2〕。
 - **换模型先删规则**：逐条问「这条现在还在解决什么问题」；写 eval 太难时，任务不满意就拿掉一两个 skill 看效果〔2026-05-28-daily#8〕〔2026-09-23-daily#9〕。
-- **让 AI 按聊天记录体检**：定期让 AI 根据近几个月的 session 提出 skill 和公理的修改建议〔2026-09-06-daily#5〕。
 - **整理成有向无环图**：堆乱了就让 AI 按入口路由、skill、杂项分层重排，最顶上两层自己看一眼〔2026-11-09-daily#6〕。
 
 ## 大事记

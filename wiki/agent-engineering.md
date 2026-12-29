@@ -3,7 +3,7 @@ layout: wiki
 title: Agent 工程
 wiki_id: agent-engineering
 kind: hub
-updated: 2026-12-19
+updated: 2026-12-27
 permalink: /wiki/agent-engineering/
 ---
 
@@ -15,11 +15,11 @@ permalink: /wiki/agent-engineering/
 |---|---|---|---|---|
 | [上下文工程]({{ '/wiki/context-engineering/' | relative_url }}) | 一次会话里 agent 看到什么：入口文件、压缩、交接 | 11 月群里分享：AGENTS.md 放共享规则，CLAUDE.md 只写 `@AGENTS.md`〔2026-11-17-daily#8〕 | 写进去了模型不读，[DeepSeek]({{ '/wiki/deepseek/' | relative_url }})、[GLM]({{ '/wiki/glm/' | relative_url }})、Claude 都被点名〔2026-08-07-daily#2〕〔2026-07-07-daily#20〕〔2026-08-31-daily#6〕 | 7 月一位群友把自动加载从 30k 砍到 10k〔2026-07-29-daily#12〕；11 月群里在争模型变强后该删多少〔2026-11-28-daily#4〕 |
 | [Context Infrastructure]({{ '/wiki/context-infrastructure/' | relative_url }}) | 原则、规则、skill、记忆长期积累，不必每次从零交代 | 一个仓库：入口文件 + 公理/规则 + skill + 记忆，配定时沉淀〔2026-08-31-daily#6〕〔2026-10-24-daily#1〕 | 占上下文，规则越堆越乱，换模型后旧规则反噬〔2026-06-23-daily#3〕〔2026-09-15-daily#1〕 | 11 月讨论减负：有人嫌重只拿来派活〔2026-11-09-daily#6〕 |
-| [老鸭汤]({{ '/wiki/lao-ya-tang/' | relative_url }}) | 上一行理念的一份开源实现，不绑定模型和 harness〔2026-06-17-daily#10〕 | 把仓库地址交给 agent 在本地配〔2026-06-08-daily#1〕；照搬用不了，要自己「蒸」〔2026-05-08-daily#12〕 | 烧 token〔2026-05-04-daily#8〕〔2026-09-14-daily#17〕；启动慢〔2026-11-09-daily#6〕 | 一位群友那锅的加载包约 1.9 万 token，嫌太大〔2026-11-13-daily#10〕 |
-| [Agent 记忆]({{ '/wiki/agent-memory/' | relative_url }}) | 跨会话留下什么、放在哪 | 多位群友用 Markdown + grep 或语义搜索〔2026-08-21-daily#2〕〔2026-09-16-daily#1〕 | 自带 memory 记偏，6–7 月至少四位关掉〔2026-06-15-daily#17〕〔2026-07-17-daily#20〕 | 争的是让 agent 自己定写什么，还是人把关〔2026-11-18-daily#6〕 |
+| [老鸭汤]({{ '/wiki/lao-ya-tang/' | relative_url }}) | 上一行理念的一份开源实现，不绑定模型和 harness〔2026-06-17-daily#10〕 | 把仓库地址交给 agent 在本地配〔2026-06-08-daily#1〕；照搬用不了，要自己「蒸」〔2026-05-08-daily#12〕 | 烧 token〔2026-05-04-daily#8〕〔2026-09-14-daily#17〕；启动慢〔2026-11-09-daily#6〕 | 一位群友 11 月嫌自己那锅的加载包太大，12 月清理后自测 context 和轮数下降〔2026-11-13-daily#10〕〔2026-12-21-daily#6〕 |
+| [Agent 记忆]({{ '/wiki/agent-memory/' | relative_url }}) | 跨会话留下什么、放在哪 | 多位群友用 Markdown + grep 或语义搜索〔2026-08-21-daily#2〕〔2026-09-16-daily#1〕 | 自带 memory 记偏，6–7 月至少四位关掉，12 月底又有两位说已关〔2026-06-15-daily#17〕〔2026-07-17-daily#20〕〔2026-12-27-daily#1〕 | 争的是让 agent 自己定写什么，还是人把关〔2026-11-18-daily#6〕 |
 | [Skill]({{ '/wiki/skill/' | relative_url }}) | 把经验和工具封装成 agent 按需调用的单元 | `SKILL.md` + 脚本，描述写何时用〔2026-07-01-daily#12〕〔2026-09-12-daily#3〕；多人主张写目标不写步骤〔2026-04-15-daily#4〕〔2026-07-28-daily#15〕 | 装多了吃上下文、抢活〔2026-06-23-daily#3〕〔2026-07-21-daily#13〕 | 11 月一位群友发现新 skill 越抽越少，高频的是工具型〔2026-11-03-daily#6〕 |
-| [Harness]({{ '/wiki/harness/' | relative_url }}) | 模型外的运行框架：工具、循环、上下文、审批 | 7 月多位劝别从头做通用 harness，直接用现成的〔2026-07-30-daily#16〕〔2026-07-30-daily#9〕 | 同模型换 harness 分差可很大〔2026-05-16-daily#5〕〔2026-09-03-daily#1〕；该加还是该减〔2026-11-09-daily#13〕 | 11 月有群友看开放榜单，[Codex]({{ '/wiki/codex/' | relative_url }}) 暂时领先〔2026-11-12-daily#10〕 |
-| [多 Agent 与编排]({{ '/wiki/multi-agent/' | relative_url }}) | 并行、上下文隔离、独立核验〔2026-10-18-daily#1〕 | 一个主控 + 隔离的执行者；强模型规划、便宜模型执行〔2026-09-16-daily#3〕 | 并发烧额度、触发限流，子任务默认继承贵模型〔2026-06-03-daily#7〕〔2026-07-08-daily#8〕 | 一位认为对 [vibe coding]({{ '/wiki/vibe-coding/' | relative_url }}) 编排已无意义〔2026-11-28-daily#4〕，两位仍在搭〔2026-11-27-daily#6〕；12 月 Orca CEO 同时跑的 AI 从约 400 降到约 100〔2026-12-19-daily#2〕 |
+| [Harness]({{ '/wiki/harness/' | relative_url }}) | 模型外的运行框架：工具、循环、上下文、审批 | 7 月多位劝别从头做通用 harness，直接用现成的〔2026-07-30-daily#16〕〔2026-07-30-daily#9〕；12 月又有群友劝退〔2026-12-27-daily#4〕；动手做的有数学、硬表面建模这类垂直场景〔2026-08-04-daily#10〕〔2026-12-10-daily#7〕 | 同模型换 harness 分差可很大〔2026-05-16-daily#5〕〔2026-09-03-daily#1〕；该加还是该减〔2026-11-09-daily#13〕 | 11 月有群友看开放榜单，[Codex]({{ '/wiki/codex/' | relative_url }}) 暂时领先〔2026-11-12-daily#10〕 |
+| [多 Agent 与编排]({{ '/wiki/multi-agent/' | relative_url }}) | 并行、上下文隔离、独立核验〔2026-10-18-daily#1〕 | 一个主控 + 隔离的执行者；强模型规划、便宜模型执行〔2026-09-16-daily#3〕 | 并发烧额度、触发限流，子任务默认继承贵模型〔2026-06-03-daily#7〕〔2026-07-08-daily#8〕 | 11 月一位认为对 [vibe coding]({{ '/wiki/vibe-coding/' | relative_url }}) 编排已无意义〔2026-11-28-daily#4〕，两位仍在搭〔2026-11-27-daily#6〕；12 月下旬仍有群友分享主控派活的做法〔2026-12-24-daily#7〕〔2026-12-27-daily#1〕 |
 | [MCP]({{ '/wiki/mcp/' | relative_url }}) | 把外部工具和数据接给 agent 的协议 | 9 月给网页版 Pro 接生产数据，两例都用只读 MCP〔2026-09-16-daily#2〕 | 工具定义占上下文〔2026-05-17-daily#8〕〔2026-04-22-daily#15〕；4 月有文章曝出协议安全缺陷〔2026-04-20-daily#2〕 | 7 月起有群友全换 Skill〔2026-07-31-daily#13〕，也有新工具仍以 MCP 发布〔2026-10-22-daily#6〕 |
 
 各方法的细节、案例和数字见成员页，本页只讲它们之间的关系。
@@ -35,7 +35,7 @@ permalink: /wiki/agent-engineering/
 | Harness ↔ 上下文体系 | 一位群友认为能不能换 harness 取决于 memory 能不能带走〔2026-07-30-daily#9〕；7 月另一位贴出的甄别结论是文件记忆跨 harness 可迁移、可审计〔2026-07-24-daily#7〕 |
 | 上下文体系 ↔ 具体工具 | 老鸭汤「主要就是一坨 MD 文件和 CLI」，把工作目录指过去即可〔2026-06-17-daily#10〕 |
 | 上下文体系 ↔ Skill | 有群友说体系不只是一堆 skill，可以把别人的 skill 吸收进来〔2026-09-11-daily#12〕 |
-| Skill ↔ 上下文预算 | skill 描述每次进上下文，一位群友打开 CC 被占掉近 80K〔2026-06-23-daily#3〕 |
+| Skill ↔ 上下文预算 | skill 描述每次都进上下文，装多了先占掉一截预算〔2026-06-23-daily#3〕 |
 | Skill ↔ 多 Agent | 何时并行开 subagent 的规则本身写成一份 skill〔2026-06-08-daily#1〕；把调用别家 CLI 封成 skill 当 subagent 用〔2026-11-18-daily#8〕 |
 | 多 Agent ↔ 上下文体系 | 云端 bot 接不上本地体系，两位群友因此弃用或卡住〔2026-10-24-daily#1〕；后来的解法是调度放云端、执行留本机〔2026-11-03-daily#1〕 |
 | 记忆 ↔ 多 Agent | 11 月群里分享的 [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) 记忆研究：多 agent 并发写同一份记忆会互相覆盖，改成单 agent 写〔2026-11-08-daily#7〕 |
@@ -100,7 +100,7 @@ skill 共享 4 月就推不动〔2026-04-28-daily#9〕；6 月有群友把团队
 | 月份 | 主要变化 |
 |---|---|
 | 2026-05 | Opus 4.8 带来 Dynamic Workflows〔2026-05-28-daily#2〕；同模型换 harness 的差距数据集中出现〔2026-05-16-daily#5〕 |
-| 2026-06 | 有群友统计打开 CC 时 skills header 占近 80K、memory 又占 70–80K，并关掉自带 memory〔2026-06-23-daily#3〕 |
+| 2026-06 | 有群友发现 CC 一打开，skills 和 memory 就各占七八十 K，关掉了自带 memory〔2026-06-23-daily#3〕 |
 | 2026-07 | 一位群友发现 GPT-5.6 Ultra 烧额度的大头是爱开同级别的 4 个 subagent，几位群友主张高级模型调度、低端模型干活〔2026-07-10-daily#2〕；新模型开始自己改 skill，引出边界约束〔2026-07-28-daily#10〕 |
 | 2026-08 | 多位群友从全自动退回人盯着分步做的「古法 agent」〔2026-08-20-daily#15〕；[DSH]({{ '/wiki/dsh/' | relative_url }}) 开源引出通用 harness 之辩〔2026-08-13-daily#3〕；[OpenAI]({{ '/wiki/openai/' | relative_url }}) 收购 Ona，Codex 往云端长跑走〔2026-08-04-daily#2〕 |
 | 2026-09 | GPT-6 Astra 上线后常自行加活，有群友查出是旧 memory 和共享 workflow 在驱动；OpenAI 发瘦身指南〔2026-09-15-daily#1〕〔2026-09-12-daily#3〕 |

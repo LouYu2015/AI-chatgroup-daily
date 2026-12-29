@@ -13,7 +13,7 @@ permalink: /wiki/export-control/
 |---|---|
 | 模型 | Fable 5、Mythos 5 于 6 月 12 日被管制，6 月 30 日解除，7 月 1 日恢复访问〔2026-06-12-daily#2〕〔2026-06-30-daily#3〕 |
 | 芯片与算力 | 11 月 16 日 BIS 新规：经第三国数据中心远程访问先进芯片也要受管制〔2026-11-16-daily#1〕 |
-| 对群友的影响 | 断供期间 Fable 5 无论身在何处、什么国籍都用不了〔2026-06-12-daily#2〕；芯片新规是否波及个人，群里只有疑问和一位群友的否定判断〔2026-11-16-daily#1〕 |
+| 对群友的影响 | 断供期间 Fable 5 无论身在何处、什么国籍都用不了〔2026-06-12-daily#2〕；芯片新规见下文「争议与分歧」 |
 | 相关专页 | Fable 5 断供细节见 [Fable 5]({{ '/wiki/fable-5/' | relative_url }})，Claude 的地区政策见 [Claude 封号]({{ '/wiki/claude-ban/' | relative_url }}) |
 
 ## 政策与事件
@@ -38,10 +38,9 @@ permalink: /wiki/export-control/
 
 | 事件 | 发布方 | 宣布 | 生效 | 性质 |
 |---|---|---|---|---|
-| RASA（Remote Access Security Act）〔2026-11-14-daily#1〕 | 美国国会 | 众议院 1 月 12 日以 369 比 22 通过 | 未生效，卡在参议院银行委员会 | 法案，据 SemiAnalysis |
+| RASA（Remote Access Security Act）〔2026-11-14-daily#1〕 | 美国国会 | 众议院 1 月 12 日以 369 比 22 通过 | 截至 11 月 14 日未生效，卡在参议院银行委员会 | 法案，据 SemiAnalysis |
 | 美国机器人禁令，外国厂商全禁〔2026-08-02-daily#6〕 | — | 日报 8 月 2 日 | 日报未写 | 小红书转帖 |
-| 拟限制中国企业远程调用泰国、新加坡等地的先进 AI 服务器〔2026-09-04-daily#8〕 | 特朗普政府（起草中） | 日报 9 月 4 日 | 最快 9 月征求意见 | DeepTech 报道，规则文本未公开 |
-| 商务部即将敲定远程使用规则，范围扩到马来西亚、新加坡、泰国等 7 国〔2026-11-11-daily#9〕 | — | 11 月 11 日 | — | 群友转发的消息 |
+| 拟限制中国企业远程调用泰国、新加坡等地的先进 AI 服务器〔2026-09-04-daily#8〕；11 月 11 日又有消息称商务部即将敲定远程使用规则〔2026-11-11-daily#9〕 | 特朗普政府（9 月报道）；商务部（11 月消息） | 日报 9 月 4 日；11 月 11 日 | 当时都未正式发布；11 月 16 日发布的同主题规则见下一行，日报没有说明是否就是这一份 | DeepTech 报道；群友转发的消息 |
 | 临时最终规则（IFR）：经第三国数据中心远程访问先进芯片和服务器，与实物出口同样管制〔2026-11-16-daily#1〕 | 美国商务部 BIS | 11 月 16 日 | 日报未写 | 官方规则 |
 | [英伟达]({{ '/wiki/nvidia/' | relative_url }})设国家安全与出口管制委员会，招聘首席合规官〔2026-11-23-daily#1〕 | 英伟达 | 11 月 23 日 | — | 官方新闻稿 |
 
@@ -59,7 +58,7 @@ permalink: /wiki/export-control/
 |---|---|---|
 | 模型直接不可用 | [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) 报「There's an issue with the selected model (claude-fable-5)」，无论境内外、是否美国公民一律不可用〔2026-06-12-daily#2〕 | 6 月 12 日—30 日 |
 | 补偿 | Anthropic 重置全部用户的周配额〔2026-06-12-daily#2〕 | 6 月 12 日 |
-| 回归附条件 | 任务回退 [Opus]({{ '/wiki/claude-opus/' | relative_url }})、每周 50% 限制、credits 计费，HN 上被批为 bait and switch〔2026-07-02-daily#1〕 | 7 月 1 日起 |
+| 回归附条件 | 任务回退 [Opus]({{ '/wiki/claude-opus/' | relative_url }})、每周 50% 限制、credits 计费，HN 上被批为 bait and switch〔2026-07-02-daily#1〕；之后的计费见 [Fable 5]({{ '/wiki/fable-5/' | relative_url }}) | 7 月 1 日回归时 |
 | 流量转向 | 一篇文章用 OpenRouter 数据统计，Anthropic 份额从 Fable 5 发布当周峰值 20.7% 逐周降到 17.6%，[GLM]({{ '/wiki/glm/' | relative_url }}) 升到 7.4%〔2026-07-02-daily#1〕 | 6 月 |
 | 访问路线 | 一位群友因所在地区在黑名单里，专门弄了新加坡出口〔2026-10-10-daily#14〕；详见 [Claude 封号]({{ '/wiki/claude-ban/' | relative_url }}) | 10 月 |
 | 传闻 | 英伟达中国员工听说公司在讨论他们还能不能用 Claude Code〔2026-11-19-daily#5〕 | 11 月 |

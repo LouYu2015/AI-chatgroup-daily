@@ -3,11 +3,11 @@ layout: wiki
 title: ChatGPT
 wiki_id: chatgpt
 kind: tool
-updated: 2026-11-30
+updated: 2026-12-25
 permalink: /wiki/chatgpt/
 ---
 
-ChatGPT is [OpenAI]({{ '/wiki/openai/' | relative_url }})'s chat product, available as a web app, a mobile app and a desktop app. Since July the [Codex]({{ '/wiki/codex/' | relative_url }}) client has been folded into the ChatGPT app〔2026-07-09-daily#1〕. When the group talks about ChatGPT, the most common topic is Pro mode on the Pro tier, followed by app redesigns, ads, quota rules and account bans. This page covers only the product itself. For the models behind it, see [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) and [GPT Sol]({{ '/wiki/gpt-sol/' | relative_url }}); for tier multipliers and reset rules, see [Subscriptions and quotas]({{ '/wiki/subscription/' | relative_url }}). As of November 2026, some members still rate the Pro web app very highly, and one said it is a big reason they stay locked into GPT. The interface and its entry points, on the other hand, have been criticized as messy throughout〔2026-11-15-daily#2〕〔2026-10-07-daily#1〕.
+ChatGPT is [OpenAI]({{ '/wiki/openai/' | relative_url }})'s chat product, available as a web app, a mobile app and a desktop app. Since July the [Codex]({{ '/wiki/codex/' | relative_url }}) client has been folded into the ChatGPT app〔2026-07-09-daily#1〕. When the group talks about ChatGPT, the most common topic is Pro mode on the Pro tier, followed by app redesigns, ads, quota rules and account bans. This page covers only the product itself. For the models behind it, see [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) and [GPT Sol]({{ '/wiki/gpt-sol/' | relative_url }}); for tier multipliers and reset rules, see [Subscriptions and quotas]({{ '/wiki/subscription/' | relative_url }}). In discussions from October and November 2026, some members still rated the Pro web app very highly, and one said it is a big reason they stay locked into GPT. The interface and its entry points, on the other hand, were criticized as messy throughout〔2026-11-15-daily#2〕〔2026-10-07-daily#1〕.
 
 | Item | Details |
 |---|---|
@@ -15,16 +15,16 @@ ChatGPT is [OpenAI]({{ '/wiki/openai/' | relative_url }})'s chat product, availa
 | Subscription tiers | Personal tiers Go, Plus, and Pro at 100/200/500, plus Business (minimum two seats)〔2026-11-01-daily#2〕〔2026-05-14-daily#5〕 |
 | What the group uses it for | The Pro web app for research and reviewing plans; voice mode for speaking practice; everyday things like snapping a photo to ask for directions〔2026-05-09-daily#4〕〔2026-11-15-daily#2〕〔2026-07-11-daily#18〕〔2026-07-12-daily#20〕 |
 | Main complaints | Pro quietly swapped for mini; entry points hard to find after the app redesign〔2026-07-28-daily#7〕〔2026-07-12-daily#17〕 |
-| Current status | Since early November, personal tiers limit the number of logged-in devices; from December, ChatGPT and Codex share one quota pool on Plus/Pro/Business〔2026-11-01-daily#2〕 |
+| Current status | Since early November, personal tiers limit the number of logged-in devices; under the rules published in early November, ChatGPT and Codex share one quota pool on Plus/Pro/Business from December, and on December 25 one member's Pro 500 usage page already showed the two merged〔2026-11-01-daily#2〕〔2026-12-25-daily#1〕 |
 
 ## Current assessment
 
-Based only on discussions from October and November. Praise centers on the Pro web app; complaints center on confusing entry points and account bans.
+Based on discussions from October and November, with December feedback added for the quota item. Praise centers on the Pro web app; complaints center on confusing entry points and account bans.
 
 - **The Pro web app as a reviewer**: In mid-November one member tried it and said it is a good deal stronger than Astra inside Codex. Another member sends both the plans and the [skills]({{ '/wiki/skill/' | relative_url }}) made with [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) to it for review, and thinks the only thing that can match it is probably the Claude web app〔2026-11-15-daily#2〕.
 - **Nobody knows what Pro runs on**: The same day, one member guessed Astra with high reasoning effort, another said "not at all", one guessed an agent tuned on top of GPT-6, and another guessed 5.6〔2026-11-15-daily#2〕.
 - **Entry points are a mess**: On October 7 GPT-6 became fully available in ChatGPT (6 Pro was already available before that). Chat and Work are two separate entry points with different model lists. One member said "it's hard to believe this was made by a trillion-dollar company", and another suspected the two sides are built by two different teams〔2026-10-07-daily#1〕.
-- **Quota is changing**: The rule that surfaced in early November is that from December, chat and Codex share one pool metered by tokens, while "Instant" chat still doesn't count against the quota. The author of the article relaying the rule worried that chatting a lot during the day would leave no Codex quota at night〔2026-11-01-daily#2〕.
+- **Shared quota pool**: The rule published in early November is that from December, chat and Codex share one pool metered by tokens, while "Instant" chat still doesn't count against the quota. The author of the article relaying the rule worried that chatting a lot during the day would leave no Codex quota at night〔2026-11-01-daily#2〕. The Pro 500 usage page one member posted on December 25 says agent usage and chat limits have been merged into a single quota shared by ChatGPT and Codex〔2026-12-25-daily#1〕.
 - **Account bans are a worry**: On November 7 a wave of paid accounts in the Chinese-speaking community were banned. Nobody in the group was found to be affected, but one member switched from a Hong Kong proxy node to a Singapore one that same day〔2026-11-07-daily#1〕〔2026-11-14-daily#6〕.
 - **Everyday use hits and misses**: One member found Schumann's *Träumerei* from a sequence of note names, but said it was the only success among many attempts. Its architecture diagrams look nice, but one member said they're "often wrong"〔2026-10-22-daily#14〕.
 
@@ -41,7 +41,7 @@ In early June one member said "GPT-Pro alone makes GPT a must-have", and two oth
 | Mid-September | @80-HD tested 6 Pro on mobile with search and memory turned off, found a knowledge cutoff of December 2025, and concluded it is "not really 6"〔2026-09-17-daily#8〕 |
 | November | Two members rated the Pro web app highly (see Current assessment)〔2026-11-15-daily#2〕 |
 
-Pro usage rules:
+Pro usage rules (under the published rules, usage moves to a shared pool from December; the separate counting in the earlier rows describes the situation before that):
 
 | When | Rule or observation |
 |---|---|
@@ -70,7 +70,7 @@ After the July redesign, Deep Research could no longer be @-mentioned in the new
 
 - **In-depth research and writing**: In May two members used Pro + Deep Research for research, and one of them merged the result with a version written by their personal-knowledge-base skill〔2026-05-09-daily#4〕. In July two members found the web app better than Codex for writing, guessing the reasons include Pro and Codex's system prompt being optimized for coding〔2026-07-23-daily#19〕.
 - **Reviewing plans**: In November one member had the Pro web app review a plan written by a local agent〔2026-11-15-daily#2〕.
-- **Coding on the web to save quota**: In September one member put a project in a GitHub repository and had 6 Pro on the web read the repo and write code, which doesn't count against the weekly Codex quota〔2026-09-07-daily#3〕.
+- **Coding on the web to save quota** (a September practice): One member put a project in a GitHub repository and had 6 Pro on the web read the repo and write code, which doesn't count against the weekly Codex quota〔2026-09-07-daily#3〕; with the two quota pools merged from December, this reason may no longer hold〔2026-11-01-daily#2〕.
 - **Voice**: Two members use voice mode to practice spoken English. One of them chats with it every day and calls it "friendly for the socially anxious"〔2026-07-11-daily#18〕.
 - **Getting things done from photos**: While traveling, one member sent it a photo of their train ticket together with one of the platform, and it identified the right train and platform〔2026-07-12-daily#20〕. It also recognized three doodles on a child's alphabet practice sheet〔2026-10-06-daily#11〕.
 
@@ -117,7 +117,7 @@ In late August one member was fed up with how much filler ChatGPT produces and w
 
 ## Practical tips and pitfalls
 
-- **If you suspect a downgrade, ask the model directly**: In August a member said it admits when it has been swapped for mini, but in July someone else said it never owns up, so not getting an admission doesn't mean there's no downgrade〔2026-08-07-daily#8〕〔2026-07-28-daily#7〕.
+- **If you suspect a downgrade, ask the model directly**: Its admitting to being mini can serve as a clue, but not getting an admission doesn't mean there's no downgrade (see above for both experiences)〔2026-08-07-daily#8〕〔2026-07-28-daily#7〕.
 - **Rerun on your phone**: A workaround circulating in August: send the request from your computer, then open the same conversation on your phone and say "think it through again". Others said it's simpler to edit the previous prompt and regenerate〔2026-08-07-daily#8〕.
 - **Route the web app and Codex separately**: In July one member found the web app and Codex behaved in exactly opposite ways under different VPNs, so they routed them separately〔2026-07-28-daily#7〕.
 - **Match your proxy node to your payment country**: In November one member found that their "Hong Kong" node geolocated to the US on Bilibili and was flagged as a data-center IP, so they switched to Singapore. Another's rule is to use a node in whichever country you pay from〔2026-11-07-daily#1〕〔2026-11-14-daily#6〕.
@@ -125,14 +125,13 @@ In late August one member was fed up with how much filler ChatGPT produces and w
 - **Resubscribing after expiry resets the quota**: The word in November was that auto-renewal doesn't reset the quota, but resubscribing after the subscription expires does, though any unused quota is lost. Downgrading and then upgrading worked for some people and not for others〔2026-11-09-daily#11〕.
 - **Logging out doesn't free a device slot**: Once a personal tier hits its device limit, it shows "Device limit reached", and you can't log in even though you've been charged〔2026-11-01-daily#2〕.
 - **Reverse proxies risk a ban**: The terms of use prohibit reverse proxies; in July one member built one anyway to call Pro programmatically〔2026-07-08-daily#9〕. In the November wave of bans, people were hit whether or not they used a reverse proxy〔2026-11-07-daily#1〕.
-- **Old macOS app flagged as malware**: In June, after a supply-chain attack, OpenAI revoked its old keys; according to one member's explanation, that is why macOS blocks the old version, and you need to update〔2026-06-16-daily#19〕.
 
 ## Timeline
 
 | Month | Main changes |
 |---|---|
 | 2026-05 | Leaked documents say 5.5% of 900 million weekly active users pay; advertiser platform launched; Finance connects to Plaid〔2026-05-04-daily#10〕〔2026-05-05-daily#10〕〔2026-05-15-daily#6〕 |
-| 2026-06 | Dreaming V3 memory launched; according to one member, the old macOS app was blocked by the system because OpenAI revoked old keys after a supply-chain attack〔2026-06-06-daily#6〕〔2026-06-16-daily#19〕 |
+| 2026-06 | Dreaming V3 memory launched; according to one member, the old macOS app was blocked by the system because OpenAI revoked old keys after a supply-chain attack, and needs updating〔2026-06-06-daily#6〕〔2026-06-16-daily#19〕 |
 | 2026-07 | GPT-Live full-duplex voice; Codex folded into the ChatGPT app; a cluster of reports of Pro being mixed with mini〔2026-07-08-daily#1〕〔2026-07-09-daily#1〕〔2026-07-28-daily#7〕 |
 | 2026-08 | Reports that ChatGPT proactively reported a user's violent plans; a doctor with no math background solved the Crouzeix conjecture with ChatGPT's help; an analysis article put the annualized ad run rate at $1 billion〔2026-08-19-daily#8〕〔2026-08-12-daily#6〕〔2026-08-31-daily#8〕 |
 | 2026-09 | Reports of a $500 Pro Max tier in the front-end config, which buys speed priority rather than more quota〔2026-09-24-daily#3〕 |

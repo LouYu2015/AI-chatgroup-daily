@@ -3,7 +3,7 @@ layout: wiki
 title: Kimi
 wiki_id: kimi
 kind: model
-updated: 2026-11-06
+updated: 2026-11-15
 permalink: /wiki/kimi/
 ---
 
@@ -11,7 +11,7 @@ Kimi is Moonshot AI's open-weight model family. This page covers K2.6 (April 202
 
 | Item | Details |
 |---|---|
-| Current status | K3.1 Pro (a post-trained version of K3) is current, with a Highspeed variant; weights were scheduled for release by November 4〔2026-10-23-daily#1〕, and the November 3 digest was already discussing tests of the open release〔2026-11-03-daily#11〕 |
+| Current status | K3.1 Pro (a post-trained version of K3) is current, with a Highspeed variant; weights were open by early November〔2026-11-03-daily#11〕 |
 | API pricing | K3: $3 / $15 per million tokens (input/output)〔2026-07-16-daily#1〕; K3.1 Pro output: ¥68 per million tokens〔2026-10-23-daily#1〕 |
 | What the group uses it for | Frontend work, one-prompt game demos, writing articles; some have a pricier model plan while K3 executes〔2026-07-20-daily#3〕〔2026-07-17-daily#6〕〔2026-07-16-daily#2〕〔2026-07-21-daily#5〕 |
 | Main complaints | K3 is slow and burns quota, both reported by several members〔2026-07-21-daily#5〕〔2026-07-20-daily#4〕; several members also complained that K3.1 Pro burns quota〔2026-10-23-daily#1〕〔2026-10-24-daily#12〕 |
@@ -21,13 +21,13 @@ Kimi is Moonshot AI's open-weight model family. This page covers K2.6 (April 202
 
 Since late October the group has mostly discussed K3.1 Pro. On [benchmarks]({{ '/wiki/benchmark/' | relative_url }}) Moonshot claims it is close to the strongest closed models. Hands-on impressions in the group split into two camps, and quota and billing drew the most complaints〔2026-10-23-daily#1〕.
 
-- **Capability (K3.1 Pro, October)**: It scored 55 on the Artificial Analysis Intelligence Index, up from 44 for the previous K3 (max). That puts it behind [Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }}) (58), Sonnet 5.5 (56) and Muse Wonder Full (56, no public API), and ahead of [Fable 5.1]({{ '/wiki/fable-5/' | relative_url }}), GPT-6 Astra and [Gemini 4]({{ '/wiki/gemini/' | relative_url }}) Argon (all 53)〔2026-10-23-daily#1〕. One member built a few game demos with it and judged it "absolutely Astra level, maybe even slightly better taste"〔2026-10-23-daily#1〕.
+- **Capability (K3.1 Pro, October–November)**: It scored 55 on the Artificial Analysis Intelligence Index, up from 44 for the previous K3 (max). That puts it behind [Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }}) (58), Sonnet 5.5 (56) and Muse Wonder Full (56, no public API), and ahead of [Fable 5.1]({{ '/wiki/fable-5/' | relative_url }}), GPT-6 Astra and [Gemini 4]({{ '/wiki/gemini/' | relative_url }}) Argon (all 53)〔2026-10-23-daily#1〕. In the mid-November v5.0.1 version of the index it scored 46, below GPT-6 Astra's 57 and Opus 5.5's 59 and above [Qwen4]({{ '/wiki/qwen/' | relative_url }}) Max's 43〔2026-11-15-daily#3〕; the index changed versions in between, so 55 and 46 are not directly comparable and the drop doesn't mean the model got worse. One member built a few game demos with it and judged it "absolutely Astra level, maybe even slightly better taste"〔2026-10-23-daily#1〕.
 - **Spinning idle (K3.1 Pro, October)**: One member gave it a research task, and over more than an hour it repeatedly ran `true`, spending 180 million tokens〔2026-10-23-daily#1〕. The same member also saw it renumber [skills]({{ '/wiki/skill/' | relative_url }}) to shift them down by one by calling the edit tool dozens of times to change each one by hand, first the Chinese version and then the English one: over a hundred tool calls and tens of millions of tokens〔2026-10-25-daily#3〕.
 - **Quota (K3.1 Pro, October)**: One member found it too expensive and another found the plan quota too small〔2026-10-23-daily#1〕. A third had already used up the Plus plan and said Kimi Code loves to spin up agent swarms: "credits melt like butter"〔2026-10-24-daily#12〕. On October 25 Moonshot apologized for the rate limiting and the "unnecessary quota consumption"〔2026-10-25-daily#3〕.
 - **Versus Opus 5.5 (October)**: One member asked why not just use Opus 5.5, reasoning that Kimi isn't cheap, and when its efficiency is poor its value for money may actually be worse〔2026-10-25-daily#3〕.
 - **Behavior changes in K3.1 (November)**: In Artificial Analysis's personality clustering, K3 sat in a cluster with Claude and [GLM]({{ '/wiki/glm/' | relative_url }}), while K3.1 Pro moved into a cluster with [GPT-6.1 Sol]({{ '/wiki/gpt-sol/' | relative_url }}) and GPT-6 Astra. A separate test posted on Twitter showed K3.1 revealing "instructions that only hidden tests check for" at a clearly higher rate than K3. Nobody in the group offered an interpretation〔2026-11-03-daily#11〕.
 
-In mid-August (outside the last 60 days) the views on K3 leaned positive: one member's team deployed it internally and found it more reliable than Opus 5, and another called it the best-feeling model to use, slightly better than Sol xhigh, its weak points being speed and the lack of a fast variant〔2026-08-15-daily#4〕〔2026-08-20-daily#16〕.
+In mid-August the views on K3 leaned positive: one member's team deployed it internally and found it more reliable than Opus 5, and another called it the best-feeling model to use, slightly better than Sol xhigh, its weak points being speed and the lack of a fast variant〔2026-08-15-daily#4〕〔2026-08-20-daily#16〕.
 
 ## Versions
 
@@ -66,12 +66,12 @@ What follows is mostly experience with K3 (July and August); there are still few
 | Tier / item | Numbers | When |
 |---|---|---|
 | ¥199 / month (Allegretto) | ¥9.95 per 1x of quota〔2026-07-18-daily#8〕; K3's 1M context requires this tier or above〔2026-09-12-daily#7〕 | July; September |
-| ¥699 / month (top tier) | 60x quota, ¥11.65 per 1x, more expensive per unit than the ¥199 tier〔2026-07-18-daily#8〕; in July it was the only tier with 1M context〔2026-07-20-daily#3〕 | July |
+| ¥699 / month (top tier) | 60x quota, ¥11.65 per 1x, more expensive per unit than the ¥199 tier〔2026-07-18-daily#8〕 | July |
 | K3.1 Pro API | Input ¥1.3 on cache hit, ¥13 on cache miss; output ¥68 (per million tokens)〔2026-10-23-daily#1〕 | October |
 | K3.1 Pro Highspeed | Roughly 2–3x the speed at 2x the price; one member measured about 70 t/s〔2026-10-23-daily#1〕 | October |
 | October compensation | One reset for every tier, plus 25% of the monthly total added back〔2026-10-25-daily#3〕 | 10-25 |
 
-In July one member noticed Kimi's pricing is inverted at the top: a unit of quota on the ¥699 tier costs more than on the ¥199 tier. Their guess was that this guards against heavy users milking the plan, whereas [OpenAI]({{ '/wiki/openai/' | relative_url }}), Claude and GLM all get cheaper per unit as you go up〔2026-07-18-daily#8〕. Another member pointed out that the ¥699 premium pays for the 1M context〔2026-07-20-daily#3〕; since September, the million-token context of K2.8 Preview has been open to all subscribers〔2026-09-12-daily#7〕.
+In July one member noticed this inverted pricing at the top tier. Their guess was that this guards against heavy users milking the plan, whereas [OpenAI]({{ '/wiki/openai/' | relative_url }}), Claude and GLM all get cheaper per unit as you go up〔2026-07-18-daily#8〕. Another member pointed out that the ¥699 tier was the only one with 1M context at the time〔2026-07-20-daily#3〕; by September, K3's 1M context was available from the ¥199 tier, and K2.8 Preview's was open to all subscribers〔2026-09-12-daily#7〕.
 
 ## Disputes and disagreements
 
@@ -109,7 +109,7 @@ Version releases are in the version table above; only other turning points are l
 
 | Month | Main changes |
 |---|---|
-| 2026-07 | On the 19th, new subscriptions were paused because demand was nearing capacity, and membership was split into two plans, Kimi and Kimi Code〔2026-07-19-daily#5〕; on the 26th there were rumors the open-sourcing might be delayed and that revenue sharing was being negotiated, but on the 27th the weights went up on Hugging Face as promised, followed by the technical report and three open-sourced infrastructure projects〔2026-07-16-daily#1〕〔2026-07-26-daily#2〕〔2026-07-27-daily#11〕〔2026-07-28-daily#1〕; there was a claim that [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) accused K3 of distillation〔2026-07-18-daily#2〕; at month's end the coding plan still had a waitlist〔2026-07-31-daily#8〕 |
+| 2026-07 | On the 19th, new subscriptions were paused because demand was nearing capacity, and membership was split into two plans, Kimi and Kimi Code〔2026-07-19-daily#5〕; on the 27th the weights went up on Hugging Face as promised, followed by the technical report and three open-sourced infrastructure projects〔2026-07-16-daily#1〕〔2026-07-27-daily#11〕〔2026-07-28-daily#1〕; there was a claim that [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) accused K3 of distillation〔2026-07-18-daily#2〕; at month's end the coding plan still had a waitlist〔2026-07-31-daily#8〕 |
 | 2026-09 | A rumor that "16 people were taken away", which Moonshot AI called a fabrication and reported to the police〔2026-09-11-daily#1〕; ARR passed $1 billion in August, and the company has reportedly filed for a Hong Kong IPO〔2026-09-12-daily#7〕; Kimi Code Desktop launched〔2026-09-21-daily#7〕 |
 | 2026-10 | After K3.1 Pro launched, quota consumption was abnormal; Moonshot apologized and added back 25% of quota〔2026-10-25-daily#3〕; a Cerebras engineering blog described deploying K3 on 59 wafers at 1000–2000+ tokens/s〔2026-10-25-daily#6〕 |
 | 2026-11 | A Menlo report said 89% of US enterprise spending on open models went to Chinese models, with Kimi taking 61%; one member didn't believe it〔2026-11-06-daily#4〕 |

@@ -13,8 +13,7 @@ permalink: /wiki/harness/
 |---|---|
 | 换 harness 差多少 | 同一 [Opus 4.7]({{ '/wiki/claude-opus/' | relative_url }}) 在 Cline 和 Claude Code 上差 4.8pp；同一 [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 在两种 ARC-AGI-3 harness 上 62.7% 对 99.9%〔2026-05-16-daily#5〕〔2026-09-03-daily#1〕 |
 | 差不大的地方 | 速度：9 月一次测试里，OpenCode 和 Pi 驱动同一模型，响应差不到 0.23 秒〔2026-09-26-daily#9〕 |
-| 11 月的开放榜单 | 有群友看 FrontierHarness Eval，Codex 暂时领先〔2026-11-12-daily#10〕 |
-| 自研 harness | 7 月有群友劝千万别搞，12 月又有群友以个人没有测试套件为由劝退；但也有群友动手做了数学 harness，12 月还有群友为硬表面建模搭了专用 harness〔2026-07-30-daily#16〕〔2026-12-27-daily#4〕〔2026-08-04-daily#10〕〔2026-12-10-daily#7〕 |
+| 自研 harness | 7 月、12 月都有群友劝退；动手做的有数学、硬表面建模这类垂直场景〔2026-07-30-daily#16〕〔2026-12-27-daily#4〕〔2026-08-04-daily#10〕〔2026-12-10-daily#7〕 |
 | 主要分歧 | 加还是减；通用 harness 有没有未来；harness 有没有粘性 |
 
 ## 核心问题
@@ -44,7 +43,7 @@ permalink: /wiki/harness/
 | Harness | 群里的评价 | 槽点 |
 |---|---|---|
 | [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) | 8 月访谈称团队一直在删工具和 harness 代码〔2026-08-23-daily#9〕；拒答时明确报告〔2026-11-29-daily#1〕 | 7 月：提问 60 秒无人答就自己继续，也有群友欢迎〔2026-07-03-daily#15〕 |
-| [Codex]({{ '/wiki/codex/' | relative_url }}) | 11 月有群友看开放榜单，暂时领先〔2026-11-12-daily#10〕；声明式插件门槛低〔2026-08-13-daily#2〕 | agent loop 硬编码在 Rust 核心〔2026-08-13-daily#2〕；7 月 Ultra 子 agent 不能指定模型〔2026-07-12-daily#8〕 |
+| [Codex]({{ '/wiki/codex/' | relative_url }}) | 11 月有群友看开放榜单 FrontierHarness Eval，Codex 暂时领先〔2026-11-12-daily#10〕；声明式插件门槛低〔2026-08-13-daily#2〕 | agent loop 硬编码在 Rust 核心〔2026-08-13-daily#2〕；7 月 Ultra 子 agent 不能指定模型〔2026-07-12-daily#8〕 |
 | [OpenCode]({{ '/wiki/opencode/' | relative_url }}) | 4 月：自然语言调度 subagent，额度用完自动等待重试〔2026-04-27-daily#4〕 | 6 月跑 [Gemini]({{ '/wiki/gemini/' | relative_url }}) 常中途崩溃〔2026-06-29-daily#12〕；OMO 插件被几位群友卸掉〔2026-05-29-daily#3〕 |
 | Pi | 7 月有群友建议想自研就去折腾 Pi〔2026-07-30-daily#16〕；10 月有群友认为比 DSH 严谨〔2026-10-25-daily#2〕 | core 的 tool call 是阻塞的〔2026-07-31-daily#18〕 |
 | DSH | 8 月开源，「一切都是插件」；首测改 bug 花 1.5 元〔2026-08-13-daily#1〕 | 机制都为运行时自改服务，被认为代价过重〔2026-08-13-daily#2〕；10 月有群友一句「真垃圾」〔2026-10-25-daily#2〕 |
@@ -89,7 +88,6 @@ permalink: /wiki/harness/
 
 | 数字 | 含义 | 时间 | 出处 |
 |---|---|---|---|
-| 35% 对 4% | 同一权重在两个平台的多轮调用成功率 | 5 月 | 〔2026-05-09-daily#3〕 |
 | 47% → 57% | Cline 不换模型只改 runtime，Opus 4.5 的分数 | 2 月实验，5 月转述 | 〔2026-05-16-daily#5〕 |
 | 25% / 75% | 失败中模型天花板与 runtime 可修的比例 | 5 月 | 〔2026-05-16-daily#5〕 |
 | 0.944 对 0.694–0.750 | 群友自研 graph executor 开与不开，[Qwen 3.8]({{ '/wiki/qwen/' | relative_url }}) Max 的评分；token 约翻倍 | 8 月 | 〔2026-08-21-daily#1〕 |

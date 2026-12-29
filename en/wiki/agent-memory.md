@@ -3,17 +3,17 @@ layout: wiki
 title: Agent Memory
 wiki_id: agent-memory
 kind: concept
-updated: 2026-12-20
+updated: 2026-12-27
 permalink: /wiki/agent-memory/
 ---
 
-When the group talks about agent memory, it means whatever an agent keeps across sessions: the memory features built into tools ([Claude Code]({{ '/wiki/claude-code/' | relative_url }}) auto memory, [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) memory, [Codex]({{ '/wiki/codex/' | relative_url }}) Chronicle), Markdown files and repos that people maintain themselves, and memory layers built on databases or vector search. It keeps coming up because built-in memory often records the wrong things or drifts off course, while maintaining your own takes effort to organize, layer and keep from bloating. As of December 2026, the digests show several parallel threads. In June and July at least four members turned off their tools' built-in memory, while one member kept it on and cleaned it up regularly. In a December discussion about moving off Claude Code, one member argued for keeping memory outside any vendor's harness. Several members manage memory with Markdown files plus grep or semantic search. People have their own rules on whether writes should be strict (record only corrections, promote something to a rule only after it recurs). The main dispute is how far to let the agent decide for itself what to remember. For the whole file system that sits behind memory, see [Context Infrastructure]({{ '/wiki/context-infrastructure/' | relative_url }}) and [Lao Ya Tang]({{ '/wiki/lao-ya-tang/' | relative_url }}); for compaction and switching windows within a session, see [Context Engineering]({{ '/wiki/context-engineering/' | relative_url }}).
+When the group talks about agent memory, it means whatever an agent keeps across sessions: the memory features built into tools ([Claude Code]({{ '/wiki/claude-code/' | relative_url }}) auto memory, [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) memory, [Codex]({{ '/wiki/codex/' | relative_url }}) Chronicle), Markdown files and repos that people maintain themselves, and memory layers built on databases or vector search. It keeps coming up because built-in memory often records the wrong things or drifts off course, while maintaining your own takes effort to organize, layer and keep from bloating. As of December 2026, the digests show several parallel threads. In June and July at least four members turned off their tools' built-in memory, while one member at the time kept it on and cleaned it up regularly; in late December two said they had it turned off. In a December discussion about moving off Claude Code, one member argued for keeping memory outside any vendor's harness. Several members manage memory with Markdown files plus grep or semantic search. People have their own rules on whether writes should be strict (record only corrections, promote something to a rule only after it recurs). The main dispute is how far to let the agent decide for itself what to remember. For the whole file system that sits behind memory, see [Context Infrastructure]({{ '/wiki/context-infrastructure/' | relative_url }}) and [Lao Ya Tang]({{ '/wiki/lao-ya-tang/' | relative_url }}); for compaction and switching windows within a session, see [Context Engineering]({{ '/wiki/context-engineering/' | relative_url }}).
 
 | Item | Details |
 |---|---|
 | Core questions | What to write, where to put it, how to organize it, whether you can take it with you; one article argued that remembering wrongly hurts more than forgetting〔2026-07-17-daily#20〕 |
 | What several members do | Markdown files + grep/semantic search, with exported sessions archived〔2026-08-21-daily#2〕〔2026-09-16-daily#1〕 |
-| Where built-in memory stands | At least four members turned it off in June and July; one keeps it on and has to check it by hand regularly〔2026-06-15-daily#17〕〔2026-07-17-daily#20〕 |
+| Where built-in memory stands | At least four members turned it off in June and July, while one at the time kept it on and checked it by hand regularly; in late December two said they had turned it off, and the member who had it on in July also said they don't have it on〔2026-06-15-daily#17〕〔2026-07-17-daily#20〕〔2026-12-27-daily#1〕 |
 | Main disagreement | Let the agent judge what to write (including private information), or have a human gatekeep〔2026-11-18-daily#6〕 |
 | Reference research | [Anthropic]({{ '/wiki/anthropic/' | relative_url }})'s agent memory research, shared in the group in November: tell the model what memory is for, don't prescribe how to record it〔2026-11-08-daily#7〕 |
 
@@ -75,7 +75,7 @@ Bottom line: some members are firmly against vendor lock-in and care about wheth
 - In a discussion of whether harnesses have a moat, one member's anchor point was "the most important thing is that memory has to be portable"〔2026-07-30-daily#9〕.
 - A long article forwarded to the group in November argued that general-purpose agents are stuck on "who owns your stuff, where it lives, and who can read and write it", and recommended storing your context as files, as an asset, starting now〔2026-11-09-daily#14〕.
 - In December one member said so much of their stuff lives inside Claude Code that moving away is hard. Another member thought local memory and context should have been built outside every vendor's harness from the start, so models can be hot-swapped. A third said Lao Ya Tang already does this and "barely needs migrating", though some of its skills are slower than the native ones and load slowly too. Yet another said memory is just local files: copy them out and distill them〔2026-12-20-daily#6〕.
-- The other route is to keep no memory at all: one member turned memory off, develops on three computers at once with each request going to a randomly chosen one, and requires the agent to git commit everything, so a different coding agent can be installed and work right away〔2026-12-20-daily#6〕.
+- The other route is to keep no memory at all: one member turned memory off, develops on three computers at once with each request going to a randomly chosen one, and requires the agent to git commit everything; the environments on the machines are fully equivalent, and a different coding agent can be installed and work right away〔2026-12-20-daily#6〕.
 - One unexpected bonus: after a member put all his memory of various kinds into a GitHub monorepo, ChatGPT Deep Research could connect to that repo directly, and the results were "surprisingly good"〔2026-05-12-daily#4〕.
 
 ### Screen-recording memory and privacy
@@ -90,13 +90,10 @@ Bottom line: products that use screenshots or screen recordings as memory have m
 
 | Number | Meaning | When | Source |
 |---|---|---|---|
-| 200 lines / 25 KB | Per-session injection cap for Claude Code auto memory | Shared 2026-11 | 〔2026-11-08-daily#7〕 |
 | 13% → 48% | Anthropic's test score as dreaming scaled from 2 to 128 sessions | Shared 2026-11 | 〔2026-11-08-daily#7〕 |
 | 61% vs 53% | Wiki + search vs search alone; the former also saves about 20,000 tokens per question | Shared 2026-11 | 〔2026-11-08-daily#7〕 |
 | 413 files vs 9 files | Pokémon test: Sonnet 3.7 earned 1 badge, [Fable 5]({{ '/wiki/fable-5/' | relative_url }}) earned 4 | Shared 2026-11 | 〔2026-11-08-daily#7〕 |
 | 57 → 41 entries | [Multiple agents]({{ '/wiki/multi-agent/' | relative_url }}) writing to the same table at once, overwriting facts | Shared 2026-11 | 〔2026-11-08-daily#7〕 |
-| 96% / 52% | Share of ChatGPT memories created by the system / containing inferences about mental state | 2026-07 | 〔2026-07-17-daily#20〕 |
-| 10,000+ → 224 entries | Mem0 case: accumulated over 32 days, kept after manual cleanup | 2026-07 | 〔2026-07-17-daily#20〕 |
 | 77.7 KB ≈ 19,000 tokens | One member's full bundle of memory + AGENTS.md + guides | 2026-11 | 〔2026-11-13-daily#10〕 |
 | 6x | Increase in Harvey's task completion rate with Managed Agents Dreaming | 2026-05 | 〔2026-05-06-daily#2〕 |
 
@@ -104,8 +101,8 @@ Bottom line: products that use screenshots or screen recordings as memory have m
 
 ### Built-in memory: on or off
 
-- **The "off" side**: it only gets in the way, drifts, has odd triggers, and wrong memories get hidden in the context〔2026-06-15-daily#17〕〔2026-07-17-daily#20〕. In December one member who turned memory off had the agent git commit everything instead, so his several machines have fully equivalent environments and migrating is easy〔2026-12-20-daily#6〕.
-- **The "on" side**: one member keeps it on, at the cost of checking and cleaning it by hand regularly〔2026-07-17-daily#20〕. In June another member also recommended "scrub it regularly", but by July that member had turned all of it off〔2026-06-15-daily#17〕〔2026-07-17-daily#20〕.
+- **The "off" side**: it only gets in the way, drifts, has odd triggers, and wrong memories get hidden in the context〔2026-06-15-daily#17〕〔2026-07-17-daily#20〕. In December a member also turned memory off and relied on git commits instead, as described above〔2026-12-20-daily#6〕; late that month, when the talk turned to 6.3 Astra constantly bringing up users' pasts, this member said "turning off memory is such a relief", and another said they had turned it off too〔2026-12-27-daily#1〕.
+- **The "on" side**: in July one member kept it on, at the cost of checking and cleaning it by hand regularly〔2026-07-17-daily#20〕; in the late-December talk about 6.3 Astra, this member said they don't have memory on (the digests don't say whether the two statements refer to the same tool)〔2026-12-27-daily#1〕. In June another member also recommended "scrub it regularly", but by July the member who suggested it had turned all of it off〔2026-06-15-daily#17〕〔2026-07-17-daily#20〕.
 
 ### Letting the agent decide what to write
 
@@ -128,8 +125,7 @@ The concrete question in November: when a single WeChat chat mixes work and pers
 ## Practical tips
 
 - **Turn off built-in memory or clean it regularly**: If you don't plan to manage it, turn it off; if you leave it on, scrub it regularly〔2026-06-15-daily#17〕〔2026-07-17-daily#20〕.
-- **Export sessions daily and retrieve with grep or semantic search**: One member said "grep alone is already really valuable"; another did this and searches half a year of sessions, and "it usually digs up how I did it before"〔2026-08-21-daily#2〕〔2026-09-16-daily#1〕.
-- **Write only corrections; promote to a rule only after repetition**: One member stores only things the agent got right after he corrected it〔2026-06-15-daily#17〕; another member's Lao Ya Tang stores one-off lessons as observations and promotes them to axioms only after three different situations〔2026-08-09-daily#5〕.
+- **Export sessions daily and retrieve with grep or semantic search**: For the two approaches, see the table above〔2026-08-21-daily#2〕〔2026-09-16-daily#1〕.
 - **Keep a record of failures too**: One member has the AI, when it realizes it's heading the wrong way, first write a post-mortem and commit the failed code before switching approaches. [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) sometimes goes into the archive on its own to look up its earlier attempts, which sidesteps the problems with compaction, and it "keeps going for a dozen-plus hours"〔2026-10-13-daily#7〕.
 - **Extract before compacting**: When one member needs to compact, he first runs a context extraction pass, then opens a new session and loads the result; he admits he basically never reads the extracted output himself〔2026-10-18-daily#2〕.
 - **Tell the model what memory is for, don't hard-code rules**: In Anthropic's research, giving [Opus 5]({{ '/wiki/claude-opus/' | relative_url }}) and Opus 4.7 rules like "record only failures" wiped out most of the gain; only older models need the prompt "read your memory before answering"〔2026-11-08-daily#7〕. In November a member tidying up messy memory was advised to run through this research's approach, backing up first〔2026-11-10-daily#8〕.

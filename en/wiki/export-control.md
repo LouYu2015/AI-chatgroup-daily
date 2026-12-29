@@ -13,7 +13,7 @@ When the group talks about "export controls", it means governments restricting w
 |---|---|
 | Models | Fable 5 and Mythos 5 were placed under controls on June 12, the controls were lifted June 30, and access returned July 1〔2026-06-12-daily#2〕〔2026-06-30-daily#3〕 |
 | Chips and compute | New BIS rule on November 16: remote access to advanced chips through third-country data centers is also controlled〔2026-11-16-daily#1〕 |
-| Impact on group members | During the cutoff, nobody could use Fable 5, wherever they were and whatever their nationality〔2026-06-12-daily#2〕; on whether the chip rule affects individuals, the group only had questions and one member's view that it doesn't〔2026-11-16-daily#1〕 |
+| Impact on group members | During the cutoff, nobody could use Fable 5, wherever they were and whatever their nationality〔2026-06-12-daily#2〕; for the chip rule, see "Disputes and disagreements" below |
 | Related pages | For details of the Fable 5 cutoff see [Fable 5]({{ '/wiki/fable-5/' | relative_url }}); for Claude's regional policies see [Claude account bans]({{ '/wiki/claude-ban/' | relative_url }}) |
 
 ## Policies and events
@@ -38,10 +38,9 @@ When the group talks about "export controls", it means governments restricting w
 
 | Event | Issued by | Announced | Effective | Nature of source |
 |---|---|---|---|---|
-| RASA (Remote Access Security Act)〔2026-11-14-daily#1〕 | US Congress | Passed the House 369 to 22 on January 12 | Not in effect; stuck in the Senate Banking Committee | Legislation, per SemiAnalysis |
+| RASA (Remote Access Security Act)〔2026-11-14-daily#1〕 | US Congress | Passed the House 369 to 22 on January 12 | As of November 14, not in effect; stuck in the Senate Banking Committee | Legislation, per SemiAnalysis |
 | US robot ban, covering all foreign makers〔2026-08-02-daily#6〕 | — | Digest of August 2 | Not stated in the digest | Repost from Xiaohongshu (RedNote) |
-| Proposed limits on Chinese companies remotely using advanced AI servers in Thailand, Singapore and elsewhere〔2026-09-04-daily#8〕 | Trump administration (in draft) | Digest of September 4 | Public comment as early as September | DeepTech report; rule text not public |
-| Commerce Department about to finalize remote-use rules, extending them to 7 countries including Malaysia, Singapore and Thailand〔2026-11-11-daily#9〕 | — | November 11 | — | News shared by a group member |
+| Proposed limits on Chinese companies remotely using advanced AI servers in Thailand, Singapore and elsewhere〔2026-09-04-daily#8〕; on November 11 there was further news that the Commerce Department was about to finalize remote-use rules〔2026-11-11-daily#9〕 | Trump administration (September report); Commerce Department (November news) | Digest of September 4; November 11 | Neither had been formally published at the time; for the rule on the same subject issued on November 16, see the next row (the digests don't say whether it is the same one) | DeepTech report; news shared by a group member |
 | Interim final rule (IFR): remote access to advanced chips and servers through third-country data centers is controlled the same way as physical exports〔2026-11-16-daily#1〕 | US Commerce Department, BIS | November 16 | Not stated in the digest | Official rule |
 | [Nvidia]({{ '/wiki/nvidia/' | relative_url }}) sets up a national security and export control committee and is hiring a chief compliance officer〔2026-11-23-daily#1〕 | Nvidia | November 23 | — | Official press release |
 
@@ -59,7 +58,7 @@ Bottom line: the cases in the digests where group members were directly affected
 |---|---|---|
 | Model simply unavailable | [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) showed "There's an issue with the selected model (claude-fable-5)"; it was unavailable to everyone, inside or outside the US, citizen or not〔2026-06-12-daily#2〕 | June 12–30 |
 | Compensation | Anthropic reset all users' weekly quotas〔2026-06-12-daily#2〕 | June 12 |
-| Return with conditions | Tasks fall back to [Opus]({{ '/wiki/claude-opus/' | relative_url }}), a 50% weekly limit, and billing in credits; on HN this was criticized as a bait and switch〔2026-07-02-daily#1〕 | From July 1 |
+| Return with conditions | Tasks fall back to [Opus]({{ '/wiki/claude-opus/' | relative_url }}), a 50% weekly limit, and billing in credits; on HN this was criticized as a bait and switch〔2026-07-02-daily#1〕; for billing after that, see [Fable 5]({{ '/wiki/fable-5/' | relative_url }}) | On its return on July 1 |
 | Traffic shift | An article using OpenRouter data found that Anthropic's share fell week by week from a peak of 20.7% in Fable 5's launch week to 17.6%, while [GLM]({{ '/wiki/glm/' | relative_url }}) rose to 7.4%〔2026-07-02-daily#1〕 | June |
 | Access routes | Because the region one member is in is on the blacklist, he set up a dedicated Singapore exit node〔2026-10-10-daily#14〕; see [Claude account bans]({{ '/wiki/claude-ban/' | relative_url }}) | October |
 | Rumor | Nvidia's employees in China heard the company was discussing whether they could still use Claude Code〔2026-11-19-daily#5〕 | November |

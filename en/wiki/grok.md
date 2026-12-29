@@ -15,11 +15,11 @@ Grok is the model family from xAI (which the later digests mostly call SpaceXAI)
 | API pricing | Both 4.6 and 4.7: $2 input / $6 output per million tokens〔2026-09-21-daily#5〕 |
 | What the group uses it for | High-volume grunt work, batch image and video generation, tasks Claude refuses〔2026-09-21-daily#5〕〔2026-10-19-daily#8〕〔2026-09-09-daily#9〕 |
 | Main selling points | Large subscription quota, speed, loose content restrictions〔2026-07-30-daily#1〕〔2026-08-13-daily#9〕〔2026-05-14-daily#10〕 |
-| Main complaints | In July 2026 the CLI was found silently uploading entire codebases; mechanical [refusals]({{ '/wiki/model-refusal/' | relative_url }}) while writing code〔2026-07-12-daily#10〕〔2026-08-27-daily#3〕 |
+| Main complaints | Mechanical [refusals]({{ '/wiki/model-refusal/' | relative_url }}) while writing code〔2026-08-27-daily#3〕; in July the CLI was found silently uploading entire codebases, which was switched off on the server side after the exposé〔2026-07-12-daily#10〕〔2026-07-13-daily#4〕 |
 
 ## Current Assessment
 
-Over the past two months the verdict has slid from "plenty of quota for everything" to "dumbed down". The positive takes on 4.7 in September centered on quota and price; by early November some people were switching straight back to GPT.
+From September to early November the verdict slid from "plenty of quota for everything" to "dumbed down". The positive takes on 4.7 in September centered on quota and price; by early November some people were switching straight back to GPT.
 
 - **At the Grok 4.7 launch (late September)**: the official [benchmarks]({{ '/wiki/benchmark/' | relative_url }}) put it first in law and electrical engineering, but far behind [Fable 5.1]({{ '/wiki/fable-5/' | relative_url }}) on terminal tasks and multi-hour office work〔2026-09-21-daily#5〕. One member noted that it couldn't even beat Fable on xAI's own chosen benchmarks; another summed up its role as "you use Grok for the sheer volume, throw any grunt work at it", and a third said "more quota, same price, love it"〔2026-09-21-daily#5〕.
 - **October**: one member called it "still fairly stable, just not as fast as before"〔2026-10-12-daily#2〕. Another, running with fast mode and a 500k context, burned through his Grok superheavy quota in an hour and suspected a bug after upgrading to the new plan; someone told him to check his context, since cached tokens also count against the quota〔2026-10-28-daily#2〕.
@@ -59,11 +59,11 @@ Much of Grok's reputation rests on its subscription quota: Grok CLI runs on the 
 | When | Tier | Price | Notes |
 |---|---|---|---|
 | Late July | SuperGrok Heavy | $300/month, $99 for the first three months | One member used 323 million tokens in one night and still had 99% of his weekly quota left〔2026-07-30-daily#1〕 |
-| August 16 | Stacked limited-time discounts | About $891 for a year, paid annually (normally $3000) | Sign up for SuperGrok first, then upgrade to Heavy; the links stopped working the next day〔2026-08-16-daily#1〕〔2026-08-17-daily#10〕 |
+| August 16 | Stacked limited-time discounts | About $891 for a year, paid annually (normally $3000) | The discount links stopped working the next day〔2026-08-16-daily#1〕〔2026-08-17-daily#10〕 |
 | Mid-October | Premium / Super / Ultra | $30 / $100 / $200, 50% off the first month | Quota is 4x / 15x / 50x that of Plus〔2026-10-12-daily#2〕 |
 
 - **Bundles**: in August SuperGrok Heavy unlocked Cursor Ultra for free and came with X Premium〔2026-08-16-daily#1〕; in late August Twitter Premium+ users got Grok Bot for free〔2026-08-27-daily#3〕; in late October the X subscription page showed a bundle of Grok Bot, Chat, Voice, Imagine, Build and Cursor〔2026-10-31-daily#7〕.
-- **Grok inside Cursor**: in July Grok in Cursor ran on its own separate usage pool, and one member said it had an "all-you-can-eat feel"〔2026-07-08-daily#2〕. Another used a $20 legacy Cursor plan to run up more than $400 of usage through Grok, and said in August that the loophole had been closed〔2026-08-16-daily#1〕.
+- **Grok inside Cursor**: in July Grok in Cursor ran on its own separate usage pool, and one member said it had an "all-you-can-eat feel"〔2026-07-08-daily#2〕.
 - **Quota eaten by a single message**: in late July one message to grok-4.5-high-fast in Cursor consumed 154.1 requests and 3.8M tokens〔2026-07-25-daily#9〕.
 - **Resets**: when Grok Build was open-sourced on July 15, usage limits were reset for all users; in August Musk tweeted that quota resets would be handed out again〔2026-07-15-daily#3〕〔2026-08-13-daily#9〕.
 
@@ -91,6 +91,8 @@ Quota, speed and loose content restrictions were mentioned by several members; m
 
 ### How much better is Grok 4.6 than V4 Flash
 
+This was an August debate about 4.5 and 4.6; it doesn't cover the later 4.7.
+
 - **The "not even in the same league" side**: one member recommended Grok 4.6 with SuperGrok Heavy, saying it felt like a completely different tier; in early August he had also said Grok 4.5 was in a different league from DeepSeek V4 Flash〔2026-08-17-daily#10〕〔2026-08-05-daily#6〕.
 - **The "about the same" side**: another member found in his own tests that Grok 4.6 high performed about the same as Flash on engineering work and was puzzled by its high scores; four days earlier he had called 4.6 "the best model for getting work done right now"〔2026-08-17-daily#10〕〔2026-08-13-daily#9〕. The two never resolved their disagreement.
 
@@ -108,7 +110,6 @@ The evidence here came from an outside security researcher; the group forwarded 
 - **Combining models in Cursor** (August, one member): Sol paired with Grok 4.5 high fast works better than Sol paired with DeepSeek V4 Flash〔2026-08-05-daily#6〕.
 - **Give Grok Bot read-only access first** (September): each Grok Bot bot gets its own cloud virtual machine; one member had it adjust his laptop's fan curve, and it ended up messing up a bunch of settings〔2026-09-01-daily#7〕〔2026-09-02-daily#12〕.
 - **Watch your quota when combining a large context with fast mode** (October): one member used up superheavy in an hour, and someone pointed out that cached tokens also count against the quota〔2026-10-28-daily#2〕.
-- **Discount links expire fast** (August): the SuperGrok Heavy discount links no longer worked the next day〔2026-08-17-daily#10〕.
 
 ## Timeline
 

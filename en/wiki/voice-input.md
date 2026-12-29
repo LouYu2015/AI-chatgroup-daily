@@ -3,7 +3,7 @@ layout: wiki
 title: Voice Input
 wiki_id: voice-input
 kind: concept
-updated: 2026-11-22
+updated: 2026-12-23
 permalink: /wiki/voice-input/
 ---
 
@@ -33,7 +33,7 @@ Bottom line: before May, the paid tool the group discussed most was Typeless, bu
 | Codex `/voice` | Cloud | July–October | One member called it the only usable speech recognition among the popular [harnesses]({{ '/wiki/harness/' | relative_url }})〔2026-07-30-daily#10〕; in October a new CLI release shipped `/voice` officially〔2026-10-06-daily#5〕 |
 | Apple's built-in dictation | System | September | One member argued the model can fix recognition errors, so the built-in dictation is enough〔2026-09-16-daily#10〕 |
 
-- **Typeless pricing changes**: from September 22 the free plan was capped at 2,000 words per week〔2026-09-16-daily#10〕. In October a member mentioned it costs $72 a year, with a discount for education email addresses〔2026-10-06-daily#5〕. In November macOS app v2.12.0 introduced an Ultra tier at $200 a month, while Pro billed annually works out to $12 a month. A member's reaction: "Apart from the adjectives, I can't see what's different about it."〔2026-11-17-daily#15〕
+- **Typeless pricing changes**: from September 22 the free plan was capped at 2,000 words per week〔2026-09-16-daily#10〕. There is a discount for education email addresses (October)〔2026-10-06-daily#5〕. In November macOS app v2.12.0 introduced an Ultra tier at $200 a month, while Pro billed annually works out to $12 a month. A member's reaction: "Apart from the adjectives, I can't see what's different about it."〔2026-11-17-daily#15〕
 - **New WeChat Input Method feature**: in November a member found an "AI voice recorder" next to voice input (Ctrl+Win+Shift). They dictated some design ideas, and it not only produced structured notes but also generated a clickable interactive demo〔2026-11-08-daily#4〕. Another member said that after getting WeChat voice input they cancelled a pile of paid speech-to-text subscriptions〔2026-11-08-daily#4〕.
 
 ### Recognition models: local or cloud
@@ -48,7 +48,7 @@ Bottom line: people running locally have mostly settled on Qwen3-ASR, mainly bec
 | Fun-ASR-Nano | Local | May | Good [benchmark]({{ '/wiki/benchmark/' | relative_url }}) scores, but on a Mac both quality and speed trail Qwen3-ASR-1.7B〔2026-05-26-daily#8〕 |
 | SenseVoice | Local | October | Inaccurate on mixed Chinese-English〔2026-10-10-daily#8〕 |
 | Parakeet TDT v3 (built into Orca) | Local, 670MB | October | Recommended by one member〔2026-10-05-daily#4〕 |
-| GPT Realtime | Cloud | April–July | Only accepts uncompressed 24kHz PCM, so upload alone takes 10–20 seconds; heard "skill" as "scale"〔2026-07-30-daily#3〕 |
+| GPT Realtime | Cloud | April–July | Only accepts uncompressed 24kHz PCM, so upload alone takes 10–20 seconds〔2026-07-30-daily#3〕 |
 | Grok voice agent STT | Cloud | From July | July tests: slightly less accurate than GPT, about 10x cheaper, 3.3 seconds end to end for 5 minutes of audio, with speaker separation and timestamps〔2026-07-29-daily#7〕〔2026-07-30-daily#3〕; in October a member's first choice in the cloud was Grok STT v2〔2026-10-07-daily#7〕 |
 | gpt-4o-mini-transcribe | Cloud | October | One member found its accuracy inconsistent〔2026-10-07-daily#7〕 |
 | MAI Transcribe 2 | Cloud | October | One member had AI test the options one by one and picked this〔2026-10-07-daily#7〕 |
@@ -105,7 +105,7 @@ Bottom line: recognition for a single speaker dictating has been good enough for
 | Volcano Engine Miaoji API | Most accurate in one member's comparison across five recordings; only accepts public URLs | 〔2026-06-17-daily#5〕 |
 | Nemotron + Qwen3-ASR (local) | A member turned it into a transcription skill; it refuses any single file over 2 hours | 〔2026-10-07-daily#7〕〔2026-10-10-daily#8〕 |
 
-- **Wearable recorders**: one member puts a Plaud NotePin on its charging dock so it uploads to the cloud automatically; the next day a script downloads the audio, sends it to Tencent Meeting for transcription and files a summary into Obsidian, but the overseas version doesn't offer this upload path〔2026-06-17-daily#6〕. Another member recommends the Apple Watch Ultra, saying it can record a full day without trouble; they only turn it on when needed and get three days out of it〔2026-06-30-daily#11〕. The China version of the Anker Soundcore Work requires the Feishu (ByteDance's workplace chat app) app and can't be used abroad〔2026-07-02-daily#14〕.
+- **Wearable recorders**: one member puts a Plaud NotePin on its charging dock so it uploads to the cloud automatically; the next day a script downloads the audio, sends it to Tencent Meeting for transcription and files a summary into Obsidian〔2026-06-17-daily#6〕. Accounts conflict on which version can "upload while charging": in June a member found the overseas version had no such option〔2026-06-17-daily#6〕, while in December a member said that as far as they could find, only the international version of the NotePin has it, and that it has been unreliable lately〔2026-12-23-daily#2〕. Another member recommends the Apple Watch Ultra, saying it can record a full day without trouble; they only turn it on when needed and get three days out of it〔2026-06-30-daily#11〕. The China version of the Anker Soundcore Work requires the Feishu (ByteDance's workplace chat app) app and can't be used abroad〔2026-07-02-daily#14〕.
 - **Free quotas are tightening**: at the end of June a member noticed Doubao (ByteDance's chatbot app) had started limiting free recording transcriptions〔2026-06-30-daily#11〕.
 
 ### Do recognition errors matter
@@ -127,8 +127,6 @@ Bottom line: some members think voice input for agents doesn't need to be word-p
 | 3.3 seconds | Grok processing 5 minutes of audio (including upload) | July | 〔2026-07-30-daily#3〕 |
 | 20x real time | Qwen ASR throughput on a Mac | October | 〔2026-10-22-daily#9〕 |
 | 18.93% → 4.34% | Chinese whispered-speech character error rate before and after adaptation; adding lip reading only lowered it further to 4.13% | October | 〔2026-10-07-daily#7〕 |
-| 2,000 words/week | Typeless free plan cap from September 22 | September | 〔2026-09-16-daily#10〕 |
-| $200/month | Typeless Ultra; Pro billed annually works out to $12/month | November | 〔2026-11-17-daily#15〕 |
 
 ## Debates and Disagreements
 

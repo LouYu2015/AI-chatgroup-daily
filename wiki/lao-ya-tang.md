@@ -7,7 +7,7 @@ updated: 2026-12-27
 permalink: /wiki/lao-ya-tang/
 ---
 
-「老鸭汤」是群里对群友鸭哥的开源项目 [context-infrastructure](https://github.com/grapeot/context-infrastructure) 的叫法：一个大文件夹，放着必读文件、[skill]({{ '/wiki/skill/' | relative_url }}) 体系和工具，配合定时任务更新记忆，所有项目都从这里开始〔2026-10-24-daily#1〕。它是 [Context Infrastructure]({{ '/wiki/context-infrastructure/' | relative_url }}) 理念的一个具体实现，不绑定某个模型或 [harness]({{ '/wiki/harness/' | relative_url }})，[OpenCode]({{ '/wiki/opencode/' | relative_url }})、[Claude Code]({{ '/wiki/claude-code/' | relative_url }})、[Codex]({{ '/wiki/codex/' | relative_url }}) 都能接〔2026-05-08-daily#4〕〔2026-06-08-daily#1〕〔2026-06-17-daily#10〕。群友说「炖」「煲」老鸭汤〔2026-06-15-daily#4〕〔2026-08-09-daily#3〕〔2026-09-11-daily#12〕，把吸收别人的内容、按自己情况重做一版叫「蒸馏」〔2026-05-07-daily#3〕〔2026-05-08-daily#12〕。烧 token 是 5 月以来一直有的抱怨〔2026-05-04-daily#8〕〔2026-09-14-daily#17〕；截至 2026 年 11 月，仍有群友把所有项目都放在它下面，也有人觉得它太重、启动慢，只适合派任务而不适合随口提问〔2026-11-09-daily#6〕〔2026-11-13-daily#10〕。12 月有群友故意不接老鸭汤跑 Codex，结果明显变差〔2026-12-19-daily#4〕；@80-HD 认为有了它换模型「几乎不需要 migrate」，代价是加载慢〔2026-12-20-daily#6〕。
+「老鸭汤」是群里对群友鸭哥的开源项目 [context-infrastructure](https://github.com/grapeot/context-infrastructure) 的叫法：一个大文件夹，放着必读文件、[skill]({{ '/wiki/skill/' | relative_url }}) 体系和工具，配合定时任务更新记忆，所有项目都从这里开始〔2026-10-24-daily#1〕。它是 [Context Infrastructure]({{ '/wiki/context-infrastructure/' | relative_url }}) 理念的一个具体实现，不绑定某个模型或 [harness]({{ '/wiki/harness/' | relative_url }})，[OpenCode]({{ '/wiki/opencode/' | relative_url }})、[Claude Code]({{ '/wiki/claude-code/' | relative_url }})、[Codex]({{ '/wiki/codex/' | relative_url }}) 都能接〔2026-05-08-daily#4〕〔2026-06-08-daily#1〕〔2026-06-17-daily#10〕。群友说「炖」「煲」老鸭汤〔2026-06-15-daily#4〕〔2026-08-09-daily#3〕〔2026-09-11-daily#12〕，把吸收别人的内容、按自己情况重做一版叫「蒸馏」〔2026-05-07-daily#3〕〔2026-05-08-daily#12〕。烧 token 是 5 月以来一直有的抱怨〔2026-05-04-daily#8〕〔2026-09-14-daily#17〕；截至 2026 年 11 月，仍有群友把所有项目都放在它下面，也有人觉得它太重、启动慢，只适合派任务而不适合随口提问〔2026-11-09-daily#6〕〔2026-11-13-daily#10〕。12 月有群友故意不接老鸭汤跑 Codex，结果明显变差〔2026-12-19-daily#4〕。
 
 | 项目 | 内容 |
 |---|---|
@@ -15,11 +15,11 @@ permalink: /wiki/lao-ya-tang/
 | 怎么上手 | 把仓库地址丢给 Codex / Claude Code，让它在本地带你配；或在 OpenCode 里直接试〔2026-06-08-daily#1〕 |
 | 群里拿它做什么 | 调研写作、出报告、跑定时任务、个人秘书、团队知识库，见下方用法表 |
 | 主要槽点 | 烧 token〔2026-05-04-daily#8〕〔2026-08-09-daily#3〕〔2026-09-14-daily#17〕；加载慢〔2026-11-09-daily#6〕；需要驾驭能力〔2026-07-26-daily#8〕；个人色彩重，照搬用不了〔2026-05-08-daily#12〕 |
-| 目前状况 | 11 月有群友晒出自己那锅的完整加载包约 1.9 万 token，嫌「太大了」〔2026-11-13-daily#10〕；12 月 @80-HD 认为换模型时它「几乎不需要 migrate」，但加载慢〔2026-12-20-daily#6〕；@稳重的海豚 清理自己那锅后 context 和轮数降了 30%–40%〔2026-12-21-daily#6〕 |
+| 目前状况 | 11 月 @稳重的海豚 嫌自己那锅的加载包太大〔2026-11-13-daily#10〕，12 月清理后自测 context 和轮数下降、效果没变〔2026-12-21-daily#6〕；@80-HD 认为有它换模型几乎不用迁移，代价是加载慢〔2026-12-20-daily#6〕 |
 
 ## 当前评价
 
-10–11 月的讨论集中在三件事：它太重、云端 agent 接不上它、要不要再加一个常驻的「秘书」。12 月又多了三个话题：有群友做了一次不接老鸭汤的对照，@80-HD 认为它让换模型几乎不用迁移，还有群友把自己那锅做成了可安装的工具。
+10–11 月的讨论集中在三件事：它太重、云端 agent 接不上它、要不要再加一个常驻的「秘书」。12 月又多了三个话题：不接老鸭汤的对照、换模型时的迁移、做成可安装的工具。
 
 - **太重，只适合任务**：@坦荡的灰熊 和 @80-HD 都觉得加载老鸭汤让启动变慢；@冷静的麋鹿 认为它适合任务、不适合普通提问，@80-HD 只拿它异步派活，快问快答改用 [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) Instant〔2026-11-09-daily#6〕。@稳重的海豚 晒出自己那锅的完整加载包（含他的记忆层和 AGENTS.md）77.7 KB、约 1.9 万 token，结论是「太大了」〔2026-11-13-daily#10〕。
 - **云端产品怎么接**：10 月 @冷静的麋鹿 因 [Grok]({{ '/wiki/grok/' | relative_url }}) Bot 接不上老鸭汤的记忆和 skill 弃用过它〔2026-10-24-daily#1〕；11 月他改用 Grok Bot 当秘书，让它建的 agent 关联电脑端客户端、加载老鸭汤干活〔2026-11-09-daily#5〕。dots 开的云端 session 加载不了老鸭汤，有群友说可以让 dot 读电脑上的老鸭汤，只是不如从 agents.md 自动进入方便；@80-HD 不愿把「鸭汤」交给 dots 或 Muse〔2026-11-10-daily#5〕。
@@ -69,7 +69,6 @@ permalink: /wiki/lao-ya-tang/
 | 放进 GitHub monorepo | ChatGPT Deep Research、网页版 6 Pro 可直接读仓库 | 〔2026-05-12-daily#4〕〔2026-09-07-daily#3〕 |
 | 群鸭 | @敏锐的海狸：老鸭汤只管管理哲学，新记忆落到各项目 design doc；@稳重的海豚 听后改口：每个长程 agent 自带一锅 | 〔2026-07-19-daily#11〕 |
 | 接外部连接器 | 把 WorkBuddy 的连接器摘进老鸭汤，用现成 CLI | 〔2026-07-23-daily#11〕 |
-| Grok Bot 当秘书 | 由它建 agent 派活，各 agent 加载老鸭汤干活 | 〔2026-11-09-daily#5〕 |
 | 开发专用简化版 | 每天回顾 session，按 DAG 重组 context，冷启动更快 | 〔2026-11-10-daily#8〕 |
 | 简易老鸭汤 | @80-HD：在 Claude 或 Codex 原生 app 里让新 session 干活、做完回报，派活 session 只管调度，结果沉淀进一个 git repo | 〔2026-12-14-daily#9〕 |
 
@@ -117,7 +116,7 @@ permalink: /wiki/lao-ya-tang/
 
 ## 实用技巧与坑
 
-- **入口文件按 runtime 分两套**：5 月多人做法是 AGENTS.md 给 [Cursor]({{ '/wiki/cursor/' | relative_url }})/OpenCode/Codex，CLAUDE.md 给 Claude Code〔2026-05-08-daily#4〕；9 月 Claude Code 支持读 AGENTS.md 后，有群友说「终于可以把老鸭汤里面的两份文件扔掉一个了」〔2026-09-19-daily#4〕。
+- **入口文件按 runtime 分两套**：5 月多人的做法是 AGENTS.md 给 [Cursor]({{ '/wiki/cursor/' | relative_url }})/OpenCode/Codex，CLAUDE.md 给 Claude Code〔2026-05-08-daily#4〕；9 月 Claude Code 支持读 AGENTS.md 后，有群友说「终于可以把老鸭汤里面的两份文件扔掉一个了」〔2026-09-19-daily#4〕；11 月有群友提醒，删掉 CLAUDE.md 后 Claude Code 有时也不读 AGENTS.md〔2026-11-17-daily#8〕，稳妥写法见 [上下文工程]({{ '/wiki/context-engineering/' | relative_url }})。
 - **别全靠 symlink 和 @ 引用**：部分 harness 不展开 @ 引用〔2026-09-19-daily#4〕。
 - **用聊天记录驱动更新**：有群友让 AI 扫最近半年一两万个 session，判断哪些 skill、公理、优先级要改，「抓大放小」〔2026-09-06-daily#5〕；据介绍，老鸭汤的写作 skill 也是让 AI 读几千条历史纠正总结出来的〔2026-09-05-daily#10〕。
 - **从 session 里找规律**：@80-HD 认为跑坏的 session 最有价值，但需要人工蒸；另一位群友主张自动化：单个 session 大都是噪音，要先把 session 存档、建索引，再让 AI 批量找 consistent failure pattern、看用户怎么纠正〔2026-07-23-daily#16〕。
@@ -141,4 +140,4 @@ permalink: /wiki/lao-ya-tang/
 | 9 月 | 强调会话导出和聊天记录驱动的更新〔2026-09-05-daily#10〕〔2026-09-06-daily#5〕 |
 | 10 月 | 常驻进程与秘书 App；云端 bot 接不上老鸭汤〔2026-10-24-daily#2〕〔2026-10-26-daily#3〕 |
 | 11 月 | 「太重」的讨论：启动慢，一位群友自己那锅的加载包约 1.9 万 token〔2026-11-09-daily#6〕〔2026-11-13-daily#10〕 |
-| 12 月 | 不接老鸭汤的 Codex 对照实验明显变差〔2026-12-19-daily#4〕；迁出 Claude Code 的讨论里，@80-HD 认为它「几乎不需要 migrate」〔2026-12-20-daily#6〕；有群友把自己那锅老鸭汤做成可安装的工具〔2026-12-22-daily#3〕 |
+| 12 月 | 不接老鸭汤的 Codex 对照实验明显变差〔2026-12-19-daily#4〕；有群友把自己那锅老鸭汤做成可安装的工具〔2026-12-22-daily#3〕 |

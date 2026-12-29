@@ -18,6 +18,7 @@ pages:
     link_names: [Fable 5]
     kind: model
     tags: [fable-5]
+    cites: [claude-opus]
   - id: deepseek
     title: DeepSeek
     link_names: [DeepSeek]
@@ -28,6 +29,7 @@ pages:
     link_names: [Codex]
     kind: tool
     tags: [codex, codex-quota, codex-reset, codex-goal, codex-app, codex-outage, codex-composer, codex-tab]
+    cites: [gpt-6-astra]
   - id: gpt-6-astra
     title: GPT-6 Astra
     link_names: [GPT-6 Astra, Astra]
@@ -39,17 +41,20 @@ pages:
     link_names: [Claude Code]
     kind: tool
     tags: [claude-code]
+    cites: [claude-ban, subscription]
   - id: token-economics
     title: Token 经济学
     link_names: [Token 经济学]
     kind: concept
     tags: [token-economics]
+    cites: [subscription, codex, claude-opus]
   # ── 第一批批量（2026-12-01）──
   - id: gpt-sol
     title: GPT Sol 系列
     link_names: [GPT Sol, Sol]
     kind: model
     tags: [sol, gpt-5-6]
+    cites: [codex]
   - id: claude-opus
     title: Claude Opus
     link_names: [Claude Opus, Opus]
@@ -61,16 +66,19 @@ pages:
     link_names: [Gemini]
     kind: model
     tags: [gemini, neon, gemini-flash, gemini-3-5-flash]
+    cites: [antigravity]
   - id: qwen
     title: 通义千问
     link_names: [通义千问, Qwen, 千问]
     kind: model
     tags: [qwen, qwen-3-8-27b]
+    cites: [local-inference]
   - id: kimi
     title: Kimi
     link_names: [Kimi]
     kind: model
     tags: [kimi-k3, kimi]
+    cites: [qwen]
   - id: glm
     title: GLM
     link_names: [GLM]
@@ -142,6 +150,7 @@ pages:
     link_names: [老鸭汤]
     kind: tool
     tags: []
+    cites: [context-engineering]
     keywords: [老鸭汤, grapeot/context-infrastructure]
   - id: context-infrastructure
     title: Context Infrastructure
@@ -170,11 +179,13 @@ pages:
     link_names: [图像生成, 生图]
     kind: concept
     tags: [image-generation, gpt-image-2]
+    cites: [gemini]
   - id: agent-memory
     title: Agent 记忆
     link_names: [Agent 记忆]
     kind: concept
     tags: [agent-memory]
+    cites: [context-engineering]
   - id: computer-use
     title: Computer Use
     link_names: [Computer Use, computer use]
@@ -205,6 +216,7 @@ pages:
     link_names: [Anthropic IPO]
     kind: concept
     tags: [anthropic-ipo]
+    cites: [claude-opus, subscription, anthropic]
   - id: ai-career
     title: AI 与职业
     kind: concept
@@ -248,6 +260,7 @@ pages:
     link_names: [ChatGPT]
     kind: tool
     tags: [chatgpt, gpt-pro, chatgpt-ads]
+    cites: [codex]
   - id: ai-education
     title: AI 教育
     link_names: [AI 教育]
@@ -263,6 +276,7 @@ pages:
     link_names: [逆向工程]
     kind: concept
     tags: [reverse-engineering]
+    cites: [game-dev]
   - id: opc
     title: 一人公司
     link_names: [一人公司]
@@ -287,6 +301,7 @@ pages:
     link_names: [MCP]
     kind: concept
     tags: [mcp]
+    cites: [codex]
   - id: model-refusal
     title: 模型拒答
     link_names: [拒答]
@@ -310,6 +325,7 @@ pages:
     link_names: [商业模式]
     kind: concept
     tags: [business-model, saas]
+    cites: [cursor]
   - id: enterprise-ai
     title: 企业里的 AI
     kind: concept
@@ -419,6 +435,7 @@ pages:
     kind: hub
     members: [voice-input, ai-video, image-generation, ai-writing, ai-math, computer-use, personal-agent, chatgpt]
     tags: [automation]
+    cites: [codex]
 
 # wiki_autolink.py 不在这些页面里自动链到这些目标（个别误匹配）
 autolink_skip:

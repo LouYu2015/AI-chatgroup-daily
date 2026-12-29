@@ -14,7 +14,7 @@ permalink: /wiki/copilot/
 | 开发方 | 微软 / GitHub |
 | 群里为什么用 | 多是公司只给 Copilot；据群里流传的消息，微软 7 月起内部禁用 Claude〔2026-05-12-daily#7〕 |
 | 计费 | GitHub Copilot 4 月底宣布改按用量计费〔2026-04-27-daily#1〕 |
-| 主要槽点 | PowerShell 集成不稳〔2026-05-12-daily#7〕、额度紧〔2026-07-29-daily#10〕、CLI 长任务卡死〔2026-10-29-daily#11〕 |
+| 主要槽点 | PowerShell 集成不稳（5 月）〔2026-05-12-daily#7〕、额度紧（7 月）〔2026-07-29-daily#10〕、CLI 长任务卡死（10 月）〔2026-10-29-daily#11〕 |
 | 目前状况 | 10 月有群友说公司配的 Copilot 提效只有约 20%；另一位群友的做法是选 Astra max、积累 SOP〔2026-10-13-daily#10〕 |
 
 ## 当前评价
@@ -29,7 +29,7 @@ permalink: /wiki/copilot/
 
 ## 模型与可用性
 
-GitHub Copilot 的卖点是多模型可选，但群友常遇到好模型用不上：Fable 5 企业默认关闭，7 月有群友那里的 Fable 5 被组织策略禁用，6 月另一次 404 原因不明。下表只记日报里提到的变化。
+GitHub Copilot 的卖点是多模型可选，但群友常遇到好模型用不上：Fable 5 在 6 月上线时企业默认关闭，7 月有群友那里的 Fable 5 被组织策略禁用，6 月还有一位群友那里 GPT 5.5、Opus 4.6 全部 404，原因不明。下表只记日报里提到的变化。
 
 | 时间 | 模型 | 情况 |
 |---|---|---|
@@ -76,8 +76,8 @@ GitHub Copilot 4 月底宣布从按请求计费改为按用量（token）计费�
 - **CLI 卡死时 resume（10 月）**：关掉窗口、开新窗口 resume 可以恢复，但跑到一半的任务只能杀掉〔2026-10-29-daily#11〕。
 - **别信 auto（7 月）**：auto 可能路由到 Haiku，效果差还耗额度〔2026-07-29-daily#10〕。
 - **steer 两次会忘 prompt（4 月，VS Code）**：一位群友说第二次 steer 时 90% 会忘掉最初的 prompt，另一位确认是 regression〔2026-04-17-daily#12〕。
-- **企业可能关掉 [MCP]({{ '/wiki/mcp/' | relative_url }})**：VS Code 116 起企业可配置禁用 MCP，有群友就被禁了〔2026-05-12-daily#7〕〔2026-05-12-daily#13〕。
-- **只有 M365 Copilot 时**：M365 体系有 Agent Builder（零代码）、Copilot Studio（低代码）和 Microsoft 365 Agents SDK（专业开发）三层；SDK 仓库叫 microsoft/Agents，不叫 Copilot SDK〔2026-04-19-daily#6〕〔2026-04-20-daily#10〕。
+- **企业可能关掉 [MCP]({{ '/wiki/mcp/' | relative_url }})（5 月）**：VS Code 116 起企业可配置禁用 MCP，有群友就被禁了〔2026-05-12-daily#7〕〔2026-05-12-daily#13〕。
+- **只有 M365 Copilot 时（4 月）**：M365 体系有 Agent Builder（零代码）、Copilot Studio（低代码）和 Microsoft 365 Agents SDK（专业开发）三层；SDK 仓库叫 microsoft/Agents，不叫 Copilot SDK〔2026-04-19-daily#6〕〔2026-04-20-daily#10〕。
 
 ## 大事记
 
@@ -85,7 +85,6 @@ GitHub Copilot 4 月底宣布从按请求计费改为按用量（token）计费�
 |---|---|
 | 2026 年 4 月 | 一位群友发现 GitHub Copilot 不再接受新用户注册〔2026-04-20-daily#5〕 |
 | 2026 年 5 月 | 据群里流传的消息，微软 7 月起禁止员工用 Claude，只能用 Copilot〔2026-05-12-daily#7〕 |
-| 2026 年 6 月 | 一位群友那里 Copilot 的 GPT 5.5、Opus 4.6 全部 404〔2026-06-16-daily#20〕 |
-| 2026 年 8 月 | 微软宣布合并 Copilot 与 Microsoft 365 Copilot，9 月前推出新品牌〔2026-08-17-daily#6〕 |
+| 2026 年 8 月 | 微软宣布合并 Copilot 与 Microsoft 365 Copilot，当时计划 9 月前推出新品牌标识〔2026-08-17-daily#6〕 |
 | 2026 年 9 月 | 微软发布 Copilot Code、Autopilot 等「最大更新」〔2026-09-25-daily#4〕；Copilot+ PC 被宣告「猝死」〔2026-09-27-daily#2〕 |
 | 2026 年 10 月 | 瑞典政府办公厅改用 Copilot 等获批服务〔2026-10-24-daily#8〕 |

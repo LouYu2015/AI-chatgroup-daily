@@ -13,8 +13,7 @@ When the group says "harness", it means the runtime layer wrapped around a model
 |---|---|
 | How much switching harness matters | The same [Opus 4.7]({{ '/wiki/claude-opus/' | relative_url }}) scored 4.8 percentage points apart in Cline and Claude Code; the same [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) scored 62.7% vs 99.9% under two different ARC-AGI-3 harnesses〔2026-05-16-daily#5〕〔2026-09-03-daily#1〕 |
 | Where it makes little difference | Speed: in one test in September, OpenCode and Pi driving the same model differed by no more than 0.23 seconds in response time〔2026-09-26-daily#9〕 |
-| Open leaderboard in November | A member looking at FrontierHarness Eval saw Codex in the lead for now〔2026-11-12-daily#10〕 |
-| Building your own harness | In July a member urged others never to do it, and in December another advised against it on the grounds that individuals have no test suite; but another member did go ahead and build a math harness, and in December a member built a dedicated harness for hard-surface modeling〔2026-07-30-daily#16〕〔2026-12-27-daily#4〕〔2026-08-04-daily#10〕〔2026-12-10-daily#7〕 |
+| Building your own harness | Members advised against it in both July and December; those who went ahead did so for vertical uses such as math and hard-surface modeling〔2026-07-30-daily#16〕〔2026-12-27-daily#4〕〔2026-08-04-daily#10〕〔2026-12-10-daily#7〕 |
 | Main disagreements | Add or remove; whether general-purpose harnesses have a future; whether a harness keeps users locked in |
 
 ## Core questions
@@ -44,7 +43,7 @@ Short answer: in June a member felt that Antigravity, Cursor, Codex, Claude Code
 | Harness | What the group said | Complaints |
 |---|---|---|
 | [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) | An August interview said the team keeps deleting tools and harness code〔2026-08-23-daily#9〕; reports refusals explicitly〔2026-11-29-daily#1〕 | July: if a question goes unanswered for 60 seconds it carries on by itself, though some members welcomed that〔2026-07-03-daily#15〕 |
-| [Codex]({{ '/wiki/codex/' | relative_url }}) | In November a member saw it leading an open leaderboard for now〔2026-11-12-daily#10〕; declarative plugins are easy to write〔2026-08-13-daily#2〕 | The agent loop is hard-coded in the Rust core〔2026-08-13-daily#2〕; in July, Ultra sub-agents couldn't be assigned a model〔2026-07-12-daily#8〕 |
+| [Codex]({{ '/wiki/codex/' | relative_url }}) | In November a member looking at the open leaderboard FrontierHarness Eval saw Codex in the lead for now〔2026-11-12-daily#10〕; declarative plugins are easy to write〔2026-08-13-daily#2〕 | The agent loop is hard-coded in the Rust core〔2026-08-13-daily#2〕; in July, Ultra sub-agents couldn't be assigned a model〔2026-07-12-daily#8〕 |
 | [OpenCode]({{ '/wiki/opencode/' | relative_url }}) | April: dispatches subagents through natural language and automatically waits and retries when quota runs out〔2026-04-27-daily#4〕 | In June it often crashed partway through when running [Gemini]({{ '/wiki/gemini/' | relative_url }})〔2026-06-29-daily#12〕; several members uninstalled the OMO plugin〔2026-05-29-daily#3〕 |
 | Pi | In July a member suggested that anyone wanting to build their own should tinker with Pi〔2026-07-30-daily#16〕; in October a member found it more rigorous than DSH〔2026-10-25-daily#2〕 | Tool calls in the core are blocking〔2026-07-31-daily#18〕 |
 | DSH | Open-sourced in August, "everything is a plugin"; in a first test, fixing a bug cost ¥1.5〔2026-08-13-daily#1〕 | Every mechanism serves runtime self-modification, which was considered too costly〔2026-08-13-daily#2〕; in October a member's verdict was simply "real garbage"〔2026-10-25-daily#2〕 |
@@ -89,7 +88,6 @@ Short answer: in that July discussion, several members advised against building 
 
 | Number | Meaning | When | Source |
 |---|---|---|---|
-| 35% vs 4% | Multi-turn tool-call success rate of the same weights on two platforms | May | 〔2026-05-09-daily#3〕 |
 | 47% → 57% | Opus 4.5's score when Cline changed only the runtime, not the model | Experiment in February, reported in May | 〔2026-05-16-daily#5〕 |
 | 25% / 75% | Share of failures due to the model's ceiling vs fixable in the runtime | May | 〔2026-05-16-daily#5〕 |
 | 0.944 vs 0.694–0.750 | Score of [Qwen 3.8]({{ '/wiki/qwen/' | relative_url }}) Max with and without a member's self-built graph executor; token use roughly doubled | August | 〔2026-08-21-daily#1〕 |

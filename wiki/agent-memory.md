@@ -3,17 +3,17 @@ layout: wiki
 title: Agent 记忆
 wiki_id: agent-memory
 kind: concept
-updated: 2026-12-20
+updated: 2026-12-27
 permalink: /wiki/agent-memory/
 ---
 
-群里说的 Agent 记忆，指 agent 跨会话保留的东西：工具自带的 memory 功能（[Claude Code]({{ '/wiki/claude-code/' | relative_url }}) auto memory、[ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) 记忆、[Codex]({{ '/wiki/codex/' | relative_url }}) Chronicle），自己维护的 Markdown 文件和仓库，以及基于数据库或向量检索的记忆层。它被反复讨论，是因为自带 memory 经常记错、记偏，而自己维护又要花精力整理、分层和防止膨胀。截至 2026 年 12 月，日报里有几条并行的线：6–7 月至少四位群友关掉了工具自带的 memory，也有群友坚持开着、定期清理；12 月讨论迁出 Claude Code 时，有群友主张把记忆放在各家 harness 之外；另有多位群友用 Markdown 文件加 grep 或语义搜索管理记忆；写入端该不该从严（只记纠正、反复出现才升规则）各有个人做法；争议集中在让 agent 自己决定记什么到什么程度。记忆背后的整套文件体系见 [Context Infrastructure]({{ '/wiki/context-infrastructure/' | relative_url }}) 和 [老鸭汤]({{ '/wiki/lao-ya-tang/' | relative_url }})，会话内的压缩和换窗见 [上下文工程]({{ '/wiki/context-engineering/' | relative_url }})。
+群里说的 Agent 记忆，指 agent 跨会话保留的东西：工具自带的 memory 功能（[Claude Code]({{ '/wiki/claude-code/' | relative_url }}) auto memory、[ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) 记忆、[Codex]({{ '/wiki/codex/' | relative_url }}) Chronicle），自己维护的 Markdown 文件和仓库，以及基于数据库或向量检索的记忆层。它被反复讨论，是因为自带 memory 经常记错、记偏，而自己维护又要花精力整理、分层和防止膨胀。截至 2026 年 12 月，日报里有几条并行的线：6–7 月至少四位群友关掉了工具自带的 memory，当时也有一位坚持开着、定期清理，12 月底有两位说已关掉；12 月讨论迁出 Claude Code 时，有群友主张把记忆放在各家 harness 之外；另有多位群友用 Markdown 文件加 grep 或语义搜索管理记忆；写入端该不该从严（只记纠正、反复出现才升规则）各有个人做法；争议集中在让 agent 自己决定记什么到什么程度。记忆背后的整套文件体系见 [Context Infrastructure]({{ '/wiki/context-infrastructure/' | relative_url }}) 和 [老鸭汤]({{ '/wiki/lao-ya-tang/' | relative_url }})，会话内的压缩和换窗见 [上下文工程]({{ '/wiki/context-engineering/' | relative_url }})。
 
 | 项目 | 内容 |
 |---|---|
 | 核心问题 | 写什么、放哪、怎么整理、能不能带走；一篇文章认为记错比漏记更伤人〔2026-07-17-daily#20〕 |
 | 多位群友的做法 | Markdown 文件 + grep/语义搜索，会话导出存档〔2026-08-21-daily#2〕〔2026-09-16-daily#1〕 |
-| 自带 memory 的处境 | 6–7 月至少四位群友关闭；一位坚持开着，要定期手动检查〔2026-06-15-daily#17〕〔2026-07-17-daily#20〕 |
+| 自带 memory 的处境 | 6–7 月至少四位群友关闭，当时一位坚持开着、定期手动检查；12 月底有两位说已关，7 月开着的那位也说没开〔2026-06-15-daily#17〕〔2026-07-17-daily#20〕〔2026-12-27-daily#1〕 |
 | 主要分歧 | 让 agent 自己判断写什么（含隐私）还是人来把关〔2026-11-18-daily#6〕 |
 | 参考研究 | 11 月群里分享的 [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) agent 记忆研究：说明记忆的用途，别规定怎么记〔2026-11-08-daily#7〕 |
 
@@ -75,7 +75,7 @@ permalink: /wiki/agent-memory/
 - 讨论 harness 有没有壁垒时，一位群友给出的锚点是「最重要的是 memory 要能带走」〔2026-07-30-daily#9〕。
 - 11 月群里转来的一篇长文认为通用 agent 卡在「你的东西归谁、在哪、谁能读写」，建议现在就把上下文当资产存成文件〔2026-11-09-daily#14〕。
 - 12 月一位群友说大量东西都在 Claude Code 里，迁走很难。一位群友认为一开始就该把 local memory 和 context 做在各家 harness 之外，支持模型热插拔；另一位说老鸭汤就能做到，「几乎不需要 migrate」，缺点是有些 skill 比原生的慢、加载也慢；还有一位说 memory 就是本地文件，复制出来蒸馏即可〔2026-12-20-daily#6〕。
-- 另一条路是不留 memory：一位群友关掉 memory，三台电脑一起开发、每次请求随机选一台，要求 agent 把所有东西 git commit，换一个 coding agent 装上直接能用〔2026-12-20-daily#6〕。
+- 另一条路是不留 memory：一位群友关掉 memory，三台电脑一起开发、每次请求随机选一台，要求 agent 把所有东西 git commit，几台机器的环境完全等价，换一个 coding agent 装上直接能用〔2026-12-20-daily#6〕。
 - 一个意外收益：一位群友把各类 memory 都存进 GitHub monorepo 后，ChatGPT Deep Research 能直接连这个 repo，效果「意外地好」〔2026-05-12-daily#4〕。
 
 ### 录屏式记忆与隐私
@@ -90,13 +90,10 @@ permalink: /wiki/agent-memory/
 
 | 数字 | 含义 | 时间 | 出处 |
 |---|---|---|---|
-| 200 行 / 25 KB | CC auto memory 每个 session 注入上限 | 2026-11 分享 | 〔2026-11-08-daily#7〕 |
 | 13% → 48% | Anthropic 测试 dreaming 从 2 扩到 128 个 session | 2026-11 分享 | 〔2026-11-08-daily#7〕 |
 | 61% vs 53% | wiki + 搜索 vs 只有搜索，前者每题省约 2 万 token | 2026-11 分享 | 〔2026-11-08-daily#7〕 |
 | 413 文件 vs 9 文件 | 宝可梦测试：Sonnet 3.7 得 1 徽章，[Fable 5]({{ '/wiki/fable-5/' | relative_url }}) 得 4 个 | 2026-11 分享 | 〔2026-11-08-daily#7〕 |
 | 57 → 41 条 | [多 agent]({{ '/wiki/multi-agent/' | relative_url }}) 并发写同一张表，事实被覆盖 | 2026-11 分享 | 〔2026-11-08-daily#7〕 |
-| 96% / 52% | ChatGPT 记忆由系统创建 / 含心理推断的比例 | 2026-07 | 〔2026-07-17-daily#20〕 |
-| 一万多 → 224 条 | Mem0 案例 32 天积累，人工清理后保留 | 2026-07 | 〔2026-07-17-daily#20〕 |
 | 77.7 KB ≈ 1.9 万 token | 一位群友记忆 + AGENTS.md + 指南完整包 | 2026-11 | 〔2026-11-13-daily#10〕 |
 | 6 倍 | Harvey 用 Managed Agents Dreaming 后任务完成率提升 | 2026-05 | 〔2026-05-06-daily#2〕 |
 
@@ -104,8 +101,8 @@ permalink: /wiki/agent-memory/
 
 ### 自带 memory 开还是关
 
-- **关掉的一方**：只会添乱、记偏、触发机制奇怪，记错会藏进上下文〔2026-06-15-daily#17〕〔2026-07-17-daily#20〕。12 月一位群友关掉 memory 后改为让 agent 全部 git commit，几台机器的环境完全等价，迁移也省事〔2026-12-20-daily#6〕。
-- **开着的一方**：一位群友坚持开着，代价是定期手动检查清理〔2026-07-17-daily#20〕；6 月也有群友建议「定期 scrub」，但这位群友 7 月已全部关掉〔2026-06-15-daily#17〕〔2026-07-17-daily#20〕。
+- **关掉的一方**：只会添乱、记偏、触发机制奇怪，记错会藏进上下文〔2026-06-15-daily#17〕〔2026-07-17-daily#20〕。12 月也有群友关掉 memory，改靠 git commit，见上文〔2026-12-20-daily#6〕；月底聊到 6.3 Astra 反复提用户过往时，这位群友说「关掉 memory 一身轻松」，另一位也说关了〔2026-12-27-daily#1〕。
+- **开着的一方**：7 月一位群友坚持开着，代价是定期手动检查清理〔2026-07-17-daily#20〕；12 月底聊 6.3 Astra 时，这位群友说自己没开 memory（两次说的是不是同一个工具，日报没写明）〔2026-12-27-daily#1〕；6 月也有群友建议「定期 scrub」，但提建议的这位 7 月已全部关掉〔2026-06-15-daily#17〕〔2026-07-17-daily#20〕。
 
 ### 让 agent 自己判断写什么
 
@@ -128,8 +125,7 @@ permalink: /wiki/agent-memory/
 ## 实用做法
 
 - **先关掉或定期清理自带 memory**：不打算管它就关掉；开着就定期 scrub〔2026-06-15-daily#17〕〔2026-07-17-daily#20〕。
-- **每天导出会话，用 grep 或语义搜索取回**：一位群友说「光grep就很有价值」；另一位照做后检索半年 session，「一般会把之前的做法找出来」〔2026-08-21-daily#2〕〔2026-09-16-daily#1〕。
-- **只写纠正，反复出现才升规则**：一位群友只存需要他指正才做对的事〔2026-06-15-daily#17〕；另一位群友的老鸭汤把单次经验存为 observation，跨三次情境才升 axiom〔2026-08-09-daily#5〕。
+- **每天导出会话，用 grep 或语义搜索取回**：两种做法见上文表格〔2026-08-21-daily#2〕〔2026-09-16-daily#1〕。
 - **失败也留档**：一位群友让 AI 发现方向不对时先写检讨、commit 失败代码再换思路；[Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 有时会主动去档案里翻自己之前的尝试，绕开 compact 的问题，「十几个小时一直干下去」〔2026-10-13-daily#7〕。
 - **compact 前先提取**：一位群友在需要 compact 时先跑一遍上下文提取，再新开 session 加载；不过提取结果他自己基本不看〔2026-10-18-daily#2〕。
 - **告诉模型记忆干什么用，不定死规则**：Anthropic 研究里，给 [Opus 5]({{ '/wiki/claude-opus/' | relative_url }}) 和 Opus 4.7 定「只记录失败」这类规则，增益大部分消失；老模型才需要提示「回答前先读记忆」〔2026-11-08-daily#7〕。11 月一位群友整理杂乱记忆时被建议照这篇研究做一遍，动手前先备份〔2026-11-10-daily#8〕。

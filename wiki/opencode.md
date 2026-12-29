@@ -66,6 +66,5 @@ OMO 号称 OpenCode 官方 No.1 插件（16.7 万 star），会自动调度 suba
 |---|---|
 | 2026-05 | OMO 团队指控 Anthropic 的 ultracode、Dynamic Workflow 抄袭其功能；Dax 此前称 OmO 是「token burner」，并说听到 Anthropic 拿它当封第三方客户端的理由〔2026-05-29-daily#8〕 |
 | 2026-06 | 公开数据面板：日活 5 月 28 日 88K、6 月 22 日 136K；模型份额 DeepSeek 占 53.6%，GLM 5.2 第三，没有 Anthropic 和 [OpenAI]({{ '/wiki/openai/' | relative_url }})〔2026-06-22-daily#4〕 |
-| 2026-07 | Sol Pro 风波，三天内从「羊毛」到证伪〔2026-07-13-daily#8〕；转来的文章称 1 月 Anthropic 封禁后 DAU 暴涨，Zen 上线八个月年化近 4000 万美元〔2026-07-31-daily#7〕 |
+| 2026-07 | 转来的文章称 1 月 Anthropic 封禁后 DAU 暴涨，Zen 上线八个月年化近 4000 万美元〔2026-07-31-daily#7〕 |
 | 2026-08 | Dax 发推说要做最便宜的 AI 提供商〔2026-08-09-daily#3〕；DeepSeek V4 Flash 用量涨 165% 到 58T，居首〔2026-08-11-daily#5〕；限时免费的 Ox Alpha，据群友向内部人士确认是 GLM〔2026-08-20-daily#8〕〔2026-08-21-daily#6〕 |
-| 2026-10 | 群友的第三方 iOS 客户端加入 Ambient Mode，语音派活给 OpenCode〔2026-10-17-daily#8〕 |

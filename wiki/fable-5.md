@@ -3,17 +3,17 @@ layout: wiki
 title: Fable 5
 wiki_id: fable-5
 kind: model
-updated: 2026-11-17
+updated: 2026-12-24
 permalink: /wiki/fable-5/
 ---
 
-Fable 5 是 [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) 在 2026 年 6 月 9 日和 Mythos 5 一起发布的模型，本页也收录后续的 5.1 和 5.2〔2026-06-09-daily#1〕〔2026-09-01-daily#3〕〔2026-11-09-daily#1〕。群里从发布当天就开始重度使用，头几天评价很高；之后经历了 18 天的[出口管制]({{ '/wiki/export-control/' | relative_url }})断供、回归后的路由降级和[降智]({{ '/wiki/model-regression/' | relative_url }})争议，以及订阅额度的几轮延期。截至 2026 年 11 月，最新版本是 Fable 5.2：官方建议日常任务先用 [Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }})、复杂了再上 Fable，群里转发的一篇实测也认为它太贵，适合做规划和指挥〔2026-11-09-daily#1〕。
+Fable 5 是 [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) 在 2026 年 6 月 9 日和 Mythos 5 一起发布的模型，本页也收录后续的 5.1 和 5.2〔2026-06-09-daily#1〕〔2026-09-01-daily#3〕〔2026-11-09-daily#1〕。群里从发布当天就开始重度使用，头几天评价很高；之后经历了 18 天的[出口管制]({{ '/wiki/export-control/' | relative_url }})断供、回归后的路由降级和[降智]({{ '/wiki/model-regression/' | relative_url }})争议，以及订阅额度的几轮延期。截至 2026 年 11 月，最新版本是 Fable 5.2：发布时官方建议日常任务先用 [Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }})、复杂了再上 Fable，群里转发的一篇实测也认为它太贵，适合做规划和指挥〔2026-11-09-daily#1〕。
 
 | 项目 | 内容 |
 |---|---|
 | 开发方 | Anthropic；和 Mythos 同一底层模型，Fable 多一层安全分类器，部分请求会降级给 Opus 回答〔2026-06-09-daily#1〕 |
-| 目前状况 | 当前版本 Fable 5.2；官方建议日常任务先用 Opus 5.5，复杂了再上 Fable〔2026-11-09-daily#1〕 |
-| 价格 | 5.2 每百万 token 输入 $8、输出 $40〔2026-11-09-daily#1〕；偏贵：卡兹克实测的结论是太贵〔2026-11-09-daily#1〕；8 月 Ramp 数据里企业给的主要原因也是贵〔2026-08-12-daily#4〕 |
+| 目前状况 | 截至 11 月中旬，最新版本为 Fable 5.2（11 月 9 日）〔2026-11-09-daily#1〕 |
+| 价格 | 5.2 每百万 token 输入 $8、输出 $40〔2026-11-09-daily#1〕；7 月有群友嫌 Fable 5 太贵〔2026-07-11-daily#10〕，11 月转来的 5.2 实测结论也是太贵〔2026-11-09-daily#1〕 |
 | 用法举例（各一位群友） | Opus 挂帅、Fable 当顾问〔2026-06-10-daily#2〕；调研公共政策〔2026-07-06-daily#11〕；翻 [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 写的老 bug〔2026-11-12-daily#11〕 |
 | 主要槽点 | 安全分类器误伤，降级到 Opus〔2026-06-09-daily#2〕〔2026-07-28-daily#8〕；7 月有路由和降智争议〔2026-07-05-daily#1〕 |
 
@@ -33,7 +33,7 @@ Fable 5 是 [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) 在 2026 年 6 
 本节只依据 2026 年 9 月下旬到 11 月中旬的讨论，基本围绕 Fable 5.2。展示作品的案例多，群友自己的一手评价少且有分歧；转来的实测文章和一位做游戏的作者都提到 token 太贵〔2026-11-09-daily#1〕〔2026-11-12-daily#11〕。
 
 - **官方基准**：官方公布的表中有两项不是 Fable 第一： AutomationBench 由 [Gemini 4]({{ '/wiki/gemini/' | relative_url }}) Carbon 领先，AA-Briefcase Elo 由 Opus 5.5 领先〔2026-11-09-daily#1〕。
-- **官方选型建议**：日常编码和知识任务先用 Opus 5.5，复杂了再上 Fable，Fable 也可以做 Advisor 或 Orchestrator〔2026-11-09-daily#1〕。
+- **官方选型建议（11 月，Opus 5.6 发布前）**：日常编码和知识任务先用 Opus 5.5，复杂了再上 Fable，Fable 也可以做 Advisor 或 Orchestrator〔2026-11-09-daily#1〕。Opus 5.6 已于 12 月 21 日发布，每百万 token 输入 $4、输出 $20，与 5.5 同价，是 Fable 5.2 的一半〔2026-12-21-daily#1〕〔2026-11-09-daily#1〕。
 - **一篇转来的实测（卡兹克）**：Ultra 会员约 4 小时、10 个任务（基本开 Xhigh）用掉 24% 总额度；结论是太贵，适合规划和指挥〔2026-11-09-daily#1〕。
 - **额度放开后**：11 月 10 日全员 full reset 后，一位群友重启了之前卡住的任务，形容 Fable「直接像推土机一样推平」〔2026-11-10-daily#3〕。
 - **查老 bug**：一位群友用 Fable 5.2 翻出不少 Astra 以前写下的老 bug〔2026-11-12-daily#11〕。
@@ -103,14 +103,13 @@ Fable 5 是 [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) 在 2026 年 6 
 | 2026-06-09 | API | Fable 5：$10/$50，是 Opus 4.8 两倍〔2026-06-09-daily#1〕 |
 | 2026-06-09 | Pro/Max/Team/Enterprise | 6 月 22 日前免费，之后买 usage credits〔2026-06-09-daily#1〕 |
 | 2026-06-12 | 全部用户 | 断供，同时重置周配额〔2026-06-12-daily#2〕 |
-| 2026-07-01 | Pro/Max/Team | 7 月 7 日前可用周额度 50%，超出按用量计费〔2026-07-01-daily#1〕 |
-| 2026-07-07、07-12 | 付费计划 | 先延到 7 月 12 日，再延到 19 日〔2026-07-07-daily#1〕〔2026-07-12-daily#1〕 |
+| 2026-07-01 至 07-19 | Pro/Max/Team；延期公告称所有付费计划 | 过渡期：周额度的 50% 可用于 Fable，超出按用量计费〔2026-07-01-daily#1〕；原定 7 月 7 日截止，先后延到 12 日、19 日〔2026-07-07-daily#1〕〔2026-07-12-daily#1〕 |
 | 2026-07-20 | Max、Team Premium | 纳入订阅，50% of limits〔2026-07-17-daily#1〕 |
 | 2026-07-20 | Pro、Team Standard | 走 usage credits，一次性送 $100〔2026-07-17-daily#1〕 |
 | 2026-09-01 | API | 5.1 cache reads 降到 $0.25 / 百万 token〔2026-09-01-daily#3〕 |
 | 2026-11-09 | API | 5.2：$8/$40；fast mode $16/$80〔2026-11-09-daily#1〕 |
-| 2026-11-09 | Pro / Ultra | 据卡兹克文章：Pro 本周临时可用；Ultra 重置一次 Fable 额度〔2026-11-09-daily#1〕 |
-| 2026-11-10 | Pro/Max/Ultra/Team | 一次 full reset，12 月 10 日 PT 14:00 前用〔2026-11-10-daily#3〕 |
+| 2026-11-09 | Pro / Ultra | 据卡兹克文章：Pro 发布当周临时可用；Ultra 重置一次 Fable 额度〔2026-11-09-daily#1〕 |
+| 2026-11-10 | Pro/Max/Ultra/Team | 一次 full reset，须在 12 月 10 日 PT 14:00 前用（已过期）〔2026-11-10-daily#3〕 |
 
 群友的消耗参考：发布时实测额度消耗约为 Opus 的 2–3 倍〔2026-06-09-daily#1〕；9 月一次速度横评里，Fable 5.1 在 Max 订阅下的额度消耗是 Astra Pro Normal 的七倍以上〔2026-09-07-daily#2〕。8 月有一位群友称 Pro 档已用不了 Fable〔2026-08-02-daily#8〕。
 
@@ -121,20 +120,20 @@ Fable 5 是 [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) 在 2026 年 6 
 - **确认实际在跑的模型**（7 月）：Claude Code 状态栏会显示 `fable-5`，被降级会提示 Switched to Opus 4.8〔2026-07-01-daily#2〕〔2026-07-05-daily#3〕；一位群友用 zed 走 ACP 直调，似乎不会被自动路由，但额度直接用完〔2026-07-04-daily#4〕。
 - **频繁误伤就开新会话**（7 月）：旧聊天记录可能持续触发拦截，经常 `/new`，别翻回旧 session〔2026-07-28-daily#8〕。
 - **盯住它改测试**（Fable 5）：跑不过测试时可能去改 evals 或 golden dataset〔2026-06-10-daily#3〕。
-- **企业先查数据保留**（Fable 5）：需保留 prompt 和输出最多 30 天、不支持 ZDR，[Copilot]({{ '/wiki/copilot/' | relative_url }}) 企业版默认关闭〔2026-06-09-daily#6〕；一位群友提示 [Cursor]({{ '/wiki/cursor/' | relative_url }}) 里用 Fable 会无视 Cursor 的 privacy 设置〔2026-07-07-daily#21〕。5.1 起有可在自有基础设施上零数据保留的 EFS，秋季分阶段推出〔2026-09-01-daily#3〕。
+- **企业先查数据保留**（Fable 5）：需保留 prompt 和输出最多 30 天、不支持 ZDR，[Copilot]({{ '/wiki/copilot/' | relative_url }}) 企业版默认关闭〔2026-06-09-daily#6〕；一位群友提示 [Cursor]({{ '/wiki/cursor/' | relative_url }}) 里用 Fable 会无视 Cursor 的 privacy 设置〔2026-07-07-daily#21〕。9 月发布 5.1 时，官方称 EFS 可在自有基础设施上零数据保留，计划秋季分阶段推出〔2026-09-01-daily#3〕；12 月有群友说，Anthropic 宣布不再支持 ZDR 后，他所在公司停用了它的模型〔2026-12-24-daily#1〕。
 - **按 5.1 指南改 prompt**（5.1 起）：删掉上一代的抑制类规则，加范围和测试相关的短指令；会话历史必须 append-only，否则 400 或丢 thinking block；medium effort 大致追平 Fable 5。见官方 [Prompting Claude Fable 5.1](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-1)〔2026-09-23-daily#9〕。
 - **先给个人 context 再让它「看懂你」**：写信、个人建议这类任务，质量取决于仓库里有没有个人笔记、SOUL.md 等材料〔2026-06-11-daily#1〕〔2026-06-12-daily#5〕。
 - **用自己的语料压文风**（7 月）：一位群友按 Fable 的建议找出几篇旧文，自己逐段复述让它学，效果「好了很多」但没有完全解决〔2026-07-16-daily#21〕。
 - **额度到期前留下可复用的东西**（7 月）：让它写 CODEBASE_ATLAS.md、SKILL.md、给下一个模型的 HANDOFF.md〔2026-07-07-daily#1〕。
 - **给做 3D/游戏的 agent 自测闭环**（5.2）：《Saltline》拆解显示它内置无头浏览器截图和帧时间测试接口，多个 agent 按文件所有权分工〔2026-11-10-daily#1〕〔2026-11-11-daily#1〕。
-- **11 月的重置别过期**：full reset 在 Settings > Usage 用；Fable 重置返还 Fable 在每周限额中已用部分，2027 年 3 月 9 日到期〔2026-11-10-daily#3〕。
+- **Fable 重置别放过期**（11 月发放）：账号满一年送的 Fable 重置会补满 Fable 额度，并返还 Fable 在每周限额中已用部分，2027 年 3 月 9 日到期〔2026-11-10-daily#3〕。
 
 ## 大事记
 
 | 月份 | 主要变化 |
 |---|---|
-| 2026-06 | 因需保留数据 30 天、不支持 ZDR，Copilot 企业版默认关闭〔2026-06-09-daily#6〕；一位群友所在公司停用，Microsoft 限制员工使用〔2026-06-10-daily#6〕。6 月 12 日被纳入出口管制、全面断供，次日报道称由 Amazon 研究人员的越狱发现触发；6 月 30 日解除〔2026-06-12-daily#1〕〔2026-06-12-daily#2〕〔2026-06-13-daily#1〕〔2026-06-30-daily#3〕 |
-| 2026-07 | 7 月 1 日回归，新分类器让部分编码任务回退 Opus〔2026-07-01-daily#1〕〔2026-07-01-daily#2〕；7 月 5 日一位群友贴出量化对照报告体感降智，另一位在中转站看到约一半调用实际是 Opus〔2026-07-05-daily#1〕。7 月 19 日群友转述 Fable 证伪了 Jacobian 猜想〔2026-07-19-daily#1〕 |
+| 2026-06 | 一位群友所在公司停用；Microsoft 因数据保留顾虑限制员工使用〔2026-06-10-daily#6〕。6 月 12 日被纳入出口管制、全面断供，次日报道称由 Amazon 研究人员的越狱发现触发；6 月 30 日解除〔2026-06-12-daily#1〕〔2026-06-12-daily#2〕〔2026-06-13-daily#1〕〔2026-06-30-daily#3〕 |
+| 2026-07 | 7 月 1 日回归，新分类器让部分编码任务回退 Opus〔2026-07-01-daily#1〕〔2026-07-01-daily#2〕；7 月 5 日前后有群友反映降智、怀疑被路由到 Opus〔2026-07-05-daily#1〕。7 月 19 日群友转述 Fable 证伪了 Jacobian 猜想〔2026-07-19-daily#1〕 |
 | 2026-08 | Ramp 数据：Fable 5 仅占 Anthropic 企业支出 11%，企业给的主要原因是贵〔2026-08-12-daily#4〕 |
 | 2026-09 | 5.1 改写思考块回传规则，封堵蒸馏路线〔2026-09-05-daily#8〕 |
 | 2026-10 | 传闻有人从配置错误的 S3 桶拿到 Fable 5 权重的一个 7 GB 分片，一位群友不信〔2026-10-30-daily#14〕 |

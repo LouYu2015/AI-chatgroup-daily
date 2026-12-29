@@ -54,7 +54,7 @@ Two other cases aren't quite safety refusals. MiniMax couldn't produce a certain
 
 ### Claude's safeguards: why so many false positives
 
-Bottom line: the official line is that the classifiers are "intentionally broad," and ordinary users bear the cost. Cases of Opus 5.5 getting blocked kept coming through October and November, and in November one member said a batch of tasks that used to work was now being blocked. In December Opus 5.6 added a pretraining classifier, which even beginner questions can trigger.
+Bottom line: the official line is that the classifiers are "intentionally broad," and ordinary users bear the cost. Cases of Opus 5.5 getting blocked kept coming through October and November. In December Opus 5.6 added a pretraining classifier, which even beginner questions can trigger.
 
 - **Origin**: When Fable 5 came back on July 1, the model picker in the web app read "except coding." An official tweet explained that the redeployment used a new set of classifiers to block more cybersecurity tasks, a condition agreed in negotiations with the US government, and that in the short term routine coding and debugging would be caught by mistake and fall back to Opus〔2026-07-01-daily#2〕. On the same day, a member was using Fable 5 to edit code in Claude Code without problems〔2026-07-01-daily#2〕.
 - **Official wording**: When triggered, the notice says "safeguards are intentionally broad right now" and may catch legitimate coding, cybersecurity, and biology work〔2026-07-05-daily#3〕〔2026-07-27-daily#7〕.
@@ -115,7 +115,6 @@ A tweet shared in the group on December 24 said that the team developing Proteo-
 |---|---|---|---|
 | 16/20 vs 0/218 | Refused calls on Chinese-chip tasks vs other tasks | 2026-11 | 〔2026-11-29-daily#1〕 |
 | 27 papers | Papers that triggered bio refusals in one batch paper-cleaning run | 2026-09 | 〔2026-09-26-daily#10〕 |
-| ≥3 per day | Refusals one member hit in biology research | 2026-10 | 〔2026-10-03-daily#10〕 |
 | <2% | Extra inference compute added by the "self-assessment" mechanism | 2026-11 | 〔2026-11-02-daily#3〕 |
 | 96% | Recall of the largest model at a 1% false-positive rate | 2026-11 | 〔2026-11-02-daily#3〕 |
 | <0.1% | Anthropic's estimate of the share of sessions that trigger Opus 5.6's pretraining classifier | 2026-12 | 〔2026-12-21-daily#2〕 |

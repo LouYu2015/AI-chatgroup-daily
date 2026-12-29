@@ -7,16 +7,16 @@ updated: 2026-11-14
 permalink: /wiki/dsh/
 ---
 
-DSH（DeepSeek Harness）是 DeepSeek 官方开源的 agent harness，核心理念是「一切都是插件」：goal、tmux、subagent、web、todo、workflow 等内置能力都以插件形式组织，连 agent loop 本身也能在运行时替换〔2026-08-13-daily#1〕〔2026-08-13-daily#2〕。它在 2026 年 8 月 13 日以 developer preview 形式上线，群里当天就开始试用〔2026-08-13-daily#1〕。8 月底到 9 月初，有两三位群友把它和 [DeepSeek]({{ '/wiki/deepseek/' | relative_url }}) V4 Flash 搭配当主力，体感一度压过 [Codex]({{ '/wiki/codex/' | relative_url }}) + [Sol]({{ '/wiki/gpt-sol/' | relative_url }})；但也有人嫌出结果慢，有人嫌版本跟不上，也有人只拿它跑简单任务〔2026-09-01-daily#1〕〔2026-09-03-daily#8〕。截至 2026 年 11 月，评价分化：有人照旧用它跑[本地模型]({{ '/wiki/local-inference/' | relative_url }})，有人认为 Pi 比它严谨或直接说「真垃圾」〔2026-10-25-daily#2〕；官方开源了 Super-agent 原型〔2026-10-31-daily#1〕，据群友转述还在筹备插件市场〔2026-10-01-daily#4〕。
+DSH（DeepSeek Harness）是 DeepSeek 官方开源的 agent harness，核心理念是「一切都是插件」：goal、tmux、subagent、web、todo、workflow 等内置能力都以插件形式组织，连 agent loop 本身也能在运行时替换〔2026-08-13-daily#1〕〔2026-08-13-daily#2〕。它在 2026 年 8 月 13 日以 developer preview 形式上线，群里当天就开始试用〔2026-08-13-daily#1〕。8 月底到 9 月初，有两三位群友把它和 [DeepSeek]({{ '/wiki/deepseek/' | relative_url }}) V4 Flash 搭配当主力，体感一度压过 [Codex]({{ '/wiki/codex/' | relative_url }}) + [Sol]({{ '/wiki/gpt-sol/' | relative_url }})；但也有人嫌出结果慢，有人嫌版本跟不上，也有人只拿它跑简单任务〔2026-09-01-daily#1〕〔2026-09-03-daily#8〕。截至 2026 年 11 月，评价分化：有人照旧用它跑[本地模型]({{ '/wiki/local-inference/' | relative_url }})，有人认为 Pi 比它严谨或直接说「真垃圾」〔2026-10-25-daily#2〕；官方开源了 Super-agent 原型〔2026-10-31-daily#1〕，10 月初据群友转述在筹备插件市场〔2026-10-01-daily#4〕。
 
 | 项目 | 内容 |
 |---|---|
 | 开发方 | DeepSeek 官方，[GitHub 仓库](https://github.com/deepseek-ai/deepseek-harness) 开源〔2026-08-13-daily#1〕 |
 | 群里开始讨论 | 2026 年 8 月 12 日（内测群截图）〔2026-08-12-daily#5〕 |
 | 门槛 | 无订阅，按 API 用量付费；也可接本地模型〔2026-09-01-daily#2〕〔2026-08-17-daily#3〕 |
-| 群里怎么用 | 配 V4 Flash 跑长程任务；配本地 [Qwen 3.8]({{ '/wiki/qwen/' | relative_url }}) 跑通宵任务〔2026-09-01-daily#1〕〔2026-08-18-daily#4〕 |
+| 群里怎么用 | 8 月底到 9 月初配 V4 Flash 跑长程任务；配本地 [Qwen 3.8]({{ '/wiki/qwen/' | relative_url }}) 跑通宵任务〔2026-09-01-daily#1〕〔2026-08-18-daily#4〕 |
 | 主要槽点 | 版本多、breaking change 多；工具生态不如 Codex〔2026-09-03-daily#8〕〔2026-09-12-daily#11〕 |
-| 目前状况 | 0.2.x 版本；开源了 Super-agent 原型，据群友转述在筹备插件市场〔2026-10-17-daily#1〕〔2026-10-01-daily#4〕〔2026-10-31-daily#1〕 |
+| 目前状况 | 10 月为 0.2.x 版本，据群友转述在筹备插件市场；月底开源了 Super-agent 原型〔2026-10-17-daily#1〕〔2026-10-01-daily#4〕〔2026-10-31-daily#1〕 |
 
 ## 它是什么
 
@@ -47,7 +47,7 @@ DSH 由 Cordis 框架驱动，agent 可以通过加载或替换插件来调整�
 
 同期的其他官方动作：
 
-- **搜索 API**：10 月 17 日起，在 DSH、[Claude Code]({{ '/wiki/claude-code/' | relative_url }})、Codex 里调 DeepSeek API 时服务端会自动调用搜索，当时不计费，11 月 1 日起按次收费（5 元/千次）〔2026-10-17-daily#1〕。
+- **搜索 API**：10 月 17 日起，在 DSH、[Claude Code]({{ '/wiki/claude-code/' | relative_url }})、Codex 里调 DeepSeek API 时服务端会自动调用搜索；官方当时定的是 11 月 1 日起按次收费（5 元/千次），之前不计费〔2026-10-17-daily#1〕。
 - **插件市场**：10 月 1 日有群友转述，官方正在筹备插件市场，称之为「AiOS 的雏形」〔2026-10-01-daily#4〕。
 - **Super-agent 原型**：10 月 31 日，DSH 团队发表 [Super-agent 设计文章](https://mp.weixin.qq.com/s/zoS7GlReWPhfCjENGxXCdg) 并开源 [dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype)：常驻 Router 只派活、不配 Bash，Worker 隔离并发干活；合成负载下 p95 完成时间 15.7 分钟，单 Session + Subagent 为 29.5 分钟。团队说明这是研究代码，不是正式产品〔2026-10-31-daily#1〕。文中的异步 ReAct Loop 已在 Harness 中实现，但还没默认开启〔2026-10-31-daily#1〕。
 - **B 站账号**：11 月 2 日前后 DeepSeek Harness 入驻 B 站，首条视频播放 4.7 万〔2026-11-02-daily#10〕。
@@ -93,7 +93,7 @@ DSH 由 Cordis 框架驱动，agent 可以通过加载或替换插件来调整�
 | Claude Code / Codex / [OpenCode]({{ '/wiki/opencode/' | relative_url }}) | 一位群友主要用这三个，认为用的人多、迭代久的才好用；DSH 只做二次检查这类简单任务〔2026-09-03-daily#8〕 |
 | OpenCode | 一位群友 harness 混用 DSH 和 OpenCode〔2026-09-02-daily#4〕，还写了一个 shim 把 DSH 的 Web API 翻译成 OpenCode 格式〔2026-08-26-daily#10〕 |
 | Claude Code mods | 有群友觉得有 DSH 的味道；也有分析认为 mods 离 DSH 的思路只差一步〔2026-10-08-daily#9〕 |
-| Pi | 见上表：一位群友认为 Pi 更严谨〔2026-10-25-daily#2〕；也有人说等 DSH 稳定了就从 Pi 切过来〔2026-08-17-daily#3〕 |
+| Pi | 8 月有人说等 DSH 稳定了就从 Pi 切过来〔2026-08-17-daily#3〕；10 月有人认为 Pi 更严谨〔2026-10-25-daily#2〕，见「当前评价」 |
 
 更多横向对比见 [Coding Agents]({{ '/wiki/coding-agents/' | relative_url }})。
 
@@ -156,5 +156,5 @@ DSH 由 Cordis 框架驱动，agent 可以通过加载或替换插件来调整�
 |---|---|
 | 2026-08 | 13 日开源上线，当天出现社区插件、架构争论和安全审计〔2026-08-13-daily#1〕〔2026-08-13-daily#4〕；本地 Qwen 在 DSH 里跑通宵任务〔2026-08-18-daily#4〕 |
 | 2026-09 | 月初几位群友用 DSH + V4 Flash 替代 Codex 干活〔2026-09-01-daily#1〕；也有人因 breaking change 暂停使用〔2026-09-03-daily#8〕 |
-| 2026-10 | 据群友转述官方筹备插件市场〔2026-10-01-daily#4〕；有群友认为 Pi 比 DSH 严谨〔2026-10-25-daily#2〕；31 日开源 Super-agent 原型〔2026-10-31-daily#1〕 |
+| 2026-10 | 据群友转述官方筹备插件市场〔2026-10-01-daily#4〕；31 日开源 Super-agent 原型〔2026-10-31-daily#1〕 |
 | 2026-11 | 入驻 B 站〔2026-11-02-daily#10〕；社区插件继续出现〔2026-11-06-daily#9〕 |

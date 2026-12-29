@@ -52,7 +52,7 @@ Sol 的选项多，群里光是弄清各档位的含义就花了好几天。下�
 |---|---|---|
 | max / Ultra | 5.6 在 xhigh 上新增的两档；Ultra 会自动派 subagent | 〔2026-07-09-daily#3〕 |
 | Ultra | 产品层的多智能体编排，API 开不了 | 〔2026-07-11-daily#2〕 |
-| Pro | 7 月 11 日抓包判断是 `reasoning.mode: "pro"`，官网说是并行 test time compute；7 月 13 日查明 [OpenCode]({{ '/wiki/opencode/' | relative_url }}) 抓到的只是它「以为」发出的请求，mode 半路被丢 | 〔2026-07-11-daily#2〕〔2026-07-13-daily#8〕 |
+| Pro | 7 月 11 日抓包判断是 `reasoning.mode: "pro"`，官网说是并行 test time compute；7 月 13 日查明 [OpenCode]({{ '/wiki/opencode/' | relative_url }}) 抓到的只是它「以为」发出的请求，走 Codex 插件时 mode 半路被丢，用的一直是普通 Sol；OpenCode 随后把带 Pro 的选项藏掉 | 〔2026-07-11-daily#2〕〔2026-07-13-daily#8〕 |
 | Fast | 同次抓包看到是 `service_tier: "priority"`，可与 effort 组合 | 〔2026-07-11-daily#2〕 |
 
 速度和额度的数字随版本变化很大：
@@ -64,7 +64,7 @@ Sol 的选项多，群里光是弄清各档位的含义就花了好几天。下�
 | 9 月底 | 6.1 Sol | 官方：Ultrafast 比标准快 8 倍、峰值 300 tok/s〔2026-09-29-daily#2〕 |
 | 9 月底 | 6.1 Sol | 有群友在 $500 档 20 分钟烧掉周额度四分之一〔2026-09-29-daily#2〕 |
 | 10 月中 | 6.1 Sol xhigh | 实测 Fast 97.6 tok/s，Ultrafast 765.7 tok/s〔2026-10-16-daily#3〕 |
-| 11 月 25 日 | 6.2 Sol | 计费修正后比修正前快 25% 触顶，仍比 6.1 Sol 耐用〔2026-11-25-daily#1〕 |
+| 11 月 25 日 | 6.2 Sol | 计费修正后比修正前快 25% 触顶，仍比 6.1 Sol 耐用；另有群友说修正后一小时掉 10%（没说是 Sol 还是 Astra）〔2026-11-25-daily#1〕 |
 
 - 10 月初另有群友实测 6.1 Ultrafast 为 188 tps〔2026-10-08-daily#5〕。
 - 有群友测翻译任务，Ultrafast 把 101 秒缩到 18 秒，但他说瓶颈已转到工具调用，整体体验没有质变；另一位说干活时测试一跑半天，连 Fast 都不开〔2026-09-29-daily#2〕。
@@ -141,10 +141,8 @@ Sol 的选项多，群里光是弄清各档位的含义就花了好几天。下�
 - **先建测试，再让它放开写**（5.6）：有群友先规划好 test automation，由着它跑通功能，再一口气让它删掉多余代码〔2026-08-01-daily#11〕〔2026-08-07-daily#4〕；他把约束写进自己开源项目的 Coding Convention，部分条目由 Sol 从 review 中自己总结〔2026-08-24-daily#3〕。
 - **长任务用 checklist 文件**（5.6）：让模型每次更新状态立刻存盘，看 checklist 的 tool call 频率就能查偷懒〔2026-08-24-daily#3〕。
 - **收敛不了就开新 session 复盘**（5.6）：把旧 session ID 交给新 session 分析问题，多半是目标没写具体〔2026-07-12-daily#7〕。
-- **1M 上下文只信前一半**（8 月）：Codex 可在 `~/.codex/config.toml` 改成 1M 窗口〔2026-08-17-daily#7〕。官方数据里 Sol 在 512K–1M 的 MRCR 降到 73.8%，有群友建议把前 500K 当可信区〔2026-08-17-daily#7〕。
+- **1M 上下文只信前一半**（8 月）：Codex 可在 `~/.codex/config.toml` 改成 1M 窗口〔2026-08-17-daily#7〕。官方数据里 Sol 在 512K–1M 的 MRCR 降到 73.8%，有群友建议把前 500K 当可信区〔2026-08-17-daily#7〕。一周后有群友反映被限回 258k、改 config 也没用；据群友转述，Tibo 称没有服务端限制，但群里实测不一致〔2026-08-24-daily#4〕。
 - **坑：删文件**（5.6）：有群友睡前布置任务，起床发现无头 server 的 home 目录没了；另一位让它整理课程大纲，作业内容被删〔2026-07-21-daily#18〕〔2026-08-15-daily#10〕。
-- **坑：OpenCode 里的「Sol Pro」是假的**（7 月）：OpenCode 走 Codex 插件时把 Pro 参数丢了，大家用的一直是普通 Sol；OpenCode 随后把带 Pro 的选项藏掉了〔2026-07-13-daily#8〕。
-- **坑：6.2 头一周额度数字不可信**（11 月）：计费 bug 让 6.2 被错误打折，修正后有群友一小时就掉 10%〔2026-11-25-daily#1〕。
 
 ## 大事记
 

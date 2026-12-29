@@ -3,7 +3,7 @@ layout: wiki
 title: MCP
 wiki_id: mcp
 kind: concept
-updated: 2026-10-30
+updated: 2026-11-01
 permalink: /wiki/mcp/
 ---
 
@@ -11,7 +11,7 @@ MCP (Model Context Protocol) is a protocol that lets agents call external tools 
 
 | Item | Details |
 |---|---|
-| What the group uses it for | Connecting the office suite, browsers, phones and reverse-engineering tools; giving the Pro web app access to local data to save [Codex]({{ '/wiki/codex/' | relative_url }}) quota |
+| What the group uses it for | Connecting the office suite, browsers, phones and reverse-engineering tools; in September some members connected data to the Pro web app to save [Codex]({{ '/wiki/codex/' | relative_url }}) quota (the two pools are merged from December on)〔2026-09-16-daily#2〕〔2026-11-01-daily#2〕 |
 | Main complaints | Tool definitions eat context; wrapping an existing API means maintaining one more layer; adding auth is a pain |
 | Main disagreements | MCP vs. Skills/CLI; whether auth is really that hard |
 | Security | In April an article exposed security flaws in the protocol; in September both cases of connecting production data to the Pro web app used read-only servers |
@@ -72,8 +72,8 @@ Members have built plenty of their own MCPs too. One member, finding [Copilot]({
 | 49% | Opus 4's accuracy with 134K tokens of tool definitions (Anthropic data) | 2026-05 | 〔2026-05-17-daily#8〕 |
 | 1774 lines vs. 1623 lines | One member's MCP tool: protocol description vs. code | 2026-04 | 〔2026-04-22-daily#15〕 |
 | 400M+ | Monthly MCP SDK downloads, up 4x within the year (official blog) | 2026-07 | 〔2026-07-28-daily#6〕 |
-| About 4% | Share of the weekly Codex quota spent on execution when the Pro web app plans and Codex executes | 2026-09 | 〔2026-09-16-daily#2〕 |
-| About 200 vs. 20-some | Pro turns per account per week vs. weekly turns used by an automation that fires every 6 hours | 2026-09 | 〔2026-09-17-daily#5〕 |
+| About 4% | Share of the weekly Codex quota spent on execution when the Pro web app plans and Codex executes (before the pools were merged) | 2026-09 | 〔2026-09-16-daily#2〕 |
+| About 200 vs. 20-some | Pro turns per account per week vs. weekly turns used by an automation that fires every 6 hours (before the pools were merged) | 2026-09 | 〔2026-09-17-daily#5〕 |
 
 ## Disputes and disagreements
 
@@ -96,8 +96,8 @@ The new spec on July 28 made the core stateless request/response. Someone in the
 
 ## Practical tips
 
-- **Use a read-only MCP to feed data to the Pro web app (September)**: at the time (September), the Pro web app's chat quota and the Codex quota were counted as separate pools. One article's approach was to have Codex build a read-only MCP connected to production logs and databases, let GPT-6 Pro work out a plan in the web app, and then hand it to Codex to execute〔2026-09-16-daily#2〕. One member planned to wrap the APIs of all sorts of automation tasks as MCPs and run them through the web app; another reminded him that the number of turns is capped〔2026-09-17-daily#5〕.
-- **A fallback for when Codex is down (September)**: connect a local project to the ChatGPT web app through an MCP connector and have GPT Pro read AGENTS.md and the rules, then work on it directly〔2026-09-25-daily#9〕. In the same discussion someone floated the idea of a team chipping in on one shared plan; a member warned at the time that if the Chat and Work quotas were merged, this kind of plan sharing might stop working〔2026-09-25-daily#9〕.
+- **Use a read-only MCP to feed data to the Pro web app (September)**: at the time, the Pro web app's chat quota and the Codex quota were counted as separate pools; from December on the two are merged, so saving quota may no longer hold as a reason〔2026-11-01-daily#2〕. One article's approach was to have Codex build a read-only MCP connected to production logs and databases, let GPT-6 Pro work out a plan in the web app, and then hand it to Codex to execute〔2026-09-16-daily#2〕. One member planned to wrap the APIs of all sorts of automation tasks as MCPs and run them through the web app; another reminded him that the number of turns is capped〔2026-09-17-daily#5〕.
+- **A fallback for when Codex is down (September)**: connect a local project to the ChatGPT web app through an MCP connector and have GPT Pro read AGENTS.md and the rules, then work on it directly〔2026-09-25-daily#9〕. In the same discussion someone floated the idea of a team chipping in on one shared plan; a member warned even then that once the quotas were merged, this kind of plan sharing might stop working〔2026-09-25-daily#9〕.
 - **Few, coarse tools**: follow Cloudflare's two-tool search + execute design instead of mapping an API one-to-one into tools〔2026-05-17-daily#8〕.
 - **Use an API over UI automation whenever you can**: when connecting apps like WeChat that have no open interface, one member's rule is to go through an API or bot if one exists, with UIA (UI Automation) as the last resort〔2026-10-13-daily#8〕.
 - **Watch for enterprise policies**: starting with VS Code version 116, enterprises can configure MCP to be turned off; entry points independent of VS Code are not affected〔2026-05-12-daily#13〕.

@@ -3,7 +3,7 @@ layout: wiki
 title: 逆向工程
 wiki_id: reverse-engineering
 kind: concept
-updated: 2026-11-15
+updated: 2026-11-17
 permalink: /wiki/reverse-engineering/
 ---
 
@@ -31,13 +31,13 @@ permalink: /wiki/reverse-engineering/
 | 某网站反爬组件 | 8 月中 | 据 @细心的熊猫 说，本地 [Qwen 3.8]({{ '/wiki/qwen/' | relative_url }})-27B 花约 1 亿 token 攻破，Claude 从未成功〔2026-08-19-daily#3〕 |
 | 自用设备的安卓 App | 8 月 | 一位群友用 reverse-skill 逆向一个 Flutter App，初步效果不错，复杂场景待验证〔2026-08-03-daily#9〕 |
 | Switch 2 越狱（公开文章） | 10 月 | 交给 [Codex]({{ '/wiki/codex/' | relative_url }}) 的代码执行目标没成功，越狱本身约两周；一天内 vibe coded 的是游戏 mod〔2026-10-22-daily#7〕 |
-| 老游戏《阿玛迪斯战记》重写进 Unity | 11 月 14–15 日 | [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 半小时做出可通关的第一章，但动画叠加和音频对不上〔2026-11-15-daily#4〕 |
+| 老游戏《阿玛迪斯战记》重写进 Unity | 11 月中 | [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 半小时做出可通关的第一章，但动画叠加和音频对不上〔2026-11-15-daily#4〕；两三天后做复刻的群友说整个游戏已重做完〔2026-11-17-daily#11〕 |
 
 几个需要打折扣的地方：
 
 - **Agent 可能虚报突破**：Switch 2 那篇文章里，Codex 曾宣称拿到了原生控制流劫持，实际只是替换了 JavaScript 函数对象，无法推广〔2026-10-22-daily#7〕。
 - **「一句话复刻」有前提**：B 站用 Astra「一句话」还原《东方风神录》的案例，有群友细看后指出 AI 参考了一个开源的同系列引擎逆向，而且这一系列不少作品早在 AI 之前就被反编译到逐字节一致〔2026-10-10-daily#5〕。
-- **有些模型会拒绝**：@飘逸的浣熊 说 [Fable]({{ '/wiki/fable-5/' | relative_url }}) 拒绝协助提取微信密钥，Opus 4.8 则可以做，因为别人已经写好了教程〔2026-08-04-daily#5〕。
+- **有些模型会拒绝（8 月）**：@飘逸的浣熊 说 [Fable]({{ '/wiki/fable-5/' | relative_url }}) 拒绝协助提取微信密钥，Opus 4.8 则可以做，因为别人已经写好了教程〔2026-08-04-daily#5〕。
 
 ### 为什么有的成、有的不成：反馈信号
 
@@ -153,4 +153,4 @@ permalink: /wiki/reverse-engineering/
 | 2026 年 8 月 | 群里转来 reverse-skill 和 AI + Frida 提取微信密钥的笔记；开源解密工具被下架；闭源推理链提取研究〔2026-08-03-daily#9〕〔2026-08-04-daily#5〕〔2026-08-09-daily#1〕〔2026-08-11-daily#1〕 |
 | 2026 年 9 月 | 公开招聘破解注册限制、对抗设备指纹的「情报工程师」〔2026-09-13-daily#5〕 |
 | 2026 年 10 月 | REA 把 Hopper、Ghidra、IDA 接进 agent；AI 复刻老游戏和硬件逆向的成败讨论集中出现〔2026-10-22-daily#6〕〔2026-10-10-daily#5〕〔2026-10-17-daily#6〕 |
-| 2026 年 11 月 | 群里贴出 Claude Code 后台推测执行的源码分析；Astra 半小时复刻出老游戏第一章，完整复刻仍卡在动画和音频〔2026-11-09-daily#7〕〔2026-11-15-daily#4〕 |
+| 2026 年 11 月 | 群里贴出 Claude Code 后台推测执行的源码分析；Astra 半小时复刻出老游戏第一章，两三天后做复刻的群友说整个游戏已重做完〔2026-11-09-daily#7〕〔2026-11-15-daily#4〕〔2026-11-17-daily#11〕 |

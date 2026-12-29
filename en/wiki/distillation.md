@@ -55,7 +55,7 @@ The countermeasures mentioned in the digests are mostly Anthropic's. Some are ab
 | Measure | When | What it does | Source and caveats |
 |---|---|---|---|
 | Hidden fingerprints and steganographic markers | Started in March, rollback promised on July 1 | An Anthropic product lead said this was an experiment against reseller abuse and distillation attacks, and that stronger mitigations had been deployed 〔2026-07-01-daily#4〕 | Official response on X; for the full story see [Claude Account Bans]({{ '/wiki/claude-ban/' | relative_url }}) |
-| Thinking-block consistency check | Applies first to API accounts created after August 31 | Returned thinking blocks must exactly match the original system prompt, tools and history, or the request errors out or the blocks are silently dropped; this shuts the route of coaxing the model into spitting out its encrypted reasoning 〔2026-09-05-daily#8〕 | One news report; older accounts not affected for now; a side effect is a higher cache hit rate |
+| Thinking-block consistency check | Applies first to API accounts created after August 31 | Returned thinking blocks must exactly match the original system prompt, tools and history, or the request errors out or the blocks are silently dropped; this shuts the route of coaxing the model into spitting out its encrypted reasoning 〔2026-09-05-daily#8〕 | One news report; at the time of the report older accounts were not yet affected, and it said the check would later extend to all accounts; a side effect is a higher cache hit rate |
 | Three lines of defense | A summary from mid-September | Classifiers that detect chain-of-thought extraction; hiding or compressing the chain of thought; detecting overlap between outputs and the chain of thought 〔2026-09-16-daily#8〕 | Interview with security researcher Liu Yi |
 | Billed even when refused | October 13 | Requests judged to be "copying homework" are refused but the API fee is still charged, so distillation scripts burn money for nothing 〔2026-10-13-daily#4〕 | A tweet's retelling of an Anthropic article; the group did not dig into the original |
 
@@ -75,7 +75,6 @@ Several members lean toward "you can't": outside users have a hard time telling,
 - **Asking "who are you" doesn't tell you anything**: @Big Day in the Group argued that identity usually isn't trained into the model but set by the system prompt at serving time, so random answers are normal when there's no such prompt. A distiller can also choose what to distill and wouldn't spend money distilling "who are you" 〔2026-07-18-daily#2〕. He added that open and closed models from every vendor show identity confusion, and that more accusations might actually push vendors to train an identity in for PR reasons 〔2026-07-18-daily#2〕.
 - **Writing style is just a gut feeling**: one member felt Kimi K2.5 and K2.6 have "a Claude flavor", and that since Chinese models "started distilling hard", only DeepSeek still has its own Chinese writing style 〔2026-07-16-daily#4〕. The same day another member said half-jokingly that GPT used to be almost the only model that mixed Chinese, Japanese and Korean characters, and now GPT has lost that habit while other models have picked it up 〔2026-07-16-daily#4〕.
 - **[Benchmarks]({{ '/wiki/benchmark/' | relative_url }}) don't support "pure distillation"**: one member said Kimi scored several points higher than [Opus]({{ '/wiki/claude-opus/' | relative_url }}) on their private test set, and "pure distillation would have a hard time reaching this score and this level". Gaming a test set isn't cheap either: one run of 100 questions on Opus costs several thousand dollars 〔2026-07-21-daily#2〕.
-- **Even the platform side only has attribution**: the interview mentioned above holds that even Anthropic's detection can only provide evidence from the platform's side 〔2026-09-16-daily#8〕.
 
 ### Chinese vendors' stance and practice are shifting
 
@@ -95,7 +94,6 @@ The same industry analysis cited MiniMax as a case of falling behind, on the gro
 |---|---|---|---|
 | 25,000 accounts | Number of accounts the Alibaba-linked party reportedly used to mine Claude | Early July | 〔2026-07-01-daily#4〕 |
 | 151 million+ | Alibaba's distillation interaction volume per the September report, the highest of the seven | May–July | 〔2026-09-10-daily#2〕 |
-| Hundreds of thousands | The level that call volume from Chinese sources has supposedly dropped to, per the industry analysis citing Anthropic data (inconsistent with the September report's figures) | September | 〔2026-09-20-daily#8〕 |
 | ¥800–1000 | Reported price data companies charge for one long-horizon task chain of thought | September | 〔2026-09-16-daily#8〕 |
 | Several thousand dollars | Cost of one 100-question evaluation run on Opus | July | 〔2026-07-21-daily#2〕 |
 | 25–50K × 16 months | Monthly salary range (RMB) times 16 months' pay a year for Alibaba's "intelligence engineer", per the job-posting screenshot | September | 〔2026-09-13-daily#5〕 |

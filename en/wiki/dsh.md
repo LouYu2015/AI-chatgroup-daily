@@ -7,16 +7,16 @@ updated: 2026-11-14
 permalink: /wiki/dsh/
 ---
 
-DSH (DeepSeek Harness) is an agent harness open-sourced by DeepSeek itself. Its core idea is "everything is a plugin": built-in capabilities such as goal, tmux, subagent, web, todo and workflow are all organized as plugins, and even the agent loop itself can be swapped out at runtime〔2026-08-13-daily#1〕〔2026-08-13-daily#2〕. It launched as a developer preview on August 13, 2026, and the group started trying it the same day〔2026-08-13-daily#1〕. From late August into early September, two or three members paired it with [DeepSeek]({{ '/wiki/deepseek/' | relative_url }}) V4 Flash as their main setup, and for a while it felt better to them than [Codex]({{ '/wiki/codex/' | relative_url }}) + [Sol]({{ '/wiki/gpt-sol/' | relative_url }}). Others complained that results came slowly, that they couldn't keep up with the releases, or used it only for simple tasks〔2026-09-01-daily#1〕〔2026-09-03-daily#8〕. As of November 2026 opinion is split: some still use it to run [local models]({{ '/wiki/local-inference/' | relative_url }}), while others find Pi more rigorous or simply call DSH "real garbage"〔2026-10-25-daily#2〕. DeepSeek has open-sourced a Super-agent prototype〔2026-10-31-daily#1〕 and, according to a member relaying the news, is preparing a plugin marketplace〔2026-10-01-daily#4〕.
+DSH (DeepSeek Harness) is an agent harness open-sourced by DeepSeek itself. Its core idea is "everything is a plugin": built-in capabilities such as goal, tmux, subagent, web, todo and workflow are all organized as plugins, and even the agent loop itself can be swapped out at runtime〔2026-08-13-daily#1〕〔2026-08-13-daily#2〕. It launched as a developer preview on August 13, 2026, and the group started trying it the same day〔2026-08-13-daily#1〕. From late August into early September, two or three members paired it with [DeepSeek]({{ '/wiki/deepseek/' | relative_url }}) V4 Flash as their main setup, and for a while it felt better to them than [Codex]({{ '/wiki/codex/' | relative_url }}) + [Sol]({{ '/wiki/gpt-sol/' | relative_url }}). Others complained that results came slowly, that they couldn't keep up with the releases, or used it only for simple tasks〔2026-09-01-daily#1〕〔2026-09-03-daily#8〕. As of November 2026 opinion is split: some still use it to run [local models]({{ '/wiki/local-inference/' | relative_url }}), while others find Pi more rigorous or simply call DSH "real garbage"〔2026-10-25-daily#2〕. DeepSeek has open-sourced a Super-agent prototype〔2026-10-31-daily#1〕, and in early October a member relayed that it was preparing a plugin marketplace〔2026-10-01-daily#4〕.
 
 | Item | Details |
 |---|---|
 | Developer | DeepSeek, open source in a [GitHub repository](https://github.com/deepseek-ai/deepseek-harness)〔2026-08-13-daily#1〕 |
 | First discussed in the group | August 12, 2026 (screenshots from the closed-beta group)〔2026-08-12-daily#5〕 |
 | Cost of entry | No subscription; pay per API usage. Local models also work〔2026-09-01-daily#2〕〔2026-08-17-daily#3〕 |
-| How the group uses it | With V4 Flash for long-running tasks; with a local [Qwen 3.8]({{ '/wiki/qwen/' | relative_url }}) for overnight jobs〔2026-09-01-daily#1〕〔2026-08-18-daily#4〕 |
+| How the group uses it | From late August to early September, with V4 Flash for long-running tasks; with a local [Qwen 3.8]({{ '/wiki/qwen/' | relative_url }}) for overnight jobs〔2026-09-01-daily#1〕〔2026-08-18-daily#4〕 |
 | Main complaints | Too many releases and breaking changes; tool ecosystem not as mature as Codex's〔2026-09-03-daily#8〕〔2026-09-12-daily#11〕 |
-| Current status | On version 0.2.x; Super-agent prototype open-sourced; plugin marketplace reportedly in preparation (per a member)〔2026-10-17-daily#1〕〔2026-10-01-daily#4〕〔2026-10-31-daily#1〕 |
+| Current status | On version 0.2.x in October, with a plugin marketplace reportedly in preparation (per a member); Super-agent prototype open-sourced at the end of the month〔2026-10-17-daily#1〕〔2026-10-01-daily#4〕〔2026-10-31-daily#1〕 |
 
 ## What it is
 
@@ -47,7 +47,7 @@ DSH iterated fast after launch. On September 3 a member put it as "17 releases i
 
 Other official moves in the same period:
 
-- **Search API**: from October 17, calls to the DeepSeek API from DSH, [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) or Codex automatically trigger server-side search. It was free at first, with per-call billing (¥5 per 1,000 calls) from November 1〔2026-10-17-daily#1〕.
+- **Search API**: from October 17, calls to the DeepSeek API from DSH, [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) or Codex automatically trigger server-side search. DeepSeek's plan at the time was per-call billing (¥5 per 1,000 calls) from November 1, and no charge before that〔2026-10-17-daily#1〕.
 - **Plugin marketplace**: on October 1 a member relayed that DeepSeek is preparing a plugin marketplace, which it called "the embryo of an AiOS"〔2026-10-01-daily#4〕.
 - **Super-agent prototype**: on October 31 the DSH team published a [Super-agent design article](https://mp.weixin.qq.com/s/zoS7GlReWPhfCjENGxXCdg) and open-sourced [dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype). A persistent Router only dispatches work and has no Bash access, while isolated Workers do the work concurrently. Under a synthetic load, p95 completion time was 15.7 minutes, versus 29.5 minutes for a single session with subagents. The team stated that this is research code, not a product〔2026-10-31-daily#1〕. The asynchronous ReAct loop described in the article is already implemented in the harness but not yet on by default〔2026-10-31-daily#1〕.
 - **Bilibili account**: around November 2, DeepSeek Harness opened an account on Bilibili (a Chinese video site); its first video got 47,000 views〔2026-11-02-daily#10〕.
@@ -93,7 +93,7 @@ One member uses DSH as the harness for local models:
 | Claude Code / Codex / [OpenCode]({{ '/wiki/opencode/' | relative_url }}) | One member mainly uses these three, on the view that tools with the most users and the longest iteration are the ones that work well; DSH only gets simple jobs like second-pass checks〔2026-09-03-daily#8〕 |
 | OpenCode | One member mixes DSH and OpenCode as harnesses〔2026-09-02-daily#4〕, and wrote a shim that translates DSH's Web API into OpenCode's format〔2026-08-26-daily#10〕 |
 | Claude Code mods | Some members felt mods have a DSH flavor; one analysis held that mods are just one step away from DSH's approach〔2026-10-08-daily#9〕 |
-| Pi | See the table above: one member considers Pi more rigorous〔2026-10-25-daily#2〕; someone else said they would switch over from Pi once DSH stabilizes〔2026-08-17-daily#3〕 |
+| Pi | In August someone said they would switch over from Pi once DSH stabilizes〔2026-08-17-daily#3〕; in October someone considered Pi more rigorous〔2026-10-25-daily#2〕, see "Current verdict" |
 
 For more side-by-side comparisons, see [Coding Agents]({{ '/wiki/coding-agents/' | relative_url }}).
 
@@ -156,5 +156,5 @@ On September 1, while discussing whether V4 Flash beats Sol, one member suggeste
 |---|---|
 | 2026-08 | Open-sourced on the 13th, with community plugins, architecture debates and a security audit the same day〔2026-08-13-daily#1〕〔2026-08-13-daily#4〕; local Qwen ran overnight jobs in DSH〔2026-08-18-daily#4〕 |
 | 2026-09 | Early in the month several members used DSH + V4 Flash instead of Codex for real work〔2026-09-01-daily#1〕; others paused because of breaking changes〔2026-09-03-daily#8〕 |
-| 2026-10 | DeepSeek reportedly preparing a plugin marketplace, per a member〔2026-10-01-daily#4〕; a member found Pi more rigorous than DSH〔2026-10-25-daily#2〕; Super-agent prototype open-sourced on the 31st〔2026-10-31-daily#1〕 |
+| 2026-10 | DeepSeek reportedly preparing a plugin marketplace, per a member〔2026-10-01-daily#4〕; Super-agent prototype open-sourced on the 31st〔2026-10-31-daily#1〕 |
 | 2026-11 | Joined Bilibili〔2026-11-02-daily#10〕; community plugins kept appearing〔2026-11-06-daily#9〕 |

@@ -49,7 +49,7 @@ permalink: /wiki/jev/
 | 营销 | 「教科书级别的包装和 marketing 推流（褒义）」〔2026-09-21-daily#1〕；「养活了不少自媒体」〔2026-10-10-daily#11〕 | 9–10 月 |
 | 前景 | 「被 frontier labs 和 open weights 两面夹击」〔2026-10-02-daily#5〕 | 10 月初 |
 
-10 月中旬也有正面声音：@细心的熊猫 把驱动本地微信的视觉模型换成 Jev 后，晒出 40,015 token 只花 $0.0016，改口「jev 真香」〔2026-10-20-daily#5〕。11 月 Jev 还被用在一款本地知识库工具里，两位群友认为那只是 BM25 检索后面接一个快速 LLM 判断〔2026-11-10-daily#8〕。
+10 月中旬也有正面声音：@细心的熊猫 把驱动本地微信的视觉模型换成 Jev 后，改口「jev 真香」〔2026-10-20-daily#5〕。11 月 Jev 还被用在一款本地知识库工具里，两位群友认为那只是 BM25 检索后面接一个快速 LLM 判断〔2026-11-10-daily#8〕。
 
 ## 群里怎么用
 
@@ -135,12 +135,11 @@ permalink: /wiki/jev/
 
 ## 实用技巧与坑
 
-- **先试开源模型直读概率**：9 月下旬的社区 Jev Bench 里，不微调、直接读 token 概率的 reflex-27b（Qwen 3.8 27B）准确率 76%，略高于 Jev 的 74%〔2026-09-21-daily#1〕；冻结的 Qwen3.5-4B 一致率 84.5%，比 Jev 低 3.8 个百分点，但延迟可以做得更低〔2026-09-19-daily#1〕。
+- **先试开源模型直读概率**：一份社区评测里，不微调、直接读 token 概率的 reflex-27b（Qwen 3.8 27B）准确率略高于 Jev〔2026-09-21-daily#1〕；冻结的 Qwen3.5-4B 一致率略低于 Jev；另一个项目在浏览器里跑 0.8B Qwen，延迟比 Jev API 低〔2026-09-19-daily#1〕。数字见上方实测表。
 - **一次 prefill 取所有选项概率**：吃豆人实验每步只做一次 prefill，而不是逐个选项请求〔2026-09-30-daily#7〕。
 - **要更高精度就蒸馏**：用搜索 oracle 标注数据蒸馏 0.8B，效果超过 4B 现成模型；训练需 CUDA GPU，推理用 Ollama 即可〔2026-09-30-daily#7〕。
 - **审查开源复刻的实现**：9 月的复刻里有的只是把问题做成选择题读 logits，有的 README 写明只复现接口，有的是 NLI 三分类 cross-encoder；[NanoJev](https://github.com/TianyuCodings/NanoJev)（Qwen3-0.6B + decision heads）被认为最接近 Jev 架构〔2026-09-18-daily#1〕。
 - **看游戏演示先看源码**：社区的高分项目多由程序算好答案〔2026-09-21-daily#3〕。
-- **把中间概率当「不确定」**：官方建议 0.30–0.70 转人工〔2026-09-19-daily#1〕。
 - **别让它聊天**：Jev 每次只预测一个 token，有人在 X 上让它逐 token 聊天，速度极慢，还自称 Qwen〔2026-09-24-daily#2〕。
 - **国内调用**：9 月可走 [OpenRouter 端点](https://openrouter.ai/typesafe/jev-1.13)〔2026-09-19-daily#1〕；官方文档见 [docs.typesafe.ai](https://docs.typesafe.ai/introduction)〔2026-10-20-daily#5〕。
 

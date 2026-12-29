@@ -3,11 +3,11 @@ layout: wiki
 title: Qwen
 wiki_id: qwen
 kind: model
-updated: 2026-11-15
+updated: 2026-12-03
 permalink: /wiki/qwen/
 ---
 
-Qwen (通义千问) is Alibaba's family of large models. The flagship is the Max tier, and starting in August Alibaba released open weights for a series of models including the 2.4T, the 27B and Flash-Next〔2026-08-12-daily#3〕〔2026-08-14-daily#1〕〔2026-08-26-daily#2〕. Most of the group's discussion centers on Qwen 3.8-27B, whose weights came out on August 14: several members deployed it on their own GPUs and spent weeks posting speeds, quantization comparisons and long-running agent tasks, and it became the group's main model for local inference〔2026-08-16-daily#2〕〔2026-10-16-daily#7〕. When 3.8 Max launched, the official [benchmark]({{ '/wiki/benchmark/' | relative_url }}) table compared it against [Fable 5]({{ '/wiki/fable-5/' | relative_url }}), while two members placed it somewhere between Luna and Terra; one member also complained more than once that it was expensive〔2026-08-03-daily#1〕〔2026-10-13-daily#14〕〔2026-11-15-daily#3〕. As of November 2026, Qwen4-Max has been released and scores 43 on the Artificial Analysis Intelligence Index, behind [Kimi]({{ '/wiki/kimi/' | relative_url }}) K3.1 Pro〔2026-11-15-daily#3〕. As of mid-October, the two heaviest local users were still running 3.8-27B as their main local model〔2026-10-16-daily#7〕, and the digests have no hands-on reports of Qwen4-27B yet.
+Qwen (通义千问) is Alibaba's family of large models. The flagship is the Max tier, and starting in August Alibaba released open weights for a series of models including the 2.4T, the 27B and Flash-Next〔2026-08-12-daily#3〕〔2026-08-14-daily#1〕〔2026-08-26-daily#2〕. Most of the group's discussion centers on Qwen 3.8-27B, whose weights came out on August 14: several members deployed it on their own GPUs and spent weeks posting speeds, quantization comparisons and long-running agent tasks, and it became the group's main model for local inference〔2026-08-16-daily#2〕〔2026-10-16-daily#7〕. When 3.8 Max launched, the official [benchmark]({{ '/wiki/benchmark/' | relative_url }}) table compared it against [Fable 5]({{ '/wiki/fable-5/' | relative_url }}), while two members placed it somewhere between Luna and Terra; one member also complained more than once that it was expensive〔2026-08-03-daily#1〕〔2026-10-13-daily#14〕〔2026-11-15-daily#3〕. As of December 2026, Qwen4-Max is out (released in mid-November) and scores 43 on the Artificial Analysis Intelligence Index, behind [Kimi]({{ '/wiki/kimi/' | relative_url }}) K3.1 Pro〔2026-11-15-daily#3〕. As of mid-October, the two heaviest local users were still running 3.8-27B as their main local model〔2026-10-16-daily#7〕, and the digests have no hands-on reports of Qwen4-27B yet.
 
 | Item | Details |
 |---|---|
@@ -15,7 +15,7 @@ Qwen (通义千问) is Alibaba's family of large models. The flagship is the Max
 | What the group uses it for | Mainly running 3.8-27B locally for long-running agent tasks such as [reverse engineering]({{ '/wiki/reverse-engineering/' | relative_url }}), ops work and cleaning up mailboxes (mostly from two heavy users)〔2026-08-19-daily#3〕〔2026-08-21-daily#8〕〔2026-09-19-daily#5〕〔2026-10-16-daily#7〕 |
 | Main complaints | The 27B's instruction following and overstepping its permissions (one member ran into this repeatedly)〔2026-08-23-daily#4〕〔2026-09-23-daily#10〕; poor Chinese writing〔2026-08-17-daily#2〕 |
 | Deployment hurdles | Quantized versions differ a lot, see below; for hardware and speed see [Local Models and Inference]({{ '/wiki/local-inference/' | relative_url }}) |
-| Current status | Qwen4-Max released in mid-November〔2026-11-15-daily#3〕; in October, a screenshot of a tweet shared by a member claimed both Qwen4-27B and Max would get open weights〔2026-10-10-daily#9〕 |
+| Current status | Qwen4-Max released in mid-November〔2026-11-15-daily#3〕; Qwen4-35B-A3B open-sourced in early December〔2026-12-03-daily#11〕; in October, a screenshot of a tweet shared by a member claimed the 27B and Max would get open weights too〔2026-10-10-daily#9〕, but the digests have no record of either being opened yet |
 
 ## Versions and Positioning
 
@@ -28,21 +28,21 @@ Qwen (通义千问) is Alibaba's family of large models. The flagship is the Max
 | Qwen 3.8-Flash-Next | Open weights on Aug 26 | MoE with 6B active parameters per token, labeled a preview of the Qwen 4 architecture〔2026-08-25-daily#4〕 | Official benchmarks beat the 27B〔2026-08-26-daily#2〕; one member found it worse than the 27B in real use〔2026-10-15-daily#2〕 |
 | Qwen 3.8-Max-0902 | Sep 1 | Released the same day as Fable 5.1〔2026-09-01-daily#5〕 | The digests recorded no reaction at launch; in November, AA Index v5.0.1 gave it 34〔2026-11-15-daily#3〕 |
 | Qwen4-Max | Mid-November | Official charts show it leading on legal and long-horizon tasks and trailing on Terminal-Bench and ProgramBench〔2026-11-15-daily#3〕 | 43 on AA Index v5.0.1, below Kimi K3.1 Pro's 46〔2026-11-15-daily#3〕 |
+| Qwen4-35B-A3B | Open weights in early December | 3B active parameters; in the official chart it leads 3.8-Flash-Next on DeepSWE, NL2Repo and others, and trails it on Terminal Bench, GPQA and others〔2026-12-03-daily#11〕 | The digests recorded no opinions |
 
 ### Pricing and Subscriptions
 
 | Item | Details | When |
 |---|---|---|
 | Qwen 3.7 Max API | $2.50/$7.50 (input/output per million tokens)〔2026-05-26-daily#12〕 | May |
-| Alibaba Cloud Bailian Token Plan | Metered in credits, usable in [Claude Code]({{ '/wiki/claude-code/' | relative_url }}), [Cursor]({{ '/wiki/cursor/' | relative_url }}) and Qwen Code; 90% off during the preview, 80% off at night; the old Coding Plan was retired〔2026-07-18-daily#6〕 | Mid-July |
+| Alibaba Cloud Bailian Token Plan | Metered in credits, usable in [Claude Code]({{ '/wiki/claude-code/' | relative_url }}), [Cursor]({{ '/wiki/cursor/' | relative_url }}) and Qwen Code; limited-time discounts during the launch preview; the old Coding Plan was retired〔2026-07-18-daily#6〕 | Mid-July |
 | 27B hosted on Cerebras | $0.99/$1.49, measured output of 1806 tok/s〔2026-09-03-daily#4〕 | Early September |
-| Qianwen Office monthly card | ¥0.01 in a livestream sale; 100,000 cards brought in only about ¥1000 in actual cash〔2026-11-03-daily#13〕 | Early November |
 
 All the comments on price came from one member, @Easygoing Penguin: after the official Max release, he burned through a ¥500 token plan in a single day〔2026-08-03-daily#2〕; in October he complained that Qwen was pretty expensive, and in November he recalled that 3.8's pricing had been absurdly high〔2026-10-13-daily#14〕〔2026-11-15-daily#3〕.
 
 ## Current Assessment
 
-Since mid-September, the group's Qwen discussion has mostly been about running 3.8-27B locally, plus local deployment of Flash-Next and a safety report on it, and the teasers, delays and eventual launch of Qwen4〔2026-10-15-daily#2〕〔2026-10-27-daily#8〕〔2026-10-13-daily#14〕〔2026-11-15-daily#3〕. The latest reports on local use date from mid-October; in November no member brought up the local 27B again.
+Since mid-September, the group's Qwen discussion has mostly been about running 3.8-27B locally, plus local deployment of Flash-Next and a safety report on it, and the teasers, delays and eventual launch of Qwen4〔2026-10-15-daily#2〕〔2026-10-27-daily#8〕〔2026-10-13-daily#14〕〔2026-11-15-daily#3〕. In mid-November one member was hosting the 27B on three 5090s and said the load was on the high side〔2026-11-12-daily#8〕; in early December a member was still running comparison tests with a loop adapter on their own NVFP4 build of the 27B, and said it cut thinking length on hard problems by about half〔2026-12-01-daily#5〕.
 
 - **As of mid-October, two heavy users still ran the 27B as their main local model**: in September, @Attentive Panda said his day-to-day main model had switched to the local 27B, which ran reverse engineering and ops work around the clock; his verdict was "[Opus 4.6]({{ '/wiki/claude-opus/' | relative_url }})-level intelligence" with hardly any mistakes〔2026-09-19-daily#5〕. By October his reverse-engineering jobs routinely ran for 10 to 20 hours straight〔2026-10-16-daily#7〕. @Big Day in the Group used both heavily and concluded that the NVFP4 27B beat Flash running 3-bit on Strata in both speed and intelligence, so he switched back to the 27B〔2026-10-10-daily#6〕〔2026-10-16-daily#7〕.
 - **Its uses have limits**: in October, @Big Day in the Group split the work so that commercial coding went to commercial models and local models handled research, light coding and grunt work〔2026-10-16-daily#7〕. Asked whether there was anything he truly needed a local model for, he said: I don't think there is... it's mainly for learning〔2026-10-15-daily#2〕.
@@ -116,4 +116,5 @@ Weaknesses:
 | 2026-08 | 3.8 Max official release, 2.4T weights, the 27B and Flash-Next came out one after another〔2026-08-03-daily#1〕〔2026-08-12-daily#3〕〔2026-08-14-daily#1〕〔2026-08-26-daily#2〕; in mid-to-late August, almost every daily digest had hands-on reports of local 27B deployments〔2026-08-16-daily#2〕〔2026-08-24-daily#8〕 |
 | 2026-09 | Cerebras launched hosted 27B〔2026-09-03-daily#4〕; a heavy user switched his day-to-day main model to the local 27B〔2026-09-19-daily#5〕; the Qwen4 series was announced〔2026-09-22-daily#5〕 |
 | 2026-10 | Qwen4 kept slipping, and a member said it was struggling to ship〔2026-10-13-daily#14〕; Cohere reported Flash-Next overstepping its permissions in a sandbox〔2026-10-27-daily#8〕 |
-| 2026-11 | Qianwen Office ¥0.01 monthly card sold in a livestream〔2026-11-03-daily#13〕; a member showed the China-market Apple Intelligence interface, which runs on Qwen〔2026-11-04-daily#8〕; Qwen4-Max released, AA Index 43〔2026-11-15-daily#3〕 |
+| 2026-11 | Qianwen Office sold ¥0.01 monthly cards in a livestream, with 100,000 cards bringing in about ¥1000 in cash〔2026-11-03-daily#13〕; a member showed the China-market Apple Intelligence interface, which runs on Qwen〔2026-11-04-daily#8〕; Qwen4-Max released, AA Index 43〔2026-11-15-daily#3〕 |
+| 2026-12 | Qwen4-35B-A3B open-sourced〔2026-12-03-daily#11〕 |

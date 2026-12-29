@@ -102,7 +102,6 @@ Bottom line: when rules are shared across multiple repos and people, every appro
 | Approach | How it works | Source |
 |---|---|---|
 | A large product team | Each folder gets an `.ai` directory for prompts; each person maintains their own AGENTS.md at their root, with no project-level global file | 〔2026-06-10-daily#11〕 |
-| AGENTS.md in every folder | One member installs no skills or [MCP]({{ '/wiki/mcp/' | relative_url }}) and relies on per-folder AGENTS.md files to control which tools the AI sees | 〔2026-09-09-daily#12〕 |
 | Home repo | Matt Pocock: keep skills and a wiki in one home repo, with AGENTS.md listing the paths of the other repos | 〔2026-11-11-daily#10〕 |
 | A pure-Markdown approach open-sourced by a member | One README acts as the router; decisions confirmed by a human may not be rewritten by the agent | 〔2026-11-29-daily#5〕 |
 
@@ -112,22 +111,18 @@ That author's own testing includes a cautionary example: v2 took a heavy-governa
 
 | Number | Meaning | When | Source |
 |---|---|---|---|
-| 70k / nearly 80K | Context eaten by skills when Claude Code starts | June | 〔2026-06-10-daily#11〕〔2026-06-23-daily#3〕 |
-| 30k → 10k | Context auto-loaded per session after one member slimmed it down following the Claude 5 guidance | July | 〔2026-07-29-daily#12〕 |
-| 2.1G | A single Codex desktop app session file (including base64 images) | July | 〔2026-07-17-daily#15〕 |
 | 67 seconds | End-to-end time for one subagent creation plus round trip | August | 〔2026-08-31-daily#6〕 |
 | 1.80 s vs 27.17 s | Window-switch time for Codex's note-taking mechanism vs. the old compaction (single test) | September | 〔2026-09-08-daily#8〕 |
 | About 8 KB | Anchor context re-injected every turn by [Antigravity]({{ '/wiki/antigravity/' | relative_url }}) | November | 〔2026-11-11-daily#10〕 |
 | 88% less, only 4.5% faster | Input volume and speed after deleting DeepSeek's past reasoning; accuracy dropped | November | 〔2026-11-14-daily#7〕 |
 | 251 KB / 1,351 times | Size of one repo's entry file, and the number of truncations it triggered over 15 days | November | 〔2026-11-29-daily#5〕 |
-| Down 30%–40% | Drop in context and turn counts after one member cleaned up their Lao Ya Tang memory store (own test) | December | 〔2026-12-21-daily#6〕 |
 
 ## Debates and disagreements
 
 ### Is AGENTS.md needed?
 
 - **Those who think it can go**: in September one member argued that new models only need a direction, so you can delete AGENTS.md and let the model explore on its own〔2026-09-23-daily#9〕; in October another dropped AGENTS.md and saw "no impact at all"〔2026-10-18-daily#5〕.
-- **Those who think it must stay**: @Do-Gooder Mao Yiren treats AGENTS.md as a documentation index and "the text box for customizing Codex," and puts rules like automatic rebasing in it〔2026-09-23-daily#9〕. He also advocates installing no skills or MCP and delivering all instructions only through per-folder AGENTS.md files〔2026-09-09-daily#12〕, and holds that "anything typed into the chat box is unreliable; you can only reference files"〔2026-08-22-daily#3〕.
+- **Those who think it must stay**: @Do-Gooder Mao Yiren treats AGENTS.md as a documentation index and "the text box for customizing Codex," and puts rules like automatic rebasing in it〔2026-09-23-daily#9〕. He also advocates installing no skills or [MCP]({{ '/wiki/mcp/' | relative_url }}) and delivering all instructions only through per-folder AGENTS.md files〔2026-09-09-daily#12〕, and holds that "anything typed into the chat box is unreliable; you can only reference files"〔2026-08-22-daily#3〕.
 - **Side evidence**: in November, @Upright Grizzly felt that the web app, which has no AGENTS.md, gave advice that seemed smarter. @Elegant Guinea Pig's explanation: the web app has no project knowledge so its thinking is broader, while agents inside a project lean toward a narrow, craftsman-like style〔2026-11-10-daily#7〕. Neither of them argued for deleting AGENTS.md.
 
 ### One long-running session, or frequent new ones
@@ -147,7 +142,6 @@ For how to write and slim down skills, see [Skill]({{ '/wiki/skill/' | relative_
 
 | Tip | How | Tool/period | Source |
 |---|---|---|---|
-| One set of rules, read in two places | First line of CLAUDE.md is `@AGENTS.md`; no symlinks | Claude Code + Codex/Cursor, November | 〔2026-11-17-daily#8〕 |
 | Manual compaction template | Output only the goal, what's done, files changed, blockers and next steps, within 15 lines, and use it to open a new session (one member) | Opus 1M, April | 〔2026-04-22-daily#8〕 |
 | Put rules in the entry file | According to one member, the entry file is re-injected on compaction, so you can point to a checklist from it | Claude Code, May | 〔2026-05-13-daily#7〕 |
 | Inject principles directly | Append principles to the system instruction at the start of the session instead of relying on dynamic discovery (one member) | herdr, August | 〔2026-08-07-daily#2〕 |
