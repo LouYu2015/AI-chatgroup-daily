@@ -3,7 +3,7 @@ layout: wiki
 title: 开源与国产模型
 wiki_id: open-models
 kind: hub
-updated: 2026-12-14
+updated: 2026-12-21
 permalink: /wiki/open-models/
 ---
 
@@ -62,6 +62,11 @@ permalink: /wiki/open-models/
 - **差距更大、在拉大的一方**：另一位认为国产落后 [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) 半年以上，并觉得差距在拉大；还有群友把差距归到 Anthropic 在数据上的投入〔2026-11-15-daily#1〕。
 - **官方自己的说法**：7 月 K3 技术报告承认整体仍落后 [Fable 5]({{ '/wiki/fable-5/' | relative_url }}) 和 GPT-5.6 Sol〔2026-07-29-daily#3〕；发布当天也有群友称它是「开源斩杀线」〔2026-07-16-daily#1〕。
 
+12 月下旬，一位群友问 DeepSeek V4.1 Flash 1214 是不是基本追上 Fable 5 了，两位群友都说「差得远」〔2026-12-21-daily#4〕：
+
+- **差在哪**：一位群友认为追上的只是 agentic use 里执行的部分，原生智能上，卡脖子带来的劣势很明显；提问的群友查过之后也同意，说差距在复杂事务的理解上，DeepSeek 的主要问题是规模不够大，但 1214 只是 Flash，「还是得看看 Pro」〔2026-12-21-daily#4〕。
+- **规模为什么上不去**：一位群友归因于缺卡，觉得明年会更严重；另一位说华为的卡没法训练，提问的群友反驳说现在可以了，真正卡在 HBM 产能，并认为明年 HBM 上量是确定的，华为和长鑫都在爬良率；也有数据一说：提问的群友认为海外模型规模上去后很快会被数据卡住，另一位说参数和数据规模互相制约，不太可能指数发展〔2026-12-21-daily#4〕。
+
 ### 跑分和体感
 
 - **跑分高、体感跟不上**：GLM-5.3-Flash 跑分追平 [Opus 4.8]({{ '/wiki/claude-opus/' | relative_url }})，同期群友嫌极慢、幻觉重〔2026-08-26-daily#1〕；7 月已有群友说国内模型「分数和实际表现有差别」〔2026-07-16-daily#3〕；Qwen 3.8 Max 跑分表对标 Fable 5，一位群友实测后定位在 Luna 到 Terra 之间，另一位判断是 Terra 水平〔2026-08-03-daily#1〕。
@@ -90,3 +95,4 @@ permalink: /wiki/open-models/
 | 2026-09 | DeepSeek 商业上合并 Pro 和 Flash，按 Flash 计费、分峰谷价〔2026-09-10-daily#5〕〔2026-09-08-daily#5〕；Anthropic 红队报告点名 GLM-5.3〔2026-09-29-daily#5〕；一位重度用户把日常主力切到本地 Qwen 27B〔2026-09-19-daily#5〕 |
 | 2026-10 | 一位群友称 Qwen4 和 DeepSeek 新版难产，缺卡是原因之一〔2026-10-13-daily#14〕；DeepSeek 1017 开权重，开源推理框架 DeepInfer〔2026-10-17-daily#1〕〔2026-10-20-daily#1〕；K3.1 Pro 额度消耗异常，官方致歉〔2026-10-25-daily#3〕 |
 | 2026-11 | K3.1 开源〔2026-11-03-daily#11〕；Menlo 报告称美国企业开源模型支出 89% 给了中国模型，其中 Kimi 占 61%，有群友不信 Kimi 这个数〔2026-11-06-daily#4〕；Qwen4-Max 发布，AA 指数低于 K3.1 Pro〔2026-11-15-daily#3〕；GLM-5.4 上线〔2026-11-23-daily#7〕 |
+| 2026-12 | DeepSeek V4.1 Flash 1214 开权重〔2026-12-14-daily#7〕，AA 综合智能指数从 1017 版的 32 升到 41，仍低于 Qwen4-Max 的 43〔2026-12-15-daily#12〕 |

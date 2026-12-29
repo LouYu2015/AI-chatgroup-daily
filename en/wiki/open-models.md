@@ -3,7 +3,7 @@ layout: wiki
 title: Open-Weight and Chinese Models
 wiki_id: open-models
 kind: hub
-updated: 2026-12-14
+updated: 2026-12-21
 permalink: /wiki/open-models/
 ---
 
@@ -62,6 +62,11 @@ In mid-November several members gave conflicting estimates〔2026-11-15-daily#1�
 - **Further behind, and the gap is widening**: another member thinks Chinese models trail [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) by more than six months and that the gap is growing; another attributed the gap to Anthropic's investment in data〔2026-11-15-daily#1〕.
 - **What Moonshot itself says**: in July the K3 technical report admitted that overall it still trails [Fable 5]({{ '/wiki/fable-5/' | relative_url }}) and GPT-5.6 Sol〔2026-07-29-daily#3〕; on launch day a member also called it the "open-source kill line" (gaming slang for the threshold where you can finish off an opponent)〔2026-07-16-daily#1〕.
 
+In late December a member asked whether DeepSeek V4.1 Flash 1214 has basically caught up with Fable 5, and two members both said it is "far behind"〔2026-12-21-daily#4〕:
+
+- **Where the gap is**: one member thinks it has only caught up on the execution part of agentic use, and that on raw intelligence the disadvantage from the chip chokehold is obvious. After looking into it, the member who asked agreed, saying the gap is in understanding complex tasks and DeepSeek's main problem is insufficient scale, but 1214 is only a Flash model: "we'll have to see the Pro"〔2026-12-21-daily#4〕.
+- **Why scale can't grow**: one member blamed the chip shortage and felt it will be worse next year. Another said Huawei's chips can't be used for training; the member who asked countered that they can now, that the real constraint is HBM capacity, and that HBM ramping up next year is a sure thing, with Huawei and CXMT both working on yields. There is also a data explanation: the member who asked thinks that once overseas models scale up they will soon be bottlenecked by data, and another said parameter scale and data scale constrain each other, so exponential growth is unlikely〔2026-12-21-daily#4〕.
+
 ### Benchmarks versus hands-on feel
 
 - **High scores, disappointing in use**: GLM-5.3-Flash matched [Opus 4.8]({{ '/wiki/claude-opus/' | relative_url }}) on benchmarks, while members at the time complained it was extremely slow and hallucinated a lot〔2026-08-26-daily#1〕; back in July a member said Chinese models show "a gap between scores and real performance"〔2026-07-16-daily#3〕; Qwen 3.8 Max's benchmark table put it up against Fable 5, but after testing it one member placed it between Luna and Terra, and another judged it Terra-level〔2026-08-03-daily#1〕.
@@ -90,3 +95,4 @@ In mid-November several members gave conflicting estimates〔2026-11-15-daily#1�
 | 2026-09 | DeepSeek merged Pro and Flash commercially, billing at Flash rates with peak and off-peak pricing〔2026-09-10-daily#5〕〔2026-09-08-daily#5〕; Anthropic's red-team report singled out GLM-5.3〔2026-09-29-daily#5〕; one heavy user switched his everyday main model to a local Qwen 27B〔2026-09-19-daily#5〕 |
 | 2026-10 | One member said Qwen4 and the new DeepSeek were stuck in a difficult birth, partly because of a GPU shortage〔2026-10-13-daily#14〕; DeepSeek 1017 released its weights and open-sourced its inference framework DeepInfer〔2026-10-17-daily#1〕〔2026-10-20-daily#1〕; K3.1 Pro consumed quota abnormally, and Moonshot apologized〔2026-10-25-daily#3〕 |
 | 2026-11 | K3.1 open-sourced〔2026-11-03-daily#11〕; a Menlo report said 89% of US enterprise spending on open models went to Chinese models, 61% of it to Kimi, and a member doubted the Kimi figure〔2026-11-06-daily#4〕; Qwen4-Max released, scoring below K3.1 Pro on the AA index〔2026-11-15-daily#3〕; GLM-5.4 went live〔2026-11-23-daily#7〕 |
+| 2026-12 | DeepSeek V4.1 Flash 1214 released its weights〔2026-12-14-daily#7〕; its AA Intelligence Index rose from the 1017 version's 32 to 41, still below Qwen4-Max's 43〔2026-12-15-daily#12〕 |

@@ -3,7 +3,7 @@ layout: wiki
 title: Harness
 wiki_id: harness
 kind: concept
-updated: 2026-12-10
+updated: 2026-12-27
 permalink: /wiki/harness/
 ---
 
@@ -14,7 +14,7 @@ permalink: /wiki/harness/
 | 换 harness 差多少 | 同一 [Opus 4.7]({{ '/wiki/claude-opus/' | relative_url }}) 在 Cline 和 Claude Code 上差 4.8pp；同一 [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 在两种 ARC-AGI-3 harness 上 62.7% 对 99.9%〔2026-05-16-daily#5〕〔2026-09-03-daily#1〕 |
 | 差不大的地方 | 速度：9 月一次测试里，OpenCode 和 Pi 驱动同一模型，响应差不到 0.23 秒〔2026-09-26-daily#9〕 |
 | 11 月的开放榜单 | 有群友看 FrontierHarness Eval，Codex 暂时领先〔2026-11-12-daily#10〕 |
-| 自研 harness | 7 月有群友劝千万别搞；但也有群友动手做了数学 harness，12 月还有群友为硬表面建模搭了专用 harness〔2026-07-30-daily#16〕〔2026-08-04-daily#10〕〔2026-12-10-daily#7〕 |
+| 自研 harness | 7 月有群友劝千万别搞，12 月又有群友以个人没有测试套件为由劝退；但也有群友动手做了数学 harness，12 月还有群友为硬表面建模搭了专用 harness〔2026-07-30-daily#16〕〔2026-12-27-daily#4〕〔2026-08-04-daily#10〕〔2026-12-10-daily#7〕 |
 | 主要分歧 | 加还是减；通用 harness 有没有未来；harness 有没有粘性 |
 
 ## 核心问题
@@ -54,7 +54,8 @@ permalink: /wiki/harness/
 几个补充：
 
 - **DSH 的结构性赌注**：8 月一篇逐行对照 Codex 的分析文章认为，DSH 唯一的结构性优势是 agent loop 本身是插件、能在运行时整体替换，但作者没找到 MD + CLI 解决不了而 DSH 能解决的日常场景〔2026-08-13-daily#2〕。另一位群友让 AI 读完 DSH、Codex、Claude Code 等源码后的结论是：DSH 在赌 agent 终局是常驻、多会话、会自己改自己的运行时，赌错了就是「纯复杂度税」〔2026-08-13-daily#3〕。
-- **上层编排器**：Orca、Databricks 的 Omnigent 架在多个 harness 之上统一调度〔2026-08-20-daily#2〕〔2026-07-06-daily#3〕。8 月有群友拆 Orca 源码：它用一张注册表为 25 种 agent 声明检测和启动命令、六种提词注入方式，状态探测则要往 Claude、OpenCode、Codex 进程里各装一套不同的探针，维护成本很高〔2026-08-20-daily#2〕；同月有群友试 Orca 几小时后因远程太慢转回 herdr，另一位因它安装时悄悄注入 Claude Code hooks 而卸载〔2026-08-20-daily#3〕。12 月有群友转了桌面应用 OpenBot：把 Codex、Claude Code、Gemini、Grok 等 agent 放进同一个工作区，按团队方式互发消息、移交任务、互相 review，官网称额度用完或 provider 宕机时自动切备用模型，源码公开，但商用要另买许可〔2026-12-04-daily#2〕。一位在做同类系统的群友认为重点不在跨 harness，而在嵌进用户现有工作流、不用再学新界面，现在各家 harness 加进来的复杂度只是过渡形态〔2026-12-04-daily#2〕。
+- **上层编排器**：Orca、Databricks 的 Omnigent 架在多个 harness 之上统一调度〔2026-08-20-daily#2〕〔2026-07-06-daily#3〕。8 月有群友拆 Orca 源码：它用一张注册表为 25 种 agent 声明检测和启动命令、六种提词注入方式，状态探测则要往 Claude、OpenCode、Codex 进程里各装一套不同的探针，维护成本很高〔2026-08-20-daily#2〕；同月有群友试 Orca 几小时后因远程太慢转回 herdr，另一位因它安装时悄悄注入 Claude Code hooks 而卸载〔2026-08-20-daily#3〕。12 月有群友转了桌面应用 OpenBot：把 Codex、Claude Code、Gemini、Grok 等 agent 放进同一个工作区，按团队方式互发消息、移交任务、互相 review，官网称额度用完或 provider 宕机时自动切备用模型，源码公开，但商用要另买许可〔2026-12-04-daily#2〕。一位在做同类系统的群友认为重点不在跨 harness，而在嵌进用户现有工作流、不用再学新界面，现在各家 harness 加进来的复杂度只是过渡形态〔2026-12-04-daily#2〕。12 月下旬又有群友开源了一个理念和 Orca 相近的编排层，用订阅调用 Claude Code、Codex、Gemini，区别是界面只有 Discord，内置 skill 偏科研（文献检索、集群操作）〔2026-12-26-daily#5〕。
+- **用量决定要不要编排层**：12 月群里转的一篇文章，作者自述每月消耗 100B–200B token。他的经验是，月耗 10B、50B 时随便选 Claude 或 Codex 当主 harness 就够；到 100B 左右以 Codex 为主，用它的 schedule 调度各家 CLI；再往上单家的 schedule 管不住，他换成了 Orca 的 Bot，按业务而不是按职能拆分〔2026-12-25-daily#4〕。一位群友则建议他把这类工具也抛掉，说自己告别 session 式用法后产出反而更多〔2026-12-25-daily#4〕。
 - **第一方的优势**：5 月 OmO 指控 [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) 抄袭时，有群友指出模型厂能让模型配合自家 harness 微调，天花板高很多〔2026-05-29-daily#8〕。
 
 ### 模型变强后，harness 该加还是该减
@@ -67,6 +68,7 @@ permalink: /wiki/harness/
 | 6 月 | 文章：约束可以越来越松〔2026-06-14-daily#5〕 | 同一篇：能力部分（工具）必须越来越厚〔2026-06-14-daily#5〕 |
 | 8 月 | Claude Code 团队受访称在不断 unship 工具〔2026-08-23-daily#9〕 | — |
 | 11 月 | MiniMax：提示词、subagent、todo-plan 按评测逐项删〔2026-11-09-daily#13〕 | StepFun：补目标与进度保存、验收条件、云端持续执行〔2026-11-09-daily#13〕 |
+| 12 月 | 有群友让 Codex 改文档，主模型擅自改了原有接口定义，Tab 预测的下一句正好是要求保留原定义（另一位指出 Tab 是同一个模型多问了一句）；他由此认为强大的 Tab 就能简化沉重的 harness〔2026-12-27-daily#4〕 | — |
 
 弱模型要不要重 harness，群里也有两种经验：
 
@@ -81,6 +83,7 @@ permalink: /wiki/harness/
 - **别做给程序员的工具**：7 月一位群友想写自己的 harness，有人劝他别搞：「把铲子做得无比精美，但是不如旁边直接上手薅的快」；另一位总结这是红海〔2026-07-30-daily#16〕。12 月讨论跨 harness 编排时，「做铲子是个红海」的说法又被提起〔2026-12-04-daily#2〕。
 - **垂直场景值得做**：同一位群友当晚还是决定手搓数学 harness，理由是数学 harness 和 coding harness 不一样〔2026-07-30-daily#16〕。他后来发现禁止 AI 写代码、只留少量工具和 subagent，模型反而更强〔2026-08-04-daily#10〕。12 月有群友用「LLM harness + Nano Banana」做硬表面建模（建筑、舰船、机械这类对象），自评效果比 Tripo、Meshy 还好一点；他说这还不是纯 skill，而是专为硬表面建模做的 harness，让 Astra 操作起来更容易〔2026-12-10-daily#7〕。
 - **编排层要自己掌控**：7 月有群友嫌 Codex Ultra 调度太呆、没法定制；另一位群友据此认为 coding agent SDK 上的 harness 还是要自己做，免得被一家绑定〔2026-07-12-daily#8〕。
+- **个人缺测试套件**：12 月下旬有群友认为个人别想搞 harness：没有合理的测试套件就做不了消融实验，也就做不出普适有用的东西；另一位表示同意〔2026-12-27-daily#4〕。
 
 ## 关键数字
 
@@ -130,6 +133,8 @@ permalink: /wiki/harness/
 - **接外部 CLI 别复刻私有算法**：Orca 自己复刻 Codex 的私有 hash 算法，因 Codex 发版漂移坏了三次，最后改成让 Codex 本体当 hash 权威；拆解它的群友由此建议用对方的官方 RPC〔2026-08-20-daily#2〕。
 - **门禁要测对维度**：12 月有群友用 Gemini 生成乐谱，8 道门禁全过，听着仍不对。他让 Opus 5.5 审流水线，结论是门禁只比音高分布、对小节内节奏不敏感，人声整体错位也能通过，实测钢琴起音匹配 F1 只有 0.41，和随机打乱的基线 0.39 差不多；给的改法是先有演奏数据，时间换算交给确定性代码，LLM 最后只做小修改，门禁换成测节奏的〔2026-12-10-daily#5〕。
 - **优化前先测量**：换 harness 之前先拆耗时，确认瓶颈是不是在 harness〔2026-09-26-daily#9〕。
+- **并发 agent 要隔离内存故障**：上面那位月耗千亿 token 的作者，所有 agent 会话原本在同一个进程组里，一个后台任务 OOM 连带杀掉十几个并发 agent，后来改成隔离的 OOM 策略〔2026-12-25-daily#4〕。
+- **等待时不调用模型**：12 月那个 Discord 编排层的 README 称，它可以监视文件、命令或 Slurm 作业，状态变化时才唤醒 agent，等待期间不烧 token〔2026-12-26-daily#5〕。
 - **插件定期清理**：5 月有群友的 OMO 插件被 agent 误删后反而用得更爽，常用功能 OpenCode 原生已有；另有两位群友也卸了〔2026-05-29-daily#3〕。
 
 跨 harness 共用一套上下文和记忆的做法见 [老鸭汤]({{ '/wiki/lao-ya-tang/' | relative_url }}) 和 [上下文工程]({{ '/wiki/context-engineering/' | relative_url }})〔2026-06-17-daily#10〕。

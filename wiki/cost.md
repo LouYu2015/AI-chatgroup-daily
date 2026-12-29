@@ -3,21 +3,21 @@ layout: wiki
 title: 额度与成本
 wiki_id: cost
 kind: hub
-updated: 2026-12-20
+updated: 2026-12-27
 permalink: /wiki/cost/
 ---
 
-这一组页面回答「用 AI 到底要花多少钱、额度为什么不够、钱花得值不值」：订阅和 API 差多少，各家套餐怎么限额、怎么重置，账号被封的风险，用量能不能代表产出，以及花同样的钱是否拿到了同样的模型。群里的重度用户主要靠订阅干活，同样的用量按 API 牌价算要贵得多〔2026-06-22-daily#8〕〔2026-09-26-daily#3〕。截至 2026 年 12 月：10 月初一份转发的测算称，$200 档 Codex 的实际耐用度只有同价 Claude 的约十分之一，多位群友随即转投 Claude（这笔账算在 11 月 7 日 [OpenAI]({{ '/wiki/openai/' | relative_url }}) 澄清 Pro 各档倍数之前）〔2026-10-05-daily#3〕〔2026-11-08-daily#1〕；12 月 GPT-6.3 Astra 上线头几天，几位群友觉得 Codex 额度用不完，一周后又争论额度是否已经减半〔2026-12-12-daily#1〕〔2026-12-20-daily#1〕；OpenAI 的 Pro 各档和 Claude Ultra（分批）撤掉了 5 小时限制，周额度成了主要约束〔2026-10-30-daily#1〕〔2026-11-08-daily#1〕；API 价格两头拉开，Fable 5.2 每百万 token $8/$40，GPT-6 Luna、Muse Ember 低到 $0.10/$0.50〔2026-11-09-daily#1〕〔2026-09-22-daily#3〕〔2026-11-09-daily#2〕。
+这一组页面回答「用 AI 到底要花多少钱、额度为什么不够、钱花得值不值」：订阅和 API 差多少，各家套餐怎么限额、怎么重置，账号被封的风险，用量能不能代表产出，以及花同样的钱是否拿到了同样的模型。群里的重度用户主要靠订阅干活，同样的用量按 API 牌价算要贵得多〔2026-06-22-daily#8〕〔2026-09-26-daily#3〕。截至 2026 年 12 月：10 月初一份转发的测算称，$200 档 Codex 的实际耐用度只有同价 Claude 的约十分之一，多位群友随即转投 Claude（这笔账算在 11 月 7 日 [OpenAI]({{ '/wiki/openai/' | relative_url }}) 澄清 Pro 各档倍数之前）〔2026-10-05-daily#3〕〔2026-11-08-daily#1〕；12 月 GPT-6.3 Astra 上线头几天，几位群友觉得 Codex 额度用不完，一周后又争论额度是否已经减半〔2026-12-12-daily#1〕〔2026-12-20-daily#1〕；年底两家都在限时放量，Claude 最高双倍额度到 2027 年 1 月 3 日，Codex 圣诞起连日重置〔2026-12-21-daily#1〕〔2026-12-25-daily#1〕〔2026-12-27-daily#3〕；OpenAI 的 Pro 各档和 Claude Ultra（分批）撤掉了 5 小时限制，周额度成了主要约束〔2026-10-30-daily#1〕〔2026-11-08-daily#1〕；API 价格两头拉开，Fable 5.2 每百万 token $8/$40，GPT-6 Luna、Muse Ember 低到 $0.10/$0.50〔2026-11-09-daily#1〕〔2026-09-22-daily#3〕〔2026-11-09-daily#2〕。
 
 ## 对比
 
 各主题的细节见成员页，下表每格只给一句。
 
-| 主题 | 回答什么问题 | 截至 11 月的主要结论 | 关键数字 |
+| 主题 | 回答什么问题 | 截至 12 月的主要结论 | 关键数字 |
 |---|---|---|---|
 | [Token 经济学]({{ '/wiki/token-economics/' | relative_url }}) | 订阅和 API 差多少，单价降了账单为何涨 | 订阅折算 API 价远高于订阅费；一位重度用户四家套餐的缓存命中都在 95% 以上〔2026-10-08-daily#4〕 | 10 月转发的测算：蹬满一周的 API 等价值 Claude Code 约 $3,400、Codex 约 $1,700，加上 Astra 单位成本约为 [Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }}) 的 5 倍，实际耐用度差约 10 倍〔2026-10-05-daily#3〕 |
 | [订阅与额度]({{ '/wiki/subscription/' | relative_url }}) | 各家档位、限额和重置规则 | 高档陆续撤掉 5 小时限制，重置成了常用运营手段〔2026-11-08-daily#1〕〔2026-07-15-daily#1〕 | OpenAI Pro 100/200/500 为 Plus 的 10x/20x/50x〔2026-11-08-daily#1〕 |
-| [Claude 封号]({{ '/wiki/claude-ban/' | relative_url }}) | 付了钱的账号会不会突然没了 | 地区政策 11 月 12 日生效，前后多人反馈弹出 KYC，没有公认可靠的防封办法〔2026-10-18-daily#7〕〔2026-11-12-daily#5〕〔2026-11-18-daily#12〕 | 上半年封禁 1,140 万号，申诉 39.8 万、翻案 4.2 万〔2026-10-11-daily#5〕 |
+| [Claude 封号]({{ '/wiki/claude-ban/' | relative_url }}) | 付了钱的账号会不会突然没了 | 地区政策 11 月 12 日生效，前后多人反馈弹出 KYC，没有公认可靠的防封办法〔2026-10-18-daily#7〕〔2026-11-12-daily#5〕〔2026-11-18-daily#12〕；12 月有开发者发推称，通宵跑 Claude Code 后被以「user well-being」为由自动封号〔2026-12-26-daily#4〕 | 上半年封禁 1,140 万号，申诉 39.8 万、翻案 4.2 万〔2026-10-11-daily#5〕 |
 | [Tokenmaxxing]({{ '/wiki/tokenmaxxing/' | relative_url }}) | 用量能不能衡量产出 | 公司拿用量考核会被刷；为自己猛烧被部分群友视为投资〔2026-05-13-daily#3〕〔2026-08-02-daily#11〕 | 一张公司榜单上，花约 70k 的同事 PR 数不到花 3k 者的四分之一〔2026-04-24-daily#21〕 |
 | [模型降智]({{ '/wiki/model-regression/' | relative_url }}) | 同样的钱是否拿到同样的模型 | 多为体感；官方承认过 Claude Code 默认 effort 被调低〔2026-10-29-daily#2〕 | 一位群友在中转站看到，选 Fable 5 的请求约一半实际打到 Opus〔2026-07-05-daily#1〕 |
 
@@ -30,13 +30,16 @@ permalink: /wiki/cost/
 | Claude 订阅 | Pro | $20 | 新用户不再含 Claude Code（转发的消息）〔2026-04-21-daily#6〕 | 4 月 |
 | Claude 订阅 | Max（原 Max 5x） | $100 | 价格和周额度不变〔2026-10-30-daily#1〕 | 10 月 30 日 |
 | Claude 订阅 | Ultra（原 Max 20x） | $200 | 周额度为 Pro 的 10 倍，分批取消 5 小时限制〔2026-10-30-daily#1〕 | 10 月 30 日 |
+| Claude 订阅 | Pro / Max / Ultra / Team | — | 限时最高双倍用量，账号须在 12 月 21 日 10:00 前创建〔2026-12-21-daily#1〕 | 12 月 21 日至 2027 年 1 月 3 日 16:00（均为太平洋时间） |
 | [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) / Codex | Pro 100 / 200 / 500 | $100 / $200 / $500 | Plus 的 10x / 20x / 50x，无 5 小时限制〔2026-11-08-daily#1〕 | 11 月 7 日 |
 | ChatGPT / Codex | 付费即时重置 | $200 档 $80，$20 档 $8；美区 Pro 100 $25 | 买后重新计算周期〔2026-08-18-daily#2〕〔2026-10-03-daily#5〕 | 8 月、10 月 |
+| ChatGPT / Codex | 圣诞连日重置 | 免费 | Tibo 称连续几天每天重置，未给截止日；各账号到账时间不一〔2026-12-25-daily#1〕〔2026-12-26-daily#1〕〔2026-12-27-daily#3〕 | 12 月 25 日起 |
 | [Grok]({{ '/wiki/grok/' | relative_url }}) | 三档 | $30 / $100 / $200 | 标为 Plus 的 4x / 15x / 50x〔2026-10-12-daily#2〕 | 10 月 |
 | Google AI | Ultra | 新增 $100 档，$250 档降至 $200 | I/O 公布〔2026-05-19-daily#4〕 | 5 月 |
 | GLM Coding Plan | Max | 国区 ¥375/月，美区年费 $1,920 | 一位群友实测约 0.8–1B token/周〔2026-06-13-daily#6〕 | 6 月 |
 | Kimi | ¥199 / ¥699 | ¥199 / ¥699 | 每 1x 额度 ¥9.95 vs ¥11.65，贵档反而贵〔2026-07-18-daily#8〕 | 7 月 |
 | [Cursor]({{ '/wiki/cursor/' | relative_url }}) | $60、$200 等 | $60 / $200 | 30 天额度，不设 5 小时和周限制〔2026-07-11-daily#16〕〔2026-07-29-daily#8〕 | 7 月 |
+| Claude 5.6 API | [Opus 5.6]({{ '/wiki/claude-opus/' | relative_url }}) / Sonnet 5.6 | $4/$20；$2/$10 | 与上一代同价；Opus fast 价格翻倍，发布时只在 Google Cloud 提供；官方承认 Sonnet 在 Claude Code 默认档下成本比 5.5 高约 10%〔2026-12-21-daily#1〕 | 12 月 21 日 |
 | Fable 5.2 API | 标准 / fast | $8/$40；fast $16/$80 | 比 5.1 便宜 20%〔2026-11-09-daily#1〕 | 11 月 9 日 |
 | GPT-6 API | Astra / [Sol]({{ '/wiki/gpt-sol/' | relative_url }}) / Luna | $10/$50；$2/$10；$0.10/$0.50 | 缓存输入 $1 / $0.20 / $0.01〔2026-09-22-daily#3〕 | 9 月 22 日 |
 | GPT-6.1 Terra API | — | $1/$5 | 缓存命中 $0.05，比 5.6 Terra 降 50%〔2026-10-26-daily#7〕〔2026-10-27-daily#5〕 | 10 月 |
@@ -104,4 +107,4 @@ permalink: /wiki/cost/
 | 2026-09 | DeepSeek 只留 V4.1 Flash、按峰谷计价〔2026-09-10-daily#5〕；DevDay 改线性定价，多位群友考虑转投 Claude〔2026-09-29-daily#1〕 |
 | 2026-10 | 转发的测算称 $200 档 Codex 的耐用度只有同价 Claude 的约十分之一，多位群友转投 Claude〔2026-10-05-daily#3〕；Claude Max 20x 改名 Ultra〔2026-10-30-daily#1〕 |
 | 2026-11 | Fable 5.2 降价 20%〔2026-11-09-daily#1〕；据新智元转述 OpenAI 支持页，12 月起 ChatGPT 与 Codex 合用额度池〔2026-11-01-daily#2〕；有群友发现 Codex 好久没重置〔2026-11-08-daily#1〕 |
-| 2026-12 | GPT-6.3 Astra 上线，官方称 Plus/Pro/Business 同套餐可用量为 6.2 Astra 的 3 倍（API 价格不变）〔2026-12-11-daily#1〕；14、15 日 OpenAI 又有两轮不全员的重置〔2026-12-15-daily#6〕；20 日群友争论 Astra 额度是否减半〔2026-12-20-daily#1〕 |
+| 2026-12 | GPT-6.3 Astra 上线，官方称 Plus/Pro/Business 同套餐可用量为 6.2 Astra 的 3 倍（API 价格不变）〔2026-12-11-daily#1〕；14、15 日 OpenAI 又有两轮不全员的重置〔2026-12-15-daily#6〕；20 日群友争论 Astra 额度是否减半〔2026-12-20-daily#1〕；21 日 Opus 5.6、Sonnet 5.6 同价上线，Claude 限时最高双倍额度，一位群友估算算上双倍后性价比可能是 GPT 的 10–20 倍〔2026-12-21-daily#1〕；一位群友的 Pro 500 用量页显示 ChatGPT 与 Codex 额度已合并〔2026-12-25-daily#1〕；25 日起 Codex 连日重置，各人消耗快慢差得很远〔2026-12-25-daily#1〕〔2026-12-26-daily#1〕〔2026-12-27-daily#3〕 |

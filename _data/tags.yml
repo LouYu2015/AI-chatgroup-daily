@@ -85,12 +85,12 @@ groups:
     tags: [
       anthropic, claude, claude-opus, opus-5, opus-4-8, opus-4-7, opus-4-6, sonnet, sonnet-5,
       fable-5, mythos, claude-design, claude-ban, opus-degradation, anthropic-ipo,
-      system-card, j-space, claude-outage, opus-5-5,
+      system-card, j-space, claude-outage, opus-5-5, opus-5-6,
     ]
   - name: OpenAI
     tags: [
       openai, gpt-6, gpt-6-astra, astra-cost, gpt-5-6, gpt-5-5, gpt-5, sol, luna, gpt-pro,
-      chatgpt, chatgpt-ads, gpt-image-2, openai-devday, gpt, skydive,
+      chatgpt, chatgpt-ads, gpt-image-2, openai-devday, gpt, skydive, gpt-ada,
     ]
   - name: Google
     tags: [gemini, gemini-flash, gemini-3-5-flash, neon]
@@ -189,6 +189,7 @@ names:
   j-space: J-space
   claude-outage: Claude 宕机
   opus-5-5: Opus 5.5
+  opus-5-6: Opus 5.6
   # OpenAI
   openai: OpenAI
   gpt-6: GPT-6
@@ -204,6 +205,7 @@ names:
   chatgpt-ads: ChatGPT 广告
   gpt-image-2: GPT Image 2
   skydive: Skydive
+  gpt-ada: GPT-Ada
   openai-devday: OpenAI DevDay
   gpt: GPT
   # 国产模型
@@ -448,6 +450,7 @@ names_en:
   j-space: J-space
   claude-outage: Claude Outage
   opus-5-5: Opus 5.5
+  opus-5-6: Opus 5.6
   # OpenAI
   openai: OpenAI
   gpt-6: GPT-6
@@ -463,6 +466,7 @@ names_en:
   chatgpt-ads: ChatGPT Ads
   gpt-image-2: GPT Image 2
   skydive: Skydive
+  gpt-ada: GPT-Ada
   openai-devday: OpenAI DevDay
   gpt: GPT
   # 国产模型
@@ -715,6 +719,7 @@ notes:
   ai-for-science: AI 用于科研发现（天文、物理、生物等），纯数学用 ai-math / formal-math
   soul-md: 给 Agent 写的人格/价值观文件 SOUL.md
   orca: Agent 终端管理工具 Orca
+  gpt-ada: OpenAI 只向 Voyager 计划少数合作方开放的模型（2026-12 公布）
   skydive: OpenAI 的桌面电脑操作 Agent（2026-12 发布，底层 GPT-6.1 Terra）
   disposable-software: 用完即弃的一次性小软件
   voice-input: 用语音打字的输入工具和习惯（Typeless、VoiceFlow 等）；语音转写模型本身用 speech-recognition

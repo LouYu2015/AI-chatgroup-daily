@@ -3,18 +3,18 @@ layout: wiki
 title: Context Engineering
 wiki_id: context-engineering
 kind: concept
-updated: 2026-11-29
+updated: 2026-12-27
 permalink: /wiki/context-engineering/
 ---
 
-When the group talks about "context engineering," it means deciding what an agent gets to see within a session: what goes into the entry files (CLAUDE.md, AGENTS.md), how to compact or switch to a fresh window when the session fills up, whether files already read stay in context, and how to hand off when starting a new session. It keeps coming up because the same model performs very differently under different contexts: one member imported the code review rules accumulated in his own open-source project into a blank repo, and the C++ that [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) wrote improved noticeably〔2026-09-14-daily#9〕. For long-lived personal or team context systems, see [Context Infrastructure]({{ '/wiki/context-infrastructure/' | relative_url }}); the open-source implementation most used in the group is [Lao Ya Tang]({{ '/wiki/lao-ya-tang/' | relative_url }})〔2026-05-04-daily#2〕〔2026-10-24-daily#1〕. As of November 2026, the discussion mostly converges on "write less, write it right, and let the model fetch what it needs." After [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) published new context engineering guidance for the Claude 5 generation in July, one member had an AI draft a plan based on that article and cut the context auto-loaded into every session from 30k to 10k tokens, though he admitted much of what he removed was redundancy he hadn't cleaned up in a long time〔2026-07-29-daily#12〕. In September [OpenAI]({{ '/wiki/openai/' | relative_url }}) also released a guide to slimming down skills for Astra〔2026-09-12-daily#3〕. Meanwhile, members were still running into models not reading rules that had been written into files in October and November〔2026-10-18-daily#5〕〔2026-11-17-daily#8〕.
+When the group talks about "context engineering," it means deciding what an agent gets to see within a session: what goes into the entry files (CLAUDE.md, AGENTS.md), how to compact or switch to a fresh window when the session fills up, whether files already read stay in context, and how to hand off when starting a new session. It keeps coming up because the same model performs very differently under different contexts: one member imported the code review rules accumulated in his own open-source project into a blank repo, and the C++ that [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) wrote improved noticeably〔2026-09-14-daily#9〕. For long-lived personal or team context systems, see [Context Infrastructure]({{ '/wiki/context-infrastructure/' | relative_url }}); the open-source implementation most used in the group is [Lao Ya Tang]({{ '/wiki/lao-ya-tang/' | relative_url }})〔2026-05-04-daily#2〕〔2026-10-24-daily#1〕. As of December 2026, the discussion mostly converges on "write less, write it right, and let the model fetch what it needs." After [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) published new context engineering guidance for the Claude 5 generation in July, one member had an AI draft a plan based on that article and cut the context auto-loaded into every session from 30k to 10k tokens, though he admitted much of what he removed was redundancy he hadn't cleaned up in a long time〔2026-07-29-daily#12〕. In September [OpenAI]({{ '/wiki/openai/' | relative_url }}) also released a guide to slimming down skills for Astra〔2026-09-12-daily#3〕. Meanwhile, members were still running into models not reading rules that had been written into files in October and November〔2026-10-18-daily#5〕〔2026-11-17-daily#8〕, and in late December members were also discussing GPT-6.3 Astra losing the main line in long sessions〔2026-12-27-daily#1〕.
 
 | Item | Details |
 |---|---|
 | Entry files | Approach shared in the group in November: shared rules go in AGENTS.md, and the first line of CLAUDE.md is just `@AGENTS.md`〔2026-11-17-daily#8〕 |
 | Common pitfall | Rules written but not read by the model: members have called out [DeepSeek]({{ '/wiki/deepseek/' | relative_url }}), [GLM]({{ '/wiki/glm/' | relative_url }}) and Claude〔2026-08-07-daily#2〕〔2026-07-07-daily#20〕〔2026-08-31-daily#6〕 |
 | Context budget | One member counted skills and memory each taking 70–80K tokens at startup; in May someone was already pruning skills on model upgrades, and in July someone cut the auto-loaded context from 30k to 10k〔2026-06-23-daily#3〕〔2026-05-28-daily#8〕〔2026-07-29-daily#12〕 |
-| Long sessions | From May, several members considered hand-picking when to compact outdated; the cost of long sessions shifted to caching, network traffic and the model slacking off〔2026-05-31-daily#5〕〔2026-07-21-daily#14〕〔2026-06-25-daily#8〕 |
+| Long sessions | From May, several members considered hand-picking when to compact outdated; the cost of long sessions shifted to caching, network traffic, the model slacking off and losing the main line〔2026-05-31-daily#5〕〔2026-07-21-daily#14〕〔2026-06-25-daily#8〕〔2026-12-27-daily#1〕 |
 | Main disagreements | Whether AGENTS.md is needed at all; one session compacted over and over vs. frequently starting new ones; recording the "why" on the spot vs. digging through records later |
 
 ## Core questions
@@ -60,6 +60,7 @@ Bottom line: no. As early as June, members complained about a big chunk of conte
 
 - **Skills and memory eat the budget**: one company's monorepo let everyone add skills freely, and Claude Code used up 70k tokens just on opening, so "Sonnet simply can't get any work done"〔2026-06-10-daily#11〕. Another count put the skills headers at nearly 80K and memory at 70–80K〔2026-06-23-daily#3〕.
 - **Old rules backfire on new models**: in September, Astra kept adding extra work to small tasks; one member investigated and confirmed that broader requirements in old memory and a shared workflow were driving it〔2026-09-15-daily#1〕. @Do-Gooder Mao Yiren's take: if you switch to Astra but your context was still designed for Sonnet, it will improvise and over-engineer all the way〔2026-09-20-daily#1〕.
+- **Memory stores need cleaning too**: in December one member cleared out the useless context that had built up in their Lao Ya Tang memory store; in a benchmark they ran themselves, context and turn counts dropped by 30%–40% with no change in performance. They recommend cleaning it up regularly〔2026-12-21-daily#6〕.
 - **Official guides**: OpenAI's September guide for Astra says that when skill descriptions are too long or too numerous, Codex truncates them, and recommends that descriptions only state when to use the skill and that the root document be a minimal router〔2026-09-12-daily#3〕. The [Fable 5.1]({{ '/wiki/fable-5/' | relative_url }}) guide recommends deleting the previous generation's suppression-style rules〔2026-09-23-daily#9〕.
 - **Comparative data**: when a skill library grew to 202 skills, the agent's pass rate dropped by up to 21%; in Vercel's controlled evaluation, the skill was never triggered in 56% of cases (relayed from an article)〔2026-07-28-daily#15〕. According to notes from the AIE Shanghai conference, Agoda replayed production MRs and found that removing all context and keeping only a carefully written AGENTS.md gave the same completion rate, while including the context actually cost 8% more〔2026-11-13-daily#11〕.
 
@@ -67,7 +68,7 @@ There is evidence in the other direction too: the open-source project's context 
 
 ### Compact, switch windows, or run long
 
-Bottom line: as windows grew larger and auto-compaction more frequent, several members already considered hand-picking when to compact outdated in May〔2026-05-31-daily#5〕. The questions now are the side effects of long sessions (caching, traffic, slacking off) and new mechanisms beyond compaction.
+Bottom line: as windows grew larger and auto-compaction more frequent, several members already considered hand-picking when to compact outdated in May〔2026-05-31-daily#5〕. The questions now are the side effects of long sessions (caching, traffic, slacking off, losing the main line) and new mechanisms beyond compaction.
 
 | Period | Tool | What happened | Source |
 |---|---|---|---|
@@ -82,6 +83,7 @@ Some side effects of long sessions:
 - **Cache prefixes**: why don't agents unload files they've already read? @Breezy Cheetah's answer: as soon as the prefix changes, the cache is invalidated. Another member added that vendors differ: some save results to files and look them up later, while Codex relies on compaction〔2026-11-19-daily#7〕. An article also argued that compaction should delete from the tail first to preserve the prefix〔2026-05-16-daily#5〕.
 - **Traffic and lag**: the Codex desktop app keeps screenshots and generated images as base64 in the session history; one person had a single session file of 2.1G〔2026-07-17-daily#15〕. Very long sessions upload a large amount of context on every resume; one member's upload traffic was at least 23GB in 24 hours〔2026-07-21-daily#14〕〔2026-08-01-daily#6〕.
 - **Slacking off once it senses the length**: one member explained that Claude can sense how much context it has used and tends to wrap up before compaction triggers; another was told to narrow the scope when only 5% of a 1M window had been used〔2026-06-25-daily#8〕.
+- **Losing the main line**: in late December one member said GPT-6.3 Astra puts too much weight on recent discussion: insert B, C and D partway through task A, then return to A, and it has forgotten the plan it started with; having it go back and re-read helps somewhat. Another member had also noticed it overweighting recent discussion. A third hadn't run into it on their own tasks, but in their experience you have to actively restate the main line over a multi-turn conversation on open-ended tasks, or it easily drifts off course〔2026-12-27-daily#1〕.
 
 ### Handoffs across sessions
 
@@ -90,7 +92,7 @@ Bottom line: the handoff methods below all write state into files or commits rat
 - **Extract before compacting**: whenever compaction is about to happen, one member first runs a context extraction pass, then opens a new session and loads the result into it; the extracted content is basically used only by the agent itself〔2026-10-18-daily#2〕.
 - **Record failures too**: one member requires that when an approach doesn't work, the agent first writes a post-mortem and commits it. Astra sometimes goes back through these records on its own, which "lets it keep working for a dozen-plus hours straight"〔2026-10-13-daily#7〕.
 - **Keep state outside the context**: LoopX, open-sourced by a ByteDance engineer, keeps goals, to-dos, permissions and evidence outside the model's context; the agent writes back at every step, so work can resume after switching sessions or even models〔2026-08-03-daily#10〕.
-- **Auto memory turned off**: one member said Claude Code's memory "often records nonsense" and has turned it off〔2026-06-23-daily#3〕; another requires new memories to go into a specific project's design doc, not into Claude Code's own memory〔2026-07-19-daily#11〕.
+- **Auto memory turned off**: one member said Claude Code's memory "often records nonsense" and has turned it off〔2026-06-23-daily#3〕; another requires new memories to go into a specific project's design doc, not into Claude Code's own memory〔2026-07-19-daily#11〕. In December, when 6.3 Astra repeatedly bringing up a user's past in chat came up, two members said they had turned memory off; another suggested first checking Codex's memory summary to see whether old context was contaminating things〔2026-12-27-daily#1〕.
 - **Isolate across projects**: one member thinks coding agents shouldn't have cross-project memory; when needed, point them to the other project manually〔2026-09-19-daily#9〕.
 
 ### Repo-level context files
@@ -118,6 +120,7 @@ That author's own testing includes a cautionary example: v2 took a heavy-governa
 | About 8 KB | Anchor context re-injected every turn by [Antigravity]({{ '/wiki/antigravity/' | relative_url }}) | November | 〔2026-11-11-daily#10〕 |
 | 88% less, only 4.5% faster | Input volume and speed after deleting DeepSeek's past reasoning; accuracy dropped | November | 〔2026-11-14-daily#7〕 |
 | 251 KB / 1,351 times | Size of one repo's entry file, and the number of truncations it triggered over 15 days | November | 〔2026-11-29-daily#5〕 |
+| Down 30%–40% | Drop in context and turn counts after one member cleaned up their Lao Ya Tang memory store (own test) | December | 〔2026-12-21-daily#6〕 |
 
 ## Debates and disagreements
 
@@ -130,7 +133,7 @@ That author's own testing includes a cautionary example: v2 took a heavy-governa
 ### One long-running session, or frequent new ones
 
 - **Long-run camp**: one member cited ByteDance's edgebench paper as showing that continuous auto compact beats opening a new window〔2026-07-06-daily#14〕; another keeps the conversations that run workflows open forever: "one context window is one coworker"〔2026-08-01-daily#6〕; someone else said Astra rarely goes off track even after ten compactions〔2026-10-16-daily#5〕.
-- **New-session camp**: in April one member suggested manually compacting and starting a new task once [Opus]({{ '/wiki/claude-opus/' | relative_url }}) 1M reaches 70%〔2026-04-22-daily#8〕; Codex users, because of the traffic problem, favored opening new project-level sessions first〔2026-07-21-daily#14〕; the same member who said Astra stays stable also thinks running `/new` each time is still necessary〔2026-10-16-daily#5〕.
+- **New-session camp**: in April one member suggested manually compacting and starting a new task once [Opus]({{ '/wiki/claude-opus/' | relative_url }}) 1M reaches 70%〔2026-04-22-daily#8〕; Codex users, because of the traffic problem, favored opening new project-level sessions first〔2026-07-21-daily#14〕; the same member who said Astra stays stable also thinks running `/new` each time is still necessary〔2026-10-16-daily#5〕; in December, @Big Fat Blue Fish's impression was that 6.3 Astra holds up for a whole day, then loses focus, and opening a new session brings it back; their conclusion is that automatic handoff is needed〔2026-12-23-daily#4〕.
 - **Who compacts better, Codex or Claude**: @Sharp Beaver thinks Codex is worse than Claude; @Do-Gooder Mao Yiren compacts several times per task and has never had a problem from it〔2026-09-12-daily#2〕.
 
 ### Where the "why" behind decisions lives
@@ -154,6 +157,8 @@ For how to write and slim down skills, see [Skill]({{ '/wiki/skill/' | relative_
 | Heavy work in subprocesses | Run expensive tasks with `claude -p` or a subagent; hand image generation and analysis to a subagent that returns only the path | Claude Code, May; Codex desktop app, July | 〔2026-05-12-daily#3〕〔2026-07-17-daily#15〕 |
 | Separate planning and execution sessions | The planning session produces a plan and a verification checklist, and the execution session works through it (one member) | Codex (Sol), September | 〔2026-09-12-daily#2〕 |
 | Zoning the 1M window | Treat the first 500K as the high-trust zone and 500K–900K as a buffer, and write key constraints into files (one member) | Codex/Sol, August | 〔2026-08-17-daily#7〕 |
+| Write the main line into a file | One member argues for a dedicated agents.md that is loaded every turn; another thinks agents.md is only an index, and the main line depends on the PRD, RFC and Working.md inside the project | GPT-6.3 Astra, December | 〔2026-12-27-daily#1〕 |
+| Delegate inserted subtasks | The top-level agent hands subtasks to lower-level agents and uses less context itself (two members, each with their own framework) | Multi-agent frameworks, December | 〔2026-12-27-daily#1〕 |
 | Cut rules before switching models | Clear out old memory and suppression-style rules; write the points where the model tends to over-engineer as goal/non-goal/design/verification | Astra, Fable 5.1, September | 〔2026-09-15-daily#1〕〔2026-09-23-daily#9〕 |
 | Delete rules incident by incident | When unhappy with a task's result, remove one or two skills and see what changes; a lower bar than writing evals for every skill (one member) | General, May | 〔2026-05-28-daily#8〕 |
 | See actual usage | Use a visualization tool to see how much each tool call takes up; the tool's author found the bulk came from verbose skills and file reads (one member) | Claude Code, August | 〔2026-08-24-daily#9〕 |
@@ -169,3 +174,4 @@ For how to write and slim down skills, see [Skill]({{ '/wiki/skill/' | relative_
 | 2026-09 | Claude Code added the fallback to reading AGENTS.md〔2026-09-18-daily#8〕; OpenAI released its slimming guide for Astra〔2026-09-12-daily#3〕; several members complained about Astra over-engineering, and some attributed it to old rules and old context〔2026-09-15-daily#1〕〔2026-09-20-daily#1〕 |
 | 2026-10 | Meta published the CLM paper on letting models edit their own context〔2026-10-09-daily#3〕; the "put instructions last" explanation for DeepSeek emerged〔2026-10-29-daily#4〕 |
 | 2026-11 | The full "CLAUDE.md contains only `@AGENTS.md`" approach was shared in the group〔2026-11-17-daily#8〕; a member open-sourced a pure-Markdown repo context system〔2026-11-29-daily#5〕 |
+| 2026-12 | Several members discussed GPT-6.3 Astra losing the main line in long sessions; the fixes centered on writing the main line into files and delegating subtasks〔2026-12-27-daily#1〕 |

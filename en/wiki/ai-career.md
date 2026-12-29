@@ -3,7 +3,7 @@ layout: wiki
 title: AI and Careers
 wiki_id: ai-career
 kind: concept
-updated: 2026-12-16
+updated: 2026-12-25
 permalink: /wiki/ai-career/
 ---
 
@@ -55,7 +55,7 @@ On how to train newcomers, the group had several views:
 
 - **Junior to senior is a change of track**: One member's view in October was that every promotion completely rewrites your responsibilities, and the fundamentals practiced at the junior stage have little to do with what senior roles actually do; schools should create realistic environments and train seniors directly〔2026-10-05-daily#6〕. An October article took a similar line, arguing that the real worry is that the small slice of judgment training inside junior experience no longer gets practiced, and proposing oral exams, portfolios and in-person defenses instead of AI detection〔2026-10-10-daily#18〕.
 - **Universities can't do it**: Another member said "universities don't train engineers", and adding a couple of courses won't fix that; in future only companies can train people themselves〔2026-10-20-daily#9〕.
-- **Are degrees still worth it**: In December one member worried that valuable milestones will get harder to reach and that degrees won't mean much anymore; he also shared LeCun's counterpoint: LeCun has never met anyone who regretted finishing a PhD, and the more AI advances, the more we need people with research taste〔2026-12-13-daily#9〕.
+- **Are degrees still worth it**: In December one member worried that valuable milestones will get harder to reach and that degrees won't mean much anymore; he also shared LeCun's counterpoint: LeCun has never met anyone who regretted finishing a PhD, and the more AI advances, the more we need people with research taste〔2026-12-13-daily#9〕. Later that month higher education came up again: one member thinks degrees are rapidly losing importance while alumni networks matter more; another disagreed that "higher education has become meaningless", on the grounds that truly absorbing calculus and probability transforms a person completely, even if they never use it at work〔2026-12-21-daily#10〕.
 - **Comprehension debt**: A blog post shared in September said AI has decoupled "completing the task" from "gaining understanding"; teachers see student homework with almost zero errors, yet in group projects nobody can get up and explain the work clearly〔2026-09-21-daily#12〕.
 
 ### Hiring: how to test for "knows how to use AI"
@@ -88,7 +88,7 @@ Bottom line: the company practices seen in the group started with using PR count
 | October | Manus's AI spending in September exceeded $10,000 per person, with a few people at $70,000–80,000 a month | Company article〔2026-10-27-daily#1〕 |
 
 - **Incentives not aligned**: In July one member said that when employees change on their own, the result is the same pay and double the workload. He also said day-to-day work really is easier than before, but internal systems aren't connected, "I'm basically a human tool call", so the productivity gain doesn't carry over to the company as a whole. Another member agreed: efficiency went up and employees got nothing out of it〔2026-07-22-daily#2〕.
-- **No visible effect at the organizational level**: A September article cited an NBER survey in which about 70% of firms said they use AI, and nearly 90% reported no measurable effect on productivity〔2026-09-14-daily#10〕.
+- **No visible effect at the organizational level**: A September article cited an NBER survey in which about 70% of firms said they use AI, and nearly 90% reported no measurable effect on productivity〔2026-09-14-daily#10〕. A December article, citing public sources, said code changes on Meta's internal platform rose 220% over the previous year, while new features delivered to users rose only 36%〔2026-12-23-daily#5〕.
 - **Caught in the middle**: In May one member summed up the individual's position: "use AI a lot and they say your code is bad; use it too little and they say your AI skills are bad"〔2026-05-16-daily#8〕. The Microsoft report concluded that you might get laid off for using too much, and might also get laid off for using too little〔2026-09-06-daily#7〕.
 
 ### After the productivity gains, what do individuals get
@@ -110,7 +110,7 @@ Bottom line: in June an article using the Titanic as a metaphor argued for spend
 - **Finding customers is hard**: One member said what holds him back is vetting customers, with an expected conversion rate of only 1–2%〔2026-07-20-daily#13〕; another relayed that someone they know had been running a startup for two years without customer growth and was being tempted by the high pay of [FDE]({{ '/wiki/fde/' | relative_url }}) (forward-deployed engineer) roles〔2026-07-22-daily#3〕.
 - **The FDE boom**: A July interview said FDE is one of the fastest-growing roles in this AI wave. One member saw it as essentially technical sales, something the semiconductor industry has had for ages, well paid because AI companies need adoption data; another put it as: internal staff don't want to change, "so you have to bring in a whip from outside"〔2026-07-22-daily#2〕.
 - **Following AI's playbook doesn't help either**: In December one member said a technically strong friend ran a WeChat Official Account entirely by AI's guidance and saw no improvement in a whole year, and his own Xiaohongshu (RedNote) account was the same; another member's explanation was that everyone is using the same strategy: "if everyone uses AI, it's as if nobody does"〔2026-12-16-daily#6〕. There were two views on the cause: AI can't yet make decisions in a chaotic system; or the problem is that generating and collecting the context hasn't formed a closed loop〔2026-12-16-daily#6〕. A third member said learning the tools themselves is "definitely wasted", but the business instincts gained are real: "close the loop first, then optimize"〔2026-12-16-daily#6〕.
-- **Setting the problem is harder than solving it**: In October one member said "being employed is the same as doing exercises… making money means I have to set the problem and solve it myself"〔2026-10-28-daily#11〕.
+- **Setting the problem is harder than solving it**: In October one member said "being employed is the same as doing exercises… making money means I have to set the problem and solve it myself"〔2026-10-28-daily#11〕. A December article made a similar argument about companies: an AI Native company should be made up of problem-setters, with all problem-solving handed to AI, and people only decide what's worth doing, tell the AI what it doesn't know, and decide what counts as good. For individuals, if you never find out whether your work ended up mattering, you're solving problems, not setting them〔2026-12-23-daily#5〕.
 
 ## Key numbers
 
@@ -143,6 +143,7 @@ In December there was another round. One member ran a comparison: he and a secon
 
 - **The difference is judgment and taste**: Another member thinks the difference lies in judgment and taste, and that AI seems so impressive now because we're still judging new products by old standards; he said what he used to produce in a 40-hour week now takes about 4 hours〔2026-12-12-daily#10〕. Another member cautioned against underestimating the gaps in taste and understanding between people〔2026-12-12-daily#10〕.
 - **The difference is where you're born**: One member thinks the biggest difference between people is the environment and family they're born into〔2026-12-12-daily#10〕.
+- **The difference is initiative**: In late December one member judged that AI keeps getting easier to use, yet the gap between people will keep growing, and those who pull ahead will be the ones who actively seek out the best people to learn from and apply AI to every aspect of their own field〔2026-12-25-daily#8〕.
 
 ### Other topics
 
@@ -165,6 +166,8 @@ Most of these are one member's practice or advice, not a group consensus.
 - **For side work, sign a contract and get paid upfront** (June): A lesson from an article on nine years of indie development: clients who open with big promises of revenue sharing "are basically after free work"〔2026-06-19-daily#9〕.
 - **Ask yourself every week what you delivered** (December): A post asked [GPT-6.3 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) to find a way to ruin a young person while making him always feel he's getting better; one member tried it himself with 6.3. It refused to design a manipulation scheme and instead listed the mechanisms that keep someone "busy every day, yet with nothing built up after five years". Its most concrete rule was to answer four questions every week: what did I deliver, who actually used it, what feedback did I get, and what will I stop doing next week; the warning sign is "your calendar is packed, your portfolio is empty"〔2026-12-13-daily#9〕. Another member said that was him a few years ago; at the start of the year he followed the AI's advice to produce "external validatable artifacts", and in the second half of the year shut down some projects and put his work out there to be tested〔2026-12-13-daily#9〕.
 - **Don't run a dozen-plus projects at once** (October): One member said they had been in that state, and in the end produced only one developer tool and no income〔2026-10-11-daily#10〕.
+- **Build influence in your own field** (December): One member thinks small teams can now make works that used to take dozens or hundreds of people, so the question becomes who will consume them, and the best thing for ordinary people to invest in over the next year is gathering 1,000 true fans; they are also bullish on offline events and real communities〔2026-12-25-daily#8〕.
+- **Practice strategic judgment by asking yourself a few questions first** (December): The same member's list of self-questions includes: which problem causes most of the others, which unknown, once known, would change what I do, and if this fails a year from now, what will the reason be. Another member's version was "start enough companies and screw enough things up, and you'll have it"〔2026-12-25-daily#8〕.
 
 ## Timeline
 

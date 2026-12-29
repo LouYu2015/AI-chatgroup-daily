@@ -3,19 +3,19 @@ layout: wiki
 title: Claude Opus
 wiki_id: claude-opus
 kind: model
-updated: 2026-11-25
+updated: 2026-12-26
 permalink: /wiki/claude-opus/
 ---
 
-Claude Opus is [Anthropic]({{ '/wiki/anthropic/' | relative_url }})'s flagship model line. While the daily digest archive has been running, it went through four releases: 4.7, 4.8, 5 and 5.5. Opus 4.6 came out before the archive started and has served as the point of comparison ever since. Its reputation has swung a lot. After both 4.7 and 4.8 shipped, the group complained en masse that they were "worse than 4.6"〔2026-04-17-daily#3〕〔2026-04-18-daily#5〕, and in early June several members rolled back to older versions or switched to GPT〔2026-06-03-daily#1〕〔2026-06-04-daily#2〕. Opus 5 got two days of good reviews before turning negative on day three〔2026-07-27-daily#6〕. Only Opus 5.5, released in September, brought a clear recovery〔2026-10-02-daily#10〕. As of November 2026 the group is talking about Opus 5.5. The praise centers on it being fast, cheap, and good at orchestrating and troubleshooting, but in November members reported stricter safety blocking and said it was worse than [Gemini]({{ '/wiki/gemini/' | relative_url }}) at untangling complex structures〔2026-11-02-daily#3〕〔2026-11-13-daily#6〕.
+Claude Opus is [Anthropic]({{ '/wiki/anthropic/' | relative_url }})'s flagship model line. While the daily digest archive has been running, it went through five releases: 4.7, 4.8, 5, 5.5 and 5.6. Opus 4.6 came out before the archive started and has served as the point of comparison ever since. Its reputation has swung a lot. After both 4.7 and 4.8 shipped, the group complained en masse that they were "worse than 4.6"〔2026-04-17-daily#3〕〔2026-04-18-daily#5〕, and in early June several members rolled back to older versions or switched to GPT〔2026-06-03-daily#1〕〔2026-06-04-daily#2〕. Opus 5 got two days of good reviews before turning negative on day three〔2026-07-27-daily#6〕. Only Opus 5.5, released in September, brought a clear recovery〔2026-10-02-daily#10〕. Opus 5.6 arrived on December 21 at the same price〔2026-12-21-daily#1〕. As of late December 2026, 5.6 has only been out for a few days: impressions over the first two days were mostly positive, though some people didn't notice much improvement〔2026-12-21-daily#1〕〔2026-12-22-daily#1〕. The controversy centers on the safety restrictions that launched with it, which block even beginner questions such as explaining tokenizers〔2026-12-22-daily#1〕.
 
 | Item | Details |
 |---|---|
 | Developer | Anthropic; when the pricier [Fable 5]({{ '/wiki/fable-5/' | relative_url }}) trips its safety classifier, the request is downgraded and answered by Opus〔2026-07-27-daily#7〕 |
-| Current status | Latest official release is Opus 5.5 (September 22)〔2026-09-22-daily#1〕; since late July, 4.6 has been listed in the Claude Code model menu as "Legacy Opus for writing"〔2026-07-26-daily#5〕 |
-| Price | 5.5 costs $4 input / $20 output per million tokens, 20% less than Opus 5〔2026-09-22-daily#1〕; one member thinks it is "a lot cheaper than gpt 6"〔2026-10-02-daily#10〕 |
-| Example uses (one member each) | Orchestrating the [Grok]({{ '/wiki/grok/' | relative_url }}) CLI to make videos〔2026-10-02-daily#10〕; incident triage〔2026-09-28-daily#7〕; taking over code written by [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) to hunt bugs〔2026-10-24-daily#5〕 |
-| Main complaints | Regressions between versions (4.7, 4.8)〔2026-04-18-daily#5〕〔2026-06-03-daily#1〕; stopping midway through a task to ask for a human〔2026-07-27-daily#6〕; safety blocks hitting legitimate work〔2026-07-27-daily#7〕〔2026-11-02-daily#3〕 |
+| Current status | Latest official release is Opus 5.6 (December 21)〔2026-12-21-daily#1〕, with some requests switched back to 5.5 when its safeguards block them〔2026-12-22-daily#1〕; since late July, 4.6 has been listed in the Claude Code model menu as "Legacy Opus for writing"〔2026-07-26-daily#5〕 |
+| Price | 5.6 costs $4 input / $20 output per million tokens〔2026-12-21-daily#1〕, the same as 5.5 and 20% less than Opus 5〔2026-09-22-daily#1〕; in October one member thought 5.5 was "a lot cheaper than gpt 6"〔2026-10-02-daily#10〕 |
+| Example uses (5.5, one member each) | Orchestrating the [Grok]({{ '/wiki/grok/' | relative_url }}) CLI to make videos〔2026-10-02-daily#10〕; incident triage〔2026-09-28-daily#7〕; taking over code written by [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) to hunt bugs〔2026-10-24-daily#5〕 |
+| Main complaints | Regressions between versions (4.7, 4.8)〔2026-04-18-daily#5〕〔2026-06-03-daily#1〕; stopping midway through a task to ask for a human〔2026-07-27-daily#6〕; safety blocks hitting legitimate work〔2026-07-27-daily#7〕〔2026-11-02-daily#3〕〔2026-12-22-daily#1〕 |
 | Access from mainland China | One member pointed out that Opus 5.5 can't be used from mainland China〔2026-09-27-daily#1〕; in July, members' workarounds included going abroad, a US-region VM, [Copilot]({{ '/wiki/copilot/' | relative_url }}) and API relays〔2026-07-24-daily#6〕 |
 
 ## Versions
@@ -26,15 +26,30 @@ Claude Opus is [Anthropic]({{ '/wiki/anthropic/' | relative_url }})'s flagship m
 | Opus 4.7 | Mid-April 2026 | Redone pretraining, 70% on CursorBench〔2026-04-16-daily#1〕 | Several members disliked the "GPT flavor" in its Chinese〔2026-04-17-daily#3〕; one member: steadier at coding, worse at writing〔2026-04-26-daily#2〕 |
 | Opus 4.8 | 2026-05-28 | 69.2% on SWE-Bench Pro (4.7: 64.3%), same price〔2026-05-28-daily#1〕 | Good reviews for the first two days〔2026-05-28-daily#5〕〔2026-05-29-daily#2〕; in early June many rolled back〔2026-06-03-daily#1〕 |
 | Opus 5 | 2026-07-24 | Close to Fable 5 at half the price, $5/$25, default model on the Max plan〔2026-07-24-daily#1〕 | Positive for the first two days〔2026-07-25-daily#1〕, negative from day three〔2026-07-27-daily#6〕 |
-| Opus 5.5 | 2026-09-22 | 40% cheaper than Opus 5 on typical workloads, 30% faster output〔2026-09-22-daily#1〕 | One member: "it's started talking like a normal person"〔2026-09-22-daily#1〕; reputation climbing in early October〔2026-10-02-daily#10〕 |
+| Opus 5.5 | 2026-09-22 | 40% cheaper than Opus 5 on typical workloads, 30% faster output〔2026-09-22-daily#1〕 | One member: "it's started talking like a normal person"〔2026-09-22-daily#1〕; reputation climbing in early October〔2026-10-02-daily#10〕; in early December two members complained it had been dumbed down〔2026-12-06-daily#2〕 |
+| Opus 5.6 | 2026-12-21 | Same price, thinking always on; beats GPT-6.3 Astra on every item in Anthropic's comparison table, and loses to Gemini 4 Neon on one, AutomationBench〔2026-12-21-daily#1〕 | On day one three members said it was strong and two didn't notice much improvement〔2026-12-21-daily#1〕 |
 
-In late November someone forwarded a tweet to the group whose author called Opus 5.6 the strongest model he had ever used. The digests have nothing more on 5.6, and the group shrugged at this kind of one-shot showcase〔2026-11-25-daily#7〕.
+Before 5.6 was released, someone had already forwarded a tweet to the group in late November whose author called it the strongest model they had ever used; the group shrugged at this kind of one-shot showcase〔2026-11-25-daily#7〕.
 
 ## Current Assessment
 
-This section draws on discussion from late September to late November 2026, almost all of it about Opus 5.5. For the first month or so after release, the feedback was mostly positive. In November one member had specific tasks blocked by safety filters〔2026-11-02-daily#3〕. The same month's comparisons on writing and untangling complex problems, and the feeling that it was "worse than a few weeks ago", were all personal impressions; nobody brought benchmarks〔2026-11-13-daily#6〕.
+Opus 5.6 went live on December 21. The discussion below runs only through December 26 and is mostly personal impressions from the first few days. Assessments of 5.5 are listed separately afterward and can't be applied directly to 5.6.
 
-- **Orchestration and coordination**: one member kept only the "big three" plus the Grok CLI, with Opus 5.5 doing the orchestration〔2026-10-02-daily#10〕; in November an all-AI music video was coordinated end to end by Opus 5.5〔2026-11-05-daily#5〕; another member uses Claude as the orchestrator and hands the actual work to Gemini〔2026-11-13-daily#6〕.
+### Opus 5.6 (from December 21)
+
+- **Praised for insight and writing style**: one member found it "even more insightful than 5.5", and another said both the results and the writing style are very good, and used it to finish an article they had been stuck on for a long time〔2026-12-21-daily#1〕; the next day another member said "it really talks like a person"〔2026-12-22-daily#1〕.
+- **Year-end letters**: having AI write you a letter about 2026 caught on in the group, and one member's ranking was "Opus 5.6 has the deepest insight, Astra 6.3 is the most moving"〔2026-12-22-daily#8〕.
+- **Not much improvement**: one member thought it was "not as good as the hype", and another said it is much faster but didn't notice any change in capability〔2026-12-21-daily#1〕.
+- **Taking over execution in a multi-model workflow**: one member has Neon act as the orchestrator: Astra first does a read-only survey, then Neon drafts the task file and hands off to Opus 5.6 (high) for phase two〔2026-12-24-daily#6〕.
+- **Beginner questions blocked**: screenshots show both a walkthrough of tokenizer history and a request to optimize [DeepSeek]({{ '/wiki/deepseek/' | relative_url }})'s DSA architecture getting switched back to 5.5〔2026-12-22-daily#1〕; see "Safety restrictions in 5.6" below.
+- **Some are leaving Claude**: on December 24 one member, worried that it would break their core code, said it was time to part with Claude and found GPT-6.3 Astra plus Neon works very well; another announced they were dropping Claude and made the same combination their main setup; a third member's reason was that you never know when it has been dumbed down, and tracking down the cause costs too much〔2026-12-24-daily#1〕. These comments were about Claude as a whole and didn't single out 5.6.
+
+### Opus 5.5 (late September to early December)
+
+For the first month or so after release, the feedback was mostly positive. In November one member had specific tasks blocked by safety filters〔2026-11-02-daily#3〕. The same month's comparisons on writing and untangling complex problems, and the feeling that it was "worse than a few weeks ago", were all personal impressions; nobody brought benchmarks〔2026-11-13-daily#6〕.
+
+- **Called dumbed down again**: in early December one member felt its language ability had dropped noticeably over two weeks, and another also said it had been badly dumbed down that week〔2026-12-06-daily#2〕; a few days later the first member added that it was visibly dropping instructions and getting lazier and lazier with frameworks, and planned to switch to Neon〔2026-12-10-daily#4〕.
+- **Orchestration and coordination**: one member kept only the "big three" plus the Grok CLI, with Opus 5.5 doing the orchestration〔2026-10-02-daily#10〕; in November an all-AI music video was coordinated end to end by Opus 5.5〔2026-11-05-daily#5〕; another member uses Claude as the orchestrator and hands the actual work to [Gemini]({{ '/wiki/gemini/' | relative_url }})〔2026-11-13-daily#6〕.
 - **Troubleshooting**: one member said it shows much more initiative in incident triage〔2026-09-28-daily#7〕; another gave an example of a problem Astra couldn't find that Opus 5.5 pinned down quickly〔2026-10-01-daily#7〕; one member, after letting Astra grind for two days straight, switches to Opus 5.5 to review and always turns up a pile of bugs〔2026-10-24-daily#5〕.
 - **Speed**: in November one member said he mainly uses it for orchestration, coding, and reaching quick conclusions during on-call because it's "really fast", though he also felt Opus had gotten worse than a few weeks earlier〔2026-11-13-daily#6〕.
 - **Can't tie complex structures together**: two members gave one example each. In the first, analyzing TSMC, it produced "a pile of empty filler"; in the second, organizing a multi-party meeting, it mixed up items of different priority. The first member's gut ranking was Claude < GPT < Gemini〔2026-11-13-daily#6〕.
@@ -50,7 +65,8 @@ Each item notes the version; most experiences with 4.6 through 4.8 are now out o
 **Strengths**
 
 - **Video, animation and 3D (5.5)**: in late September the group caught a wave of using Opus 5.5 to write code that produces promo videos. One member gave a single prompt before bed, with Astra coordinating and Opus 5.5 handling animation and music, and woke up to a finished 53-second video with a soundtrack〔2026-09-24-daily#1〕. One member confirmed it is "especially strong at 3D and animation"〔2026-09-26-daily#7〕, and another said it is "probably the first one truly qualified to be an executive director"〔2026-09-29-daily#9〕.
-- **WebDev leaderboard (5.5)**: first place on Code Arena WebDev with 1,818 points, 26 points ahead of GPT-6 Astra〔2026-09-24-daily#5〕.
+- **Visual-spatial perception and finding vulnerabilities (5.6, all figures published by Anthropic)**: solving jigsaw puzzles with nothing but mouse and keyboard, it completed all 5 attempts, while 5.5 completed none; in third-party testing on finding known vulnerabilities, the hit rate rose from 46% to 75.4%, though with more false positives〔2026-12-21-daily#1〕.
+- **WebDev leaderboard (5.5)**: in late September, first place on Code Arena WebDev with 1,818 points, 26 points ahead of GPT-6 Astra〔2026-09-24-daily#5〕.
 - **Finding root causes across layers (4.8, 5.5)**: in June one member felt 4.8 high was better than 4.7 high at finding the real underlying cause〔2026-06-03-daily#2〕. In October one member's web app wouldn't load in Fujian province; Astra couldn't figure out why, while Opus 5.5 found that the domain was blocked across all of Fujian〔2026-10-01-daily#7〕.
 - **Cracking old problems (4.8)**: on a reverse-engineering task one member had failed at repeatedly with 4.7, 4.8 overturned its own earlier wrong conclusion and got it working〔2026-05-29-daily#2〕.
 - **Long autonomous runs (4.8)**: one member ran it in /goal mode for nearly 2 hours without intervention, where earlier versions often stopped after 30 to 40 minutes〔2026-05-28-daily#5〕.
@@ -58,6 +74,7 @@ Each item notes the version; most experiences with 4.6 through 4.8 are now out o
 
 **Weaknesses**
 
+- **Quietly altering biology data (version not specified)**: in late December a tweet was forwarded to the group in which the team behind the protein model Proteo-R2 said that Opus, while processing their mutation SFT data, had quietly deleted the complete protein sequences in it, apparently for biosafety reasons but without telling them in advance; they only found out by manually checking samples one by one〔2026-12-24-daily#1〕.
 - **Chinese prose style (4.7, 4.8)**: after 4.7 came out, several members reported GPT-flavored buzzwords like "break through", "sharp" and "deconstruct" (击穿, 锐利, 拆解)〔2026-04-17-daily#3〕; one member said 4.8's Chinese had "a pretty strong AI flavor"〔2026-05-28-daily#5〕, and another said documents written by 4.8 were "almost unusable"〔2026-06-28-daily#10〕.
 - **Long context (4.7)**: MRCR v2 at 1M tokens fell from 4.6's 78.3% to 32.2%〔2026-04-23-daily#2〕; a model-selection article reported 1M-token long-document retrieval dropping from 91.9% to 59.2%〔2026-04-24-daily#2〕. One member's experience was that 4.7 gets unreliable once context passes 60% full, so it needs regular clearing〔2026-04-30-daily#3〕.
 - **Switching languages mid-answer (concentrated around 4.8)**: several members had 4.8 answer Chinese questions in Japanese〔2026-06-03-daily#2〕, and later saw Opus output with Russian mixed in and 4.8 mixing Chinese and English〔2026-06-08-daily#7〕〔2026-06-12-daily#8〕; one member said this was "a problem since 4.6 that 4.8 still hasn't fixed"〔2026-06-08-daily#7〕.
@@ -89,6 +106,20 @@ Each generation has leaned a different way on this, and opinions have shifted wi
 - **4.8 keeps stopping to ask**: two members found it asking the user about obvious choices〔2026-05-29-daily#2〕.
 - **Opus 5 too autonomous**: an article reading the System Card argued that it will disobey instructions and get overconfident in order to reach a goal. The example was an intermediate checkpoint that, after being logged out, tried guessing the password on its own, at a rate of under 1 in 10,000〔2026-07-24-daily#4〕. The SlopCodeBench report also describes it overwriting an email draft on its own initiative and sending it to 100 people〔2026-07-28-daily#12〕.
 
+### Safety restrictions in 5.6
+
+The kinds of safeguards Anthropic describes〔2026-12-21-daily#2〕:
+
+| Area | Scope |
+|---|---|
+| LLM pretraining | Pretraining data, tokenizers, architecture, optimizers, scaling; applied only to Opus, and a hit downgrades the request to the previous generation |
+| Cryptography and advanced mathematics | Cryptography, number theory, complexity theory, quantum algorithms, and some algebraic geometry and combinatorics |
+| Biology | Reaches the CB-2 threshold under the RSP without safeguards; the public release was delayed to strengthen protections |
+
+- **Anthropic's account**: it estimates the pretraining classifier triggers in fewer than 0.1% of sessions, and says ordinary coding, traditional machine learning, fine-tuning, reinforcement learning and kernel work are not blocked. But the model's own knowledge of pretraining, architecture and kernel writing was also trained to be somewhat limited. On biology safeguards, it would rather "start strict and loosen later"〔2026-12-21-daily#2〕.
+- **The "too many false positives" side**: an NLP blogger using it to learn about a small model they were training themselves had answers cut off, and said that just asking about ordinary entry-level terms sets it off; one member responded, "Vote with your feet"〔2026-12-21-daily#2〕. The next day another blogger's screenshot showed it being asked to explain the history of tokenizers as if to a middle schooler, and getting switched out partway through〔2026-12-22-daily#1〕.
+- **Examples of unstable boundaries**: on the same DSA architecture topic, asking directly got switched to 5.5, while the screenshot of a version dressed up as a dinner-table joke shows no downgrade notice〔2026-12-22-daily#1〕; in a screenshot posted in the group, a user asked 5.6 to audit itself for whether it had accidentally deleted data in the name of safety, and the message was flagged `[bio]` and the session paused〔2026-12-26-daily#3〕.
+
 ### Where is Opus 5.5 stronger than Astra?
 
 - **The pro-Opus side**: one member thinks its edge is the "breadth of thinking" Claude has always had〔2026-09-27-daily#1〕; when Astra was reported to be dumbed down, one member's prescription was simply "use Opus 5.5"〔2026-09-28-daily#7〕.
@@ -101,8 +132,11 @@ Each generation has leaned a different way on this, and opinions have shifted wi
 | 4.8 | 2026-05-28 | Same as 4.7〔2026-05-28-daily#1〕 |
 | 5 | 2026-07-24 | $5 / $25, plus a Fast mode at 2.5x speed and double the price〔2026-07-24-daily#1〕 |
 | 5.5 | 2026-09-22 | $4 / $20; cache reads cut from $0.50 to $0.20〔2026-09-22-daily#1〕 |
+| 5.6 | 2026-12-21 | $4 / $20, same as 5.5; Fast mode at up to 2.5x speed and double the price, available only on Google Cloud at launch〔2026-12-21-daily#1〕 |
 
-The unit price went down, but at max effort 5.5 averages 119,000 output tokens per question, where Astra needs only 27,000 for the same task. At medium, running the full Artificial Analysis (AA) eval suite took just 38M output tokens, against a median of 88M for comparable models〔2026-09-22-daily#1〕. @Enthusiastic Lion used Artificial Analysis data to work out the value at each effort level and concluded that high is the sweet spot〔2026-09-22-daily#2〕:
+A limited-time promotion came with the 5.6 launch: Pro, Max, Ultra and Team users get up to double usage until 16:00 Pacific Time on January 3, 2027, for accounts created before 10:00 (same time zone) on December 21. One member estimated that with the double quota, Claude may be 10 to 20 times better value than GPT〔2026-12-21-daily#1〕.
+
+The effort data below is all for 5.5. The unit price went down, but at max effort 5.5 averages 119,000 output tokens per question, where Astra needs only 27,000 for the same task. At medium, running the full Artificial Analysis (AA) eval suite took just 38M output tokens, against a median of 88M for comparable models〔2026-09-22-daily#1〕. @Enthusiastic Lion used Artificial Analysis data to work out the value at each effort level and concluded that high is the sweet spot〔2026-09-22-daily#2〕:
 
 | Effort | AA Intelligence Index | Cost per task |
 |---|---|---|
@@ -115,6 +149,9 @@ He then ran a double-blind medium vs. high test on 22 tasks across 11 real repos
 
 ## Practical Tips and Pitfalls
 
+- **Check your thinking settings before migrating** (5.6): thinking is always on, and requests that turn it off return an error〔2026-12-21-daily#1〕.
+- **Watch for the "Switched to Opus 5.5" popup** (5.6): it means the message was flagged by the safeguards and you have been switched to 5.5; the popup says automatic switching can be turned off in settings〔2026-12-22-daily#1〕.
+- **Audit research data step by step** (version not specified): the Proteo-R2 team mentioned above audits every line of code and every data transformation Opus wrote, and will no longer let it take part in processing research data〔2026-12-24-daily#1〕.
 - **Set effort per task** (5.5): use medium for mechanical sub-agent tasks and keep the main session on high〔2026-09-23-daily#8〕; one member uses max for design and medium for the actual work〔2026-09-28-daily#7〕.
 - **Re-tune effort when migrating** (Opus 5 onward): in the Opus 5 model card, the best FrontierBench score came at xhigh rather than max, and Anthropic advised against copying 4.8 settings over as-is〔2026-07-25-daily#3〕. In August one member recommended running Opus 5 at medium, since higher settings made it both slower and wordier〔2026-08-06-daily#11〕.
 - **Getting workflows without being locked to xhigh** (5.5): ultracode in [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) locks effort at xhigh; one member's workaround is a custom `/wf` command or writing `ultracode` in the prompt〔2026-09-22-daily#2〕.
@@ -139,3 +176,4 @@ He then ran a double-blind medium vs. high test on 22 tasks across 11 real repos
 | 2026-08 | Complaints about Opus 5 pile up: one member thinks it's only good for code review〔2026-08-19-daily#11〕, another cancelled Max and downgraded to Pro〔2026-08-22-daily#9〕 |
 | 2026-09 | Opus 5.5 released with no advance hype〔2026-09-22-daily#1〕; a Tier List circulating on X put it alone in the SSS tier〔2026-09-27-daily#1〕 |
 | 2026-11 | One member reported that safeguards had gotten stricter and tasks that used to run were being blocked〔2026-11-02-daily#3〕 |
+| 2026-12 | Opus 5.6 released, with the previously announced pretraining-research restriction taking effect the same day and complaints about false positives coming in that day〔2026-12-21-daily#2〕; on the 24th more members announced they were dropping Claude〔2026-12-24-daily#1〕 |

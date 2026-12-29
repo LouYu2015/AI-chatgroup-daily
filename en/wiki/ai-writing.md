@@ -3,11 +3,11 @@ layout: wiki
 title: AI Writing
 wiki_id: ai-writing
 kind: concept
-updated: 2026-11-17
+updated: 2026-12-25
 permalink: /wiki/ai-writing/
 ---
 
-When the group talks about "AI writing," it means using models to write articles, documents, emails and fiction, and how to get rid of the "AI flavor" in what they produce. The topic comes up almost every month: several heavy users write a lot of their articles with AI, are very sensitive to style, and re-rank "which model writes most like a human" every time a new generation ships〔2026-05-13-daily#8〕〔2026-07-30-daily#4〕〔2026-10-15-daily#4〕. As of November 2026: two heavy users reach for Gemini 4 Argon first when writing articles, and in November another member said Gemini's phrasing is the closest to how people actually talk〔2026-10-25-daily#4〕〔2026-11-16-daily#9〕. DeepSeek, which several members used for the actual drafting from April to June, fell out of favor after September〔2026-09-12-daily#15〕〔2026-10-06-daily#8〕. One member puts Claude and GPT at the end of the spectrum with strong logic but a heavy AI flavor〔2026-09-29-daily#10〕. For removing the AI flavor there are several routes, writing rules, fine-tuning a model on your personal style, and rewriting with a different model, and members have tested each of them〔2026-05-31-daily#1〕〔2026-10-17-daily#9〕〔2026-11-03-daily#7〕.
+When the group talks about "AI writing," it means using models to write articles, documents, emails and fiction, and how to get rid of the "AI flavor" in what they produce. The topic comes up almost every month: several heavy users write a lot of their articles with AI, are very sensitive to style, and re-rank "which model writes most like a human" every time a new generation ships〔2026-05-13-daily#8〕〔2026-07-30-daily#4〕〔2026-10-15-daily#4〕. As of December 2026: in October two heavy users reached for Gemini 4 Argon first when writing articles, in November another member said Gemini's phrasing is the closest to how people actually talk〔2026-10-25-daily#4〕〔2026-11-16-daily#9〕, and in December one member felt the later Neon and Helium had regressed from Carbon on pure writing〔2026-12-20-daily#10〕. DeepSeek, which several members used for the actual drafting from April to June, fell out of favor after September〔2026-09-12-daily#15〕〔2026-10-06-daily#8〕. One member puts Claude and GPT at the end of the spectrum with strong logic but a heavy AI flavor〔2026-09-29-daily#10〕. For removing the AI flavor there are several routes, writing rules, fine-tuning a model on your personal style, and rewriting with a different model, and members have tested each of them〔2026-05-31-daily#1〕〔2026-10-17-daily#9〕〔2026-11-03-daily#7〕.
 
 | Item | Details |
 |---|---|
@@ -38,6 +38,8 @@ Bottom line: opinions shift a lot from version to version, and no vendor has sta
 | GPT-6.1 Terra | November | One experiment rewriting a passage to remove the AI flavor worked well, and two readers approved〔2026-11-03-daily#7〕 |
 | [Gemini]({{ '/wiki/gemini/' | relative_url }}) 2.5 Pro–3.x | April–September | One member: 2.5 was the peak, 3.0 was fine, 3.1 went off track〔2026-06-29-daily#7〕; in July another member ranked it the best writer〔2026-07-30-daily#4〕 |
 | Gemini 4 Argon / Carbon | October–November | First choice for articles for two members〔2026-10-25-daily#4〕; "makes me feel like reading it on my knees" (in awe). One member said that apart from a slight domineering-CEO streak it is already great; another found it a bit sycophantic〔2026-11-16-daily#9〕 |
+| Gemini Helium / Neon | December | One member using Helium for text work found it fast and said it talks like a normal person; another, after testing in depth, thought both had regressed from Carbon on pure writing, with word choice that often needs correcting; a third said Helium's Chinese word choice leans archaic and dialect often slips in〔2026-12-20-daily#10〕 |
+| GPT-6.3 Astra | December | Year-end letters: one member felt its writing was every bit as good as Neon's, and more moving; another also rated it "the most moving," but gave the deepest insight to Opus 5.6〔2026-12-22-daily#8〕 |
 | Doubao (ByteDance's chatbot app) | August–November | Two members said it writes good Chinese, with "a real short-video feel"〔2026-08-28-daily#4〕〔2026-11-09-daily#8〕 |
 
 Other models that got mentioned:
@@ -60,7 +62,7 @@ Bottom line: the group's descriptions of the AI flavor have grown from "translat
 | Word choice | A narrow vocabulary ("it's solid," "nothing out of place"), adverbs piled up in front of verbs〔2026-06-15-daily#15〕〔2026-11-03-daily#7〕 |
 | Punctuation | Em dashes, colons〔2026-04-18-daily#5〕〔2026-10-29-daily#6〕 |
 | Mixing in English | Half-English phrases such as "near 乎羞耻" ("near-ly shameful") and "let 我看看" ("let me take a look")〔2026-07-05-daily#17〕〔2026-08-14-daily#14〕 |
-| Structure | Openings like "One takeout order, one paper," merging two storylines, splitting a piece into "Act One" and so on〔2026-09-16-daily#12〕〔2026-11-15-daily#12〕 |
+| Structure | Openings like "One takeout order, one paper," merging two storylines, splitting a piece into "Act One" and so on〔2026-09-16-daily#12〕〔2026-11-15-daily#12〕; sentences like "there was one morning that stayed with me" recurring across several AI year-end letters〔2026-12-22-daily#8〕 |
 | Tone | GPT hedges every sentence it says, and "always wants my article to be seen"〔2026-10-25-daily#4〕 |
 
 The causes offered in the group, each the view of one or two members:
@@ -87,14 +89,17 @@ Bottom line: writing rules, fine-tuning and switching models have always coexist
 | Ban moves, not words | Version 1.1 of [human-writing](https://github.com/KKKKhazix/human-writing) bans the move of "setting up a misconception and then knocking it down" | Version 1.0's literal word bans were dodged by the model in a new disguise〔2026-09-29-daily#7〕 |
 | Personal-style LoRA | A detector plus a rewriting model shared by one member〔2026-10-29-daily#6〕 | In blind review, the rewritten text couldn't be told apart from the original, but used alone it drifts in meaning〔2026-11-03-daily#8〕 |
 | Rewrite with another model | Hand the passage to GPT-6.1 Terra with "rewrite this without the ai flavor" | Draft back in 9 seconds; readers could "barely smell it"〔2026-11-03-daily#7〕 |
+| LoRA of your own voice | Another member filtered training data out of their own Codex conversations and document comments, and trained one LoRA each for Chinese and English〔2026-12-24-daily#5〕 | In a blind test on themselves, they got 40 of 80 passages right, the same as random guessing: they took almost every passage for their own〔2026-12-24-daily#5〕 |
 | Learn from the author's own writing | Have Fable read the author's old articles while the author restates them paragraph by paragraph, so it learns how they express things | "Can't say it's fully solved, but it's a lot better"〔2026-07-16-daily#21〕 |
 
-Details of that LoRA tool (October–November):
+Details of that personal-style LoRA tool (October–November):
 
 - **Building data with reverse pairs**: have AI rewrite 185 of the author's blog posts into AI-speak, then train the model on the reverse direction, "change it back to how the author writes." The AI-speak was first generated by a local 27B model, and Gemini and DeepSeek were added later so the model wouldn't learn only one vendor's voice〔2026-11-03-daily#8〕.
 - **Training**: a LoRA on Qwen3.5-9B with Unsloth on a single RTX 5090, with the whole pipeline run by Opus 5.5〔2026-10-17-daily#9〕〔2026-11-03-daily#8〕.
 - **Drift**: checking 7 expository articles turned up about 70 places where the meaning drifted. The most dangerous were getting the subject wrong ("the team chose 4 GPUs" became "we chose 4 GPUs") and reversing the direction ("worsens latency" became "reduces latency")〔2026-10-17-daily#9〕.
 - **Limits of the detector**: it measures how far a text is from the author's own way of writing; scores for a single paragraph are noisy and can be gamed, so it is only used to compare checkpoints〔2026-11-03-daily#8〕.
+
+The member who trained the LoRAs of their own voice in December used Gemma 4 12B for English and Qwen3.5 9B for Chinese. The method was to have Codex call Qwen to pick out things the member had said themselves from the past 60 days of records, then manually check 1,000 of them〔2026-12-24-daily#5〕. This member's conclusion: a LoRA only changes the writing style, content and memory still have to come from the big model, and for an article's logic and its "backbone" a skill is enough〔2026-12-24-daily#5〕.
 
 ### How writing with AI affects the writer
 
@@ -104,6 +109,7 @@ Bottom line: several members find that once AI writes for them, they "can't reme
 - **Pulled back to the mean**: using AI for research plus expansion easily drags an article back to the "industry average"〔2026-04-29-daily#12〕.
 - **Readers' taste gets skewed**: in June one member said articles others found heavy with AI flavor read "pretty smoothly" to him; another member suggested reading more human-written articles to recalibrate his taste〔2026-06-16-daily#3〕.
 - **Can't take in the output**: in July a member who does research said he can't get through the heaps of text agents write, and when he asks for something simpler it becomes vague〔2026-07-25-daily#12〕.
+- **Worry about losing the ability**: in December one member had AI adjust the tone of a paragraph, then worried that the corresponding ability would wither. One member argued for keeping up some "old-school training" on the things that matter, while another said flatly, "I don't maintain it"〔2026-12-25-daily#9〕.
 
 ## Key numbers
 
@@ -117,6 +123,7 @@ Bottom line: several members find that once AI writes for them, they "can't reme
 | 100,000-plus characters / 6 rounds | A retrospective on making a book: AI did the chores, and humans proofread it in 6 rounds | 2026-10 | 〔2026-10-24-daily#9〕 |
 | Cut in half | One member's estimate of how much the AI flavor drops after deleting adverbs in front of verbs | 2026-11 | 〔2026-11-03-daily#7〕 |
 | 9 seconds | Time GPT-6.1 Terra took to rewrite one passage without the AI flavor | 2026-11 | 〔2026-11-03-daily#7〕 |
+| 40/80 | Passages one member got right in a blind test of a LoRA of their own voice, with 40 originals and 40 AI rewrites (same as random) | 2026-12 | 〔2026-12-24-daily#5〕 |
 
 ## Disagreements
 
@@ -140,6 +147,14 @@ In June one member asked "why has models' writing ability crashed across the boa
 - **A physical reaction**: "the ai flavor isn't a trust issue anymore... it physically makes me nauseous"〔2026-11-03-daily#7〕.
 - **Most people don't care**: outside this group, the vast majority of people don't read anything longer than 100 characters〔2026-11-03-daily#7〕; in May one member also argued for treating it like code: judge only the content and don't ask whether AI wrote it〔2026-05-25-daily#11〕.
 - **It hurts business**: in September a reshared Xiaohongshu (RedNote) post described a client who pulled out right before signing because the company's website was "100% pure AI"〔2026-09-07-daily#16〕.
+
+### AI year-end letters: human touch or formula
+
+In late December, quite a few members used the same widely shared prompt to have AI look back on what it had observed over the year and write them a letter〔2026-12-22-daily#8〕.
+
+- **They read as human**: one member's explanation is that the task makes the model draw its material from what the user typed over the year; the material is ordinary human speech, so the answer comes back as human speech too〔2026-12-22-daily#8〕.
+- **It's a formula**: another member read the full letters of several friends, found the sentence structure remarkably consistent, and had now seen the same kind of sentence for the sixth time〔2026-12-22-daily#8〕.
+- **It depends on the reader**: of the same excerpt, one member said "it's obviously AI"; the member who posted it couldn't sense any AI flavor, and admitted they might just be "too insensitive to it"〔2026-12-22-daily#8〕.
 
 ### Is old-school writing still worth it
 
@@ -171,6 +186,8 @@ Writing workflows members have shared (each is one member's practice):
 - **Polish in a fresh session**: in November one member found that the more he coached a model, the lower the information density got; the fix is to polish in a new session or coach it section by section〔2026-11-09-daily#8〕.
 - **Write in the web app**: in July two members felt the [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) and Claude web apps write better than Codex or 4.8 in the CLI〔2026-07-23-daily#19〕〔2026-07-25-daily#12〕.
 - **Keep state outside the model for long novels**: writing a web novel with a local DeepSeek V4 Flash, one Qi Refining Pill (a cultivation-novel elixir) turned into three as the story went on, and "it gets itself confused within 100 characters." Members suggested using a database or an "equipment-pack.md" (装备包.md) file to track the state of the world (May)〔2026-05-22-daily#8〕; one web-novel skill uses the file system as long-term memory and turns on RAG after chapter 10〔2026-05-07-daily#4〕.
+- **Ask for ideas, not a finished piece**: in December one member said that for important information they only let AI list the ideas, then organize them themselves, in other words "ask AI for options, not suggestions"; other content they rewrite themselves after AI writes it〔2026-12-25-daily#9〕.
+- **Supply the points yourself and let AI polish**: another member unloads a stream of bullet points on the AI and has it polish them, on the grounds that AI's language is better, but the points it comes up with on its own are sometimes scattered or even contradict each other (December)〔2026-12-25-daily#9〕.
 - **Split documents into parts for humans and parts for AI**: review the human-facing part yourself, and feed the AI-facing part to AI to implement〔2026-05-10-daily#4〕〔2026-06-25-daily#7〕.
 - **Only let AI do the chores**: in a retrospective on making a book, the author, who produced a book of 100,000-plus Chinese characters, had AI check facts, select photos, probe the logic, and walk her through the basics of publishing; she rejected nearly all of its language edits apart from typo fixes, because they would have turned her into someone else〔2026-10-24-daily#9〕.
 - **Don't use GPT to polish the language of academic papers**: in October one member said its flavor "can be smelled from 3 km away"; another recommended Gemini〔2026-10-09-daily#15〕.
@@ -186,3 +203,4 @@ Writing workflows members have shared (each is one member's practice):
 | 2026-09 | DeepSeek V4.1 Flash was criticized for a strong AI flavor; the personal-style LoRA tool was released〔2026-09-12-daily#15〕〔2026-09-29-daily#7〕 |
 | 2026-10 | Gemini 4 Argon came first in a blind test and became the first choice of two heavy users, one of whom had mostly written with DeepSeek before〔2026-10-15-daily#4〕〔2026-10-25-daily#4〕 |
 | 2026-11 | An experiment showing "switching models works better than tweaking the skill"; one member rated Doubao the best at Chinese〔2026-11-03-daily#7〕〔2026-11-09-daily#8〕 |
+| 2026-12 | One member trained a LoRA of their own voice that they couldn't tell from their own writing in a blind test〔2026-12-24-daily#5〕; quite a few members had AI write year-end letters, and opinions differed on whether they read as human〔2026-12-22-daily#8〕 |

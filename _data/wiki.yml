@@ -27,12 +27,13 @@ pages:
     title: Codex
     link_names: [Codex]
     kind: tool
-    tags: [codex, codex-quota, codex-reset, codex-goal, codex-app, codex-outage, codex-composer]
+    tags: [codex, codex-quota, codex-reset, codex-goal, codex-app, codex-outage, codex-composer, codex-tab]
   - id: gpt-6-astra
     title: GPT-6 Astra
     link_names: [GPT-6 Astra, Astra]
     kind: model
     tags: [gpt-6-astra, astra-cost]
+    cites: [model-refusal]
   - id: claude-code
     title: Claude Code
     link_names: [Claude Code]
@@ -53,7 +54,8 @@ pages:
     title: Claude Opus
     link_names: [Claude Opus, Opus]
     kind: model
-    tags: [opus-5, opus-5-5, opus-4-8, opus-4-7, opus-4-6, opus-degradation]
+    tags: [opus-5, opus-5-5, opus-5-6, opus-4-8, opus-4-7, opus-4-6, opus-degradation]
+    keywords: ['Opus 5.6']
   - id: gemini
     title: Gemini
     link_names: [Gemini]
@@ -93,6 +95,7 @@ pages:
     title: 订阅与额度
     kind: concept
     tags: [subscription, rate-limit, reset, reset-card, banked-reset, coding-plan]
+    cites: [codex, anthropic]
   - id: local-inference
     title: 本地模型与推理
     link_names: [本地模型, 本地推理]
@@ -222,6 +225,7 @@ pages:
     title: 编程 Agent
     kind: hub
     members: [claude-code, codex, antigravity, opencode, cursor, copilot, dsh]
+    cites: [claude-opus]
     tags: [ai-coding]
   - id: agent-engineering
     title: Agent 工程
@@ -300,6 +304,7 @@ pages:
     link_names: [Agent 安全]
     kind: concept
     tags: [security, ai-safety, agent-safety, post-quantum-crypto, watermark]
+    cites: [model-refusal]
   - id: business-model
     title: AI 商业模式与创业
     link_names: [商业模式]
@@ -363,7 +368,7 @@ pages:
     kind: hub
     company: true
     members: [gpt-sol, gpt-6-astra, codex, chatgpt, image-generation]
-    tags: [openai]
+    tags: [openai, gpt-ada]
     keywords: [DeployCo, HF 入侵, 攻击 Hugging Face, 德语维基, OpenAI 窃听案, Terra, Luna, Spark, GPT-5.5, 5.5 Pro, 5.5-Codex]
   - id: google
     title: Google
@@ -396,6 +401,7 @@ pages:
     title: 额度与成本
     kind: hub
     members: [token-economics, subscription, claude-ban, tokenmaxxing, model-regression]
+    cites: [codex]
     tags: [model-pricing]
   - id: ai-and-work
     title: AI 与工作
@@ -406,6 +412,7 @@ pages:
     title: 安全与政策
     kind: hub
     members: [ai-security, model-refusal, export-control, distillation]
+    cites: [anthropic, openai]
     tags: [ai-regulation]
   - id: ai-apps
     title: 多模态与应用
