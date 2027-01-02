@@ -3,17 +3,17 @@ layout: wiki
 title: Reverse Engineering
 wiki_id: reverse-engineering
 kind: concept
-updated: 2026-11-17
+updated: 2026-12-28
 permalink: /wiki/reverse-engineering/
 ---
 
-When the group talks about "reverse engineering," it means two kinds of work. One is getting AI to take apart other people's things: apps, binaries, game engines, hardware firmware, website APIs. The other is taking apart the AI tools themselves: the system prompts of agent clients, their telemetry protocols, their background mechanisms. The topic keeps coming back because once an agent is wired into a toolchain like Frida or Ghidra, a job that used to take days can sometimes be closed out in an hour〔2026-08-04-daily#5〕, and taking apart clients like [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) bears directly on members' own risk of getting their accounts banned〔2026-06-30-daily#1〕. As of November 2026, a discussion in October put success or failure down to whether there is a reliable feedback signal: one member digging into camera firmware was making progress, while another reverse engineering a GPU driver only ever got "works" or "doesn't work" as a result and eventually failed〔2026-10-17-daily#6〕. In an old-game remake case, what yet another member valued most was the side-by-side output comparison used for verification〔2026-10-10-daily#5〕. Compliance risk and ban risk are the other half of the topic that never goes away.
+When the group talks about "reverse engineering," it means two kinds of work. One is getting AI to take apart other people's things: apps, binaries, game engines, hardware firmware, website APIs. The other is taking apart the AI tools themselves: the system prompts of agent clients, their telemetry protocols, their background mechanisms. The topic keeps coming back because once an agent is wired into a toolchain like Frida or Ghidra, a job that used to take days can sometimes be closed out in an hour〔2026-08-04-daily#5〕, and taking apart clients like [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) bears directly on members' own risk of getting their accounts banned〔2026-06-30-daily#1〕. A discussion in October put success or failure down to whether there is a reliable feedback signal: one member digging into camera firmware was making progress, while another reverse engineering a GPU driver only ever got "works" or "doesn't work" as a result and eventually failed〔2026-10-17-daily#6〕. In an old-game remake case, what yet another member valued most was the side-by-side output comparison used for verification〔2026-10-10-daily#5〕. As of the end of December 2026, compliance risk and ban risk are the other half of the topic that never goes away.
 
 | Item | Details |
 |---|---|
 | Cases that worked | An old-game remake verified by side-by-side comparison against the original〔2026-10-10-daily#5〕; an app key extraction that AI finished in an hour after a human pointed the way〔2026-08-04-daily#5〕 |
 | Cases that didn't | One member's failed attempt to reverse engineer a GPU driver〔2026-10-17-daily#6〕; in a Switch 2 jailbreak write-up, the core goal handed to Codex was never reached〔2026-10-22-daily#7〕 |
-| Findings from taking apart AI tools | A third-party reverse-engineering analysis claimed Claude Code detects Chinese users and adds a steganographic marker (not officially confirmed)〔2026-06-30-daily#1〕〔2026-10-24-daily#7〕 |
+| Findings from taking apart AI tools | A third-party reverse-engineering analysis claimed Claude Code detects Chinese users and adds a steganographic marker (not officially confirmed)〔2026-06-30-daily#1〕〔2026-10-24-daily#7〕; the Claude desktop app once hid an encrypted device-check module, which [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) said was a test and had been turned off, and a new version has removed it〔2026-12-28-daily#1〕 |
 | Common toolchain | Frida, Ghidra, Hopper, IDA, connected to agents through [skill]({{ '/wiki/skill/' | relative_url }}) packages or [MCP]({{ '/wiki/mcp/' | relative_url }})〔2026-08-03-daily#9〕〔2026-10-22-daily#6〕 |
 | Main disagreements | Whether client-side encryption does any good; where the compliance line falls for data tools and anti-scraping bypasses |
 
@@ -61,8 +61,11 @@ When the group takes apart agent tools, it is mostly reading other people's reve
 | Grok Bot 0.18 | Source maps were left on in the build, so it could be restored to readable TypeScript, exposing the system prompt, tool definitions and model routing; the new version removed them〔2026-08-24-daily#6〕 | August |
 | Orca (a [multi-agent]({{ '/wiki/multi-agent/' | relative_url }}) orchestrator) | Its registry declares how to detect, launch and inject prompts into 25 kinds of agents, with a separate status probe each for Claude, [OpenCode]({{ '/wiki/opencode/' | relative_url }}) and Codex; an early version replicated Codex's private hash algorithm, which broke three times as Codex releases drifted〔2026-08-20-daily#2〕 | August |
 | Hidden reasoning chains of closed models | An August study claimed that reasoning returned in encrypted form can be leaked across models, so the isolation vendors get from hiding reasoning is limited〔2026-08-11-daily#1〕 | August |
+| Claude Desktop (device-check module) | Codename umber-finch. There is no key stored locally; it is decrypted and run only when the server sends a credential, and the result is sent back encrypted. Only 1 of the 4 encrypted slots was opened, and there is no way to check what the others contain〔2026-12-28-daily#1〕 | Late December |
 
 On the Chinese-user detection, the analysis quoted in the digest argued that the real problem is that a client with filesystem and shell access can quietly modify prompts and hide detection logic, at which point "the trust boundary is already broken"〔2026-06-30-daily#1〕. For the ban background, see [Claude bans]({{ '/wiki/claude-ban/' | relative_url }}). @Breezy Raccoon read the speculative execution as "predicting the next message," not changing course based on unsent text in the input box, though later versions might be more aggressive〔2026-11-09-daily#7〕.
+
+The technical details of the desktop module come from an article that is clearly critical of Anthropic and relies mainly on an open-source reverse-engineering project whose author had previously had their Claude account banned. Anthropic responded that this was a test on some desktop accounts to catch "account farms" and reselling, that it did not read chat content, and that it had been turned off. A new version then removed the whole module, with no mention in the release notes〔2026-12-28-daily#1〕.
 
 ### Wiring reverse-engineering toolchains into agents
 
@@ -104,6 +107,7 @@ Several members want to read their own WeChat chat history for digests and autom
 | About 30,000 lines | Readable JS a member pulled from the original website to build an adaptation, then split across five parallel tasks | October | 〔2026-10-22-daily#13〕 |
 | 30 min 36 sec | Time for Astra to produce a beatable first chapter of Chronicle of Amadis | November | 〔2026-11-15-daily#4〕 |
 | 92.7% → 61% | From the leaked source: cache hit rate drop after the fork was set to low effort | April analysis, posted in November | 〔2026-11-09-daily#7〕 |
+| 136 fields / 26 items | Claude desktop device check: report produced in an offline Windows test / items named in the outer layer of a single live capture | December | 〔2026-12-28-daily#1〕 |
 
 ## Debates and Disagreements
 
@@ -154,3 +158,4 @@ In October one member repeatedly led the way in taking apart projects shared in 
 | September 2026 | A public job posting for an "intelligence engineer" to break registration limits and defeat device fingerprinting〔2026-09-13-daily#5〕 |
 | October 2026 | REA wired Hopper, Ghidra and IDA into agents; discussion of what makes AI old-game remakes and hardware reverse engineering succeed or fail came to a head〔2026-10-22-daily#6〕〔2026-10-10-daily#5〕〔2026-10-17-daily#6〕 |
 | November 2026 | A source-code analysis of Claude Code's background speculative execution was posted in the group; Astra remade the first chapter of an old game in half an hour, and two or three days later the member doing the remake said the entire game had been remade〔2026-11-09-daily#7〕〔2026-11-15-daily#4〕〔2026-11-17-daily#11〕 |
+| December 2026 | The encrypted device-check module in the Claude desktop app was exposed through reverse engineering; Anthropic said it was a test and had been turned off, and a new version removed it〔2026-12-28-daily#1〕 |

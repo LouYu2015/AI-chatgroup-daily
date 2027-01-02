@@ -3,23 +3,23 @@ layout: wiki
 title: 老鸭汤
 wiki_id: lao-ya-tang
 kind: tool
-updated: 2026-12-27
+updated: 2027-01-01
 permalink: /wiki/lao-ya-tang/
 ---
 
-「老鸭汤」是群里对群友鸭哥的开源项目 [context-infrastructure](https://github.com/grapeot/context-infrastructure) 的叫法：一个大文件夹，放着必读文件、[skill]({{ '/wiki/skill/' | relative_url }}) 体系和工具，配合定时任务更新记忆，所有项目都从这里开始〔2026-10-24-daily#1〕。它是 [Context Infrastructure]({{ '/wiki/context-infrastructure/' | relative_url }}) 理念的一个具体实现，不绑定某个模型或 [harness]({{ '/wiki/harness/' | relative_url }})，[OpenCode]({{ '/wiki/opencode/' | relative_url }})、[Claude Code]({{ '/wiki/claude-code/' | relative_url }})、[Codex]({{ '/wiki/codex/' | relative_url }}) 都能接〔2026-05-08-daily#4〕〔2026-06-08-daily#1〕〔2026-06-17-daily#10〕。群友说「炖」「煲」老鸭汤〔2026-06-15-daily#4〕〔2026-08-09-daily#3〕〔2026-09-11-daily#12〕，把吸收别人的内容、按自己情况重做一版叫「蒸馏」〔2026-05-07-daily#3〕〔2026-05-08-daily#12〕。烧 token 是 5 月以来一直有的抱怨〔2026-05-04-daily#8〕〔2026-09-14-daily#17〕；截至 2026 年 11 月，仍有群友把所有项目都放在它下面，也有人觉得它太重、启动慢，只适合派任务而不适合随口提问〔2026-11-09-daily#6〕〔2026-11-13-daily#10〕。12 月有群友故意不接老鸭汤跑 Codex，结果明显变差〔2026-12-19-daily#4〕。
+「老鸭汤」是群里对群友鸭哥的开源项目 [context-infrastructure](https://github.com/grapeot/context-infrastructure) 的叫法：一个大文件夹，放着必读文件、[skill]({{ '/wiki/skill/' | relative_url }}) 体系和工具，配合定时任务更新记忆，所有项目都从这里开始〔2026-10-24-daily#1〕。它是 [Context Infrastructure]({{ '/wiki/context-infrastructure/' | relative_url }}) 理念的一个具体实现，不绑定某个模型或 [harness]({{ '/wiki/harness/' | relative_url }})，[OpenCode]({{ '/wiki/opencode/' | relative_url }})、[Claude Code]({{ '/wiki/claude-code/' | relative_url }})、[Codex]({{ '/wiki/codex/' | relative_url }}) 都能接〔2026-05-08-daily#4〕〔2026-06-08-daily#1〕〔2026-06-17-daily#10〕。群友说「炖」「煲」老鸭汤〔2026-06-15-daily#4〕〔2026-08-09-daily#3〕〔2026-09-11-daily#12〕，把吸收别人的内容、按自己情况重做一版叫「蒸馏」〔2026-05-07-daily#3〕〔2026-05-08-daily#12〕。烧 token 是 5 月以来一直有的抱怨〔2026-05-04-daily#8〕〔2026-09-14-daily#17〕；2026 年 11 月仍有群友把所有项目都放在它下面，也有人觉得它太重、启动慢，只适合派任务而不适合随口提问〔2026-11-09-daily#6〕〔2026-11-13-daily#10〕。12 月有群友故意不接老鸭汤跑 Codex，结果明显变差〔2026-12-19-daily#4〕。12 月底作者说 infra 本身没动，主要是各种 skill 在升级〔2026-12-29-daily#7〕。
 
 | 项目 | 内容 |
 |---|---|
-| 作者 | 群友鸭哥，仓库 grapeot/context-infrastructure；skill 另有十几个独立仓库按需装 |
+| 作者 | 群友鸭哥，仓库 grapeot/context-infrastructure；skill 另有独立仓库按需装（2026 年 5 月十几个，12 月底展示页列出 43 个）〔2026-05-25-daily#4〕〔2026-12-29-daily#7〕 |
 | 怎么上手 | 把仓库地址丢给 Codex / Claude Code，让它在本地带你配；或在 OpenCode 里直接试〔2026-06-08-daily#1〕 |
 | 群里拿它做什么 | 调研写作、出报告、跑定时任务、个人秘书、团队知识库，见下方用法表 |
 | 主要槽点 | 烧 token〔2026-05-04-daily#8〕〔2026-08-09-daily#3〕〔2026-09-14-daily#17〕；加载慢〔2026-11-09-daily#6〕；需要驾驭能力〔2026-07-26-daily#8〕；个人色彩重，照搬用不了〔2026-05-08-daily#12〕 |
-| 目前状况 | 11 月 @稳重的海豚 嫌自己那锅的加载包太大〔2026-11-13-daily#10〕，12 月清理后自测 context 和轮数下降、效果没变〔2026-12-21-daily#6〕；@80-HD 认为有它换模型几乎不用迁移，代价是加载慢〔2026-12-20-daily#6〕 |
+| 目前状况 | 12 月底作者说 infra 本身没动，主要在升级 skill〔2026-12-29-daily#7〕；11 月 @稳重的海豚 嫌自己那锅的加载包太大〔2026-11-13-daily#10〕，12 月清理后自测 context 和轮数下降、效果没变〔2026-12-21-daily#6〕；@80-HD 认为有它换模型几乎不用迁移，代价是加载慢〔2026-12-20-daily#6〕 |
 
 ## 当前评价
 
-10–11 月的讨论集中在三件事：它太重、云端 agent 接不上它、要不要再加一个常驻的「秘书」。12 月又多了三个话题：不接老鸭汤的对照、换模型时的迁移、做成可安装的工具。
+10–11 月的讨论集中在三件事：它太重、云端 agent 接不上它、要不要再加一个常驻的「秘书」。12 月又多了四个话题：不接老鸭汤的对照、换模型时的迁移、做成可安装的工具、怎么跟上作者的更新。
 
 - **太重，只适合任务**：@坦荡的灰熊 和 @80-HD 都觉得加载老鸭汤让启动变慢；@冷静的麋鹿 认为它适合任务、不适合普通提问，@80-HD 只拿它异步派活，快问快答改用 [ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) Instant〔2026-11-09-daily#6〕。@稳重的海豚 晒出自己那锅的完整加载包（含他的记忆层和 AGENTS.md）77.7 KB、约 1.9 万 token，结论是「太大了」〔2026-11-13-daily#10〕。
 - **云端产品怎么接**：10 月 @冷静的麋鹿 因 [Grok]({{ '/wiki/grok/' | relative_url }}) Bot 接不上老鸭汤的记忆和 skill 弃用过它〔2026-10-24-daily#1〕；11 月他改用 Grok Bot 当秘书，让它建的 agent 关联电脑端客户端、加载老鸭汤干活〔2026-11-09-daily#5〕。dots 开的云端 session 加载不了老鸭汤，有群友说可以让 dot 读电脑上的老鸭汤，只是不如从 agents.md 自动进入方便；@80-HD 不愿把「鸭汤」交给 dots 或 Muse〔2026-11-10-daily#5〕。
@@ -28,6 +28,7 @@ permalink: /wiki/lao-ya-tang/
 - **没汤对照**：12 月 @稳重的海豚 故意在一台没接老鸭汤的机器上让 Codex（6.3 Astra）整理项目准备发布，它写 CLI 交出 pyz 包、更新文档不读他写好的规则，「早上起来骂了它一早上」；他的结论是这套系统好用不是因为架构，而是因为有老鸭汤〔2026-12-19-daily#4〕。他的老鸭汤放在 GitHub 上，接入方式是 Drive 加 FUSE 挂载，或本地存放加 GitHub 备份〔2026-12-19-daily#4〕。
 - **换模型不用迁移**：12 月有群友说迁出 Claude Code 很难，@淡定的喜鹊 认为 memory 和 context 一开始就该放在各家 harness 之外；@80-HD 说老鸭汤就能做到，「几乎不需要 migrate」，缺点是有些 skill 比原生的慢、加载也慢〔2026-12-20-daily#6〕。@蓝色大肥虞 的另一条路是干脆关掉 memory、要求所有东西都 git commit〔2026-12-20-daily#6〕。
 - **做成可安装的工具**：12 月下旬有群友把自己那锅老鸭汤做成单独的工具发布（不是 context-infrastructure 的新版本），项目记忆只整理、压缩一次，存成精简笔记，原文保留，需要细节再回查〔2026-12-22-daily#3〕。项目方自测 BEAM-128K 的 80 题（两边都用 Opus 5.5），对照组是 Claude Code 加全部原文：每次作答的平均 token 从约 21.6 万降到约 3.9 万，少八成多，平均分 79.86% 对 78.28%。这个 token 数不含建库和整理，发布者说算进整理成本后用量约为对照组的一半〔2026-12-22-daily#3〕。
+- **更新在 skill，不在 infra**：12 月底有群友问最近有没有升级，作者答 infra 本身没动，主要是各种 skill 在升级。两位群友的追更做法不同：@冷静的麋鹿 每隔十天半个月去原版里找一次新东西；@认真的荷兰猪 专门开了一个 thread，每天检查作者所有公开仓库的新提交和发布〔2026-12-29-daily#7〕。
 
 ## 它由什么组成
 
@@ -44,7 +45,7 @@ permalink: /wiki/lao-ya-tang/
 
 7 月起的目标架构是「三足鼎立」：skills 复用技能、axioms 复用主观观点、facts 复用客观事实〔2026-07-11-daily#15〕。9 月有群友说，即使什么都不做，只配好 session export 和 semantic search 两个 skill，以前的会话就能被调出来〔2026-09-16-daily#1〕。
 
-几份常被群友引用的 skill 文档：[图片生成](https://github.com/grapeot/context-infrastructure/blob/main/rules/skills/generate_image.md)（[Gemini]({{ '/wiki/gemini/' | relative_url }}) 和 GPT-Image-2 双后端）〔2026-05-07-daily#3〕、[PDF 转 Markdown](https://github.com/grapeot/context-infrastructure/blob/main/rules/skills/bestpractice_pdf_to_markdown.md)〔2026-06-05-daily#11〕、[并行 Subagent](https://github.com/grapeot/context-infrastructure/blob/main/rules/skills/workflow_parallel_subagents.md)〔2026-06-08-daily#1〕、[内部写作规范](https://github.com/grapeot/context-infrastructure/blob/main/rules/skills/workflow_internal_writing.md)〔2026-06-13-daily#3〕。全部 skill 列在 [skill 目录网站](https://grapeot.github.io/skills/index_zh.html)〔2026-06-27-daily#5〕。
+几份常被群友引用的 skill 文档：[图片生成](https://github.com/grapeot/context-infrastructure/blob/main/rules/skills/generate_image.md)（[Gemini]({{ '/wiki/gemini/' | relative_url }}) 和 GPT-Image-2 双后端）〔2026-05-07-daily#3〕、[PDF 转 Markdown](https://github.com/grapeot/context-infrastructure/blob/main/rules/skills/bestpractice_pdf_to_markdown.md)〔2026-06-05-daily#11〕、[并行 Subagent](https://github.com/grapeot/context-infrastructure/blob/main/rules/skills/workflow_parallel_subagents.md)〔2026-06-08-daily#1〕、[内部写作规范](https://github.com/grapeot/context-infrastructure/blob/main/rules/skills/workflow_internal_writing.md)〔2026-06-13-daily#3〕。6 月上线的 [skill 目录网站](https://grapeot.github.io/skills/index_zh.html)收录的 skill 不全〔2026-06-27-daily#5〕〔2026-12-29-daily#7〕。
 
 ## 怎么搭、怎么用
 
@@ -98,6 +99,7 @@ permalink: /wiki/lao-ya-tang/
 ### 烧 token 和体积
 
 - **代价实测**：有群友说 infra 完善后迭代越来越快，「当然烧 token 也越来越快」〔2026-05-04-daily#8〕；用 GLM 煲几轮就烧完周额度，换 Flash 几乎没动〔2026-08-09-daily#3〕；一小时老鸭汤流程用光了剩下 20% 的 [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) 额度〔2026-09-14-daily#17〕。
+- **适配也烧**：2027 年 1 月初 @机智的水獭 让 agent 把 Orca、老鸭汤和另一套[多 agent]({{ '/wiki/multi-agent/' | relative_url }}) 系统适配到一起，额度全部烧干，主要花在试几种组合再跑 eval 上〔2027-01-01-daily#5〕。
 - **瘦身**：7 月有群友按 [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) 的 Claude 5 [上下文工程]({{ '/wiki/context-engineering/' | relative_url }})文章清理，把每个 session 自动加载的内容从 30k 降到 10k token，「就是不知道会不会变难用」〔2026-07-29-daily#12〕。12 月 @稳重的海豚 发现自己那锅用久了积累大量无效上下文，清理后跑 benchmark，context 和轮数降了 30%–40%，performance 没变，他建议定期清理〔2026-12-21-daily#6〕。
 
 ### 能不能分享、能不能给团队用
@@ -126,6 +128,8 @@ permalink: /wiki/lao-ya-tang/
 - **定期检查汤本身**：@80-HD 有时遮住老鸭汤再跑一遍，看它是不是屏蔽了有用的东西；@敏锐的海狸 每周复盘一次 Astra 为什么不听话，再决定给老鸭汤「兑水或加盐加糖」（12 月）〔2026-12-20-daily#3〕。
 - **每个项目一个 agents.md**：@认真的荷兰猪 说这是老鸭汤 scaffold skill 的推荐做法；他的理解是 agents.md 只当索引目录，控制主线的是项目下的 PRD、RFC 和 Working.md（12 月）〔2026-12-27-daily#1〕。
 - **只让主管 agent 带汤**：一位群友的做法是只有主管持有 rule、memory、老鸭汤和 agents.md，执行任务时再把上下文派给 worker（12 月）〔2026-12-27-daily#1〕。
+- **追更可以让 agent 先筛一遍**：@冷静的麋鹿 让 agent 把作者的公开仓库筛了一遍，发现目录漏收了已在用的几个包；agent 的建议是先修三个已复现的问题，再试引用审计和 Agent 评测，认为这比继续堆 skill 数量更明确（12 月）〔2026-12-29-daily#7〕。
+- **把汇报方式写进全局规则**：@冷静的麋鹿 在 `rules/COMMUNICATION.md` 里加了两条，用了一周觉得「体验提升特别明显」：需要人决策或汇报结果时，优先用图表或前后对照，能演示的做成交互式 HTML；给方案时通常给 2 到 3 个有实质区别的，各讲理由和利弊。@开朗的企鹅 让自己的 agent 照着写，agent 又多补了一条：AI 必须明确给出自己的推荐和理由（12 月）〔2026-12-30-daily#7〕。
 - **想清楚敏感内容**：有群友因私人内容多，不敢把老鸭汤放 GitHub〔2026-09-07-daily#3〕。
 
 ## 大事记

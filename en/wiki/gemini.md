@@ -3,11 +3,11 @@ layout: wiki
 title: Gemini
 wiki_id: gemini
 kind: model
-updated: 2026-12-24
+updated: 2026-12-30
 permalink: /wiki/gemini/
 ---
 
-Gemini is [Google]({{ '/wiki/google/' | relative_url }})'s family of large models. It has come up in the digest archive continuously since April 2026, but for the first half of that period it was mostly something to complain about: every release posted great [benchmark]({{ '/wiki/benchmark/' | relative_url }}) scores, then disappointed as soon as people used it, and it picked up the nickname "the American Doubao" (Doubao being ByteDance's mass-market chatbot app)〔2026-05-19-daily#4〕〔2026-05-20-daily#11〕〔2026-05-24-daily#11〕. The turning point was the Gemini 4 series from October on: several members praised the writing of Argon and Carbon, and Neon, launched on November 18, became the main model for quite a few members, some of whom switched over from [Opus]({{ '/wiki/claude-opus/' | relative_url }})〔2026-10-25-daily#4〕〔2026-11-16-daily#9〕〔2026-11-29-daily#2〕. As of late December 2026, many members praise Gemini 4's writing, and in December one more member, finding Opus 5.5 [dumbed down]({{ '/wiki/model-regression/' | relative_url }}), planned to switch to Neon〔2026-12-10-daily#4〕; late in the month, two members who were dropping Claude favored the combination of Astra and Neon〔2026-12-24-daily#1〕. Helium, released in mid-December, won praise for handling small tasks fast, though one member felt Neon's and Helium's writing had regressed from Carbon's〔2026-12-18-daily#9〕〔2026-12-20-daily#10〕. On the quota, one member complained at the end of November while another found it plenty in December; some still complain about its front-end taste and the [Antigravity]({{ '/wiki/antigravity/' | relative_url }}) client〔2026-11-23-daily#5〕〔2026-11-27-daily#3〕〔2026-11-29-daily#2〕〔2026-12-10-daily#4〕.
+Gemini is [Google]({{ '/wiki/google/' | relative_url }})'s family of large models. It has come up in the digest archive continuously since April 2026, but for the first half of that period it was mostly something to complain about: every release posted great [benchmark]({{ '/wiki/benchmark/' | relative_url }}) scores, then disappointed as soon as people used it, and it picked up the nickname "the American Doubao" (Doubao being ByteDance's mass-market chatbot app)〔2026-05-19-daily#4〕〔2026-05-20-daily#11〕〔2026-05-24-daily#11〕. The turning point was the Gemini 4 series from October on: several members praised the writing of Argon and Carbon, and Neon, launched on November 18, became the main model for quite a few members, some of whom switched over from [Opus]({{ '/wiki/claude-opus/' | relative_url }})〔2026-10-25-daily#4〕〔2026-11-16-daily#9〕〔2026-11-29-daily#2〕. As of the end of December 2026, many members praise Gemini 4's writing, and in December one more member, finding Opus 5.5 [dumbed down]({{ '/wiki/model-regression/' | relative_url }}), planned to switch to Neon〔2026-12-10-daily#4〕; late in the month, two members who were dropping Claude favored the combination of Astra and Neon〔2026-12-24-daily#1〕. Helium, released in mid-December, won praise for handling small tasks fast, though one member felt Neon's and Helium's writing had regressed from Carbon's〔2026-12-18-daily#9〕〔2026-12-20-daily#10〕. On the quota, one member complained at the end of November while another found it plenty in December; some still complain about its front-end taste and the [Antigravity]({{ '/wiki/antigravity/' | relative_url }}) client〔2026-11-23-daily#5〕〔2026-11-27-daily#3〕〔2026-11-29-daily#2〕〔2026-12-10-daily#4〕.
 
 | Item | Details |
 |---|---|
@@ -15,7 +15,7 @@ Gemini is [Google]({{ '/wiki/google/' | relative_url }})'s family of large model
 | How to get it | A Google AI subscription (Pro / Ultra), used mainly through Antigravity (command line `agy`); there is also an API〔2026-10-13-daily#1〕〔2026-10-25-daily#4〕 |
 | What the group uses it for | Writing articles and reports〔2026-10-25-daily#4〕〔2026-11-13-daily#6〕, drawing up plans for other models to execute〔2026-11-29-daily#2〕〔2026-11-30-daily#3〕, quick everyday tasks〔2026-07-07-daily#18〕 |
 | Main complaints | Good benchmarks, poor real-world feel (before the 4 series)〔2026-05-19-daily#4〕〔2026-05-20-daily#11〕; thin quota〔2026-10-14-daily#1〕; front-end taste〔2026-11-29-daily#2〕 |
-| Current status | Carbon and Neon both launched in November; one member thinks Argon has been sidelined, leaving effectively three tiers: Hydrogen, Neon, and Carbon〔2026-11-18-daily#1〕; in December Google released Helium, faster and cheaper than Hydrogen〔2026-12-18-daily#9〕 |
+| Current status | Carbon and Neon both launched in November; one member thinks Argon has been sidelined, leaving effectively three tiers: Hydrogen, Neon, and Carbon〔2026-11-18-daily#1〕; in December Google released Helium, faster and cheaper than Hydrogen〔2026-12-18-daily#9〕; at the end of December an article said a Google announcement had admitted that the code for Carbon and Hydrogen was copied out〔2026-12-29-daily#5〕 |
 
 ## Versions
 
@@ -105,6 +105,13 @@ The discussion below is from November 18 to 21. From November 23, paying Pro use
 - **Not worth it**: at the time of the November 21 discussion, the $20 Pro plan didn't include Carbon yet, so you needed the roughly $99 plan; one member simply replied "nope" and recommended Hydrogen or Neon instead〔2026-11-21-daily#10〕.
 - **Using it**: one member uses Carbon himself〔2026-11-21-daily#10〕; Carbon is good but too slow, so one member switches to Hydrogen or Neon only when in a hurry〔2026-11-18-daily#1〕.
 
+### The code was copied out; did the weights leak? (late December)
+
+According to an article shared in the group, a Google announcement admitted that the code for Carbon and Hydrogen was copied out between December 24 and 25: the attacker exploited a vulnerability involving employee credentials to get into a cloud test environment that hosts Gemini models. The announcement mentions only code, not weights; Google said there was no sign that the models had been tampered with, and that customer, user and training data had not been accessed〔2026-12-29-daily#5〕.
+
+- **Screenshots claiming the weights are out**: on December 29 someone posted a screenshot of a 5.02TB torrent, but the model name in it doesn't match the announcement〔2026-12-29-daily#5〕; the next day a long screenshot claimed the weights of both models had already been extracted, with no verifiable link〔2026-12-30-daily#4〕. Neither screenshot has been verified.
+- **Those who don't believe it**: one member argued that this much data couldn't be taken out quietly〔2026-12-29-daily#5〕; on the second screenshot, two members called it fake outright, and another said to "assume it's false, then see if there's anything that can actually be verified"〔2026-12-30-daily#4〕.
+
 ## Pricing and quota
 
 API prices (per million tokens):
@@ -160,3 +167,4 @@ On subscription quota, Argon drew repeated complaints early on: a hands-on revie
 | 2026-09 | A report said the internal 3.5 Pro candidates had been killed; Google skipped 3.9 and released Gemini 4 directly〔2026-09-02-daily#1〕〔2026-09-30-daily#1〕 |
 | 2026-10 | Argon opened up; its writing reputation took off, and the quota became the main complaint〔2026-10-15-daily#4〕〔2026-10-25-daily#4〕 |
 | 2026-11 | Neon became the main model for several members; Antigravity reset everyone's quota for Thanksgiving〔2026-11-27-daily#3〕〔2026-11-29-daily#2〕 |
+| 2026-12 | Helium released; according to a Google announcement as relayed by an article, the code for Carbon and Hydrogen was copied out, and claims that the weights leaked are unverified〔2026-12-18-daily#9〕〔2026-12-29-daily#5〕〔2026-12-30-daily#4〕 |

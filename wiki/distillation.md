@@ -3,11 +3,11 @@ layout: wiki
 title: 模型蒸馏
 wiki_id: distillation
 kind: concept
-updated: 2026-10-13
+updated: 2026-12-30
 permalink: /wiki/distillation/
 ---
 
-群里说的「模型蒸馏」，主要指用强模型（多是 Claude、Fable 这类闭源模型）的输出训练自家模型，以及闭源厂商为此做的反制。日报从 2026 年 4 月就有人问「国内模型是不是一直靠蒸馏」〔2026-04-16-daily#5〕，6 月底起陆续出现 [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) 的指控和各路传闻〔2026-07-01-daily#4〕〔2026-07-18-daily#2〕，9 月它的威胁情报报告点名七家中国实验室，讨论最集中〔2026-09-10-daily#2〕。截至 2026 年 10 月，群里的讨论没有落到「全是蒸的」或「都是污蔑」任何一头：有群友认为蒸是肯定有的，但 [Kimi]({{ '/wiki/kimi/' | relative_url }})「纯蒸很难到这个分数和水平」〔2026-07-21-daily#2〕；对 Anthropic 的指控，7 月和 9 月都有群友质疑其可信度和动机〔2026-07-18-daily#2〕〔2026-09-11-daily#2〕。把个人经验、session 提炼成 [Skill]({{ '/wiki/skill/' | relative_url }}) 的那类「蒸馏」另见 [Know-how 蒸馏]({{ '/wiki/know-how-distillation/' | relative_url }})。
+群里说的「模型蒸馏」，主要指用强模型（多是 Claude、Fable 这类闭源模型）的输出训练自家模型，以及闭源厂商为此做的反制。日报从 2026 年 4 月就有人问「国内模型是不是一直靠蒸馏」〔2026-04-16-daily#5〕，6 月底起陆续出现 [Anthropic]({{ '/wiki/anthropic/' | relative_url }}) 的指控和各路传闻〔2026-07-01-daily#4〕〔2026-07-18-daily#2〕，9 月它的威胁情报报告点名七家中国实验室，讨论最集中〔2026-09-10-daily#2〕。截至 2026 年 12 月底，群里的讨论没有落到「全是蒸的」或「都是污蔑」任何一头：有群友认为蒸是肯定有的，但 [Kimi]({{ '/wiki/kimi/' | relative_url }})「纯蒸很难到这个分数和水平」〔2026-07-21-daily#2〕；对 Anthropic 的指控，7 月和 9 月都有群友质疑其可信度和动机〔2026-07-18-daily#2〕〔2026-09-11-daily#2〕。把个人经验、session 提炼成 [Skill]({{ '/wiki/skill/' | relative_url }}) 的那类「蒸馏」另见 [Know-how 蒸馏]({{ '/wiki/know-how-distillation/' | relative_url }})。
 
 | 项目 | 内容 |
 |---|---|
@@ -33,6 +33,7 @@ permalink: /wiki/distillation/
 | 8 月 22 日 | 无（传言） | 「大厂」 | 传言：免费的 Fable 5 反代公益站是大厂收蒸馏数据用的；一位群友确认买数据「是明面上的」〔2026-08-22-daily#8〕 |
 | 9 月 10 日 | Anthropic 威胁情报报告 | 阿里、月之暗面、DeepSeek、智谱、小米、商汤、MiniMax | 指控，附数量和手法（见下表）；群里对「静默转发用户请求」给出了三种解释〔2026-09-10-daily#2〕 |
 | 9 月 11 日 | 网传推文、微信截图 | 月之暗面 | 传闻（非蒸馏指控本身）：「16 人被带走」，一位群友猜测与 9 月报告有关；月之暗面声明称关于创始人及员工的网传信息纯属虚构、已报案，未涉及蒸馏〔2026-09-11-daily#1〕 |
+| 12 月 30 日 | Anthropic（据《纽约时报》快讯标题） | SpaceX（[Grok]({{ '/wiki/grok/' | relative_url }})） | 群里只贴了标题，没有正文：称 SpaceX 暗中用 Anthropic 的 AI 训练 Grok，Anthropic 检测到违规蒸馏后切断了 SpaceX 和 Tesla 的访问；群里没有讨论真假〔2026-12-30-daily#3〕 |
 
 9 月报告是唯一按实验室给出交互量的指控。报告称 DeepSeek 和 Moonshot 除了自己蒸馏，还在用户不知情时把请求静默转发给 Claude，拿响应当训练数据〔2026-09-10-daily#2〕。
 
@@ -136,3 +137,4 @@ Fable 5.1 的模型细节见 [Fable 5]({{ '/wiki/fable-5/' | relative_url }})。
 | 2026 年 8 月 | 字节表态不蒸的爆料〔2026-08-06-daily#3〕 |
 | 2026 年 9 月 | Fable 5.1 思考块新规〔2026-09-05-daily#8〕；七家实验室报告及月之暗面辟谣〔2026-09-10-daily#2〕〔2026-09-11-daily#1〕；「理论上不可防御」访谈〔2026-09-16-daily#8〕；「硬蒸馏到软蒸馏」分析〔2026-09-20-daily#8〕 |
 | 2026 年 10 月 | 「拒答照扣」的反蒸馏文章，国产新模型被担心继续难产〔2026-10-13-daily#4〕〔2026-10-13-daily#14〕 |
+| 2026 年 12 月 | 《纽约时报》快讯标题称 SpaceX 用 Anthropic 的 AI 训练 Grok，被切断访问〔2026-12-30-daily#3〕 |

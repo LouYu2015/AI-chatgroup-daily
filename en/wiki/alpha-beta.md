@@ -32,7 +32,7 @@ Bottom line: three members gave four definitions; @Cautious Grizzly gave two of 
 
 | Definition | Who and when |
 |---|---|
-| Whatever the era is shortest of is Alpha; examples: buying [Nvidia]({{ '/wiki/nvidia/' | relative_url }}) and Tesla a few years ago, SanDisk and MU (Micron) last year | @Cautious Grizzly, May 30 〔2026-05-30-daily#1〕 |
+| Whatever the era is shortest of is Alpha; examples: buying [Nvidia]({{ '/wiki/nvidia/' | relative_url }}) and Tesla a few years ago, SanDisk and MU (Micron) in 2025 | @Cautious Grizzly, May 30 〔2026-05-30-daily#1〕 |
 | "Alpha is skill. Alpha is effort." It is also zero-sum: you have to beat most of the people doing the same thing | @Witty Rhino, June 1 〔2026-06-01-daily#1〕 |
 | Alpha is often luck: pick the wrong field and no amount of good work captures this era's Alpha; right now the strongest Alpha belongs to model researchers and infra experts | @Cautious Grizzly, June 1 〔2026-06-01-daily#1〕 |
 | Doing the same work as everyone else and grinding against each other is Beta; making something fundamentally different is Alpha, and that requires being able to see the structure | Ke Daibiao Lizheng, June 1 〔2026-06-01-daily#3〕 |

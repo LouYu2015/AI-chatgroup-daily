@@ -158,7 +158,7 @@ Anthropic and the Claude Code team have publicly described their own usage sever
 |---|---|---|
 | Report on 400,000 sessions (June) | Management roles had the highest success rate; beginners gave up 19% of the time | One member said bluntly it was "obviously biased"〔2026-06-22-daily#1〕 |
 | Auto Mode blind test (August) | Humans blocked 13.6% of dangerous commands, the classifier 89% | Someone said he skipped permissions from day one〔2026-08-08-daily#6〕 |
-| Boris podcast (August) | Hasn't edited code by hand since last November; submits 10–30 PRs a day | One member said its point about "rebuilding your mental model" matched what two members had said earlier〔2026-08-31-daily#1〕 |
+| Boris podcast (August) | Hasn't edited code by hand since November 2025; submits 10–30 PRs a day | One member said its point about "rebuilding your mental model" matched what two members had said earlier〔2026-08-31-daily#1〕 |
 | Code review article (October) | About 90% of Claude Code's code is written by Claude Code itself; rollback rate down more than 40% | "So rich, unlimited tokens"〔2026-10-19-daily#2〕〔2026-10-23-daily#4〕 |
 
 ## Timeline

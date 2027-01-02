@@ -38,7 +38,7 @@ When the group talks about "export controls", it means governments restricting w
 
 | Event | Issued by | Announced | Effective | Nature of source |
 |---|---|---|---|---|
-| RASA (Remote Access Security Act)〔2026-11-14-daily#1〕 | US Congress | Passed the House 369 to 22 on January 12 | As of November 14, not in effect; stuck in the Senate Banking Committee | Legislation, per SemiAnalysis |
+| RASA (Remote Access Security Act)〔2026-11-14-daily#1〕 | US Congress | Passed the House 369 to 22 on January 12, 2026 | As of November 14, not in effect; stuck in the Senate Banking Committee | Legislation, per SemiAnalysis |
 | US robot ban, covering all foreign makers〔2026-08-02-daily#6〕 | — | Digest of August 2 | Not stated in the digest | Repost from Xiaohongshu (RedNote) |
 | Proposed limits on Chinese companies remotely using advanced AI servers in Thailand, Singapore and elsewhere〔2026-09-04-daily#8〕; on November 11 there was further news that the Commerce Department was about to finalize remote-use rules〔2026-11-11-daily#9〕 | Trump administration (September report); Commerce Department (November news) | Digest of September 4; November 11 | Neither had been formally published at the time; for the rule on the same subject issued on November 16, see the next row (the digests don't say whether it is the same one) | DeepTech report; news shared by a group member |
 | Interim final rule (IFR): remote access to advanced chips and servers through third-country data centers is controlled the same way as physical exports〔2026-11-16-daily#1〕 | US Commerce Department, BIS | November 16 | Not stated in the digest | Official rule |
@@ -73,7 +73,7 @@ Bottom line: the cases in the digests where group members were directly affected
 |---|---|---|---|
 | 18 days | Length of the Fable 5 blocked period | June 12–30 | 〔2026-07-02-daily#1〕 |
 | 20.7% → 17.6% | Anthropic's share of traffic on OpenRouter (peak in launch week → end of month) | June | 〔2026-07-02-daily#1〕 |
-| 369 to 22 | House vote on RASA | January 12 | 〔2026-11-14-daily#1〕 |
+| 369 to 22 | House vote on RASA | January 12, 2026 | 〔2026-11-14-daily#1〕 |
 | Over 1.5 GW | Restricted chips tracked by SemiAnalysis that shouldn't be in China | November | 〔2026-11-14-daily#1〕 |
 | 12 million TPP | License threshold in the new rule (per the lawyer) | November | 〔2026-11-17-daily#5〕 |
 | 417 people | BIS headcount as of May, with an estimated 80-some doing frontline license reviews (per the lawyer) | November | 〔2026-11-17-daily#5〕 |

@@ -43,7 +43,7 @@ permalink: /wiki/harness/
 | Harness | 群里的评价 | 槽点 |
 |---|---|---|
 | [Claude Code]({{ '/wiki/claude-code/' | relative_url }}) | 8 月访谈称团队一直在删工具和 harness 代码〔2026-08-23-daily#9〕；拒答时明确报告〔2026-11-29-daily#1〕 | 7 月：提问 60 秒无人答就自己继续，也有群友欢迎〔2026-07-03-daily#15〕 |
-| [Codex]({{ '/wiki/codex/' | relative_url }}) | 11 月有群友看开放榜单 FrontierHarness Eval，Codex 暂时领先〔2026-11-12-daily#10〕；声明式插件门槛低〔2026-08-13-daily#2〕 | agent loop 硬编码在 Rust 核心〔2026-08-13-daily#2〕；7 月 Ultra 子 agent 不能指定模型〔2026-07-12-daily#8〕 |
+| [Codex]({{ '/wiki/codex/' | relative_url }}) | 11 月有群友看开放榜单 FrontierHarness Eval，Codex 暂时领先〔2026-11-12-daily#10〕；声明式插件门槛低〔2026-08-13-daily#2〕 | agent loop 硬编码在 Rust 核心〔2026-08-13-daily#2〕；7 月 Ultra 子 agent 不能指定模型，两天后有群友在 0.144.4 上用自定义 agent 解决〔2026-07-12-daily#8〕〔2026-07-14-daily#9〕 |
 | [OpenCode]({{ '/wiki/opencode/' | relative_url }}) | 4 月：自然语言调度 subagent，额度用完自动等待重试〔2026-04-27-daily#4〕 | 6 月跑 [Gemini]({{ '/wiki/gemini/' | relative_url }}) 常中途崩溃〔2026-06-29-daily#12〕；OMO 插件被几位群友卸掉〔2026-05-29-daily#3〕 |
 | Pi | 7 月有群友建议想自研就去折腾 Pi〔2026-07-30-daily#16〕；10 月有群友认为比 DSH 严谨〔2026-10-25-daily#2〕 | core 的 tool call 是阻塞的〔2026-07-31-daily#18〕 |
 | DSH | 8 月开源，「一切都是插件」；首测改 bug 花 1.5 元〔2026-08-13-daily#1〕 | 机制都为运行时自改服务，被认为代价过重〔2026-08-13-daily#2〕；10 月有群友一句「真垃圾」〔2026-10-25-daily#2〕 |

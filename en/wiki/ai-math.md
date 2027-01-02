@@ -93,7 +93,7 @@ Bottom line: the group keeps citing Terence Tao's and Gowers's view that mathema
 
 Bottom line: in mid-December several members used GPT-6.3 Astra's persistent mode to attack an open problem that one member cared about, each running a separate session. One of them, @80-HD's, ran for nearly 70 hours before it was stopped, and the original problem on general graphs is still open. The runs produced a Lean-formalized counterexample and several sub-results awaiting review, and the model drifted off-topic several times along the way〔2026-12-13-daily#1〕〔2026-12-16-daily#1〕.
 
-The problem: given an undirected graph, a set of red edges and an integer k, can you decide in deterministic polynomial time whether there is a perfect matching with exactly k red edges? (A randomized algorithm already exists.) 6.3 found on its own that a paper from this year claiming to solve the bipartite case had been retracted on December 7 because the proof was wrong; the member who posed the problem hadn't known〔2026-12-12-daily#4〕.
+The problem: given an undirected graph, a set of red edges and an integer k, can you decide in deterministic polynomial time whether there is a perfect matching with exactly k red edges? (A randomized algorithm already exists.) 6.3 found on its own that a 2026 paper claiming to solve the bipartite case had been retracted on December 7, 2026 because the proof was wrong; the member who posed the problem hadn't known〔2026-12-12-daily#4〕.
 
 | Result | Status |
 |---|---|

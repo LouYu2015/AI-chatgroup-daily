@@ -166,7 +166,7 @@ In November a tweet claimed that burning tokens on vibe coding is no different f
 |---|---|
 | 2026-04 | A member raised the idea that vibing for a long time makes programming skills decay〔2026-04-27-daily#9〕 |
 | 2026-05 | The engineering camp put forward the "changes don't break things, good tests" approach〔2026-05-07-daily#6〕; an article on the vibe coding security crisis and Stroustrup's criticism〔2026-05-17-daily#9〕〔2026-05-18-daily#5〕; outsiders like Hu Yanbin joined in〔2026-05-18-daily#13〕〔2026-05-23-daily#10〕 |
-| 2026-06 | A member who came up as a senior engineer said they looked down on vibe coding last year but now can't do without it: "software isn't worth anything anymore"〔2026-06-12-daily#7〕 |
+| 2026-06 | A member who came up as a senior engineer said they still looked down on vibe coding in 2025 but by June 2026 couldn't do without it: "software isn't worth anything anymore"〔2026-06-12-daily#7〕 |
 | 2026-07 | Members compared one-sentence games built with Kimi K3, and one observed that "with every model generation, someone goes on a building spree"〔2026-07-17-daily#6〕〔2026-07-18-daily#7〕; the term "disposable software" appeared〔2026-07-22-daily#10〕 |
 | 2026-08 | Group-wide reflection on vibe-coding addiction〔2026-08-30-daily#12〕 |
 | 2026-09 | "Engineering debt from not reading the code" and the slop grenade became topics〔2026-09-22-daily#10〕〔2026-09-22-daily#17〕 |

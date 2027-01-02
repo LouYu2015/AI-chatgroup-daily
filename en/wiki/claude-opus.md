@@ -3,11 +3,11 @@ layout: wiki
 title: Claude Opus
 wiki_id: claude-opus
 kind: model
-updated: 2026-12-26
+updated: 2026-12-31
 permalink: /wiki/claude-opus/
 ---
 
-Claude Opus is [Anthropic]({{ '/wiki/anthropic/' | relative_url }})'s flagship model line. While the daily digest archive has been running, it went through five releases: 4.7, 4.8, 5, 5.5 and 5.6. Opus 4.6 came out before the archive started and has served as the point of comparison ever since. Its reputation has swung a lot. After both 4.7 and 4.8 shipped, the group complained en masse that they were "worse than 4.6"〔2026-04-17-daily#3〕〔2026-04-18-daily#5〕, and in early June several members rolled back to older versions or switched to GPT〔2026-06-03-daily#1〕〔2026-06-04-daily#2〕. Opus 5 got two days of good reviews before turning negative on day three〔2026-07-27-daily#6〕. Only Opus 5.5, released in September, brought a clear recovery〔2026-10-02-daily#10〕. Opus 5.6 arrived on December 21 at the same price〔2026-12-21-daily#1〕. As of late December 2026, 5.6 has only been out for a few days: impressions over the first two days were mostly positive, though some people didn't notice much improvement〔2026-12-21-daily#1〕〔2026-12-22-daily#1〕. The controversy centers on the safety restrictions that launched with it, which block even beginner questions such as explaining tokenizers〔2026-12-22-daily#1〕.
+Claude Opus is [Anthropic]({{ '/wiki/anthropic/' | relative_url }})'s flagship model line. While the daily digest archive has been running, it went through five releases: 4.7, 4.8, 5, 5.5 and 5.6. Opus 4.6 came out before the archive started and has served as the point of comparison ever since. Its reputation has swung a lot. After both 4.7 and 4.8 shipped, the group complained en masse that they were "worse than 4.6"〔2026-04-17-daily#3〕〔2026-04-18-daily#5〕, and in early June several members rolled back to older versions or switched to GPT〔2026-06-03-daily#1〕〔2026-06-04-daily#2〕. Opus 5 got two days of good reviews before turning negative on day three〔2026-07-27-daily#6〕. Only Opus 5.5, released in September, brought a clear recovery〔2026-10-02-daily#10〕. Opus 5.6 arrived on December 21 at the same price〔2026-12-21-daily#1〕. As of the end of December 2026, 5.6 has only been out for ten days: impressions over the first two days were mostly positive, though some people didn't notice much improvement〔2026-12-21-daily#1〕〔2026-12-22-daily#1〕. At the end of the month it ranked first on the Artificial Analysis Intelligence Index with a score of 65〔2026-12-31-daily#1〕. The controversy centers on the safety restrictions that launched with it, which block even beginner questions such as explaining tokenizers〔2026-12-22-daily#1〕.
 
 | Item | Details |
 |---|---|
@@ -33,12 +33,14 @@ Before 5.6 was released, someone had already forwarded a tweet to the group in l
 
 ## Current Assessment
 
-Opus 5.6 went live on December 21. The discussion below runs only through December 26 and is mostly personal impressions from the first few days. Assessments of 5.5 are listed separately afterward and can't be applied directly to 5.6.
+Opus 5.6 went live on December 21. The discussion below runs only through December 31 and is mostly personal impressions from the first few days. Assessments of 5.5 are listed separately afterward and can't be applied directly to 5.6.
 
 ### Opus 5.6 (from December 21)
 
 - **Praised for insight and writing style**: one member found it "even more insightful than 5.5", and another said both the results and the writing style are very good, and used it to finish an article they had been stuck on for a long time〔2026-12-21-daily#1〕; the next day another member said "it really talks like a person"〔2026-12-22-daily#1〕.
 - **Year-end letters**: having AI write you a letter about 2026 caught on in the group, and one member's ranking was "Opus 5.6 has the deepest insight, Astra 6.3 is the most moving"〔2026-12-22-daily#8〕.
+- **Top score on the AA leaderboard, mid-range cost**: in the Artificial Analysis data posted in the group on December 31, 5.6 (max) scored 65 on the Intelligence Index, ahead of Fable 5.2 at 62 and GPT-6.3 Astra at 61. Its cost per task was $11.54, far below Fable 5.2's $32.67 but above Astra's $9.33 and Grok 5's $6.97. Its hallucination rate was 31%, lower than Astra's 64% but higher than Grok 5's 6% and Gemini 4 Neon's 14%〔2026-12-31-daily#1〕.
+- **Like Gemini plus Astra**: on December 31 one member said that, in their experience, 5.6 talks like a person and gets them the way Gemini does, and is as careful with the work as Astra〔2026-12-31-daily#1〕.
 - **Not much improvement**: one member thought it was "not as good as the hype", and another said it is much faster but didn't notice any change in capability〔2026-12-21-daily#1〕.
 - **Taking over execution in a multi-model workflow**: one member has Neon act as the orchestrator: Astra first does a read-only survey, then Neon drafts the task file and hands off to Opus 5.6 (high) for phase two〔2026-12-24-daily#6〕.
 - **Beginner questions blocked**: screenshots show both a walkthrough of tokenizer history and a request to optimize [DeepSeek]({{ '/wiki/deepseek/' | relative_url }})'s DSA architecture getting switched back to 5.5〔2026-12-22-daily#1〕; see "Safety restrictions in 5.6" below.
@@ -65,6 +67,7 @@ Each item notes the version; most experiences with 4.6 through 4.8 are now out o
 **Strengths**
 
 - **Video, animation and 3D (5.5)**: in late September the group caught a wave of using Opus 5.5 to write code that produces promo videos. One member gave a single prompt before bed, with Astra coordinating and Opus 5.5 handling animation and music, and woke up to a finished 53-second video with a soundtrack〔2026-09-24-daily#1〕. One member confirmed it is "especially strong at 3D and animation"〔2026-09-26-daily#7〕, and another said it is "probably the first one truly qualified to be an executive director"〔2026-09-29-daily#9〕.
+- **Coordinating video ads (5.6)**: in late December one member had it make several video ads in one shot, modeled on old-school American advertising, and another said they "flow really naturally from setup to payoff"〔2026-12-30-daily#8〕. According to the creator, Opus 5.6 handled the coordination and called each tool on its own: [image generation]({{ '/wiki/image-generation/' | relative_url }}) was probably Gemini, image-to-video was Grok, and the music was Suno〔2026-12-31-daily#5〕.
 - **Visual-spatial perception and finding vulnerabilities (5.6, all figures published by Anthropic)**: solving jigsaw puzzles with nothing but mouse and keyboard, it completed all 5 attempts, while 5.5 completed none; in third-party testing on finding known vulnerabilities, the hit rate rose from 46% to 75.4%, though with more false positives〔2026-12-21-daily#1〕.
 - **WebDev leaderboard (5.5)**: in late September, first place on Code Arena WebDev with 1,818 points, 26 points ahead of GPT-6 Astra〔2026-09-24-daily#5〕.
 - **Finding root causes across layers (4.8, 5.5)**: in June one member felt 4.8 high was better than 4.7 high at finding the real underlying cause〔2026-06-03-daily#2〕. In October one member's web app wouldn't load in Fujian province; Astra couldn't figure out why, while Opus 5.5 found that the domain was blocked across all of Fujian〔2026-10-01-daily#7〕.

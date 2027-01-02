@@ -3,7 +3,7 @@ layout: wiki
 title: Context Engineering
 wiki_id: context-engineering
 kind: concept
-updated: 2026-12-27
+updated: 2026-12-30
 permalink: /wiki/context-engineering/
 ---
 
@@ -15,7 +15,7 @@ When the group talks about "context engineering," it means deciding what an agen
 | Common pitfall | Rules written but not read by the model: members have called out [DeepSeek]({{ '/wiki/deepseek/' | relative_url }}), [GLM]({{ '/wiki/glm/' | relative_url }}) and Claude〔2026-08-07-daily#2〕〔2026-07-07-daily#20〕〔2026-08-31-daily#6〕 |
 | Context budget | One member counted skills and memory each taking 70–80K tokens at startup; in May someone was already pruning skills on model upgrades, and in July someone cut the auto-loaded context from 30k to 10k〔2026-06-23-daily#3〕〔2026-05-28-daily#8〕〔2026-07-29-daily#12〕 |
 | Long sessions | From May, several members considered hand-picking when to compact outdated; the cost of long sessions shifted to caching, network traffic, the model slacking off and losing the main line〔2026-05-31-daily#5〕〔2026-07-21-daily#14〕〔2026-06-25-daily#8〕〔2026-12-27-daily#1〕 |
-| Main disagreements | Whether AGENTS.md is needed at all; one session compacted over and over vs. frequently starting new ones; recording the "why" on the spot vs. digging through records later |
+| Main disagreements | Whether AGENTS.md is needed at all; one session compacted over and over vs. frequently starting new ones; whether to split sessions by topic when long conversations lose the main thread; recording the "why" on the spot vs. digging through records later |
 
 ## Core questions
 
@@ -131,6 +131,13 @@ That author's own testing includes a cautionary example: v2 took a heavy-governa
 - **New-session camp**: in April one member suggested manually compacting and starting a new task once [Opus]({{ '/wiki/claude-opus/' | relative_url }}) 1M reaches 70%〔2026-04-22-daily#8〕; Codex users, because of the traffic problem, favored opening new project-level sessions first〔2026-07-21-daily#14〕; the same member who said Astra stays stable also thinks running `/new` each time is still necessary〔2026-10-16-daily#5〕; in December, @Big Fat Blue Fish's impression was that 6.3 Astra holds up for a whole day, then loses focus, and opening a new session brings it back; their conclusion is that automatic handoff is needed〔2026-12-23-daily#4〕.
 - **Who compacts better, Codex or Claude**: @Sharp Beaver thinks Codex is worse than Claude; @Do-Gooder Mao Yiren compacts several times per task and has never had a problem from it〔2026-09-12-daily#2〕.
 
+### Long conversations lose the main thread: split sessions by topic?
+
+In late December, picking up the topic of 6.3 Astra losing the main thread, two members disagreed on two points: whether to split sessions by topic, and whether humans can get stronger〔2026-12-28-daily#4〕.
+
+- **No need to split sessions**: @Steady Dolphin's solution is to have a super agent keep hold of task A the whole time and hand C and D, which get slipped in along the way, to two disposable subagents. In their view sessions aren't needed, a Google Doc or Feishu (ByteDance's workplace chat app) is enough, and "it's humans who can get infinitely stronger": you used to be able to manage only one employee, and now you can manage ten or twenty.
+- **Split sessions by topic, and design the interface around human weaknesses**: @Steadfast Marten said that they themselves are the one who forgets A first. With a single main agent, they bring up something else before it has replied, miss the reply, then remember much later and go back to ask. Their conclusion is that AI can get arbitrarily strong but humans can't, so the interface should be designed around human weaknesses; what they have in mind is a chat tool that connects everyone, where two people can open multiple sessions by topic.
+
 ### Where the "why" behind decisions lives
 
 - **Write it on the spot**: @Big Fat Blue Fish argues the why should go straight into comments or the PR description; Astra will follow the "diff → blame → PR" path on its own〔2026-11-29-daily#4〕.
@@ -153,6 +160,7 @@ For how to write and slim down skills, see [Skill]({{ '/wiki/skill/' | relative_
 | Zoning the 1M window | Treat the first 500K as the high-trust zone and 500K–900K as a buffer, and write key constraints into files (one member) | Codex/Sol, August | 〔2026-08-17-daily#7〕 |
 | Write the main line into a file | One member argues for a dedicated agents.md that is loaded every turn; another thinks agents.md is only an index, and the main line depends on the PRD, RFC and Working.md inside the project | GPT-6.3 Astra, December | 〔2026-12-27-daily#1〕 |
 | Delegate inserted subtasks | The top-level agent hands subtasks to lower-level agents and uses less context itself (two members, each with their own framework) | Multi-agent frameworks, December | 〔2026-12-27-daily#1〕 |
+| Put communication style in the global rules | Two rules: when a human needs to make a decision or results are being reported, prefer charts, before/after comparisons or interactive HTML; when proposing options, usually give 2–3 that are substantively different, each with pros and cons. One member used them for a week and said "the experience improved dramatically"; two others added them to their own rules, and one of those members' agents added another: the AI must give its own recommendation and reasoning | Lao Ya Tang global rules, late December | 〔2026-12-30-daily#7〕 |
 | Cut rules before switching models | Clear out old memory and suppression-style rules; write the points where the model tends to over-engineer as goal/non-goal/design/verification | Astra, Fable 5.1, September | 〔2026-09-15-daily#1〕〔2026-09-23-daily#9〕 |
 | Delete rules incident by incident | When unhappy with a task's result, remove one or two skills and see what changes; a lower bar than writing evals for every skill (one member) | General, May | 〔2026-05-28-daily#8〕 |
 | See actual usage | Use a visualization tool to see how much each tool call takes up; the tool's author found the bulk came from verbose skills and file reads (one member) | Claude Code, August | 〔2026-08-24-daily#9〕 |

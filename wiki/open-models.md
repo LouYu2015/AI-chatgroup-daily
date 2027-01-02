@@ -3,7 +3,7 @@ layout: wiki
 title: 开源与国产模型
 wiki_id: open-models
 kind: hub
-updated: 2026-12-21
+updated: 2026-12-31
 permalink: /wiki/open-models/
 ---
 
@@ -18,7 +18,9 @@ permalink: /wiki/open-models/
 | [Kimi]({{ '/wiki/kimi/' | relative_url }}) | 前端、一句话游戏 demo、写文章〔2026-07-20-daily#3〕〔2026-07-17-daily#6〕〔2026-07-16-daily#2〕 | K3.1 Pro 输出 ¥68/百万 token〔2026-10-23-daily#1〕；7 月 K3 权重 1.56TB，个人跑不起〔2026-07-27-daily#11〕 | K3.1 Pro 两极：有人比作 [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }})，有人碰上空转烧 token〔2026-10-23-daily#1〕 | K3.1 Pro 11 月初开源〔2026-11-03-daily#11〕 |
 | [GLM]({{ '/wiki/glm/' | relative_url }}) | 便宜的日用模型，别家额度不够时转用〔2026-07-02-daily#13〕〔2026-07-24-daily#24〕 | Coding Plan 国区 Max ¥375/月（6 月）〔2026-06-13-daily#6〕；OpenRouter 上 5.2 输出 7 月初 $2.86，8 月有渠道降到 $0.22〔2026-07-06-daily#16〕〔2026-08-10-daily#2〕 | 6–7 月好评集中；官方渠道慢〔2026-06-17-daily#8〕〔2026-09-04-daily#6〕 | GLM-5.4 11 月 23 日无公告上线 Coding Plan〔2026-11-23-daily#7〕 |
 
-成员页之外，日报也记过几款美国的开放权重模型，但没有群友长期使用的记录：Meta 的 Muse Spark Open 按其自家[跑分]({{ '/wiki/benchmark/' | relative_url }}) coding 落后国产开源模型〔2026-10-15-daily#1〕；Ricursive 的 Ripple-65B 自称美国开放权重新 SOTA〔2026-11-04-daily#4〕。
+成员页之外，日报也记过几款美国的开放权重模型，但没有群友长期使用的记录：Meta 的 Muse Spark Open 按其自家[跑分]({{ '/wiki/benchmark/' | relative_url }}) coding 落后国产开源模型〔2026-10-15-daily#1〕；Ricursive 的 Ripple-65B 自称美国开放权重新 SOTA〔2026-11-04-daily#4〕；River AI 12 月底宣布 River-1-Base，总参数 2.66T、激活 52.8B，官方称由 4 个人用 60 天从零预训练，胜过他们测过的所有开放模型〔2026-12-31-daily#2〕。
+
+[Gemini 4]({{ '/wiki/gemini/' | relative_url }}) 不算在内：12 月底有截图称 Hydrogen 和 Carbon 的权重已经流出，没有可核实的链接，几位群友不信〔2026-12-30-daily#4〕。
 
 ## 选型与分工
 
@@ -65,7 +67,7 @@ permalink: /wiki/open-models/
 12 月下旬，一位群友问 DeepSeek V4.1 Flash 1214 是不是基本追上 Fable 5 了，两位群友都说「差得远」〔2026-12-21-daily#4〕：
 
 - **差在哪**：一位群友认为追上的只是 agentic use 里执行的部分，原生智能上，卡脖子带来的劣势很明显；提问的群友查过之后也同意，说差距在复杂事务的理解上，DeepSeek 的主要问题是规模不够大，但 1214 只是 Flash，「还是得看看 Pro」〔2026-12-21-daily#4〕。
-- **规模为什么上不去**：一位群友归因于缺卡，觉得明年会更严重；另一位说华为的卡没法训练，提问的群友反驳说现在可以了，真正卡在 HBM 产能，并认为明年 HBM 上量是确定的，华为和长鑫都在爬良率；也有数据一说：提问的群友认为海外模型规模上去后很快会被数据卡住，另一位说参数和数据规模互相制约，不太可能指数发展〔2026-12-21-daily#4〕。
+- **规模为什么上不去**：一位群友归因于缺卡，觉得 2027 年会更严重；另一位说华为的卡没法训练，提问的群友反驳说现在可以了，真正卡在 HBM 产能，并认为 2027 年 HBM 上量是确定的，华为和长鑫都在爬良率；也有数据一说：提问的群友认为海外模型规模上去后很快会被数据卡住，另一位说参数和数据规模互相制约，不太可能指数发展〔2026-12-21-daily#4〕。
 
 ### 跑分和体感
 

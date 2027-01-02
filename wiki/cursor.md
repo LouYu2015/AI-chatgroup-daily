@@ -69,7 +69,7 @@ Composer 2.5 在对比里还有个插曲：它自己发现有个类似的历史�
 
 - **注意不同模型的 request 消耗（7 月）**：@今天群内信息量极大 用 Composer 2.5 每条消息 2 个 request，grok-4.5-high-fast 一条消息吃掉 154.1 个 request、3.8M token〔2026-07-25-daily#9〕。
 - **升档按天退款（7 月）**：@沉稳的仓鼠 的 60 刀档约一天就用完 30 天额度（约 2B token），升 200 刀档时按天退了 50 多刀〔2026-07-11-daily#16〕。
-- **老 plan 用 Grok 划算（7 月）**：@今天群内信息量极大 7 月 25 日说 grandfathered plan 用 Grok 也免费〔2026-07-25-daily#9〕；7 月 29 日他又说这个 20 刀老 plan 用 Grok 5 能用到额定量的 20 多倍，前一天任务跑到一半 credit 用完，Cursor 主动补了 20 刀〔2026-07-29-daily#8〕。
+- **老 plan 用 Grok 划算（7 月）**：@今天群内信息量极大 7 月 25 日说 grandfathered plan 用 Grok 也免费〔2026-07-25-daily#9〕；7 月 29 日他又说这个 20 刀老 plan 用 Grok 4.5 能用到额定量的 20 多倍，前一天任务跑到一半 credit 用完，Cursor 主动补了 20 刀〔2026-07-29-daily#8〕。
 - **补贴有上限（7 月）**：Cursor 按整月给额度，但被问到有没有 Codex、[Claude Code]({{ '/wiki/claude-code/' | relative_url }}) 那种几十倍补贴时，从对话看比不过当月补贴近百倍的 [Codex]({{ '/wiki/codex/' | relative_url }})〔2026-07-11-daily#16〕。
 - **Multitask 入口**：Agent 模式下拉菜单里选 Multitask，prompt 不用特别改〔2026-05-26-daily#4〕。
 

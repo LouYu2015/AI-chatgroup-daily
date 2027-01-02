@@ -3,11 +3,11 @@ layout: wiki
 title: 前沿模型
 wiki_id: frontier-models
 kind: hub
-updated: 2026-12-26
+updated: 2027-01-01
 permalink: /wiki/frontier-models/
 ---
 
-本页横向比较群里常用的六条闭源前沿模型线：Anthropic 的 Fable、Opus，OpenAI 的 GPT-6 Astra、Sol，Google 的 Gemini，xAI 的 Grok。日报存档期间，一位群友统计的「体感霸权模型」从 GPT-5.5 换到 Fable 5，再到 GPT-6 Astra 和 Opus 5.5，单个模型的领先期短的只有十几天〔2026-09-28-daily#6〕。截至 2026 年 12 月下旬，9 月以后的分工讨论多围绕 Opus 5.5 和 Astra 展开，11 月下旬 Gemini 4 Neon 成了几位群友的新主力，12 月几位群友用 Neon 定方向或对接、Astra 或 GPT 执行〔2026-10-13-daily#5〕〔2026-11-17-daily#2〕〔2026-11-29-daily#2〕〔2026-12-01-daily#1〕〔2026-12-11-daily#3〕。12 月 21 日 Opus 5.6 同价接替 5.5；24 日有两位群友表示弃用 Claude，都看好 GPT-6.3 Astra 配 Neon，其中一位已把主力换过去〔2026-12-21-daily#1〕〔2026-12-24-daily#1〕。多位群友混用多家模型，各人的分工不同〔2026-08-31-daily#3〕〔2026-10-13-daily#5〕〔2026-11-29-daily#2〕。
+本页横向比较群里常用的六条闭源前沿模型线：Anthropic 的 Fable、Opus，OpenAI 的 GPT-6 Astra、Sol，Google 的 Gemini，xAI 的 Grok。日报存档期间，一位群友统计的「体感霸权模型」从 GPT-5.5 换到 Fable 5，再到 GPT-6 Astra 和 Opus 5.5，单个模型的领先期短的只有十几天〔2026-09-28-daily#6〕。截至 2027 年 1 月初，9 月以后的分工讨论多围绕 Opus 5.5 和 Astra 展开，11 月下旬 Gemini 4 Neon 成了几位群友的新主力，12 月几位群友用 Neon 定方向或对接、Astra 或 GPT 执行〔2026-10-13-daily#5〕〔2026-11-17-daily#2〕〔2026-11-29-daily#2〕〔2026-12-01-daily#1〕〔2026-12-11-daily#3〕。12 月 21 日 Opus 5.6 同价接替 5.5；24 日有两位群友表示弃用 Claude，都看好 GPT-6.3 Astra 配 Neon，其中一位已把主力换过去〔2026-12-21-daily#1〕〔2026-12-24-daily#1〕。12 月底 Grok 5 开始小范围 beta，AA 指数排第四，但群里还没人用上〔2026-12-31-daily#1〕〔2027-01-01-daily#3〕。多位群友混用多家模型，各人的分工不同〔2026-08-31-daily#3〕〔2026-10-13-daily#5〕〔2026-11-29-daily#2〕。
 
 ## 对比
 
@@ -18,7 +18,7 @@ permalink: /wiki/frontier-models/
 | [GPT-6 Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) | OpenAI 旗舰，GPT-6 起排在 Sol 之上〔2026-09-22-daily#3〕 | 6.3 API $8/$40〔2026-12-11-daily#1〕；[ChatGPT]({{ '/wiki/chatgpt/' | relative_url }}) Plus、Pro、Business 套餐都有额度，[Codex]({{ '/wiki/codex/' | relative_url }}) 里可用〔2026-12-11-daily#1〕 | 规格明确的长任务强〔2026-10-20-daily#6〕；过度工程、防御式措辞〔2026-10-21-daily#1〕；6 代时期嫌烧额度〔2026-09-13-daily#1〕 | 6.3 Astra 12 月 11 日发布，官方称同套餐可用量为 6.2 的 3 倍（群友实测单次消耗约 1/3）；首日好评集中在读懂要求、3D、找 6.2 的 bug，仍嫌不讲人话〔2026-12-11-daily#1〕〔2026-12-11-daily#2〕；上线后一周多，开放任务跑偏、额度是否缩水有争议〔2026-12-15-daily#4〕〔2026-12-20-daily#1〕 |
 | [GPT Sol 系列]({{ '/wiki/gpt-sol/' | relative_url }}) | 5.6 起的旗舰档命名，GPT-6 起上面多了 Astra〔2026-06-26-daily#1〕〔2026-09-22-daily#3〕 | GPT-6 Sol 降到 $2/$10〔2026-09-22-daily#3〕 | 5.6 执行踏实、不如 Fable 聪明〔2026-07-10-daily#1〕；过度设计、慢〔2026-07-31-daily#17〕 | 6.2 Sol 已进 Codex〔2026-11-17-daily#1〕，两派对立〔2026-11-24-daily#3〕 |
 | [Gemini]({{ '/wiki/gemini/' | relative_url }}) | Google；Gemini 4 按元素命名分档〔2026-11-18-daily#1〕 | Neon $3/$15〔2026-11-18-daily#1〕；订阅主要经 [Antigravity]({{ '/wiki/antigravity/' | relative_url }})〔2026-10-25-daily#4〕 | 4 代之前[跑分]({{ '/wiki/benchmark/' | relative_url }})好看体感差〔2026-05-19-daily#4〕；10 月起写作被多位夸〔2026-11-16-daily#9〕 | Neon 成为几位群友主力，多用来定方向、review〔2026-11-29-daily#2〕〔2026-12-01-daily#1〕；12 月中旬发布比 Hydrogen 更快更便宜的 Helium〔2026-12-18-daily#9〕 |
-| [Grok]({{ '/wiki/grok/' | relative_url }}) | xAI；群里拿来干量大的脏活和 Claude 拒绝的任务〔2026-09-21-daily#5〕〔2026-09-09-daily#9〕 | 4.7 为 $2/$6〔2026-09-21-daily#5〕；订阅额度大〔2026-07-30-daily#1〕 | 额度大、快、限制松都有人提到〔2026-08-16-daily#1〕〔2026-09-09-daily#9〕〔2026-10-29-daily#3〕；终端编程落后 Fable〔2026-09-21-daily#5〕 | Grok 4.7；11 月初几位吐槽[降智]({{ '/wiki/model-regression/' | relative_url }})卡顿〔2026-11-07-daily#3〕 |
+| [Grok]({{ '/wiki/grok/' | relative_url }}) | xAI；群里拿来干量大的脏活和 Claude 拒绝的任务〔2026-09-21-daily#5〕〔2026-09-09-daily#9〕 | 4.7 为 $2/$6〔2026-09-21-daily#5〕；Grok 5 标价相同，AA 仍标「暂无公开 API」〔2026-12-31-daily#1〕；订阅额度大〔2026-07-30-daily#1〕 | 额度大、快、限制松都有人提到〔2026-08-16-daily#1〕〔2026-09-09-daily#9〕〔2026-10-29-daily#3〕；4.7 终端编程落后 Fable〔2026-09-21-daily#5〕 | Grok 5 只开给少数人 beta，AA 指数排第四，截至 2027 年 1 月 1 日群里没人用上〔2026-12-30-daily#5〕〔2026-12-31-daily#1〕〔2027-01-01-daily#3〕；上一代 4.7 在 11 月初被几位吐槽[降智]({{ '/wiki/model-regression/' | relative_url }})卡顿〔2026-11-07-daily#3〕 |
 
 ## 档位与价格
 
@@ -99,7 +99,7 @@ Neon 的定位在 Hydrogen 和 Carbon 之间〔2026-11-18-daily#1〕；4 Argon �
 
 ### 榜单能不能信
 
-9 月底到 12 月初的几份排名，除社区 Tier List 外都有群友质疑或追问。AA 指数换版后分数会变：同是 Neon，v5.0.2 是 62，v5.1 是 59，跨版本的分数不宜直接比〔2026-12-02-daily#3〕〔2026-12-21-daily#1〕。
+9 月底到 12 月底的几份排名，不少都有群友质疑或追问。AA 指数换版后分数会变：同是 Neon，v5.0.2 是 62，v5.1 是 59，跨版本的分数不宜直接比〔2026-12-02-daily#3〕〔2026-12-21-daily#1〕。
 
 | 榜单 | 结果 | 群里的反应 |
 |---|---|---|
@@ -109,6 +109,7 @@ Neon 的定位在 Hydrogen 和 Carbon 之间〔2026-11-18-daily#1〕；4 Argon �
 | GDPx 软件工程（11 月） | Fable 5.2 24.4% 断档，6.2 Astra 13.3%〔2026-11-26-daily#1〕 | 只有 15 题，两位群友不信〔2026-11-26-daily#1〕 |
 | AA 指数 v5.0.2（12 月初） | Fable 5.2 65，6.2 Astra 与 Neon 并列 62〔2026-12-02-daily#3〕 | 有群友问为何 Astra 用起来更笨，另一位答榜单题目说得清楚，Astra 怕模糊任务〔2026-12-02-daily#3〕 |
 | AA 指数 v5.1（12 月下旬，引自 Anthropic 官方对比表） | Opus 5.6 65，6.3 Astra 61，Sonnet 5.6 与 Neon 并列 59〔2026-12-21-daily#1〕 | 一位群友注意到 Sonnet 5.6 和 Neon 同分〔2026-12-21-daily#1〕 |
+| AA 指数（12 月 31 日，版本没写） | Opus 5.6 65，Fable 5.2 62，6.3 Astra 61，Grok 5 60；Grok 5 幻觉率 6%，表中最低〔2026-12-31-daily#1〕 | 一位群友据此说「Anthropic 完犊子了」，另一位不同意，说体感上 Opus 5.6 兼有 Gemini 的说人话和 Astra 的仔细〔2026-12-31-daily#1〕 |
 
 日报摘录的这份官方对比表里，Opus 5.6 各项都高于 6.3 Astra，但不是全部第一：AutomationBench 1.5 上 Gemini 4 Neon 以 71.0% 居首，Opus 5.6 是 63.0%〔2026-12-21-daily#1〕。
 
@@ -129,5 +130,5 @@ Neon 的定位在 Hydrogen 和 Carbon 之间〔2026-11-18-daily#1〕；4 Argon �
 | 2026-08 | Grok 订阅折扣引来一轮薅羊毛，热度被比作御三家〔2026-08-16-daily#1〕 |
 | 2026-09 | Astra（3 日）和 Opus 5.5（22 日）相继发布，一位群友统计的体感领先从 Fable 换到 Astra 再到 Opus 5.5〔2026-09-28-daily#6〕 |
 | 2026-10 | Gemini 4 Argon 13 日起可用〔2026-10-13-daily#1〕，写作口碑起来〔2026-10-25-daily#4〕；Carbon 在 AA 指数上拿到 59 分〔2026-10-28-daily#1〕 |
-| 2026-11 | Fable 5.2 降价 20%〔2026-11-09-daily#1〕，6.2 Astra、Sol 上线〔2026-11-17-daily#1〕；几位群友从 Opus 换到 Neon〔2026-11-29-daily#2〕；29 日 OpenRouter 上 Google 模型花费今年首次超过 Anthropic〔2026-12-01-daily#2〕 |
-| 2026-12 | GPT-6.3 Astra（11 日）和 Opus 5.6、Sonnet 5.6（21 日）相继上线，API 价格都没变〔2026-12-11-daily#1〕〔2026-12-21-daily#1〕；OpenAI 推出 GPT-Ada，不对公众开放，只给经过审查的企业和研究机构〔2026-12-21-daily#3〕 |
+| 2026-11 | Fable 5.2 降价 20%〔2026-11-09-daily#1〕，6.2 Astra、Sol 上线〔2026-11-17-daily#1〕；几位群友从 Opus 换到 Neon〔2026-11-29-daily#2〕；29 日 OpenRouter 上 Google 模型花费 2026 年首次超过 Anthropic〔2026-12-01-daily#2〕 |
+| 2026-12 | GPT-6.3 Astra（11 日）和 Opus 5.6、Sonnet 5.6（21 日）相继上线，API 价格都没变〔2026-12-11-daily#1〕〔2026-12-21-daily#1〕；OpenAI 推出 GPT-Ada，不对公众开放，只给经过审查的企业和研究机构〔2026-12-21-daily#3〕；月底 Grok 5 小范围 beta，AA 指数 60 分，上一代 4.7 只有 34 分〔2026-12-30-daily#5〕〔2026-12-31-daily#1〕 |

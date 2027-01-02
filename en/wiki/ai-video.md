@@ -3,20 +3,20 @@ layout: wiki
 title: AI Video
 wiki_id: ai-video
 kind: concept
-updated: 2026-12-12
+updated: 2027-01-01
 permalink: /wiki/ai-video/
 ---
 
-When the group talks about "AI video", there are three routes: a video model generates the footage directly, an LLM writes code that renders animation, or an agent finds material and edits it together. That breakdown comes from one member in September 2026〔2026-09-26-daily#7〕. The digests have covered the topic since April 2026, and in April and May members were already trying out short films with Seedance 2, Kling and Google Flow〔2026-04-21-daily#9〕〔2026-04-22-daily#13〕〔2026-05-24-daily#9〕. In August, after Seedance 2.5 and the open-source MiniMax H3 came out one after the other, members started running models locally and working out costs〔2026-08-03-daily#5〕〔2026-08-04-daily#1〕〔2026-08-05-daily#4〕. In late September, promo videos made with code by [Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }}) went viral, setting off a round of hands-on testing in the group〔2026-09-24-daily#1〕. As of December 2026, the work recorded in the digests falls into two kinds. In one, Opus 5.5 or Manus orchestrates and calls models such as Seedance, H3 and the [Grok]({{ '/wiki/grok/' | relative_url }}) CLI to produce the shots〔2026-10-01-daily#2〕〔2026-11-02-daily#1〕〔2026-11-05-daily#5〕. In the other, demo videos are made with code (a video PRD, for example), or Opus handles the entire edit〔2026-11-02-daily#2〕〔2026-11-05-daily#6〕. Opinions on agent-driven editing vary: in November one member who tested it said the transitions between shots still weren't good enough, while in December, after GPT-6.3 Astra launched, another felt it had reached the top level of human editors in their industry〔2026-11-25-daily#3〕〔2026-12-12-daily#3〕.
+When the group talks about "AI video", there are three routes: a video model generates the footage directly, an LLM writes code that renders animation, or an agent finds material and edits it together. That breakdown comes from one member in September 2026〔2026-09-26-daily#7〕. The digests have covered the topic since April 2026, and in April and May members were already trying out short films with Seedance 2, Kling and Google Flow〔2026-04-21-daily#9〕〔2026-04-22-daily#13〕〔2026-05-24-daily#9〕. In August, after Seedance 2.5 and the open-source MiniMax H3 came out one after the other, members started running models locally and working out costs〔2026-08-03-daily#5〕〔2026-08-04-daily#1〕〔2026-08-05-daily#4〕. In late September, promo videos made with code by [Opus 5.5]({{ '/wiki/claude-opus/' | relative_url }}) went viral, setting off a round of hands-on testing in the group〔2026-09-24-daily#1〕. As of January 2027, the work recorded in the digests falls into two kinds. In one, Opus or Manus orchestrates and calls models such as Seedance, H3 and the [Grok]({{ '/wiki/grok/' | relative_url }}) CLI to produce the shots〔2026-10-01-daily#2〕〔2026-11-02-daily#1〕〔2026-11-05-daily#5〕〔2026-12-31-daily#5〕. In the other, demo videos are made with code (a video PRD, for example), or Opus handles the entire edit〔2026-11-02-daily#2〕〔2026-11-05-daily#6〕. Opinions on agent-driven editing vary: in November 2026 one member who tested it said the transitions between shots still weren't good enough, while in December, after GPT-6.3 Astra launched, another felt it had reached the top level of human editors in their industry〔2026-11-25-daily#3〕〔2026-12-12-daily#3〕.
 
 | Item | Details |
 |---|---|
 | Top tier for image quality | In a blind test in the group in August, Seedance 2.5 was clearly ahead, and H3 roughly matched Seedance 2.0〔2026-08-04-daily#1〕 |
 | Real-person likenesses | One member found H3 can generate real-person likenesses while Seedance 2.5 refuses; another said Seedance can be gotten around with simple tricks〔2026-11-02-daily#1〕 |
-| Budget route | Use subscriptions rather than the API: the Grok CLI for images and video, and a [Gemini]({{ '/wiki/gemini/' | relative_url }}) subscription that comes with Veo quota and Colab GPUs〔2026-10-11-daily#12〕〔2026-10-19-daily#8〕 |
+| Budget route | Use subscriptions rather than the API: the Grok CLI for images and video, Meta's Muse coding plan, which can also make video, and a [Gemini]({{ '/wiki/gemini/' | relative_url }}) subscription that comes with Veo quota and Colab GPUs〔2026-10-11-daily#12〕〔2026-10-19-daily#8〕〔2026-12-30-daily#5〕 |
 | Code route | With a single prompt, one member had [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}) coordinate and Opus 5.5 do the animation and music, producing a promo video with a soundtrack; the two models used about 50 million tokens combined〔2026-09-24-daily#1〕 |
 | Main pitfalls | Keeping characters consistent across shots, platform moderation, and the cost of rerolling generations〔2026-05-24-daily#9〕〔2026-08-23-daily#2〕 |
-| Main disagreements | How many rerolls video models still need〔2026-10-08-daily#12〕; whether pure AI output is professional enough〔2026-09-24-daily#1〕; whether to use a digital avatar in place of yourself〔2026-11-03-daily#12〕 |
+| Main disagreements | How many rerolls video models still need〔2026-10-08-daily#12〕; whether pure AI output is professional enough〔2026-09-24-daily#1〕; making video on a subscription is cheap, but some doubt the visual quality〔2026-12-30-daily#5〕; whether to use a digital avatar in place of yourself〔2026-11-03-daily#12〕 |
 
 ## Models and tools
 
@@ -34,7 +34,8 @@ As of November, the tools members mentioned most when making videos were Seedanc
 | MiniMax H3 (open-sourced in August) | One member said "it's so bad they could only open-source it", though NSFW support changes the picture; the blind test the same day put it roughly level with Seedance 2.0〔2026-08-04-daily#1〕; almost no content moderation〔2026-08-23-daily#7〕; physically correct hands〔2026-08-04-daily#1〕 | Running locally needs at least 2×4090/5090 + 384GB RAM〔2026-08-04-daily#1〕 |
 | MiniMax H3 Max (late August) | Produces a 5-second 768p clip in under 3 seconds; someone used it for real-time AI livestreaming〔2026-08-31-daily#10〕 | Livestreaming reportedly costs about $4,000 per day〔2026-08-31-daily#10〕 |
 | Wan 2.2 (August) | One member tried it and found it worse than H3〔2026-08-23-daily#7〕 | — |
-| Grok CLI (from August) | One member's take: its images are no better than Image 2.5's, but it is the only subscription that includes image-to-video〔2026-11-05-daily#5〕, and the only subscription he found that can generate video in large volumes〔2026-10-19-daily#8〕; another member said it has content restrictions and the videos are a bit odd〔2026-10-11-daily#12〕 | Grok subscription, "generous quotas, all you can eat"〔2026-10-19-daily#8〕 |
+| Grok CLI (from August) | One member's take: its images are no better than Image 2.5's, but it was (as of November) the only subscription that included image-to-video〔2026-11-05-daily#5〕; in October a member said it was the only subscription they had found that can generate video in large volumes〔2026-10-19-daily#8〕; another member said it has content restrictions and the videos are a bit odd〔2026-10-11-daily#12〕 | Grok subscription, "generous quotas, all you can eat"〔2026-10-19-daily#8〕 |
+| Meta Muse (late December) | One member who tried it said it is very good value for video, on par with Grok's plan〔2026-12-28-daily#5〕; another doubts the visual quality of both it and Grok〔2026-12-30-daily#5〕 | Muse coding plan〔2026-12-28-daily#5〕 |
 
 ### Digital avatars and lip sync
 
@@ -80,6 +81,8 @@ Each item below is one member's approach, not a standard workflow.
 - **Imitating an explainer creator (November)**: with two prompts, Manus learned the style of Xiao Lin Shuo (小Lin说, a popular Chinese explainer video creator) and H3 generated the presenter; a 10-minute video came out in about an hour, and three longtime fans who watched it all said it was scary〔2026-11-02-daily#1〕.
 - **Just read the script, leave the rest to Opus (November)**: @Big Day in the Group appears on camera reading the script, while Opus handles the editing, music, subtitles, animation and uploading, using a video skill he put together himself〔2026-11-05-daily#6〕.
 - **Social-media channel about crowdfunded hardware (November)**: a member who can't code used Gemini to produce scripts and visuals; by day 4 views passed 10,000, and at the time of posting her 5 videos had over 16,000 views in total (self-reported, not yet monetized)〔2026-11-26-daily#5〕.
+- **One-shot retro ads (late December)**: one member had Opus 5.6 one-shot several video ads in the style of old American commercials. Opus 5.6 orchestrated and called each tool on its own: the images were probably Gemini (the author wasn't certain), image-to-video was Grok, and the music was Suno〔2026-12-31-daily#5〕.
+- **Recreating a dance (January 2027)**: a member using a video model for the first time collected footage of the same dance from three angles to remake it, and felt that what Astra produced was only so-so; several members who saw the result said "pretty close" and "really captures it"〔2027-01-01-daily#8〕.
 
 ## AI editing
 
@@ -98,6 +101,11 @@ Several members advise letting the agent call ffmpeg directly to do the editing,
 
 - **Those who think rerolls are now few**: one member said 2.5 or H3 won't need 100 tries; another said that in an industrial pipeline with fixed assets it's basically 1 keeper out of 5〔2026-10-08-daily#12〕.
 - **Those who think heavy rerolling is still needed**: one member relayed a documentary in which video models making a short drama needed "100 tries per shot", stressing that this was for stricter detail-consistency requirements〔2026-10-08-daily#12〕; in August one member said token costs for a medium-length drama reach over a hundred thousand yuan, mainly because of repeated rerolls in [image generation]({{ '/wiki/image-generation/' | relative_url }}) and video〔2026-08-23-daily#2〕.
+
+### Is making video on a subscription good value?
+
+- **Those who think it is** (late December): a member who makes short dramas with Grok said the only subscriptions that include image-to-video are Grok and Muse's coding plan, and that Grok costs roughly a tenth of the API price (by their own account)〔2026-12-30-daily#5〕.
+- **Those who doubt the visual quality** (late December): another member said "Grok and Muse can't even get a Transformers video right"〔2026-12-30-daily#5〕.
 
 ### Is pure AI output good enough?
 
@@ -120,6 +128,7 @@ Several members advise letting the agent call ffmpeg directly to do the editing,
 - **Give Suno a section-by-section arrangement** (October–November): without strong direction it easily comes out "canned"〔2026-10-30-daily#11〕; one music video's style prompt spelled out the instrumentation and BPM for each section〔2026-11-05-daily#5〕.
 - **If Opus's video results are poor, check the skills first** (October): one member got worse results through the API than what was shown online, and another member pointed out that skills and accompanying materials can make a big difference〔2026-10-08-daily#12〕.
 - **A video PRD should only cover the "why" and "what"** (November): requirements for edge cases, permissions and analytics tracking don't fit in a video and still need to be written down〔2026-11-02-daily#2〕.
+- **To recreate movement, extract the skeleton first** (January 2027): the member recreating the dance felt that AI can't watch video, only look at screenshots (a December digest recorded that GPT-6.3 Astra can read audio and video natively〔2026-12-12-daily#3〕), and didn't know how to get it to understand the power in the movement; another member suggested doing skeleton detection first, extracting the motion paths as a benchmark, then having the model adjust against it〔2027-01-01-daily#8〕.
 
 ## Timeline
 
@@ -131,3 +140,4 @@ Several members advise letting the agent call ffmpeg directly to do the editing,
 | September 2026 | Opus 5.5's code-made promo videos went viral; the group shared outside video Skills, and one member released a programmatic video Skill of their own〔2026-09-24-daily#1〕〔2026-09-26-daily#7〕 |
 | October 2026 | Manus 2.0 makes a music video from one sentence; a Grok CLI subscription became a frequently mentioned way to produce video in the group〔2026-10-01-daily#2〕〔2026-10-19-daily#8〕 |
 | November 2026 | Imitations of real explainer creators and lip-synced shows went into batch production; agent-driven editing got hands-on testing〔2026-11-02-daily#1〕〔2026-11-03-daily#12〕〔2026-11-25-daily#3〕 |
+| December 2026 | After GPT-6.3 Astra launched, one member felt agent-driven editing had caught up with human editors〔2026-12-12-daily#3〕; one member tried the Muse coding plan for video and called its value on par with Grok's plan〔2026-12-28-daily#5〕 |

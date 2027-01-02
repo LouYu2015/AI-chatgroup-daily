@@ -96,7 +96,7 @@ Unlike July's cybersecurity classifiers, the publicly stated reason for this res
 
 | Month | Main changes |
 |---|---|
-| 2026-05 | One article counted that in the first six weeks of this year, more than 30 US states introduced over 300 bills restricting data centers〔2026-05-24-daily#1〕 |
+| 2026-05 | One article counted that in the first six weeks of 2026, more than 30 US states introduced over 300 bills restricting data centers〔2026-05-24-daily#1〕 |
 | 2026-06 | A June 2 executive order required frontier models to undergo a safety evaluation 30 days before release; on the 12th Fable 5 and Mythos 5 were put under controls; on the 25th the White House required GPT-5.6 to be released in stages〔2026-06-25-daily#1〕〔2026-06-12-daily#2〕 |
 | 2026-07 | Fable 5 returned with new classifiers; reports said the US was considering a simplified review for US models no more capable than Chinese open models; in China, the Interim Measures for the Administration of Anthropomorphic AI Interaction Services took effect, after which, according to an analysis article relayed in an October digest, Doubao, [Qwen]({{ '/wiki/qwen/' | relative_url }}), and Yuanbao (Tencent's chatbot app) took down user-built agents one after another〔2026-07-01-daily#2〕〔2026-07-16-daily#13〕〔2026-10-04-daily#3〕 |
 | 2026-09 | Anthropic named seven Chinese labs for distillation; Trump publicly hit back at Dario's brakes argument; according to an AI fact-check in a November digest, the "ban on superintelligence" bill was introduced in September〔2026-09-10-daily#2〕〔2026-09-14-daily#1〕〔2026-11-05-daily#9〕 |

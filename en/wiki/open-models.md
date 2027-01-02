@@ -3,7 +3,7 @@ layout: wiki
 title: Open-Weight and Chinese Models
 wiki_id: open-models
 kind: hub
-updated: 2026-12-21
+updated: 2026-12-31
 permalink: /wiki/open-models/
 ---
 
@@ -18,7 +18,9 @@ This page looks at the four Chinese open-weight model families the group uses mo
 | [Kimi]({{ '/wiki/kimi/' | relative_url }}) | Frontend, one-prompt game demos, writing articles〔2026-07-20-daily#3〕〔2026-07-17-daily#6〕〔2026-07-16-daily#2〕 | K3.1 Pro output costs ¥68 per million tokens〔2026-10-23-daily#1〕; the K3 weights released in July are 1.56TB, too big for individuals to run〔2026-07-27-daily#11〕 | K3.1 Pro splits opinion: some compare it to [Astra]({{ '/wiki/gpt-6-astra/' | relative_url }}), others hit idle spins that burn tokens〔2026-10-23-daily#1〕 | K3.1 Pro open-sourced in early November〔2026-11-03-daily#11〕 |
 | [GLM]({{ '/wiki/glm/' | relative_url }}) | A cheap everyday model, the switch-to when quota elsewhere runs out〔2026-07-02-daily#13〕〔2026-07-24-daily#24〕 | Coding Plan Max (China region) ¥375/month (June)〔2026-06-13-daily#6〕; GLM 5.2 output on OpenRouter was $2.86 per million tokens in early July, and one provider cut it to $0.22 in August〔2026-07-06-daily#16〕〔2026-08-10-daily#2〕 | Praise concentrated in June–July; the official API is slow〔2026-06-17-daily#8〕〔2026-09-04-daily#6〕 | GLM-5.4 went live on the Coding Plan on November 23 without an announcement〔2026-11-23-daily#7〕 |
 
-Beyond these four, the digests have also covered a few American open-weight models, though no member has a record of using them for long: Meta's Muse Spark Open trails Chinese open models on coding by Meta's own [benchmarks]({{ '/wiki/benchmark/' | relative_url }})〔2026-10-15-daily#1〕; Ricursive's Ripple-65B claims to be the new state of the art among American open-weight models〔2026-11-04-daily#4〕.
+Beyond these four, the digests have also covered a few American open-weight models, though no member has a record of using them for long: Meta's Muse Spark Open trails Chinese open models on coding by Meta's own [benchmarks]({{ '/wiki/benchmark/' | relative_url }})〔2026-10-15-daily#1〕; Ricursive's Ripple-65B claims to be the new state of the art among American open-weight models〔2026-11-04-daily#4〕; in late December River AI announced River-1-Base, with 2.66T total parameters and 52.8B active, which the company says was pretrained from scratch by 4 people in 60 days and beats every open model they tested〔2026-12-31-daily#2〕.
+
+[Gemini 4]({{ '/wiki/gemini/' | relative_url }}) doesn't count here: in late December a screenshot claimed that the weights of Hydrogen and Carbon had leaked, but there was no verifiable link and several members didn't believe it〔2026-12-30-daily#4〕.
 
 ## Choosing models and splitting the work
 
@@ -65,7 +67,7 @@ In mid-November several members gave conflicting estimates〔2026-11-15-daily#1�
 In late December a member asked whether DeepSeek V4.1 Flash 1214 has basically caught up with Fable 5, and two members both said it is "far behind"〔2026-12-21-daily#4〕:
 
 - **Where the gap is**: one member thinks it has only caught up on the execution part of agentic use, and that on raw intelligence the disadvantage from the chip chokehold is obvious. After looking into it, the member who asked agreed, saying the gap is in understanding complex tasks and DeepSeek's main problem is insufficient scale, but 1214 is only a Flash model: "we'll have to see the Pro"〔2026-12-21-daily#4〕.
-- **Why scale can't grow**: one member blamed the chip shortage and felt it will be worse next year. Another said Huawei's chips can't be used for training; the member who asked countered that they can now, that the real constraint is HBM capacity, and that HBM ramping up next year is a sure thing, with Huawei and CXMT both working on yields. There is also a data explanation: the member who asked thinks that once overseas models scale up they will soon be bottlenecked by data, and another said parameter scale and data scale constrain each other, so exponential growth is unlikely〔2026-12-21-daily#4〕.
+- **Why scale can't grow**: one member blamed the chip shortage and felt it will be worse in 2027. Another said Huawei's chips can't be used for training; the member who asked countered that they can now, that the real constraint is HBM capacity, and that HBM ramping up in 2027 is a sure thing, with Huawei and CXMT both working on yields. There is also a data explanation: the member who asked thinks that once overseas models scale up they will soon be bottlenecked by data, and another said parameter scale and data scale constrain each other, so exponential growth is unlikely〔2026-12-21-daily#4〕.
 
 ### Benchmarks versus hands-on feel
 

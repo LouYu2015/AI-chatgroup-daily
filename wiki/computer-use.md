@@ -15,7 +15,7 @@ permalink: /wiki/computer-use/
 | 适用场景 | 一位群友的看法：价值在没有 API 的桌面应用和手机 App，对浏览器加成不大〔2026-09-15-daily#11〕 |
 | 主要短板 | 截图路线慢：6 月 GPT 5.5「看一眼找到按钮点一下」要三四分钟〔2026-06-19-daily#11〕；token 消耗高〔2026-06-23-daily#11〕 |
 | 反自动化 | 微信、小红书、各大网站都有拦截〔2026-05-11-daily#2〕〔2026-06-11-daily#15〕〔2026-07-24-daily#8〕；操作桌面客户端比网页少挨拦截〔2026-11-17-daily#10〕 |
-| 12 月新品 | OpenAI Skydive：官方称比旧版快 17–26 倍，对比文章折算整项任务约快 5.5 倍；上手的群友夸快和准，也都觉得会小众〔2026-12-14-daily#1〕〔2026-12-15-daily#1〕〔2026-12-15-daily#3〕 |
+| 12 月新品 | OpenAI Skydive：官方称比旧版快 17–26 倍，对比文章折算整项任务约快 5.5 倍；12 月中刚上线时，上手的群友夸快和准，也都觉得会小众〔2026-12-14-daily#1〕〔2026-12-15-daily#1〕〔2026-12-15-daily#3〕 |
 | 安全顾虑 | GPT-6 会自作主张开浏览器下载东西〔2026-09-07-daily#9〕；有群友干脆给 agent 单独配一台电脑〔2026-11-21-daily#3〕 |
 
 ## 核心问题
@@ -42,7 +42,7 @@ permalink: /wiki/computer-use/
 
 ### Skydive：从截图换成视频流
 
-结论：OpenAI 12 月中在 ChatGPT macOS 桌面版推出 Skydive，把截图循环换成桌面实时视频流加[语音输入]({{ '/wiki/voice-input/' | relative_url }})〔2026-12-14-daily#1〕。几位上手的群友都说好用，也都认为它会很小众〔2026-12-15-daily#3〕。
+结论：OpenAI 12 月中在 ChatGPT macOS 桌面版推出 Skydive，把截图循环换成桌面实时视频流加[语音输入]({{ '/wiki/voice-input/' | relative_url }})〔2026-12-14-daily#1〕。刚上线时，几位上手的群友都说好用，也都认为它会很小众〔2026-12-15-daily#3〕。
 
 | 项目 | 内容 |
 |---|---|
@@ -78,7 +78,7 @@ permalink: /wiki/computer-use/
 
 结论：几位群友认为，网页任务应该用你自己已登录的浏览器；computer use 的价值在桌面应用，则主要是 @今天群内信息量极大 的判断。
 
-- **独立浏览器会被当成 bot**：5 月 [Google]({{ '/wiki/google/' | relative_url }}) 关掉 Project Mariner 时，一篇文章分析，headless Chrome、云浏览器、独立 VM 没有 cookie 和人类行为特征，正是反爬系统针对的会话；文中提到 OpenAI 的 Operator 连自家网站都访问不了〔2026-05-11-daily#2〕。7 月群友传来 Atlas 下个月下线的消息，有群友重提了这个判断〔2026-07-24-daily#8〕。
+- **独立浏览器会被当成 bot**：5 月 [Google]({{ '/wiki/google/' | relative_url }}) 关掉 Project Mariner 时，一篇文章分析，headless Chrome、云浏览器、独立 VM 没有 cookie 和人类行为特征，正是反爬系统针对的会话；文中提到 OpenAI 的 Operator 连自家网站都访问不了〔2026-05-11-daily#2〕。7 月群友传来 Atlas 将于 2026 年 8 月下线的消息，有群友重提了这个判断〔2026-07-24-daily#8〕。
 - **浏览器场景用 Playwright + CDP 控制主浏览器**：一位群友 9 月建议，Computer Use 对浏览器自动化加成不大；Playwright 临时开的浏览器「一用就被 block」，关键是用真实浏览器的 cookie〔2026-09-15-daily#11〕。
 - **桌面客户端比网页少挨拦截**：11 月的讨论里，browser use 偶尔弹人机验证，用 computer use 操作桌面客户端好很多〔2026-11-17-daily#10〕。
 - **有些平台绕不开浏览器或 App**：被问到哪些社媒必须用浏览器发时，有群友点名小红书，甚至基本只能用 App 发，否则限流乃至封号；另一位补充公众号后台也算〔2026-07-24-daily#8〕。
@@ -178,7 +178,7 @@ permalink: /wiki/computer-use/
 |---|---|
 | 2026-05 | Codex Computer Use 起初仅 macOS〔2026-05-07-daily#5〕；Google 关掉 Project Mariner〔2026-05-11-daily#2〕；月底 Codex 加 Windows〔2026-05-29-daily#5〕 |
 | 2026-06 | 5.3 Spark 做 GUI 子代理提速〔2026-06-19-daily#11〕；本地 Qwen 3.6 27B 跑日常 computer use〔2026-06-23-daily#11〕 |
-| 2026-07 | 群友带来消息：Atlas 下个月下线〔2026-07-24-daily#8〕；ChatGPT 桌面 Voice 能遥控电脑〔2026-07-31-daily#12〕 |
+| 2026-07 | 群友带来消息：Atlas 将于 2026 年 8 月下线〔2026-07-24-daily#8〕；ChatGPT 桌面 Voice 能遥控电脑〔2026-07-31-daily#12〕 |
 | 2026-09 | GPT-6 主动用浏览器引发顾虑〔2026-09-07-daily#9〕；macOS 后台 / Windows 前台的差异理清〔2026-09-18-daily#7〕 |
 | 2026-10 | 讨论转向手机自动化和给 agent 配独立电脑〔2026-10-20-daily#4〕〔2026-10-21-daily#3〕 |
 | 2026-11 | 凭证托管讨论〔2026-11-21-daily#3〕；Claude 操作数控雕刻机时主动停手〔2026-11-21-daily#7〕 |

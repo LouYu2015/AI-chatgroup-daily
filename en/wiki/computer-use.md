@@ -15,7 +15,7 @@ When the group talks about computer use, it means letting a model look at the sc
 | Where it fits | One member's view: the value lies in desktop apps and phone apps that have no API, and it adds little for browsers〔2026-09-15-daily#11〕 |
 | Main weaknesses | The screenshot route is slow: in June, GPT 5.5 took three to four minutes to "look, find the button, click it"〔2026-06-19-daily#11〕; high token usage〔2026-06-23-daily#11〕 |
 | Anti-automation | WeChat, Xiaohongshu (RedNote), and major websites all block it〔2026-05-11-daily#2〕〔2026-06-11-daily#15〕〔2026-07-24-daily#8〕; driving desktop clients gets blocked less often than driving web pages〔2026-11-17-daily#10〕 |
-| New in December | OpenAI Skydive: OpenAI says it is 17–26 times faster than the old version, while a comparison article works out that whole tasks are about 5.5 times faster; the members who tried it praised its speed and accuracy, and all of them expect it to stay niche〔2026-12-14-daily#1〕〔2026-12-15-daily#1〕〔2026-12-15-daily#3〕 |
+| New in December | OpenAI Skydive: OpenAI says it is 17–26 times faster than the old version, while a comparison article works out that whole tasks are about 5.5 times faster; when it had just launched in mid-December, the members who tried it praised its speed and accuracy, and all of them expected it to stay niche〔2026-12-14-daily#1〕〔2026-12-15-daily#1〕〔2026-12-15-daily#3〕 |
 | Safety concerns | GPT-6 takes it upon itself to open the browser and download things〔2026-09-07-daily#9〕; one member simply set up a separate computer just for the agent〔2026-11-21-daily#3〕 |
 
 ## Core questions
@@ -42,7 +42,7 @@ Bottom line: Codex appears in the digests far more than anything else. Most verd
 
 ### Skydive: from screenshots to a video stream
 
-Bottom line: in mid-December OpenAI launched Skydive in the ChatGPT macOS desktop app, replacing the screenshot loop with a live video stream of the desktop plus [voice input]({{ '/wiki/voice-input/' | relative_url }})〔2026-12-14-daily#1〕. The several members who tried it all said it works well, and all of them expect it to stay niche〔2026-12-15-daily#3〕.
+Bottom line: in mid-December OpenAI launched Skydive in the ChatGPT macOS desktop app, replacing the screenshot loop with a live video stream of the desktop plus [voice input]({{ '/wiki/voice-input/' | relative_url }})〔2026-12-14-daily#1〕. Right after launch, the several members who tried it all said it works well, and all of them expected it to stay niche〔2026-12-15-daily#3〕.
 
 | Item | Details |
 |---|---|
@@ -78,7 +78,7 @@ The other two players at the same time (per the comparison article above): on De
 
 Bottom line: several members think web tasks should run in your own logged-in browser; the view that computer use earns its keep on desktop apps comes mainly from @Big Day in the Group.
 
-- **A standalone browser gets treated as a bot**: when [Google]({{ '/wiki/google/' | relative_url }}) shut down Project Mariner in May, an article argued that headless Chrome, cloud browsers, and standalone VMs have no cookies and no human behavior patterns, which makes them exactly the sessions anti-scraping systems are built to catch; it noted that OpenAI's Operator couldn't even access OpenAI's own website〔2026-05-11-daily#2〕. In July, when members passed along news that Atlas would shut down the following month, one member brought this argument up again〔2026-07-24-daily#8〕.
+- **A standalone browser gets treated as a bot**: when [Google]({{ '/wiki/google/' | relative_url }}) shut down Project Mariner in May, an article argued that headless Chrome, cloud browsers, and standalone VMs have no cookies and no human behavior patterns, which makes them exactly the sessions anti-scraping systems are built to catch; it noted that OpenAI's Operator couldn't even access OpenAI's own website〔2026-05-11-daily#2〕. In July, when members passed along news that Atlas would shut down in August 2026, one member brought this argument up again〔2026-07-24-daily#8〕.
 - **For browser work, use Playwright + CDP to control your main browser**: one member suggested in September that Computer Use adds little to browser automation; a throwaway browser launched by Playwright "gets blocked the moment you use it," and the key is to use the cookies from your real browser〔2026-09-15-daily#11〕.
 - **Desktop clients get blocked less than web pages**: in a November discussion, browser use occasionally triggered CAPTCHAs, while using computer use on desktop clients went much better〔2026-11-17-daily#10〕.
 - **Some platforms can't be done without a browser or the app**: asked which social media sites require posting through a browser, one member named Xiaohongshu, adding that you basically have to post from the app or risk rate limiting or even a ban; another added the WeChat Official Accounts admin panel to the list〔2026-07-24-daily#8〕.
@@ -178,7 +178,7 @@ In September a member used Codex to take a company training course for him, and 
 |---|---|
 | 2026-05 | Codex Computer Use initially macOS only〔2026-05-07-daily#5〕; Google shuts down Project Mariner〔2026-05-11-daily#2〕; Codex adds Windows at month's end〔2026-05-29-daily#5〕 |
 | 2026-06 | 5.3 Spark used as a GUI subagent to speed things up〔2026-06-19-daily#11〕; local Qwen 3.6 27B handles everyday computer use〔2026-06-23-daily#11〕 |
-| 2026-07 | Members bring news that Atlas will shut down the following month〔2026-07-24-daily#8〕; ChatGPT desktop Voice can control the computer remotely〔2026-07-31-daily#12〕 |
+| 2026-07 | Members bring news that Atlas will shut down in August 2026〔2026-07-24-daily#8〕; ChatGPT desktop Voice can control the computer remotely〔2026-07-31-daily#12〕 |
 | 2026-09 | GPT-6 reaching for the browser on its own raises concerns〔2026-09-07-daily#9〕; the macOS background vs. Windows foreground difference gets sorted out〔2026-09-18-daily#7〕 |
 | 2026-10 | Discussion shifts to phone automation and giving agents their own computers〔2026-10-20-daily#4〕〔2026-10-21-daily#3〕 |
 | 2026-11 | Discussion of credential custody〔2026-11-21-daily#3〕; Claude stops on its own while operating a CNC engraver〔2026-11-21-daily#7〕 |

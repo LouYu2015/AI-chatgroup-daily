@@ -29,7 +29,7 @@ pages:
     link_names: [Codex]
     kind: tool
     tags: [codex, codex-quota, codex-reset, codex-goal, codex-app, codex-outage, codex-composer, codex-tab]
-    cites: [gpt-6-astra]
+    cites: [gpt-6-astra, subscription]
   - id: gpt-6-astra
     title: GPT-6 Astra
     link_names: [GPT-6 Astra, Astra]
@@ -99,6 +99,7 @@ pages:
     link_names: [Claude 封号]
     kind: concept
     tags: [claude-ban]
+    cites: [anthropic]
   - id: subscription
     title: 订阅与额度
     kind: concept
@@ -130,11 +131,13 @@ pages:
     link_names: [跑分]
     kind: concept
     tags: [benchmark, model-evaluation]
+    cites: [claude-opus]
   - id: harness
     title: Harness
     link_names: [Harness, harness]
     kind: concept
     tags: [harness]
+    cites: [multi-agent]
   - id: ai-writing
     title: AI 写作
     link_names: [AI 写作]
@@ -210,7 +213,8 @@ pages:
     title: Grok
     link_names: [Grok]
     kind: model
-    tags: [grok, grok-cli, grok-4-6, grok-4-5, supergrok-heavy]
+    tags: [grok, grok-cli, grok-4-6, grok-4-5, grok-5, supergrok-heavy]
+    keywords: [Grok 5]
   - id: anthropic-ipo
     title: Anthropic IPO
     link_names: [Anthropic IPO]
@@ -319,6 +323,7 @@ pages:
     link_names: [Agent 安全]
     kind: concept
     tags: [security, ai-safety, agent-safety, post-quantum-crypto, watermark]
+    keywords: [umber-finch, 还有 Sift, 设备检查模块]
     cites: [model-refusal]
   - id: business-model
     title: AI 商业模式与创业
@@ -377,7 +382,7 @@ pages:
     company: true
     members: [fable-5, claude-opus, claude-code, claude-ban, anthropic-ipo, subscription]
     tags: [anthropic]
-    keywords: [Sonnet, Haiku, Opus 4.5, Opus 4.6, Opus 5.6]
+    keywords: [Sonnet, Haiku, Opus 4.5, Opus 4.6, Opus 5.6, umber-finch, 还有 Sift]
   - id: openai
     title: OpenAI
     link_names: [OpenAI]

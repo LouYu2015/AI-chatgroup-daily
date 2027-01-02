@@ -71,7 +71,7 @@ Members have built plenty of their own MCPs too. One member, finding [Copilot]({
 | 244K tokens | Cost of mapping Cloudflare's 2594 endpoints one-to-one to MCP tools | 2026-05 | 〔2026-05-17-daily#8〕 |
 | 49% | Opus 4's accuracy with 134K tokens of tool definitions (Anthropic data) | 2026-05 | 〔2026-05-17-daily#8〕 |
 | 1774 lines vs. 1623 lines | One member's MCP tool: protocol description vs. code | 2026-04 | 〔2026-04-22-daily#15〕 |
-| 400M+ | Monthly MCP SDK downloads, up 4x within the year (official blog) | 2026-07 | 〔2026-07-28-daily#6〕 |
+| 400M+ | Monthly MCP SDK downloads, up 4x within 2026 (as of July; official blog) | 2026-07 | 〔2026-07-28-daily#6〕 |
 | About 4% | Share of the weekly Codex quota spent on execution when the Pro web app plans and Codex executes (before the pools were merged) | 2026-09 | 〔2026-09-16-daily#2〕 |
 | About 200 vs. 20-some | Pro turns per account per week vs. weekly turns used by an automation that fires every 6 hours (before the pools were merged) | 2026-09 | 〔2026-09-17-daily#5〕 |
 

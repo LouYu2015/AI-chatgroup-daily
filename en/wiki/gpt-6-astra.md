@@ -3,7 +3,7 @@ layout: wiki
 title: GPT-6 Astra
 wiki_id: gpt-6-astra
 kind: model
-updated: 2026-12-27
+updated: 2026-12-30
 permalink: /wiki/gpt-6-astra/
 ---
 
@@ -29,7 +29,7 @@ GPT-6 Astra is [OpenAI]({{ '/wiki/openai/' | relative_url }})'s flagship model. 
 
 ## Current reviews
 
-This section is based on discussion from October through December 27, 2026. It starts with cases from before 6.3 (with the month noted), then covers feedback on 6.2 and 6.3 separately.
+This section is based on discussion from October through December 30, 2026. It starts with cases from before 6.3 (with the month noted), then covers feedback on 6.2 and 6.3 separately.
 
 **Firsthand positive cases (before 6.3)**
 
@@ -70,7 +70,7 @@ Outside reviews were worse than the group's: Matt Shumer, Theo Browne and Ethan 
 | Talking like a person | Two members said it still doesn't talk like a person〔2026-12-11-daily#2〕; another thinks this doesn't matter, but admitted 6.2 was much worse than 6 on this point〔2026-12-11-daily#2〕 |
 | Video | A video one member made with it was called rough by two others, with copy that had "a GPT flavor"〔2026-12-11-daily#2〕 |
 
-**GPT-6.3 Astra (December 12–27)**
+**GPT-6.3 Astra (December 12–30)**
 
 | Aspect | What the group said |
 |---|---|
@@ -80,6 +80,7 @@ Outside reviews were worse than the group's: Matt Shumer, Theo Browne and Ethan 
 | Making games | One member generated a mech RTS from a single prompt plus persistent mode, and 6.3 even cut the trailer itself; another member's fighting game took shape in two rounds〔2026-12-12-daily#5〕 |
 | 3D printing | One member had it look up the manufacturer's specs and model two tractors in Blender, render them itself to check for clipping, and split them into parts as STLs; it also made decals and a manual unprompted. A quadruped mech and a robotic arm also came out as printable kits with working articulation〔2026-12-12-daily#8〕〔2026-12-12-daily#9〕 |
 | 3D characters | A Unity scene one member made with it reached "HD Half-Life graphics" and faces reached "World of Warcraft graphics", but a human had to point out the problems step by step; rigging ran for 12 hours straight and only got to "barely acceptable"〔2026-12-14-daily#10〕〔2026-12-15-daily#5〕〔2026-12-17-daily#2〕. On December 22 they posted two more characters, whose outfit color blocking and seam lines largely matched the reference images; they think one shot "only gets this far"〔2026-12-22-daily#6〕 |
+| 3D scenes | One member gave it only a one-line prompt telling it to run a big swarm: at 20 minutes there was a ship's cabin and a stand-in character; at one hour the character had been hand-drawn and inked, and there was sailing on a nautical chart〔2026-12-30-daily#8〕 |
 | Taking matters into its own hands | One member had said no at least ten times, yet it added Ubuntu and Windows tests on its own, because it "thought it was necessary"; in chat it narrows your options for you〔2026-12-20-daily#3〕 |
 | Treating inferences as rules | One member had it review its own mistakes: asked only to execute a checklist, it added 4 items of its own, including acceptance images and review, and wrote them into the dispatched tasks as "user rules"; told "use glass cups for this meal", it also drops "for this meal". The member said the instructions were already spelled out down to execution details and it still happened〔2026-12-22-daily#4〕 |
 | Pulled off course by recent topics | Two members said it puts too much weight on recent discussion, and once another topic is inserted it has a hard time finding its way back to the main line; another hadn't run into this on their own tasks〔2026-12-27-daily#1〕 |
@@ -138,7 +139,9 @@ Everything below is from before 6.2 launched (September to early November).
 - **Another round with 6.3** (from December 13): One member said it drifts off course partway through, another said its 3D only recovered after a few rounds of scolding, and a $500-tier user said it "was stunning at first, and now it's just kind of okay"〔2026-12-14-daily#3〕〔2026-12-15-daily#4〕. The explanations varied: one member suspected the 6.3 endpoint had been routed to 6.2 during a capacity expansion, one asked whether it was a "Greater China special edition", and one guessed that the same request was doing less work or that something like QoS throttling was in play; some members didn't notice anything〔2026-12-14-daily#3〕〔2026-12-15-daily#4〕.
 - **No agreement in late December**: Two members felt 6.3 was very different from when it launched, one of them calling it "a completely different model"; another thought it was the same〔2026-12-27-daily#2〕.
 - **Same questions, different results**: One member tested it with 5 questions about 2025–2026 events, with no web access, and 6.3 Astra (High) in ChatGPT answered only one; another member ran it on Extra High in Codex and it gave answers to four (the digest did not say whether they were right). The two runs differed in both reasoning level and access point〔2026-12-24-daily#4〕.
-- **Luna in the usage stats**: One member had never used 5.6 Luna, yet their stats showed several dozen messages from it on each of two days. Someone said it had been dumbed down, but the member disagreed: their quota was draining at a normal rate, and the model labels in the conversations all said Astra〔2026-12-27-daily#2〕.
+- **Question 4 became the dividing line** (December 28): The member who had posted these questions compared 6 Luna (Extra High), 6.2 Sol (Extra High) and 6.3 Astra (Light). All three got the first three questions right and answered "don't know" to question 5, but only Astra got question 4 (what [Google]({{ '/wiki/google/' | relative_url }}) newly released at I/O 2026): [Gemini 3.5]({{ '/wiki/gemini/' | relative_url }}) Flash. Two other members also turned in results: one got it too, while the one who had called 6.3 "a completely different model" got "don't know". The member who posted the questions therefore had a "reasonable suspicion that it's GPT-6 Luna" answering, and suggested that member try again〔2026-12-28-daily#3〕.
+- **Two rookie mistakes** (December 29): One member asked it to pick 292 integers from 1 to 355 without using tools, and 356 showed up in the output; they thought it was normal for it to get numbers wrong. Another member's self-built tool had the keyboard polling-rate mapping reversed. When they reported the bug in a new session inside the project, it took it for a problem with the keyboard's official driver and asked which model of keyboard they had; only later did it confirm the bug and fix it. "This level of dumbing down is absurd," they said〔2026-12-29-daily#3〕.
+- **Luna in the usage stats** (December 27): One member had never used 5.6 Luna, yet their stats showed several dozen messages from it on each of two days. Someone said it had been dumbed down, but the member disagreed: their quota was draining at a normal rate, and the model labels in the conversations all said Astra〔2026-12-27-daily#2〕. The next day, after seeing the comparison above, they said "pulling this kind of thing is pretty ridiculous"〔2026-12-28-daily#3〕.
 
 ### Splitting work between Astra and Opus 5.5
 

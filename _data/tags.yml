@@ -104,7 +104,7 @@ groups:
   - name: 其他海外模型
     name_en: Other Models
     tags: [
-      jev, grok, grok-4-5, grok-4-6, supergrok-heavy, meta,
+      jev, grok, grok-4-5, grok-4-6, grok-5, supergrok-heavy, meta,
       muse, muse-spark, microsoft, mai, mai-thinking-1, hugging-face,
     ]
   - name: 编程工具与产品
@@ -238,6 +238,7 @@ names:
   grok: Grok
   grok-4-5: Grok 4.5
   grok-4-6: Grok 4.6
+  grok-5: Grok 5
   supergrok-heavy: SuperGrok Heavy
   meta: Meta
   muse: Muse
@@ -499,6 +500,7 @@ names_en:
   grok: Grok
   grok-4-5: Grok 4.5
   grok-4-6: Grok 4.6
+  grok-5: Grok 5
   supergrok-heavy: SuperGrok Heavy
   meta: Meta
   muse: Muse

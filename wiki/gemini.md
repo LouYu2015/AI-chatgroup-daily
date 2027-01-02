@@ -3,11 +3,11 @@ layout: wiki
 title: Gemini
 wiki_id: gemini
 kind: model
-updated: 2026-12-24
+updated: 2026-12-30
 permalink: /wiki/gemini/
 ---
 
-Gemini 是 [Google]({{ '/wiki/google/' | relative_url }}) 的大模型系列。日报存档里，从 2026 年 4 月起它一直在被讨论，但前半年基本是被吐槽的对象：每次发布[跑分]({{ '/wiki/benchmark/' | relative_url }})都很好看，一用就失望，还得了「美国豆包」的外号〔2026-05-19-daily#4〕〔2026-05-20-daily#11〕〔2026-05-24-daily#11〕。转折出在 10 月以后的 Gemini 4 系列：Argon 和 Carbon 的写作被多位群友推崇，11 月 18 日上线的 Neon 成了好几位群友的主力模型，有人从 [Opus]({{ '/wiki/claude-opus/' | relative_url }}) 换了过来〔2026-10-25-daily#4〕〔2026-11-16-daily#9〕〔2026-11-29-daily#2〕。截至 2026 年 12 月下旬，夸 Gemini 4 写作的群友很多，12 月又有一位群友嫌 Opus 5.5 [降智]({{ '/wiki/model-regression/' | relative_url }})、打算换到 Neon〔2026-12-10-daily#4〕，下旬有两位要弃用 Claude 的群友看中 Astra 配 Neon 的组合〔2026-12-24-daily#1〕；12 月中旬发布的 Helium 被夸做小事快，但也有群友觉得 Neon、Helium 的写作比 Carbon 退化〔2026-12-18-daily#9〕〔2026-12-20-daily#10〕；额度 11 月底有人吐槽、12 月也有人觉得够用，前端审美和 [Antigravity]({{ '/wiki/antigravity/' | relative_url }}) 客户端仍有人吐槽〔2026-11-23-daily#5〕〔2026-11-27-daily#3〕〔2026-11-29-daily#2〕〔2026-12-10-daily#4〕。
+Gemini 是 [Google]({{ '/wiki/google/' | relative_url }}) 的大模型系列。日报存档里，从 2026 年 4 月起它一直在被讨论，但前半年基本是被吐槽的对象：每次发布[跑分]({{ '/wiki/benchmark/' | relative_url }})都很好看，一用就失望，还得了「美国豆包」的外号〔2026-05-19-daily#4〕〔2026-05-20-daily#11〕〔2026-05-24-daily#11〕。转折出在 10 月以后的 Gemini 4 系列：Argon 和 Carbon 的写作被多位群友推崇，11 月 18 日上线的 Neon 成了好几位群友的主力模型，有人从 [Opus]({{ '/wiki/claude-opus/' | relative_url }}) 换了过来〔2026-10-25-daily#4〕〔2026-11-16-daily#9〕〔2026-11-29-daily#2〕。截至 2026 年 12 月底，夸 Gemini 4 写作的群友很多，12 月又有一位群友嫌 Opus 5.5 [降智]({{ '/wiki/model-regression/' | relative_url }})、打算换到 Neon〔2026-12-10-daily#4〕，下旬有两位要弃用 Claude 的群友看中 Astra 配 Neon 的组合〔2026-12-24-daily#1〕；12 月中旬发布的 Helium 被夸做小事快，但也有群友觉得 Neon、Helium 的写作比 Carbon 退化〔2026-12-18-daily#9〕〔2026-12-20-daily#10〕；额度 11 月底有人吐槽、12 月也有人觉得够用，前端审美和 [Antigravity]({{ '/wiki/antigravity/' | relative_url }}) 客户端仍有人吐槽〔2026-11-23-daily#5〕〔2026-11-27-daily#3〕〔2026-11-29-daily#2〕〔2026-12-10-daily#4〕。
 
 | 项目 | 内容 |
 |---|---|
@@ -15,7 +15,7 @@ Gemini 是 [Google]({{ '/wiki/google/' | relative_url }}) 的大模型系列。�
 | 怎么用上 | Google AI 订阅（Pro / Ultra），主要通过 Antigravity（命令行 `agy`）调用；也有 API〔2026-10-13-daily#1〕〔2026-10-25-daily#4〕 |
 | 群里拿它做什么 | 写文章和报告〔2026-10-25-daily#4〕〔2026-11-13-daily#6〕、做计划交给其他模型执行〔2026-11-29-daily#2〕〔2026-11-30-daily#3〕、快速的日常任务〔2026-07-07-daily#18〕 |
 | 主要槽点 | 跑分好看体感差（4 系列之前）〔2026-05-19-daily#4〕〔2026-05-20-daily#11〕；额度薄〔2026-10-14-daily#1〕；前端审美〔2026-11-29-daily#2〕 |
-| 目前状况 | 11 月相继上线 Carbon、Neon；有群友认为 Argon 已被架空，实际只剩 Hydrogen、Neon、Carbon 三档〔2026-11-18-daily#1〕；12 月又发布比 Hydrogen 更快更便宜的 Helium〔2026-12-18-daily#9〕 |
+| 目前状况 | 11 月相继上线 Carbon、Neon；有群友认为 Argon 已被架空，实际只剩 Hydrogen、Neon、Carbon 三档〔2026-11-18-daily#1〕；12 月又发布比 Hydrogen 更快更便宜的 Helium〔2026-12-18-daily#9〕；12 月底有文章称谷歌公告承认 Carbon、Hydrogen 代码被拷走〔2026-12-29-daily#5〕 |
 
 ## 版本
 
@@ -105,6 +105,13 @@ Gemini 4 之前的 Flash 版本，群里的评价从差评起步，靠速度和�
 - **不值的一方**：11 月 21 日讨论时 $20 Pro 档还没有 Carbon，要上约 $99 档；有群友直接回「nope」，推荐用 Hydrogen 或 Neon〔2026-11-21-daily#10〕。
 - **在用的一方**：有群友自己用 Carbon〔2026-11-21-daily#10〕；Carbon 好用但太慢，急时才换 Hydrogen 或 Neon〔2026-11-18-daily#1〕。
 
+### 代码被拷走，权重流出了吗（12 月底）
+
+据群里转的一篇文章，谷歌公告承认 Carbon 和 Hydrogen 的代码在 12 月 24 日至 25 日被拷走：攻击者利用涉及员工凭证的漏洞，进入了托管 Gemini 模型的云测试环境。公告只提到代码，没有提权重；谷歌称没有迹象表明模型被篡改，客户、用户和训练数据也没有被访问〔2026-12-29-daily#5〕。
+
+- **称权重已流出的截图**：12 月 29 日有人贴出一张 5.02TB 的种子截图，名字里的型号和公告对不上〔2026-12-29-daily#5〕；次日又有一张长截图称两款模型的权重都已解出，没有附可核实的链接〔2026-12-30-daily#4〕。两张截图都未经证实。
+- **不信的一方**：一位群友认为数据量这么大，不可能悄悄拿走〔2026-12-29-daily#5〕；对第二张截图，两位群友直接判为假消息，另一位主张「先验为假，再看看有没有任何可实证的东西」〔2026-12-30-daily#4〕。
+
 ## 价格与额度
 
 API 价格（每百万 token）：
@@ -160,3 +167,4 @@ API 价格（每百万 token）：
 | 2026-09 | 有报道称 3.5 Pro 内部候选被毙；Google 跳过 3.9 直接发布 Gemini 4〔2026-09-02-daily#1〕〔2026-09-30-daily#1〕 |
 | 2026-10 | Argon 开放使用，写作口碑起来，额度成为主要槽点〔2026-10-15-daily#4〕〔2026-10-25-daily#4〕 |
 | 2026-11 | Neon 成为几位群友的主力；感恩节 Antigravity 全员重置额度〔2026-11-27-daily#3〕〔2026-11-29-daily#2〕 |
+| 2026-12 | Helium 发布；据一篇文章转述的谷歌公告，Carbon、Hydrogen 代码被拷走，权重流出的说法未经证实〔2026-12-18-daily#9〕〔2026-12-29-daily#5〕〔2026-12-30-daily#4〕 |

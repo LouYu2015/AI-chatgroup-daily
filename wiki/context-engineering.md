@@ -3,7 +3,7 @@ layout: wiki
 title: 上下文工程
 wiki_id: context-engineering
 kind: concept
-updated: 2026-12-27
+updated: 2026-12-30
 permalink: /wiki/context-engineering/
 ---
 
@@ -15,7 +15,7 @@ permalink: /wiki/context-engineering/
 | 常遇到的坑 | 规则写了但模型没读：[DeepSeek]({{ '/wiki/deepseek/' | relative_url }})、[GLM]({{ '/wiki/glm/' | relative_url }})、Claude 都被群友点名过〔2026-08-07-daily#2〕〔2026-07-07-daily#20〕〔2026-08-31-daily#6〕 |
 | 上下文预算 | 有群友统计 skills 和 memory 启动即各占七八十 K；5 月已有人在模型升级时清 skill，7 月有人把自动加载量从 30k 砍到 10k〔2026-06-23-daily#3〕〔2026-05-28-daily#8〕〔2026-07-29-daily#12〕 |
 | 长会话 | 手动挑压缩时机 5 月起被几位群友认为过时；长会话的代价转为缓存、流量、偷懒和丢主线〔2026-05-31-daily#5〕〔2026-07-21-daily#14〕〔2026-06-25-daily#8〕〔2026-12-27-daily#1〕 |
-| 主要分歧 | 要不要 AGENTS.md；一个会话一直压缩还是常开新会话；why 当场写还是事后翻记录 |
+| 主要分歧 | 要不要 AGENTS.md；一个会话一直压缩还是常开新会话；长对话丢主线，要不要按话题分 session；why 当场写还是事后翻记录 |
 
 ## 核心问题
 
@@ -131,6 +131,13 @@ DeepSeek 的问题有一个结构性解释：@今天群内信息量极大 读论
 - **新开派**：4 月有群友建议 [Opus]({{ '/wiki/claude-opus/' | relative_url }}) 1M 用到 70% 就人工压缩、新开任务〔2026-04-22-daily#8〕；Codex 用户因流量问题主张优先新开项目级会话〔2026-07-21-daily#14〕；同一位说 Astra 稳定的群友也认为每次 `/new` 仍有必要〔2026-10-16-daily#5〕；12 月 @蓝色大肥虞 的体感是 6.3 Astra 能撑一整天，之后注意力涣散，开新会话就恢复，他认为需要自动 handoff〔2026-12-23-daily#4〕。
 - **Codex 和 Claude 谁压缩得好**：@敏锐的海狸 认为 Codex 不如 Claude；@搞仁义毛义仁 每个任务压缩好几遍，从没因此出问题〔2026-09-12-daily#2〕。
 
+### 长对话丢主线，要不要按话题分 session
+
+12 月底接着 6.3 Astra 丢主线的话题，两位群友在两点上意见相反：要不要按话题分 session，人能不能变强〔2026-12-28-daily#4〕。
+
+- **不需要分 session**：@稳重的海豚 的解法是让 super agent 一直攥着任务 A，中途插进来的 C、D 派给两个用完即弃的子 agent。他认为不需要 session，直接用 Google Doc 或飞书就行，而且「人才是可以无限变强的」，以前只能管一个员工，现在可以管十个、二十个。
+- **按话题分 session，界面围绕人的弱点设计**：@坚定的貂 说先忘掉 A 的是他自己。只用一个主 agent 时，对方还没回他就又说另一件事，回复没看到，过很久想起来再回头问。他的结论是 AI 可以任意强，人没法变强，所以界面要围绕人的弱点设计；他设想的是一个接入所有人的聊天工具，两个人之间可以按话题开多个 session。
+
 ### 决策的 why 存在哪
 
 - **当场写**：@蓝色大肥虞 主张 why 立刻记进注释或 PR description，「diff → blame → PR」这条路 Astra 会自己去翻〔2026-11-29-daily#4〕。
@@ -153,6 +160,7 @@ Skill 的写法与瘦身见 [Skill]({{ '/wiki/skill/' | relative_url }})，多 a
 | 1M 窗口分区 | 前 500K 当高可信区，500K–900K 当缓冲，关键约束写进文件（一位群友） | Codex/Sol，8 月 | 〔2026-08-17-daily#7〕 |
 | 主线写进文件 | 一位群友主张写进每轮加载的专用 agents.md；另一位认为 agents.md 只是索引，主线靠项目下的 PRD、RFC 和 Working.md | GPT-6.3 Astra，12 月 | 〔2026-12-27-daily#1〕 |
 | 插进来的子任务派出去 | 顶层 agent 把子任务派给下级，自己少占上下文（两位群友各自的框架） | 多 agent 框架，12 月 | 〔2026-12-27-daily#1〕 |
+| 沟通方式写进全局规则 | 两条：需要人决策或汇报结果时优先用图表、前后对照或可交互 HTML；方案通常给 2–3 个有实质区别的，各讲利弊。一位群友用了一周，自述「体验提升特别明显」；另两位也加进了自己的规则，其中一位的 agent 又补了一条：AI 必须给出自己的推荐和理由 | 老鸭汤全局规则，12 月底 | 〔2026-12-30-daily#7〕 |
 | 换模型先减规则 | 清旧 memory 和抑制类规则；把模型会 over-engineer 的点写成 goal/non-goal/design/verification | Astra、Fable 5.1，9 月 | 〔2026-09-15-daily#1〕〔2026-09-23-daily#9〕 |
 | 按事故删规则 | 任务不满意时去掉一两个 skill 看效果，比给每个 skill 写 eval 门槛低（一位群友） | 通用，5 月 | 〔2026-05-28-daily#8〕 |
 | 看清实际占用 | 用可视化工具看每次 tool call 占多少；工具作者发现大头是冗长 skill 和文件读取（一位群友） | Claude Code，8 月 | 〔2026-08-24-daily#9〕 |
